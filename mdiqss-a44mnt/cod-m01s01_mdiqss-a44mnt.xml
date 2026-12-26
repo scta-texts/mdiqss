@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 2, Quaestio 9</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 2, Quaestio 9</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="239-v"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a44mnt"><!-- l2q9 -->
+        <head xml:id="mdiqss-a44mnt-Hd1e101">Quaestio 9</head>
+        <head xml:id="mdiqss-a44mnt-Hd1e103" type="question-title">Utrum congruum fuerit primo die fieri lucem</head>
+        <p xml:id="mdiqss-a44mnt-d1e106">
+          <lb ed="#S" n="84"/>NOno
+          queri<lb ed="#S" n="85" break="no"/>tur circa distinctionem
+          tredeci<lb ed="#S" n="86" break="no"/>mam. Utrum congruum fuerit primo
+          <lb ed="#S" n="87"/>die fieri lucem? Quod non: arguitur
+          <lb ed="#S" n="88"/>sic. quia vel haec lux esset spiritualis: vel corporalis
+          <lb ed="#S" n="89"/>nullo modorum potest dici. ergo non erat congruum.
+          <lb ed="#S" n="90"/>patet maior sufficienti diuisione. probatur m inor
+          <lb ed="#S" n="91"/>primo quia non erat spiritualis. quia dominus lucem quam
+          <lb ed="#S" n="92"/>fecit diuisit a tenebris. modo a principio non
+          vi<lb ed="#S" n="93" break="no"/>dentur fuisse tenebrae spirituales: cum demones a
+          <lb ed="#S" n="94"/>principio erant bonam entia: et non tenebrae. nec
+          <lb ed="#S" n="95"/>potest dici secundum. scilicet quod fuerit corporalis primo quia
+          <lb ed="#S" n="96"/>lux non est corpus cum fit quadam qualitas Et si
+          dica<lb ed="#S" n="97" break="no"/>tur quod sumatur hoc pro corpore lucido. Contra. quia
+          rati<lb ed="#S" n="98" break="no"/>onabilius videtur quod prima die ornatum produxisset
+          <lb ed="#S" n="99"/>creaturae spiritualis quam corporalis: sicut prior est spiritus quam
+          <lb ed="#S" n="100"/>corpus.
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e145">
+          ¶ Secundo. quia non fuit congruum vt dominus in
+          <lb ed="#S" n="101"/>pri mo die inciperet sua opera ab accntente. ergo nec
+          <lb ed="#S" n="102"/>congruu erat quod a luce. consequentia tenet. quia lux est
+          ax<lb ed="#S" n="103" break="no"/>qdens. antecedens patet. quia substantia est prior accente. et ergo ab
+          <lb ed="#S" n="104"/>illa primo debebat de congruo deus incipere sua opera
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e156">
+          <pb ed="#S" n="240-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>¶ Tertio sic. quia vel haec lux distinxit noctem e
+          di<lb ed="#S" n="2" break="no"/>em suo motu: vel non? Si dicitur quod sic. contra. hoc
+          pro<lb ed="#S" n="3" break="no"/>prium est motus diurni quae debetur: vt videtur:
+          fir<lb ed="#S" n="4" break="no"/>mameento nondum facto. quia factum est secundo die
+          <lb ed="#S" n="5"/>Si dicitur quod non: contra literam. quia dicit quod des
+          voca<lb ed="#S" n="6" break="no"/>uit lucem diem et tenebras noctem.
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e177">
+          ¶ Quarto
+          <lb ed="#S" n="7"/>quia vel haec lux fuisset eiusdem speciei cum corpore
+          so<lb ed="#S" n="8" break="no"/>lis: vel eius luce: vel non? Si dicis quod non. ergo
+          <lb ed="#S" n="9"/>non erat principium diei et noctis. quia principium
+          <lb ed="#S" n="10"/>distinctionis diei et noctis videtur sequae motum
+          <lb ed="#S" n="11"/>corporis solaris solum et in solidum. Si dicas quod
+          <lb ed="#S" n="12"/>fuit. contra iol ponitur creatus quarto die.
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e193">
+          ¶ quin
+          <lb ed="#S" n="13"/>to. incongrue producitur: quod productum non diu
+          con<lb ed="#S" n="14" break="no"/>seruatur: praesertim in productione rerum constituentium
+          <lb ed="#S" n="15"/>mundum: qui perpetuus est a parte post. et minor
+          <lb ed="#S" n="16"/>patet. quia quarto die producto sole haec lux
+          cessa<lb ed="#S" n="17" break="no"/>uit: nusquam enim postea apparuit.
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e206">
+          ¶ Sexto. si
+          <lb ed="#S" n="18"/>congruebat hoc principaliter: quia in filio
+          dispo<lb ed="#S" n="19" break="no"/>suit pater omnia producere: et ille est lux: vt a luce in
+          <lb ed="#S" n="20"/>creata et prima prima lux corporea et primo die
+          pro<lb ed="#S" n="21" break="no"/>duceretur. sed pater non producit res in filio.
+          i<lb ed="#S" n="22" break="no"/>gitur. patet maior conuenienti similitudine: eo quod omnia
+          <lb ed="#S" n="23"/>dicuntur facta per filium et ille est lux. Ioh. primo
+          <lb ed="#S" n="24"/>et minor apparet. quia si. pater esset causa rerum per
+          <lb ed="#S" n="25"/>filium: tunc filius esset instrumentum patris. quia
+          il<lb ed="#S" n="26" break="no"/>lud per quod aliquid facit est eius instrumentum
+          <lb ed="#S" n="27"/>et hoc non conuenit filio qui est deus. Item tunc
+          <lb ed="#S" n="28"/>lux immediatius fuisset producta per filium quam per
+          <lb ed="#S" n="29"/>patrem. et patet consequentia quia quicquid mediat inter
+          pa<lb ed="#S" n="30" break="no"/>trem et rem factam: hoc immediatius videtur attingere
+          <lb ed="#S" n="31"/>rem factam quam aliud quod eovtitur: vel eo agit vt
+          <lb ed="#S" n="32"/>medio.
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e241">
+          ¶ Ind oppositum est magister in littera quia
+          <lb ed="#S" n="33"/>dicit quod deus fecit primo die lucem: et quicquid
+          <lb ed="#S" n="34"/>fecit congruum fuit eum facere.
+        </p>
+        <p xml:id="mdiqss-a44mnt-d1e248">
+          ¶ In
+          quaesti<lb ed="#S" n="35" break="no"/>one erunt duo articuli. In primo videbitur de
+          quae<lb ed="#S" n="36" break="no"/>sito. Secundo de eo quod tangitur in vltimo
+          argunn<lb ed="#S" n="37" break="no"/>to. vtrum pater egerit res in filio siue per filium. vel
+          <lb ed="#S" n="38"/>etiam per spiritum sanctum.
+        </p>
+        <div xml:id="mdiqss-a44mnt-Dd1e259">
+          <head xml:id="mdiqss-a44mnt-Hd1e261">Articulus 1</head>
+          <p xml:id="mdiqss-a44mnt-d1e263">
+            <lb ed="#S" n="39"/>Quantum ad
+            Pri<lb ed="#S" n="40" break="no"/>mum articulum primo volo videre. Utrum ista lux
+            <lb ed="#S" n="41"/>sit spiritualis vel corporalis. Secundo. si corporalis: vtrum
+            <lb ed="#S" n="42"/>producebatur mota vel quiescens. et si mota: quo
+            mo<lb ed="#S" n="43" break="no"/>tu mota. Tertio de quaesito. Et quarto quid factum
+            <lb ed="#S" n="44"/>sit de illa luce.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e279">
+            ¶ Quo ad primum est notandum
+            <lb ed="#S" n="45"/>quod de intellectu illius literae. in principio creauit deus
+            <lb ed="#S" n="46"/>caelum et terram: diunsae sut sanctorum patrum opiniones.
+            <lb ed="#S" n="47"/>Prima est beati Aug. li. i. super Gen. ca. ii.
+            di<lb ed="#S" n="48" break="no"/>centis. quod per caelum intelligitur creatura spiritualis. et per
+            <lb ed="#S" n="49"/>terram corporea. Et mouetur ad hanc sententiam. quia
+            <lb ed="#S" n="50"/>dicit quod non sit rationabile legislatorem tacuisse
+            spi<lb ed="#S" n="51" break="no"/>ritualis creaturae productionem. quae consequenter in ca. a
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>et. eti. eiusdem primi li. dicit quod haec lux spirituali potest t
+            <lb ed="#S" n="53"/>telligi. scilicet angelica natura inquantum facta est
+            luci<lb ed="#S" n="54" break="no"/>da: charitatis apposstione: quae in deum
+            merito<lb ed="#S" n="55" break="no"/>rie est conuersa: quae prius fuit tenebrae. quia informis
+            <lb ed="#S" n="56"/>quo ad charitatem. Et sic hac luce distincta est
+            <lb ed="#S" n="57"/>lux a tenebris. quia formatio creaturae spirituali
+            <lb ed="#S" n="58"/>distincta contra praecedentem eius statum informem qui
+            intel<lb ed="#S" n="59" break="no"/>ligitur per tenebras. vt hoc dicit magister. c. ii. praesentis dis.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e316">
+            <lb ed="#S" n="60"/>¶ Aliter exponitur illa litera ab aliis. scilicet Basilio et
+            <lb ed="#S" n="61"/>Chrysostomo dicentibus: quod Movses tacuit
+            <lb ed="#S" n="62"/>spiritualis creaturae creationem. Et ideo per caelum dicunt
+            <lb ed="#S" n="63"/>intelligi caelum empyreum. et per terram materiam
+            in<lb ed="#S" n="64" break="no"/>formen. Ro Basilii quare Moyses tacuit
+            pro<lb ed="#S" n="65" break="no"/>ductionem creaturae spiritualis pro creationem est. quia
+            di<lb ed="#S" n="66" break="no"/>cit quod Moyses principium suae narrationis
+            cae<lb ed="#S" n="67" break="no"/>pit a principio temporis sensibilium rerum: et ideo
+            praeter<lb ed="#S" n="68" break="no"/>misit spiritualium productionem: quae ante tempus erat
+            for<lb ed="#S" n="69" break="no"/>mata et non sub tempore corporeorum. Chrysostomus
+            as<lb ed="#S" n="70" break="no"/>signat aliam rationem. videlicet quod Moyses
+            loque<lb ed="#S" n="71" break="no"/>batur rudi pplusio qui nihil nisi corporalia capere
+            po<lb ed="#S" n="72" break="no"/>terat: et ideo praestermisit spiritualia. Addit quod
+            eti<lb ed="#S" n="73" break="no"/>am loquibatur prpluo quem ab idolatria reuocare
+            <lb ed="#S" n="74"/>volebat ad quam erat pronus. adorabant enim
+            <lb ed="#S" n="75"/>militiam caeli: vt solem et alios planetas: contra
+            pro<lb ed="#S" n="76" break="no"/>hibitionem eis factam Deuter. . c. et ideo ne
+            au<lb ed="#S" n="77" break="no"/>dientes angelos aliquem eorum pro deo colerent:
+            ea<lb ed="#S" n="78" break="no"/>praetermittebat. et ergo isti per illam lucem intelligunt
+            <lb ed="#S" n="79"/>corpus lucidum: vt litera sonat.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e362">
+            ¶ Et iuxta istam
+            <lb ed="#S" n="80"/>opionem e conclusio: quod illa lux erat corpora lis. probatur
+            <lb ed="#S" n="81"/>ex litera. quia talis erat quae potuit distingui dies contra
+            <lb ed="#S" n="82"/>noctem. sed illa est corporalis. igitur. patet maior perliteram
+            <lb ed="#S" n="83"/>dicentem: quod deus diuisit lucem ac tenebras:
+            di<lb ed="#S" n="84" break="no"/>em et noctem. et minor nota est. quia luce spirituali non
+            <lb ed="#S" n="85"/>distinguitur dies a nocte.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e379">
+            ¶ Secunda conclusio. non
+            <lb ed="#S" n="86"/>est inconueniens quod in sensu anagoico vel
+            spiritu<lb ed="#S" n="87" break="no"/>ali per lucem intelligatur creatura spiritualis formataper
+            <lb ed="#S" n="88"/>gratiam appo sitam: vt vult beatus Augt. patet. quia
+            <lb ed="#S" n="89"/>non est inconueniens quod sensum rei geste dicat litera
+            <lb ed="#S" n="90"/>quo simplices nutriat et intus sensus mysticos
+            <lb ed="#S" n="91"/>contineat quibus perfectos instruat. vt dicunt
+            do<lb ed="#S" n="92" break="no"/>ctores nostri. tamen ad literam videtur legiflator
+            locu<lb ed="#S" n="93" break="no"/>tus fuisse de luce corporali. Hoc de. i.
+            <lb ed="#S" n="94"/>Quantum ad
+            secun<lb ed="#S" n="95" break="no"/>dum probabile videtur quod haec lux mouebatur
+            motu<lb ed="#S" n="96" break="no"/>arculari diurno. probatur sic. quia videtur quod
+            moue<lb ed="#S" n="97" break="no"/>batur eo motu quo potuit distinguere diem ac
+            no<lb ed="#S" n="98" break="no"/>ctem. sed ille est motus diurnus. igitur etc. maior patet per
+            <lb ed="#S" n="99"/>auctritem ante allegatam. lux illa vocata est
+            di<lb ed="#S" n="100" break="no"/>es et tenebrae nox. Item sunt recte diuisae lux.
+            gi<lb ed="#S" n="101" break="no"/>tenebrae. quia motus lucidi erat causa luminis: et
+            pri<lb ed="#S" n="102" break="no"/>uatio et oppositum luminis ipsae tenebrae. Se
+            <pb ed="#S" n="240-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>cundo distinctae et diuisae. quia semper in oppositis
+            si<lb ed="#S" n="2" break="no"/>tibus fuerant. Iterum tertio diuisae erant tempore. quia
+            <lb ed="#S" n="3"/>successiue post lucem sequebantur tenebrae per istum
+            <lb ed="#S" n="4"/>motum luce videlicet recedente. et econtra. minor
+            ma<lb ed="#S" n="5" break="no"/>nifesta est. dies enim et nox motu diurno
+            insti<lb ed="#S" n="6" break="no"/>tuuntur. vt notum est.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e436">
+            ¶ Sed contra dices tu. quia
+            ba<lb ed="#S" n="7" break="no"/>silius videtur velle quod in ista prima productione
+            <lb ed="#S" n="8"/>dies fiebat emissione radiorum luminis: et nox
+            <lb ed="#S" n="9"/>retractione eorum. ergo non per talem motum.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e445">
+            ¶
+            Se<lb ed="#S" n="10" break="no"/>cundo potest hoc induci ratione. quia non videtur quod adhuc
+            <lb ed="#S" n="11"/>mobile motu diumo fuerat productum: cum
+            <lb ed="#S" n="12"/>firmamentum nondum erat: quod secunda die factum est
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e454">
+            <lb ed="#S" n="13"/>¶ Tertio. quas fuisset motor?
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e459">
+            ¶ Et quarto. vel
+            <lb ed="#S" n="14"/>fuisset ei ille motus naturalis et hoc non. quia motus
+            <lb ed="#S" n="15"/>diuus est naturatur primo mobili: vel fuisset ei
+            vio<lb ed="#S" n="16" break="no"/>lentus? et quomodo aliquid violentasset ipsum.?
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e468">
+            ¶ Et. er
+            <lb ed="#S" n="17"/>vtrum fiebat illa circulatio cum diuisione
+            me<lb ed="#S" n="18" break="no"/>dii: vel sine?
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e476">
+            ¶ Ad primam: obiicit contra illud dictum
+            <lb ed="#S" n="19"/>beatus Augut. primo super Ben. quia nulla esset ratio
+            <lb ed="#S" n="20"/>huius emissionis et retractionis: cum homines et
+            <lb ed="#S" n="21"/>animalia non erant quorum necessitatibus haec emissio
+            <lb ed="#S" n="22"/>et retractio deferuirent. Secundo. quia praeter naiam
+            <lb ed="#S" n="23"/>corporis lucidi est retrahere suumlumen ipso praesente
+            <lb ed="#S" n="24"/>Si dicatur quod des hoc potuerit: verum est. sed quaere in
+            pri<lb ed="#S" n="25" break="no"/>ma institutione naturae deus egisset circa res
+            pro<lb ed="#S" n="26" break="no"/>ductas miracula. nec hoc quaeritur: sed potius quid
+            na<lb ed="#S" n="27" break="no"/>tura rerum habuerit. Haec in sententia sunt beati
+            Au<lb ed="#S" n="28" break="no"/>gu. et ergo haec auctoritas beati Basilii dimitti potest
+            <lb ed="#S" n="29"/>dicendo quod fuit illius opinionis: et quod via Augu.
+            <lb ed="#S" n="30"/>videaturationabilior.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e505">
+            ¶ Ad. ii. potest diciquo
+            moles<lb ed="#S" n="31" break="no"/>caelestium cum caelo empyreo in quo mansiones sunt
+            <lb ed="#S" n="32"/>angelorum: et primo mobili in principio erat
+            pro<lb ed="#S" n="33" break="no"/>ducta sicut materia elemitorum. Et quod motus
+            di<lb ed="#S" n="34" break="no"/>urnus fuerat a principio: ita quod caepit cum
+            crea<lb ed="#S" n="35" break="no"/>tura corporea. hoc est motus circularis primi
+            mobi<lb ed="#S" n="36" break="no"/>lis: vel ad minus fuit in primo die. Et eo
+            mo<lb ed="#S" n="37" break="no"/>tu mouebatur tota illa moles caelestium. et simul
+            <lb ed="#S" n="38"/>corpus lucidum formatum. Et istud tradit
+            san<lb ed="#S" n="39" break="no"/>ctu s Tho. i. parte sum. q. lxvii. ar iiii. in solutione
+            <lb ed="#S" n="40"/>tertiae rationis ante oppositum: licet nondum essent
+            mo<lb ed="#S" n="41" break="no"/>tus proprii plauetarum quibus distinguuntur anni et
+            <lb ed="#S" n="42"/>menses. quia nondum erant de sua materia formata
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e534">
+            <lb ed="#S" n="43"/>¶ Ad tertiam quod motor fuit deus quo adhuc est
+            mo<lb ed="#S" n="44" break="no"/>tor primi mobilis.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e541">
+            ¶ Ad. iiii. sicut nunc dicitur de
+            mo<lb ed="#S" n="45" break="no"/>tu sol quod fuit ei naturalis natura communi sed non natura propria
+            <lb ed="#S" n="46"/>quia sic soli primo mobili est naturalis secued communiorem opino
+            <lb ed="#S" n="47"/>nem. vel secundum alios toti massae orbium mobilium
+            cae<lb ed="#S" n="48" break="no"/>lestium simul
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e552">
+            ¶ Ad. v. quod sine diuisione medii. quia
+            <lb ed="#S" n="49"/>tota massa ex quae postea formata sunt
+            corpo<lb ed="#S" n="50" break="no"/>ra celestia mouebatur. Hoc de. ii. parte. articuli
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e559">
+            <lb ed="#S" n="51"/>¶ Quantum ad. iii. est conclusio responsalis ad quaesitum: quod
+            con<lb ed="#S" n="52" break="no"/>gruum fuit primo die fieri lucem. probatur ratione
+            chry<lb ed="#S" n="53" break="no"/>sostomi. quia congruum fuit vt informitas
+            tene<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>brarum primo tolleretur. sed hoc secundum naturam fierin
+            <lb ed="#S" n="55"/>potuit nisi formatione lucis. igitur. consequentia et minom
+            <lb ed="#S" n="56"/>notae sunt. sed maiorem declarat. quia lux est qualitas
+            <lb ed="#S" n="57"/>primi corporis: et ideo rationabiliter primo formanda vt
+            <lb ed="#S" n="58"/>a principio tolleretur priuatio tenebrarum a facie
+            <lb ed="#S" n="59"/>abyssi Secundo. quia congruum fuit vt a communiori
+            inci<lb ed="#S" n="60" break="no"/>peret formatio: sicut iu cognoscendo a communiori
+            inci<lb ed="#S" n="61" break="no"/>pit cognitio. modo lux communisforma est. illuminat
+            <lb ed="#S" n="62"/>enim inferiora et supiora.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e590">
+            ¶ Secundo probatur ratione
+            <lb ed="#S" n="63"/>Basilii. quia congruum fuit hoc primo fieri quo singula
+            <lb ed="#S" n="64"/>producenda redderentur manifesta. sed hoc est luce.
+            <lb ed="#S" n="65"/>Tertio ratione beati Tho. quia congruum fuit hoc
+            fie<lb ed="#S" n="66" break="no"/>ri primo die sine quo non esset dies. sed sine lucae
+            <lb ed="#S" n="67"/>non esset dies. patet maior. quia si dies esse
+            debu<lb ed="#S" n="68" break="no"/>it. vt illud fieret sine quo dies non esset: uccae
+            fu<lb ed="#S" n="69" break="no"/>it. et patet minor. quia non est dies sine luce Et potest
+            <lb ed="#S" n="70"/>addi quarta ratio. quia congruum hoc fuit prius fieri in
+            or<lb ed="#S" n="71" break="no"/>natu corporeorum quod magis inter qualitates
+            commu<lb ed="#S" n="72" break="no"/>nes est expressiuum diuinae essentiae. sed hoc est lux. igitur. patet
+            <lb ed="#S" n="73"/>maior: vt exprimeret muds corporeus in sui die
+            <lb ed="#S" n="74"/>primo qualitatem sui conditoris. patet minor: quia
+            nul<lb ed="#S" n="75" break="no"/>la alia qualitas ita exprimit diuinam essentiam inter
+            <lb ed="#S" n="76"/>qualitates communes corporum sicut lux: cum deus lux sit et
+            <lb ed="#S" n="77"/>tenebrae in eo non sint vllae. vt habetur. i. can. Io.
+            <lb ed="#S" n="78"/>immo et Ioh. i. verbum dei est lux.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e627">
+            ¶ Sed dices vtrum
+            <lb ed="#S" n="79"/>illa lux erat eiusdem speciei cum luce istorum inferiorum
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e632">
+            <lb ed="#S" n="80"/>¶ Secundo vtrum erat eiusdem speciei cum luce
+            stella<lb ed="#S" n="81" break="no"/>rum et
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e639">
+            ¶ Ad primam: credo quod non. quia haec lux caeli est
+            <lb ed="#S" n="82"/>qualitas sim pliciter prima sui subiecti: et iux istorum
+            in<lb ed="#S" n="83" break="no"/>feriorum est qualitas secunda sequens commixtionem
+            quali<lb ed="#S" n="84" break="no"/>tatum primarum. vnde ignis in sua spbaera non luce
+            <lb ed="#S" n="85"/>sed fumus pinguis incensus lucet. vel etiam
+            ali<lb ed="#S" n="86" break="no"/>quae alia mixta. Et haec est intentio commenta. in de
+            <lb ed="#S" n="87"/>substantia orb dicentis ex sententia Themistii quod quaecunque
+            <lb ed="#S" n="88"/>sunt in caelestibus corporibus et in istis inferioribus
+            <lb ed="#S" n="89"/>aequoce se habent.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e659">
+            ¶ Ad secundam: quod supposito quod
+            <lb ed="#S" n="90"/>omnia astra hosbent lumen a sole: vt vult philosophus in li.
+            <lb ed="#S" n="91"/>de proprietatibus elessntorum: tunc dicendum esset quod
+            om<lb ed="#S" n="92" break="no"/>nia lumina caelestia vel omnis lux caelestis esset
+            <lb ed="#S" n="93"/>cum quaelibet alia luce eiusdem speciei. quia omnis huiusmodi
+            <lb ed="#S" n="94"/>lux esset eiusdem speciei cum luce sol. Si autem
+            vel<lb ed="#S" n="95" break="no"/>lemus dicere quod non: sicut dicit alia opinto: tunc
+            dice<lb ed="#S" n="96" break="no"/>remus quod haec lux esset eiusdem speciei cum luce soli.
+            <lb ed="#S" n="97"/>sed non cum astris fixis. de quo post dicetur.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e679">
+            ¶ Forte
+            <lb ed="#S" n="98"/>obuncietur quod lux lunae et sotur non sunt eiusdem specii. est
+            <lb ed="#S" n="99"/>nec haec lux cum luce solis consequentia tenet. quia cum luma
+            <lb ed="#S" n="100"/>heat iucem a sole: maxime eius lux deberet esse
+            eius<lb ed="#S" n="101" break="no"/>dem speciei cum luce solis. et antecedens probatur. quia lumina
+            sol<lb ed="#S" n="102" break="no"/>et lunae non sunt vnius speciei: cum in eod subiecto
+            <lb ed="#S" n="103"/>maneant distincta: et omnia talia dfernt specie quae sunt in
+            <lb ed="#S" n="104"/>eodem subiecto et non faciunt vnum. antecedens patet per
+            ex<lb ed="#S" n="105" break="no"/>perientiam. quia quando luna est in quaedris: sic quod ambo
+            <lb ed="#S" n="106"/>sut super nostum hemisphaerium videtur luna sua
+            ra<pb ed="#S" n="241-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>dio per modum colorati obfuscata a luce soli:
+            <lb ed="#S" n="2"/>et hoc non posset esse si ex radiis solis et lunae
+            fie<lb ed="#S" n="3" break="no"/>ret vnum lumen.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e711">
+            ¶ Secundo. quia lumen solis calefact
+            <lb ed="#S" n="4"/>et desiccat vt experientia docet. lumen autem lunae
+            <lb ed="#S" n="5"/>infrigidat et humectat. Unde expartum dicitur quod
+            si<lb ed="#S" n="6" break="no"/>quaes dormiat in radiis lunae corpore vel membro
+            <lb ed="#S" n="7"/>discooporto: quod in eo loco quo attingunt eum
+            ra<lb ed="#S" n="8" break="no"/>dii lunae: menbrum fit paraliticum. quod non est:
+            ni<lb ed="#S" n="9" break="no"/>si quia eius radii generant humores frigidos et
+            <lb ed="#S" n="10"/>humidos ex quaibogeneratur paralisis.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e729">
+            ¶ Ad istud
+            <lb ed="#S" n="11"/>quod magis spectat ad philosophiam quam ad sacram
+            <lb ed="#S" n="12"/>scientiam: respondetur negando antecedens. et ad probationem
+            <lb ed="#S" n="13"/>negetur: quod lumina sol et lunae non sunt vnius specii.
+            <lb ed="#S" n="14"/>Et ad probationem primam dicitur:. quod in qualitatibus
+            <lb ed="#S" n="15"/>spiritualibus non est inconueniens quod plures formae
+            es<lb ed="#S" n="16" break="no"/>sentialiter similes specialissime sint in eodem
+            subie<lb ed="#S" n="17" break="no"/>cto: et tamen non faciant vnum. sicut similitudo hominis
+            <lb ed="#S" n="18"/>bis sumpti in propositione mentali quae dicitur in mente
+            <lb ed="#S" n="19"/>homo et homo sunt duo homines: vel etiam duo
+            lumi<lb ed="#S" n="20" break="no"/>na duarum candelarum similium quae distincta manent:
+            <lb ed="#S" n="21"/>quia faciunt duas vmbras opposito eod
+            vm<lb ed="#S" n="22" break="no"/>broso. vt docent perspectiui. vel species duarum
+            al<lb ed="#S" n="23" break="no"/>bedinum. philosophus autem loquitur de qualitatibus
+            <lb ed="#S" n="24"/>realibus vel sensibilibus.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e762">
+            ¶ Ad secundam
+            probati<lb ed="#S" n="25" break="no"/>onem antecedentis quod lumen lunae non infrigidat: sed
+            ca<lb ed="#S" n="26" break="no"/>lefacit. immo omne lumen calefacit. vt philosophus velt
+            <lb ed="#S" n="27"/>secundo de caelo et mdo. et primo metheororum. Et
+            <lb ed="#S" n="28"/>ad probationem experientiae dicitur quod hoc non contingit
+            <lb ed="#S" n="29"/>ex parte luminis: sed ex parte influentiae lunae quae
+            forti<lb ed="#S" n="30" break="no"/>us multiplicatur cum lumine quam sine eo. haec enim
+            <lb ed="#S" n="31"/>est temporata et humorum mitiplicatiua. sicut patet
+            <lb ed="#S" n="32"/>in fluxu et resuxu: et quia plures multiplicat quam
+            <lb ed="#S" n="33"/>calor dirigere potest: in illo casu manent crudi et
+            <lb ed="#S" n="34"/>indigesti. et sic inducunt paralet sim neruis.
+            <lb ed="#S" n="35"/>Hoc de tertia parte.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e788">
+            ¶ Pro quarta parte est
+            scien<lb ed="#S" n="36" break="no"/>dum quod quadam dicunt illam lucem fuisse quandam
+            nu<lb ed="#S" n="37" break="no"/>bem lucidam circulariter cum caelo motam: quae
+            fa<lb ed="#S" n="38" break="no"/>cto sole redunt ad materiam praeiacentem Sed haec
+            <lb ed="#S" n="39"/>opinio non videtur rationabilis: eo quod scriptura Gen. i
+            <lb ed="#S" n="40"/>enumerat res quae factae perseuerant et non quae statim de
+            <lb ed="#S" n="41"/>sierunt vel desinere debe bant: ne conditor earum
+            <lb ed="#S" n="42"/>videretur impotens vel improuisus.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e806">
+            ¶ Alii dicunt quod
+            <lb ed="#S" n="43"/>illa nubes lucida sit coniuncta soli cui adhuc
+            <lb ed="#S" n="44"/>adhaeret: et cum quo mouetur: sic quod seper manet sub
+            ra<lb ed="#S" n="45" break="no"/>diis. vnde numquam videtur. Et hanc tangit magister dist.
+            <lb ed="#S" n="46"/>praesente. c. x. Et addit quod fortassis illuminat
+            su<lb ed="#S" n="47" break="no"/>periora sicut sol inferiora: quas responsiones recitat
+            <lb ed="#S" n="48"/>beatus Aug. i. super Ben. ad literam. c. xii. sed non
+            <lb ed="#S" n="49"/>approbat.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e824">
+            ¶ Sed in contrarium istius opinionis est quod
+            <lb ed="#S" n="50"/>tunc illa nubes lucida esset superfua. nihil ante
+            <lb ed="#S" n="51"/>esset superfluum in caelo.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e832">
+            ¶ Tertii dicunt quod de
+            il<lb ed="#S" n="52" break="no"/>la luce sit formatum corpus soli. Sed illud est
+            con<lb ed="#S" n="53" break="no"/>tra dicta prius. quia corpus soli sicut et aliae partes
+            or<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>bium caelestium non habet materiam ex quae factum est
+            di<lb ed="#S" n="55" break="no"/>stincium contra suum esse vel formam suam substialem: sicut
+            <lb ed="#S" n="56"/>hoc declaratum est in. qu. praece. et ideo eius essentia nequit
+            <lb ed="#S" n="57"/>esse sub alia forma.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e849">
+            ¶ Et ideo dimissis his
+            dica<lb ed="#S" n="58" break="no"/>mus cum beato Dyo. q4. de di. nomini. quod illa lux
+            fu<lb ed="#S" n="59" break="no"/>it lux solis producta aliqualiter informis. quia quamuis
+            <lb ed="#S" n="60"/>essentia sol esset et virtutem illuminatiuam haberet in
+            <lb ed="#S" n="61"/>communi: tamen informis erat quo ad virtutes quibs
+            na<lb ed="#S" n="62" break="no"/>ta est vigores et generationes et virtutes inferioribus
+            ex<lb ed="#S" n="63" break="no"/>hibere. Et forte etiam non erat formata
+            debi<lb ed="#S" n="64" break="no"/>ta sua figura quae postea fuit ei addita
+            quar<lb ed="#S" n="65" break="no"/>to die: cum deus iuxta literam dicitur solem produxisse
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e869">
+            ¶
+            Iux<lb ed="#S" n="66" break="no"/>ta quod est conclusio responsalis. quod illa lum est nunc lux solis
+            <lb ed="#S" n="67"/>et illud lucidum est corpus solare nunc. patet ex
+            <lb ed="#S" n="68"/>dicto beati dyo. iam allegato. Dicetur contra illa. haec
+            <lb ed="#S" n="69"/>lux fuit condita primo die et substantia solis quarto die.
+            <lb ed="#S" n="70"/>vte in litera. diactur quod hoc intelligatur quo ad figuram et
+            <lb ed="#S" n="71"/>virtutes speciales quas habet sol vltra virtutem
+            illumi<lb ed="#S" n="72" break="no"/>natiuam. sed quo ad substantiam erat eadem cum ista luce
+            <lb ed="#S" n="73"/>et primo die productus. Hoc de. i. ar.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a44mnt-Dd1e891">
+          <head xml:id="mdiqss-a44mnt-Hd1e893">Articulus 2</head>
+          <head xml:id="mdiqss-a44mnt-Hd1e895" type="question-title">Utrum Pater agat per Filium vel in Filio</head>
+          <p xml:id="mdiqss-a44mnt-d1e898">
+            <lb ed="#S" n="74"/>Quantum ad
+            secun<lb ed="#S" n="75" break="no"/>dum articulum. Utrum pater agat per filium vel in filior
+            <lb ed="#S" n="76"/>Est sciendum quod li per in tali locutione quandoque dicit
+            <lb ed="#S" n="77"/>causam primam et superiorem respectu suae operationis. sicut
+            <lb ed="#S" n="78"/>praepositus vnel aduocatus in dominio operatur et agit quae
+            <lb ed="#S" n="79"/>facit in regimine per dominium suum a quo recepit
+            au<lb ed="#S" n="80" break="no"/>ctoritatem: per virtutem enim illius regit.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e916">
+            ¶ Qndoque sig
+            <lb ed="#S" n="81"/>nat causam inferiorem: quae quasi est in straenalis
+            respecru<lb ed="#S" n="82" break="no"/>superioris. sicut <sic>raex</sic> vel dominus regit per aduocatum: et
+            <lb ed="#S" n="83"/>faber calefacit ferrum igni
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e927">
+            ¶ Et tertio modo tam
+            <lb ed="#S" n="84"/>quam per eandem potentiam quae est ipsum agens: ab ipso
+            <lb ed="#S" n="85"/>tamen alii concessam.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e935">
+            ¶ Secundo est notam. quod magister in
+            lit<lb ed="#S" n="86" break="no"/>tera hus propositionis. pater operatur per filium. duos sensus
+            <lb ed="#S" n="87"/>dat. vnum quod operatur semper cum eo. et dedit ei auceoritem.
+            <lb ed="#S" n="88"/>sic etiam operatur cum spiritusancto. et filius cum spiritusancto
+            <lb ed="#S" n="89"/>Secundo modo sic. quia genuit eum omnium auctorem vel
+            <lb ed="#S" n="90"/>opificem. Et sumitur a Chris. exponente illud ad
+            <lb ed="#S" n="91"/>He bre. i. Per quem fecit et scilustia. et est ibi in
+            glo<lb ed="#S" n="92" break="no"/>sa sic dicente. pater dicitur iudicare per filium quia iudicem
+            <lb ed="#S" n="93"/>eum genuit. sic et dicitur operari per filium: quia eum constat
+            <lb ed="#S" n="94"/>opificem genuisse.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e957">
+            ¶ Tertio est notam. quod pater
+            dici<lb ed="#S" n="95" break="no"/>tur rationabiter omnia producere per filium. quia vt dictum
+            <lb ed="#S" n="96"/>est in quaestiouibus primi. emanationes exteriores
+            <lb ed="#S" n="97"/>praesupponunt interiores: et ide genuit sic filium qua
+            <lb ed="#S" n="98"/>disposuit producere omnia producenda. sicut spira
+            <lb ed="#S" n="99"/>uit spiritum sanctum per modum doni quo disposuit dare
+            <lb ed="#S" n="100"/>omnia danda.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e973">
+            ¶ Quibus praemissis sit prima
+            proposi<lb ed="#S" n="101" break="no"/>tio haec. pater non agit per filium primis duobus
+            mo<lb ed="#S" n="102" break="no"/>dis. patet. quia filius nec est inferior nec superior patre
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e980">
+            <lb ed="#S" n="103"/>¶ Secunda propositio est. pater agit per filium tertio modo. patet
+            <lb ed="#S" n="104"/>quia agit cum eo vt cum omnipotentia actiua quam
+            <lb ed="#S" n="105"/>ipse ei dedit generando. quo et quae disposuit fe omnis
+            <pb ed="#S" n="241-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ad extra producere. ergo conclusio est vera. consequentia nota
+            <lb ed="#S" n="2"/>et antecedens patet per diuersas auctoritates sacrae scripture
+            <lb ed="#S" n="3"/>Unde Ioh. i. Omnia per ipsum facta sunt: et non
+            si<lb ed="#S" n="4" break="no"/>ne patre. Item omnia in sapientia id est in filio fecisti. et in
+            <lb ed="#S" n="5"/>principio creauit deus caelum et terram id est in filio. Ec
+            <lb ed="#S" n="6"/>Augu. super illud p. xxxii. Uer bo domini celi
+            fir<lb ed="#S" n="7" break="no"/>mati sunt. dicit quod pater operatur per verbum suum et spiritum
+            <lb ed="#S" n="8"/>sanctum.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1011">
+            ¶ Forte dicetur quod in deo est idem esse et
+            o<lb ed="#S" n="9" break="no"/>perari. modo pater non potest esse per filium. ergo nec operari
+            <lb ed="#S" n="10"/>per filium.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1018">
+            ¶ Secundo. quia pater non est sapiens
+            sapi<lb ed="#S" n="11" break="no"/>entia quae est filius. vt dicit magister in primo. ergo nec
+            <lb ed="#S" n="12"/>operatur per illam sapientiam. consequentia tenet. quia non videtur
+            <lb ed="#S" n="13"/>quod artifex operetur per sapientiam quae non est sapiens. Re.
+            <lb ed="#S" n="14"/>ad primam quod verum est quod in re operari diuinum
+            acti<lb ed="#S" n="15" break="no"/>ue dictum et esse idem sunt. tamen differunt in ratione. eo quod
+            <lb ed="#S" n="16"/>operari actiue dictum denotat respectum ad
+            crea<lb ed="#S" n="17" break="no"/>turam quae fit a patre per filium et spiritum sanctum. quamuis non
+            <lb ed="#S" n="18"/>debeat concedi quod sit per filium. quia huiusmodi
+            respecum<lb ed="#S" n="19" break="no"/>non importat esse. sicut licet voluntas et intellectus sint
+            <lb ed="#S" n="20"/>idem: et intelligat dominus delicta: non sequitur quod velit
+            <lb ed="#S" n="21"/>ea propter diuisum modum importandi
+            termi<lb ed="#S" n="22" break="no"/>norum.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1048">
+            ¶ Ad. ii. conceditur antecedens: vt dictum est in
+            pri<lb ed="#S" n="23" break="no"/>mo. et negetur consequentia. et ad probationem dicitur quod pater
+            du<lb ed="#S" n="24" break="no"/>plicem sapientiam habet scilicet quae formaliter est sapiens: quae est
+            di<lb ed="#S" n="25" break="no"/>na essentia: et sapientiam a se genitam: quae non est
+            sapi<lb ed="#S" n="26" break="no"/>ens. et per vtramque operatur. Hoc de. ii.
+            <lb ed="#S" n="27"/>His premissis
+            re<lb ed="#S" n="28" break="no"/>spondetur ad rones principales.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1064">
+            ¶ Ad primam
+            di<lb ed="#S" n="29" break="no"/>ceret Augt. quod lux erat spiritua lis scilicet gratia data
+            an<lb ed="#S" n="30" break="no"/>gelis. Ad improbationem diceret quod lucem diuisit a
+            <lb ed="#S" n="31"/>renebris. quia formatam creaturam angelicam
+            di<lb ed="#S" n="32" break="no"/>stinxit ab infouni creaturae statu quo erat creata
+            <lb ed="#S" n="33"/>quae vocantur tenebrae: eo quod nona erant adhuc
+            grati<lb ed="#S" n="34" break="no"/>ad vitam.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1080">
+            ¶ Posset etiam dici quod sil facta est in
+            bo<lb ed="#S" n="35" break="no"/>nis lux gratie: et in malis malum culpe: et gratia
+            diui<lb ed="#S" n="36" break="no"/>sit lucem a tenebris. scilicet angelum bonum ab angelo
+            <lb ed="#S" n="37"/>malo. gratiam a cul pa. gratiam vocans diem et
+            <lb ed="#S" n="38"/>tenebras culpam. Iuxta illud apostoli ad Ephe.
+            <lb ed="#S" n="39"/>et Eratis aliquando tenebrae: ncst autem lux in domino.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1093">
+            ¶
+            se<lb ed="#S" n="40" break="no"/>cundo potest dici quod intelligitur de luce corporali
+            ad<lb ed="#S" n="41" break="no"/>dita. Et quando dicitur quod lux non est corpus. Dicatur quod et
+            <lb ed="#S" n="42"/>si non sit corpus subale: est tamen corporalis qualitas. quia est
+            <lb ed="#S" n="43"/>ornatus corporis. Et quando dicitur quod rationabilius fuisset
+            <lb ed="#S" n="44"/>quod incaepissit des ornatus a creatura spirituali quam
+            cor<lb ed="#S" n="45" break="no"/>porali. Dicatur quod de corporali creatura Moyses
+            <lb ed="#S" n="46"/>siluit obcans expressas in primo nonbili primae per
+            <lb ed="#S" n="47"/>tis primi ar. quamuis verisimiliter eam prius formaurit
+            <lb ed="#S" n="48"/>per gratiam quam decoraret communiter creaturam corpoream.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1115">
+            <lb ed="#S" n="49"/>¶ Ad. ii. potest dici iuxta illos quae dicunt quodcorpora
+            <lb ed="#S" n="50"/>caelestia erant producta in suis speciebus quod non
+            resta<lb ed="#S" n="51" break="no"/>bat ea ornare in suis accnentibus: quorum principale
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>et primum est lux. et ergo incepit aluce. Secundum alios
+            <lb ed="#S" n="53"/>qui dicerent quod haberent materiam ex quae essent facra:
+            di<lb ed="#S" n="54" break="no"/>ceretur quod deus per lucem voluit exprimere perfectionem in
+            <lb ed="#S" n="55"/>substtia et in accentibus. vt sit sensus. fiat lux id est fiat
+            <lb ed="#S" n="56"/>substantia lucida.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1137">
+            ¶ Ad. iii. quod haec lux motu
+            diur<lb ed="#S" n="57" break="no"/>no distinxit noctem et diem. quia primum mobile videtur
+            a<lb ed="#S" n="58" break="no"/>principio fuisse productum: quo haec lux sic mota est
+            <lb ed="#S" n="59"/>eodem lis simili motu: sicut ecisae hodiem cum prrio
+            mobili<lb ed="#S" n="60" break="no"/>mouentur omnes sphaeruer inferiores motu diumo. ad
+            <lb ed="#S" n="61"/>improbationem: quod firmamentum est factum secundo die.
+            <lb ed="#S" n="62"/>dicitur quod ornatum est figura sua determinata et situ
+            fi<lb ed="#S" n="63" break="no"/>xo secundo die: sed quo ad substantiam suam simplicem: licet
+            <lb ed="#S" n="64"/>non debite ornatam et figuratam vel dotatam
+            virtu<lb ed="#S" n="65" break="no"/>tibus perficientibus quaes accepit secundo die: fuit
+            pro<lb ed="#S" n="66" break="no"/>ductum a principio cum caelo empyreo: sicut ecist substantia
+            <lb ed="#S" n="67"/>hus lucis: licet non cum luce.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1164">
+            ¶ Ad. iiii. quod haec lux
+            fu<lb ed="#S" n="68" break="no"/>it eiusdem speciei cum corpore soli: immo est eadem numero
+            <lb ed="#S" n="69"/>cum sol luce. Ad improbationem diitr quod sol quo ad
+            sub<lb ed="#S" n="70" break="no"/>stantiam fuit a principio productus cum caelo
+            empy<lb ed="#S" n="71" break="no"/>reo: quo ad lucem fuit factus primo die cum fiebat
+            <lb ed="#S" n="72"/>ista lux. sed quo ad figuram et perfectiones additas
+            <lb ed="#S" n="73"/>fuit factus quarto die. iuxta illud quod allegatum est
+            <lb ed="#S" n="74"/>a beato Dyo. 4. c. de di. nomini
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1182">
+            ¶ Ad. v. patet ex
+            di<lb ed="#S" n="75" break="no"/>ctis in quarta parte primi ar. haec enim lux semper postea
+            <lb ed="#S" n="76"/>mansit: licet post ad figuram debitam et virtutes
+            per<lb ed="#S" n="77" break="no"/>fecta sit et sol appellatus.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1191">
+            ¶ Ad. vi. conceditur
+            <lb ed="#S" n="78"/>maior et negetur minor. et ad probationem primam
+            ne<lb ed="#S" n="79" break="no"/>getur consequentia. quia non solum dicitur aliquid fieri per alium
+            tan<lb ed="#S" n="80" break="no"/>quam per in straenun: sed etiam tertio modo vt per veriutem eam
+            <lb ed="#S" n="81"/>dem quae est ipsum sibi a primo communicata. vt dictum est in
+            <lb ed="#S" n="82"/>secunda conclusione. ii. ar.
+          </p>
+          <p xml:id="mdiqss-a44mnt-d1e1204">
+            ¶ Ad. ii. negetur consequentia: quia
+            to<lb ed="#S" n="83" break="no"/>ta trinitas est vnica causa lucis. non tres causae
+            distin<lb ed="#S" n="84" break="no"/>ctae. quamuis sint tres personae. quia li per: non seper
+            im<lb ed="#S" n="85" break="no"/>portat mediam casm: sed eadem casm subauctoite. dicitur
+            <lb ed="#S" n="86"/>enim pater facere per filium: quia filium produxit et suam
+            <lb ed="#S" n="87"/>caualitatem totam ei communicauit. Ron pus oppositum
+            <lb ed="#S" n="88"/>est pro dictis. Hoc de quaest idee.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

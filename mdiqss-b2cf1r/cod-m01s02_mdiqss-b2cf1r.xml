@@ -1,0 +1,1912 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Quaestio 7</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Quaestio 7</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="388-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2cf1r"><!-- l3q7 -->
+        <head xml:id="mdiqss-b2cf1r-Hd1e101">Quaestio 7</head>
+        <head xml:id="mdiqss-b2cf1r-Hd1e103" type="question-title">Utrum sicut Filius Dei praedestinatus est esse homo, sic duas filiationes habeat Christus homo</head>
+        <p xml:id="mdiqss-b2cf1r-d1e106">
+          <lb ed="#S" n="24"/>SEptimo
+          que<lb ed="#S" n="25" break="no"/>ritur. Utrum sicut filius dei
+          praedesti<lb ed="#S" n="26" break="no"/>natus est esse homo: sic duas
+          fili<lb ed="#S" n="27" break="no"/>ationes habeat christus homo? Prima pars et
+          sup<lb ed="#S" n="28" break="no"/>positum respicit dis. vii. Secunda. scilicet quaesitum
+          re<lb ed="#S" n="29" break="no"/>spicit dis. viii.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e122">
+          ¶ Contra suppositum arguitur
+          <lb ed="#S" n="30"/>sic. Nullus alius homo praedestinatur esse homo ergo neque
+          <lb ed="#S" n="31"/>filius dei. probatio consequentiae. quia homo vniuoce dicitur de
+          <lb ed="#S" n="32"/>filio dei et aliis hominibus: vt dictum est in
+          quae<lb ed="#S" n="33" break="no"/>stione praecedenti. et ergo non videtur potior ratio quare
+          fi<lb ed="#S" n="34" break="no"/>lius dei praedestmnaretur esse homo quam caeteri.
+          ante<lb ed="#S" n="35" break="no"/>cedens patet. quia ad id non praedestinatur homo quod
+          ip<lb ed="#S" n="36" break="no"/>se nec tempore nec natura praecedit. Modo nullus
+          <lb ed="#S" n="37"/>alius homo praecedit tempore vel natura se esse
+          ho<lb ed="#S" n="38" break="no"/>minem. igitur.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e144">
+          ¶ Secundo. Praedestinatio debet
+          <lb ed="#S" n="39"/>praecedere praedestinatum. ergo filius dei ad nihil est
+          <lb ed="#S" n="40"/>praedestinatus. probatio consequentiae. quia nihil praecedit
+          <lb ed="#S" n="41"/>seipsum. antecedens patet ex modo significationis eius quod est
+          <lb ed="#S" n="42"/>praedestinatio. Et tunc vltra. filius dei ad
+          ni<lb ed="#S" n="43" break="no"/>hil est praedestinatus. ergo non est praedestinatus esse
+          <lb ed="#S" n="44"/>homo. quia ex opposito videtur sequi oppositum.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e161">
+          <lb ed="#S" n="45"/>¶ Tertio sic. Non est gratia filio dei quod est homo.
+          <lb ed="#S" n="46"/>ergo non est praedestinatus esse homo. probatio
+          conse<lb ed="#S" n="47" break="no"/>quentiae. quia ad hoc solum aliquis praede stinari dicitur quod
+          <lb ed="#S" n="48"/>conuenit ei per gratiam.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e172">
+          ¶ Quarto. quia sequ
+          vi<lb ed="#S" n="49" break="no"/>detur. filius dei est praedestinatus esse homo. ergo est
+          prae<lb ed="#S" n="50" break="no"/>destinatus. sed consequens est falsum. ergo et antecedens. Quod ant
+          <lb ed="#S" n="51"/>antecedens sit falsum: patet. quia illud praedestinatur quod non
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>dum est: vt dicit Origenes. Et ad Ronn. d
+          <lb ed="#S" n="53"/>super illud. Quos praedestinauit: hos et
+          voca<lb ed="#S" n="54" break="no"/>uit. dicit glo. praedestinauit nondum existentes
+          <lb ed="#S" n="55"/>vocauitauersos. modo filius dei semper est. qQued
+          con<lb ed="#S" n="56" break="no"/>sequentia sit bona: apparet. quia videtur argui
+          a<lb ed="#S" n="57" break="no"/>perte in modo ad totum. sicut etiam sequitur. est
+          praedesti<lb ed="#S" n="58" break="no"/>natus ad gratiam et gloriam. ergo est praedestinatus.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e198">
+          <lb ed="#S" n="59"/>¶ Secundo loco arguitur pro quaesito. Quia
+          multi<lb ed="#S" n="60" break="no"/>plicata causa necessario multiplicatur effectus
+          <lb ed="#S" n="61"/>et ergo cuiuscumque sunt duae natiuitates: eius
+          e<lb ed="#S" n="62" break="no"/>runt duae filiationes. Sed christi sunt duae nati
+          <lb ed="#S" n="63"/>uitates. ergo duae filiationes. Maior nota
+          vi<lb ed="#S" n="64" break="no"/>detur. quia natiuitas est eausa filiationis. omnis
+          <lb ed="#S" n="65"/>enim qui nascitur videtur nasci aliqua filiatione.
+          mi<lb ed="#S" n="66" break="no"/>nor nota est.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e218">
+          ¶ Secundo sic. In christo sunt filia
+          <lb ed="#S" n="67"/>tio aeterna et filiatio temporalis. et vna earum non
+          <lb ed="#S" n="68"/>est alia. ergo in eo sunt duae filiationes. tenet
+          con<lb ed="#S" n="69" break="no"/>sequentia. et maior patet. quia christus aeternaliter est
+          fili<lb ed="#S" n="70" break="no"/>us patris. et non sine proprietate relatiua
+          con<lb ed="#S" n="71" break="no"/>stitutiua filii: vt in primo dictum est. ergo in christo
+          <lb ed="#S" n="72"/>est filiatio aeterna.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e234">
+          ¶ Sed etiam est temporaliter
+          fi<lb ed="#S" n="73" break="no"/>lius virginis. vtet fideli. et non sine filiatione
+          <lb ed="#S" n="74"/>quia contradictionem implicat quod aliquis esset filius
+          <lb ed="#S" n="75"/>sine filiatione.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e243">
+          ¶ Quod autem vna filiatio non sit
+          <lb ed="#S" n="76"/>alia: probatur. quia vna est aeterna. et alia est temporalis.
+          <lb ed="#S" n="77"/>probatio. quia sicut se habet generatio aetema ad aeternam
+          <lb ed="#S" n="78"/>filiationem: ita temporalis ad temporalem. sed nequit
+          es<lb ed="#S" n="79" break="no"/>se aeterna generatio sine aeterna filiatione. ergo neque
+          <lb ed="#S" n="80"/>temporalis sine temporali filiatione.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e257">
+          ¶ Et confirmatur. quia
+          </p>
+        <p xml:id="mdiqss-b2cf1r-d1e259">
+          <lb ed="#S" n="81"/>¶ vt dictum est) virgo Maria est mater christi.
+          <lb ed="#S" n="82"/>ergo christus est filius eius: per illam regulam. relatiua
+          po<lb ed="#S" n="83" break="no"/>sita se ponunt: et prempta se perimunt. in praenntis
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e268">
+          <lb ed="#S" n="84"/>¶ Secundo sequitur. Epieus est filius virginis. ergo est
+          fili<lb ed="#S" n="85" break="no"/>atione filius virginis. vt prius deductum est. Ul ergo
+          <lb ed="#S" n="86"/>filiatione aeterna. et hoc non. quia tunc aeternaliter esset
+          <lb ed="#S" n="87"/>eius filius. quod non est verum.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e279">
+          ¶ Item non est natinta
+          <lb ed="#S" n="88"/>te aeterna filius virginis. ergo nec aeterna filiatione.
+          pro<lb ed="#S" n="89" break="no"/>batur consequentia. quia filiatio sequitur natintatem. antecedens est
+          no<lb ed="#S" n="90" break="no"/>tum: ad Gal. a. quia extpoe factus est ex muliere.
+          <lb ed="#S" n="91"/>Ul est filiatione temporali filius virginis. et si sic. praeter
+          <lb ed="#S" n="92"/>aeternam erit in christo temper ali filiatio. et sic duc.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e292">
+          ¶
+          ter<lb ed="#S" n="93" break="no"/>tio sic. Relationes fundate in diuersis
+          fundamen<lb ed="#S" n="94" break="no"/>tis ordinate ad terminos realiter distinctos
+          distin<lb ed="#S" n="95" break="no"/>guuntur in re. sed filiatio diuina christi et filiatio
+          hu<lb ed="#S" n="96" break="no"/>mana eiusdem sunt huiusmodi. igitur. maior nota est.
+          <lb ed="#S" n="97"/>quia quomodo eiusdem relationis essent diuersa fundaen
+          <lb ed="#S" n="98"/>ta et diunsi termini: probatur minor primo quo ad
+          fun<lb ed="#S" n="99" break="no"/>damenta. filiatio enim diuina fundatur in natura diuinar
+          <lb ed="#S" n="100"/>et est ipsa: vt in primo li. dictum est inquantum
+          sci<lb ed="#S" n="101" break="no"/>licet illa essentia diuina aeterna generatione est
+          communi<lb ed="#S" n="102" break="no"/>cata filio. Ex opposito. filiatio humana
+          fun<lb ed="#S" n="103" break="no"/>datur in natura humana. prout scilicet in illa christus
+          <lb ed="#S" n="104"/>extempere natus est. Secundo etiam differunt quao
+          <pb ed="#S" n="389-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>ad terminos. quia filiatione aeter na christus refertur
+          <lb ed="#S" n="2"/>ad patrem. et ad illam ordinatur etiam ante
+          secu<lb ed="#S" n="3" break="no"/>la. filiatione autem temporali christus refertur ad
+          ma<lb ed="#S" n="4" break="no"/>trem. et est filius illius. et ad illam ordinatur.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e334">
+          ¶ quarto
+          <lb ed="#S" n="5"/>Non minus debet dici alia filiatio qua christus est
+          <lb ed="#S" n="6"/>filius virginis a filiatione sua aeterna: quam si
+          <lb ed="#S" n="7"/>pater assumptione carnis natus esset ex
+          vir<lb ed="#S" n="8" break="no"/>gine. sed si pater assumpssisset carnem ex virgine
+          <lb ed="#S" n="9"/>realiter esset alia filiatio qua pater esset
+          na<lb ed="#S" n="10" break="no"/>tus ex virgine a filiatione aeterna filii. igitur etc.
+          <lb ed="#S" n="11"/>consequentia nota est. Et maior patet. quia
+          aequa<lb ed="#S" n="12" break="no"/>liter est christus nunc temporaliter natus ex virgine:
+          <lb ed="#S" n="13"/>sicut tunc pater. ergo aequaliter sibi nunc debet
+          <lb ed="#S" n="14"/>ob tepalem natiuitatem ascribi noua filiatio:
+          <lb ed="#S" n="15"/>sicut tunc patri. Minor nora est. quia pater
+          es<lb ed="#S" n="16" break="no"/>set alius respectu filii sui. nec pater esset
+          fi<lb ed="#S" n="17" break="no"/>liatione aetema filius virginis.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e366">
+          ¶ Et quanto.
+          <lb ed="#S" n="18"/>Quia non minus multiplicantur relationes quam
+          <lb ed="#S" n="19"/>earum origines. Dodo origines distinctae sunt
+          <lb ed="#S" n="20"/>quibus christus est filius patris et matris. ergo
+          fili<lb ed="#S" n="21" break="no"/>ationes. patet maior quia origines proporcionam
+          <lb ed="#S" n="22"/>tur relationibus originatis ex ipsis. vt sicut in
+          <lb ed="#S" n="23"/>diuinis sunt quartuor relationes: sicut dictum
+          <lb ed="#S" n="24"/>est in primo.. generatio: filiatio: spiratio
+          ac<lb ed="#S" n="25" break="no"/>tiua: et: spiratio passiua. ita sunt etiam ibi
+          <lb ed="#S" n="26"/>quatuor origines. scilicet generare: generari:
+          spi<lb ed="#S" n="27" break="no"/>rare: spirari. Minor patet de se quia alia est
+          ge<lb ed="#S" n="28" break="no"/>neratio eterna ex patre. et alia est tempora
+          <lb ed="#S" n="29"/>lis ex matre.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e395">
+          ¶ Sexro. Filiatio quae
+          funda<lb ed="#S" n="30" break="no"/>iur ex est in deo distinguitur realiter a
+          filiati<lb ed="#S" n="31" break="no"/>one quae est in creatura. sed filiatio christi qua est
+          <lb ed="#S" n="32"/>filius patris fundatur in deo. et filiatio qua
+          <lb ed="#S" n="33"/>est filius matris est in creatura. ergo realiter
+          di<lb ed="#S" n="34" break="no"/>stinguuntur illae filiationes tenet consequentia et maior
+          <lb ed="#S" n="35"/>rationis patet. quia filiatio fundata in deo est
+          <lb ed="#S" n="36"/>deus. cum omne quod est in deo est deus:
+          <lb ed="#S" n="37"/>Modo omne tale distinguitur ab eo quod sequi
+          <lb ed="#S" n="38"/>tur creaturam. Minor patet. quia filiatio aeterna
+          <lb ed="#S" n="39"/>fundatur in filio dei et in essentia diuins: vt
+          <lb ed="#S" n="40"/>in primo dictum est. filiatio autem humana quae christus
+          <lb ed="#S" n="41"/>est filius virginis fundatur in natura
+          huma<lb ed="#S" n="42" break="no"/>na. qua christus est filius virginis quae est
+          simpli<lb ed="#S" n="43" break="no"/>citer et pura creatura.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e428">
+          ¶ Sed pro supposito quod
+          <lb ed="#S" n="44"/>filius dei praedestinatus est esse homo: est magister in
+          lit<lb ed="#S" n="45" break="no"/>tera dis. vii. dicens eam secundum omnes opiniones esse
+          <lb ed="#S" n="46"/>concedendam.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e437">
+          ¶ Secundo. Quia non minus
+          prae<lb ed="#S" n="47" break="no"/>destinatus est filius dei esse homo: quam homo
+          prae<lb ed="#S" n="48" break="no"/>destinatus est esse filius dei sed secundum ponit
+          <lb ed="#S" n="49"/>sacra scriptura ergo et primum debet poni. patet
+          ma<lb ed="#S" n="50" break="no"/>ior. quia minus videtur quod aliquid possit
+          praede<lb ed="#S" n="51" break="no"/>Rinari esse aeternum: quam aeternum fieri aliquale
+          <lb ed="#S" n="52"/>ex rempere. Et minor patrte ad Roma. primo.
+          <lb ed="#S" n="53"/>vbi det christo dicitur. Qui praedestinatus est
+          fili<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>us dei secundum virtutem.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e458">
+          ¶ Tertio. Quod est ex
+          tempe<lb ed="#S" n="55" break="no"/>factum hoc ab aeterno praedestinatum est fieri.
+          <lb ed="#S" n="56"/>sed filius dei ex tempore est factus homo. igitur. patet
+          <lb ed="#S" n="57"/>maior. quia quid est aliter praedestinatio quam
+          dispo<lb ed="#S" n="58" break="no"/>sitio diuina de bono futuro in tempore. minor
+          <lb ed="#S" n="59"/>nota est.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e471">
+          ¶ Sed contra quaesitum arguitur sic. Ubi
+          <lb ed="#S" n="60"/>est praecise vnus filius: ibi etiam:mommodo erit
+          <lb ed="#S" n="61"/>vna filiatio. sed in christo est rantumodo vnus filius.
+          <lb ed="#S" n="62"/>igitur. maior patet. quia nulla ratio est quare
+          pro<lb ed="#S" n="63" break="no"/>vno filio requirerentur plures filiationes. et
+          fru<lb ed="#S" n="64" break="no"/>stra fit per plura quod aeque bene potest salua
+          <lb ed="#S" n="65"/>ri per pauciora. Et minor est catholica. quia
+          <lb ed="#S" n="66"/>saeriprrum est. vnus filius: non duo filii.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e490">
+          ¶
+          Con<lb ed="#S" n="67" break="no"/>firmatur. Quia non plus christus propter duas
+          <lb ed="#S" n="68"/>natiuitates debet habere plures filiationes:
+          <lb ed="#S" n="69"/>quam propter duas creationes aliquam nouam
+          re<lb ed="#S" n="70" break="no"/>lationem. Sed propter duas creationes
+          nul<lb ed="#S" n="71" break="no"/>lam ponitur habere relationem nouam. ergo nec
+          pro<lb ed="#S" n="72" break="no"/>pter duas natiuitates accipiet duas filia
+          <lb ed="#S" n="73"/>tiones. consequentia tenet. Et maior patet. quia
+          <lb ed="#S" n="74"/>sicut ex tempore narus est: sic ex tempore creator est
+          <lb ed="#S" n="75"/>quare ergo plus propter temporalem eius
+          natiui<lb ed="#S" n="76" break="no"/>tarem deberet accipere relationem nouam quam
+          <lb ed="#S" n="77"/>propter creationem: Minor nota est. non enim
+          <lb ed="#S" n="78"/>relatio aduenit christo realis noua: vt in
+          pri<lb ed="#S" n="79" break="no"/>mo dictum est: ex hoc quod creator est vel
+          domi<lb ed="#S" n="80" break="no"/>nus est. talia enim verificantur deeo ex somnia
+          <lb ed="#S" n="81"/>mutatione facta in creatura.
+        </p>
+        <p xml:id="mdiqss-b2cf1r-d1e525">
+          ¶ In hac
+          quae<lb ed="#S" n="82" break="no"/>stione erunt duo articuli. Primus erit de
+          <lb ed="#S" n="83"/>supposito. Secundus de quaesito.
+        </p>
+        <div xml:id="mdiqss-b2cf1r-Dd1e532">
+          <head xml:id="mdiqss-b2cf1r-Hd1e534">Articulus 1</head>
+          <p xml:id="mdiqss-b2cf1r-d1e536">
+            <lb ed="#S" n="84"/>Quantum ad
+            pri<lb ed="#S" n="85" break="no"/>mum: de tribus est videndum. Primo: an filius
+            <lb ed="#S" n="86"/>dei sit praedestinatus Secundo de supposito:
+            an<lb ed="#S" n="87" break="no"/>sit praedestinatus esse homo. Et tertio: an
+            ho<lb ed="#S" n="88" break="no"/>mo sit praedes: inatus esse filius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e549">
+            ¶ Pro
+            pri<lb ed="#S" n="89" break="no"/>mo memorandum est. quod de praedestinatione multa
+            <lb ed="#S" n="90"/>dicta sunt. xli. q. primi libri. scilicet quid sit. et
+            quo<lb ed="#S" n="91" break="no"/>modo se heat ad praescientiam et ideo non resumo
+            ea<lb ed="#S" n="92" break="no"/>nisi quod dictum est quod praedestinatio est aeterna praeparatio
+            <lb ed="#S" n="93"/>ad finalem gratiam in praesenti. et ad gloriam in
+            futu<lb ed="#S" n="94" break="no"/>ro quando simplciter dicitur. quando autem dicitur cum addito: tunc
+            <lb ed="#S" n="95"/>est praeparatio aeternaad bonum quod per additum
+            importa<lb ed="#S" n="96" break="no"/>tur vt si aliquis est praedestinatus princeps: ille abae
+            <lb ed="#S" n="97"/>terno praeparatus est apeud deum vt consequetur principatum
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e571">
+            <lb ed="#S" n="98"/>¶ Ax quo sequitur quod praedestinatio respectu eius qua
+            praede<lb ed="#S" n="99" break="no"/>stinatur tria imperrtat de vi secuiusmodis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e578">
+            ¶ Primum
+            <lb ed="#S" n="100"/>aliquod bonum consequendum quia quie praedestinatur ad
+            ali<lb ed="#S" n="101" break="no"/>quad proprie aliquod bonum consequetur: ad quod aeterna
+            <lb ed="#S" n="102"/>dispositione dei preparatur. Non est enim
+            <lb ed="#S" n="103"/>predestinatio ad malum: nisi nomen valud
+            <lb ed="#S" n="104"/>extendatur: vt conuertatur cum praescientia
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e592">
+            ¶ Secundum quod illd
+            <pb ed="#S" n="389-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>bonum conueniat ei secundum gratiam.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e601">
+            ¶ Et tertium
+            <lb ed="#S" n="2"/>quod praedestinatio praecedebat illud bonum respectu
+            <lb ed="#S" n="3"/>cuius est praedestinatio. Est enim praedestinatio
+            <lb ed="#S" n="4"/>dispositio ad futurum bonum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e610">
+            ¶ Quo praemisso
+            <lb ed="#S" n="5"/>est conclusio prima haec. Filius dei non est
+            praedesti<lb ed="#S" n="6" break="no"/>natus. patet. quia communiter non recipitur sua
+            oppo<lb ed="#S" n="7" break="no"/>sita. Ratio est. quia omnes condiciones
+            concur<lb ed="#S" n="8" break="no"/>rentes ad praedestinationem in ea hic deficiunt.
+            <lb ed="#S" n="9"/>ergo affirmatiua neganda est. et negatiua
+            <lb ed="#S" n="10"/>concedenda est. consequentia nota est.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e626">
+            ¶ Et antecedens patet
+            <lb ed="#S" n="11"/>inductiue. non enim filio dei praeparatur aliquod
+            fu<lb ed="#S" n="12" break="no"/>turum bonum: cum omne bonum habeat per diuinam
+            <lb ed="#S" n="13"/>naturam. Nec aliquod bonum consequetur per
+            gra<lb ed="#S" n="14" break="no"/>tiam: eadem de causa. Nec aliquid praecedit eum
+            <lb ed="#S" n="15"/>vel bonum eius: cum sit aeternus. Unde etiam non
+            <lb ed="#S" n="16"/>solum ista quae habet modum diuisae falsa est. sed
+            <lb ed="#S" n="17"/>etiam ista. praedestinatus est filius dei ad
+            ali<lb ed="#S" n="18" break="no"/>quod bonum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e646">
+            ¶ Sed contra dicetur. quia vtique haec
+            <lb ed="#S" n="19"/>conceditur. iste homo est praedestinatus
+            demon<lb ed="#S" n="20" break="no"/>strando christum. vel etiam haec. christus est
+            praedestina<lb ed="#S" n="21" break="no"/>tus. ergo haec. filius dei est praedestinatus. consequentia
+            pro<lb ed="#S" n="22" break="no"/>batur. quia demptis vocabulis importantibus
+            <lb ed="#S" n="23"/>vnionem in aliis est communicatio idiomatum. sic
+            <lb ed="#S" n="24"/>scilicet: vt ea quae conueniunt filio dei: etiam
+            conue<lb ed="#S" n="25" break="no"/>niant filio hominis. et econtrario. antecedens communiter est
+            <lb ed="#S" n="26"/>concessum: vt infra dicetur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e666">
+            ¶ Et confirmatur
+            ex<lb ed="#S" n="27" break="no"/>positorie. quia sequitur. iste homo est praedestinatus
+            <lb ed="#S" n="28"/>et iste homo est filius. ergo filius dei est
+            praedesti<lb ed="#S" n="29" break="no"/>natus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e676">
+            ¶ Secundo. quia filius dei est
+            praedesti<lb ed="#S" n="30" break="no"/>natus esse filius dei. ergo est praedestinatus. consequentia
+            te<lb ed="#S" n="31" break="no"/>net. quia non minus esse filium dei est ei aeternum
+            <lb ed="#S" n="32"/>quam eum esse filium vel habere omne bonum. antecedens
+            <lb ed="#S" n="33"/>patet per glosam ad Roma. primo super illud.
+            <lb ed="#S" n="34"/>qui praedestinatus est filius dei in virtute
+            di<lb ed="#S" n="35" break="no"/>centem. quod filius dei praedestinatus est vt sit
+            fili<lb ed="#S" n="36" break="no"/>us dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e694">
+            ¶ Tertio. Omnis homo est
+            praedestina<lb ed="#S" n="37" break="no"/>tus vel praescitus. sed filius dei est homo. et non
+            <lb ed="#S" n="38"/>est praescitus. ergo est praedestinatus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e701">
+            ¶ Quarto. quia
+            <lb ed="#S" n="39"/>si non est vera: hoc videtur esse ex eo. quia
+            praedesti<lb ed="#S" n="40" break="no"/>natio solum est respectu temporalium (vt dictum est) et
+            <lb ed="#S" n="41"/>filius dei sit aeternus: respectu eius non est
+            <lb ed="#S" n="42"/>Contra. quia missio etiam est respectu temporalium
+            <lb ed="#S" n="43"/>quia nulla persona diuina aeternaliter est
+            mis<lb ed="#S" n="44" break="no"/>sa. et tamen de filio dei bene dicitur mitti. quare
+            <lb ed="#S" n="45"/>ergo non praedestinari?
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e719">
+            ¶ Quinto. quia purum
+            tem<lb ed="#S" n="46" break="no"/>porale conuenit filio dei. quare ergo non aeternum
+            <lb ed="#S" n="47"/>immo magis. quia videtur quod temporale magis
+            repu<lb ed="#S" n="48" break="no"/>gnet aeterno: quam aeternum eidem. modo
+            praedestina<lb ed="#S" n="49" break="no"/>tio est aeterna. antecedens patet. quia creare est
+            pu<lb ed="#S" n="50" break="no"/>rum temporale: quod filio dei conuenit.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e732">
+            ¶
+            sex<lb ed="#S" n="51" break="no"/>to. quia filio dei praeparatur gratia in praesenti: et
+            <lb ed="#S" n="52"/>gloria in futuro. ergo filius dei praedestinatur.
+            <lb ed="#S" n="53"/>a definitione ad definitum. antecedens. patet.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>quia christo praeparatur gratia in
+            praesen<lb ed="#S" n="55" break="no"/>ti. etc.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e748">
+            ¶ Pro solutione istorum est sciendum.
+            <lb ed="#S" n="56"/>quod in vocabulis repugnantiam includentibus
+            <lb ed="#S" n="57"/>respectu filii dei: esto quod de homine dicantur
+            <lb ed="#S" n="58"/>quia de eo repugnantiam non important. non
+            <lb ed="#S" n="59"/>tamen dicuntur de filio dei. sicut etiam vocabula
+            <lb ed="#S" n="60"/>vnionem importantia non communicantur. Quamuis
+            <lb ed="#S" n="61"/>enim in hymno dicatur: quod filius dei erat
+            susce<lb ed="#S" n="62" break="no"/>pturus hominem: ad bonum intellectum: non
+            <lb ed="#S" n="63"/>propter hoc conceditur. quod erat suscepturus
+            fili<lb ed="#S" n="64" break="no"/>um dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e771">
+            ¶ Quo supposito respondetur ad
+            rati<lb ed="#S" n="65" break="no"/>ones factas.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e776">
+            ¶ Ad primam. quod quamuis
+            praedestina<lb ed="#S" n="66" break="no"/>tio dicatur de christo vel de hoc homine
+            <lb ed="#S" n="67"/>eo respectu eius ratione humanitatis habet
+            con<lb ed="#S" n="68" break="no"/>uenientiam. quia filius dei secundum naturam
+            huma<lb ed="#S" n="69" break="no"/>nam est praedestinatus. tamen non dicitur de filio dei
+            <lb ed="#S" n="70"/>eo quod repugnantia est inter subiectum et praedicatum
+            <lb ed="#S" n="71"/>quia antecessionem importat praedicatum. scilicet
+            <lb ed="#S" n="72"/>praedestinatus: quam respectu filii dei
+            impos<lb ed="#S" n="73" break="no"/>sibile est fuisse: ideo neganda est
+            consequen<lb ed="#S" n="74" break="no"/>tia prima. scilicet iste homo est praedestinatus.
+            er<lb ed="#S" n="75" break="no"/>go filius dei est praedestinatus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e800">
+            ¶ Et ad
+            pro<lb ed="#S" n="76" break="no"/>bationem consequentie dicitur. quod communicatio
+            <lb ed="#S" n="77"/>idiomatum non solum impeditur in terminis
+            si<lb ed="#S" n="78" break="no"/>gnificantibus vnionem. sed etiam in illis
+            nomini<lb ed="#S" n="79" break="no"/>bus quae important intellectuum contrarietatem.
+            <lb ed="#S" n="80"/>sicut sunt praedestinatio et filius.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e813">
+            ¶ Sed ad
+            <lb ed="#S" n="81"/>syllogismum expositorium dicitur. quod non valeat.
+            <lb ed="#S" n="82"/>quia maior non reducitur ad vnam de omni. Non
+            <lb ed="#S" n="83"/>enim sequitur. iste homo est praedestinatus. ergo
+            <lb ed="#S" n="84"/>omne quod est iste homo est praedestinatum etc.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e824">
+            <lb ed="#S" n="85"/>¶ Ad secundam quod haec de vi sermonis non est
+            <lb ed="#S" n="86"/>vera. filius dei praedestinatus est esse filius dei
+            <lb ed="#S" n="87"/>sed quandoque in sacra scriptura aliquid
+            di<lb ed="#S" n="88" break="no"/>citur fieri: quando fit notum. et quia in
+            resurrecti<lb ed="#S" n="89" break="no"/>one saluatoris euidenter apparuit ipsum esse
+            <lb ed="#S" n="90"/>filium dei. ideo dicit glosa allegata. quod filius dei
+            <lb ed="#S" n="91"/>praedestinatus est esse filius dei: ad hunc
+            intelle<lb ed="#S" n="92" break="no"/>ctum. filius dei praedestinatus est vt euidenter
+            ap<lb ed="#S" n="93" break="no"/>pareat esse filius dei. scilicet resurrectione ex
+            mor<lb ed="#S" n="94" break="no"/>tuis. Et ille sensus est verus. quia respectu illius
+            <lb ed="#S" n="95"/>apparitionis fuit euidens antecessio.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e850">
+            ¶ Ad. iii
+            <lb ed="#S" n="96"/>negetur iste syllogismus. omnis homo est
+            praedestina<lb ed="#S" n="97" break="no"/>tus vel praescitus. et filius dei est homo. ergo est praedestinatus:
+            <lb ed="#S" n="98"/>vel praescitus. maior enim non est perfecte de omni. quia licet
+            <lb ed="#S" n="99"/>omnis homo sit praedestinatus vel praescitus.
+            <lb ed="#S" n="100"/>non tamen omne quod est homo est praedestinatum vel
+            prae<lb ed="#S" n="101" break="no"/>scitum. quia filius dei qui est homo nec est praedestinatus nec
+            <lb ed="#S" n="102"/>praescitus. vnde haec concedenda est. aliquid quod est
+            <lb ed="#S" n="103"/>homo nec est praedestinatum nec praescitum
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e871">
+            <lb ed="#S" n="104"/>¶ Forte dicetur: quod tales instantiae locum
+            ha<lb ed="#S" n="105" break="no"/>bent in terminis diuinis: vbi vna essentia
+            <lb ed="#S" n="106"/>habet plura supposita. si ergo eas
+            appli<pb ed="#S" n="390-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>cemus ad personam filii incarnatam: vt quod
+            <lb ed="#S" n="2"/>concedamus: quod iste homo est praedestinatus.
+            <lb ed="#S" n="3"/>et tamen aliquid quod est iste homo: non est
+            prae<lb ed="#S" n="4" break="no"/>destinatum. videbimur concedere quod in
+            chri<lb ed="#S" n="5" break="no"/>sto sunt plura supposita. cuius contrarium
+            <lb ed="#S" n="6"/>.in praecedenti questione est dictum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e895">
+            ¶ Respondetur.
+            ne<lb ed="#S" n="7" break="no"/>gando. quia non sequitur. quod videamur in eo
+            po<lb ed="#S" n="8" break="no"/>nere plura supposita. sed bene plures
+            natu<lb ed="#S" n="9" break="no"/>ras ratione quarum idem supositum diunsimode
+            po<lb ed="#S" n="10" break="no"/>test exprimi. sic quod doctores de ipso expreso in
+            or<lb ed="#S" n="11" break="no"/>dine ad vnam naturam aeternam cui praedicatum
+            <lb ed="#S" n="12"/>conuenit: illud de eo concedunt. et idem praedicatum
+            <lb ed="#S" n="13"/>negamus de eodem supposito aliter sic expres
+            <lb ed="#S" n="14"/>so. quod vnus terminus oppositionem ad alium
+            in<lb ed="#S" n="15" break="no"/>cludit. Sic enim dicimus. quod christus est
+            praedesti<lb ed="#S" n="16" break="no"/>natus vel iste homo. eo quod ibi in subiecto
+            expri<lb ed="#S" n="17" break="no"/>mitur humana natura: cui praedestinatio
+            conue<lb ed="#S" n="18" break="no"/>nit. Sed non conceditur. quod filius dei sit
+            praedestina<lb ed="#S" n="19" break="no"/>tus. eo quod praecessio quam denotat praedicatum
+            re<lb ed="#S" n="20" break="no"/>spectu filii non habet locum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e928">
+            ¶ Sed merto
+            re<lb ed="#S" n="21" break="no"/>plicabitur Quare filius dei dicitur mortuus: eo
+            <lb ed="#S" n="22"/>quod ille homo mortuus est. et non dicitur praedestinatus:
+            <lb ed="#S" n="23"/>eo quod ille homo praedestinatus est. cum tamen filio
+            <lb ed="#S" n="24"/>dei tantum repugnet mori sicut praedestinari. quia
+            <lb ed="#S" n="25"/>vtrumque solum ratione naturae assumptae sibi
+            na<lb ed="#S" n="26" break="no"/>tum est conuenire?
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e944">
+            ¶ Ad hoc respondetur. quod
+            praedi<lb ed="#S" n="27" break="no"/>cata naturae assumptae sicut esse conceptum natum
+            <lb ed="#S" n="28"/>mortuum: dicuntur de filio dei. quia quae significant
+            <lb ed="#S" n="29"/>talia sibi in tempore conueniunt. et implicite
+            hu<lb ed="#S" n="30" break="no"/>manitatem vel naturam assumptam secum
+            por<lb ed="#S" n="31" break="no"/>tant. quia dicere deus est mortuus. vel filius dei
+            <lb ed="#S" n="32"/>est mortuus: manifestum est quod necesse est hoc
+            <lb ed="#S" n="33"/>intelligi in aliena natura. eo quod apud
+            om<lb ed="#S" n="34" break="no"/>nes deitas eterna est et impassibilis. Sed secus
+            <lb ed="#S" n="35"/>est de praedestinatione quae non sic
+            determina<lb ed="#S" n="36" break="no"/>te secum portat humanam naturam. Dicere enim
+            <lb ed="#S" n="37"/>filium dei praedestinatum est quasi dicere. ante
+            fi<lb ed="#S" n="38" break="no"/>lium dei fuit praeparatio respectu sui boni. quod
+            <lb ed="#S" n="39"/>male sonat: et in fauorem Arrii. scilicet ac si
+            fi<lb ed="#S" n="40" break="no"/>lius dei esset creatura.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e977">
+            ¶ Ad quartam.
+            concedi<lb ed="#S" n="41" break="no"/>tur maior. addendo tamen quod hoc sit vbi
+            manife<lb ed="#S" n="42" break="no"/>sta est repugnantia praedicati ad subiectum. Et
+            <lb ed="#S" n="43"/>cum dicitur. missio est temporalis dicatur quod non
+            impor<lb ed="#S" n="44" break="no"/>tet temporalitatem respectu eius qui mittitur. sed
+            so<lb ed="#S" n="45" break="no"/>lum respectu eius ad quem mittitur.
+            Praedesti<lb ed="#S" n="46" break="no"/>natio autem quando dicitur de filio dei: dicit
+            anteceden<lb ed="#S" n="47" break="no"/>tiam respectu eiusdem de quo praedicatur huiusmodi
+            prae<lb ed="#S" n="48" break="no"/>destinatio. et ergo non est simile.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e997">
+            ¶ Ad qui
+            <lb ed="#S" n="49"/>tam. quod non est inconueniens quod praedicata
+            conno<lb ed="#S" n="50" break="no"/>tantia pura tpalia sicut esse dominum esse missum.
+            es<lb ed="#S" n="51" break="no"/>se misericordiam exhibentem. dicantur de filio dei
+            <lb ed="#S" n="52"/>quia supponunt pro filio dei: connotando cum
+            <lb ed="#S" n="53"/>aliquid egisse in tempore.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1011">
+            ¶ Sed hoc praedicatum
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>praedestinatum connotat quod aliquid praecesserit filium
+            <lb ed="#S" n="55"/>dei: et ideo non vere dicitur de ilio.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1020">
+            ¶ Ad illud
+            au<lb ed="#S" n="56" break="no"/>tem quod dicitur. quod temporale plus repugnat
+            aeter<lb ed="#S" n="57" break="no"/>no quam aeternum aeterno. Respondetur quod ista est
+            impro<lb ed="#S" n="58" break="no"/>pria. quia cum solum sit vnum aeternum. patet: quod
+            il<lb ed="#S" n="59" break="no"/>lud nec aeterno nec temporali repugnet
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1031">
+            ¶ Si
+            <lb ed="#S" n="60"/>vero voluerit arguens. quod terminus
+            conno<lb ed="#S" n="61" break="no"/>tans temporale minus verificabilis sit de nomine
+            <lb ed="#S" n="62"/>aeterni: quam terminus significans aeternum: hoc non
+            <lb ed="#S" n="63"/>oportet. quia terminus aliquis connotans aeternum
+            <lb ed="#S" n="64"/>potest sic connotare: quod aeterno nequeat conuenire.
+            <lb ed="#S" n="65"/>immo quod solum pro temperalibus natus sit
+            sup<lb ed="#S" n="66" break="no"/>ponere. sicut praedestinatum non dicitur de
+            per<lb ed="#S" n="67" break="no"/>sonis diuinis. connotat enim aeternum: et
+            suppo<lb ed="#S" n="68" break="no"/>nit pro temporali
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1053">
+            ¶ Ad sextam negetur antecedens. Et
+            <lb ed="#S" n="69"/>ad probationem quia christo praeparatur gratia et
+            glo<lb ed="#S" n="70" break="no"/>ria conceditur. et negetur consequentia. quod ergo et filio dei. sicut
+            <lb ed="#S" n="71"/>enim negatur esse praedestinatus: ita negatur quod
+            <lb ed="#S" n="72"/>ei praeparatur gratia. Hoc de prima parte huius
+            ar<lb ed="#S" n="73" break="no"/>ticuli.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1066">
+            ¶ In secunda parte articuli videndum est de
+            <lb ed="#S" n="74"/>supposito scilicet an filius dei sit praedestinatus
+            es<lb ed="#S" n="75" break="no"/>se homo.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1073">
+            ¶ Pro quo est notandum. quod prade
+            <lb ed="#S" n="76"/>stinatio est dispositio rei ad finem. et ideo cum
+            <lb ed="#S" n="77"/>de homine dicitur quod sit praedestinatus sine adiuncto.
+            <lb ed="#S" n="78"/>intelligitur quod sit dispositum de eo vt attingat
+            fi<lb ed="#S" n="79" break="no"/>nem ad quem est homo.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1085">
+            ¶ Cum vero pnitur cum
+            ad<lb ed="#S" n="80" break="no"/>iuncto: tunc intelligitur quod est ordinatio vel
+            di<lb ed="#S" n="81" break="no"/>spositio de illo ad illum finem. vt ille est
+            praede<lb ed="#S" n="82" break="no"/>stinatus dux: de quo dispositum est: vt fiat
+            <lb ed="#S" n="83"/>dux.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1096">
+            ¶ Secundo est not andum. quod antecenessio in hac
+            <lb ed="#S" n="84"/>propositione potest refem super praedicatum. et est sens
+            <lb ed="#S" n="85"/>quod de filio dei praedispositum est: vt fiat homo:
+            e<lb ed="#S" n="86" break="no"/>tiam antequam fieret homo.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1105">
+            ¶ Alio modo potest
+            ca<lb ed="#S" n="87" break="no"/>dere super totum. et est sensus. praedestinatum
+            <lb ed="#S" n="88"/>est: vt filius dei fiat homo. Et non est
+            ma<lb ed="#S" n="89" break="no"/>gna diuersitas: quo ad istas duas.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1114">
+            ¶ Illis
+            <lb ed="#S" n="90"/>praemissis est conclusio responsalis haec. Filius
+            dei<lb ed="#S" n="91" break="no"/>praedestinatus est esse homo. patet. quia
+            <lb ed="#S" n="92"/>propositio illa in vtroque sensu est vcra. ergo.
+            con<lb ed="#S" n="93" break="no"/>sequentia nota est. et antecedens patet quia de
+            fi<lb ed="#S" n="94" break="no"/>lio dei praeordinauit tota trinitas: vt fieret
+            <lb ed="#S" n="95"/>homo pro hominum salute Etiam praeor
+            <lb ed="#S" n="96"/>dinauit ante fieri: vt filius dei fieret
+            ho<lb ed="#S" n="97" break="no"/>mo. Hoc de secunda parte articuli.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1134">
+            ¶ In
+            <lb ed="#S" n="98"/>tertia parte videndum est de tertio. scilicicet
+            <lb ed="#S" n="99"/>An homo sit praedestinatus esse filius dei:
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1141">
+            <lb ed="#S" n="100"/>¶ Pro quo est notandum. quod cum
+            praede<lb ed="#S" n="101" break="no"/>stinatio dicat antecessionem: potest illam de
+            <lb ed="#S" n="102"/>notare: vel ad subiectum. Et tunc erit
+            scu<lb ed="#S" n="103" break="no"/>sus: quod aliquis homo priusquam esset
+            ho<lb ed="#S" n="104" break="no"/>mo: prouisus fuerit esse filius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1155">
+            ¶
+            Se<lb ed="#S" n="105" break="no"/>cundo modo potest denotare eam ad praedicatum. et est
+            <lb ed="#S" n="106"/>sensus. quod aliquis homs antequam esset filius
+            dei<pb ed="#S" n="390-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>praedestinatus erat esse filius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1166">
+            ¶ Uel
+            potestre<lb ed="#S" n="2" break="no"/>ferri ad subiectum et ad praedicatum. scilicet ad totam
+            <lb ed="#S" n="3"/>propositionem. Et sic est sensus. quod praedestinatum
+            <lb ed="#S" n="4"/>erat vel est quod homo essetfilius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1175">
+            ¶ Tunc est
+            pri<lb ed="#S" n="5" break="no"/>ma propositio. quod primus sensus est verus. patet.
+            <lb ed="#S" n="6"/>quia homo christus priusquam esset homo:
+            praedestina<lb ed="#S" n="7" break="no"/>tus est filius dei. Nam hoc habuit ille
+            ho<lb ed="#S" n="8" break="no"/>mo: inquantum homo per gratiam vnionis. et
+            fu<lb ed="#S" n="9" break="no"/>it ipsi propositum antequam esset homo.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1188">
+            ¶ Et ergo hoc
+            <lb ed="#S" n="10"/>est antecessio respectu boni habendi et illius
+            <lb ed="#S" n="11"/>boni assecutio. modo non plura requiruntur ( vt
+            di<lb ed="#S" n="12" break="no"/>ctum est)ad praedestinationem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1197">
+            ¶ Secunda. tertius
+            sen<lb ed="#S" n="13" break="no"/>sus est etiam verus: patet. quia ab aeterno erat
+            pro<lb ed="#S" n="14" break="no"/>positum: vt homo esset filius dei et ex tempore
+            <lb ed="#S" n="15"/>est factum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1206">
+            ¶ Tertia propositio. Tertius sensus
+            <lb ed="#S" n="16"/>de vi sermonis est falsus. patet. quia nihil potest
+            an<lb ed="#S" n="17" break="no"/>tecedere filium dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1214">
+            ¶ Sed contra primum sensum in
+            <lb ed="#S" n="18"/>statur valde fortiter. Primo sic. Quia si
+            ho<lb ed="#S" n="19" break="no"/>mo christus praedestinatus est esse filius dei. et
+            <lb ed="#S" n="20"/>ille homo est filius dei: filius dei est
+            praedestina<lb ed="#S" n="21" break="no"/>tus esse filius dei. Falsitas consequentis patet
+            <lb ed="#S" n="22"/>ex prima parte. et discursus videtur bonus. quia
+            ex<lb ed="#S" n="23" break="no"/>positorius
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1230">
+            ¶ Secundo sic sequitur. Homo
+            praedesti<lb ed="#S" n="24" break="no"/>natus est esse filius dei. ergo aliqua per sona est
+            prae<lb ed="#S" n="25" break="no"/>destinata esse filius dei. Sed nulla persona est
+            <lb ed="#S" n="26"/>praedestinata esse filius dei. ergo conclusio falsa.
+            <lb ed="#S" n="27"/>vltima consequentia est nota. et prima consequentia patet: per hoc
+            <lb ed="#S" n="28"/>quod praedestinatio non est nisi personae. Minor
+            ratio<lb ed="#S" n="29" break="no"/>nis probatur. quia nec persona creata est praedestina
+            <lb ed="#S" n="30"/>ta esse filius dei. cum hoc creaturae non
+            conue<lb ed="#S" n="31" break="no"/>niat. nec persona increata est praedestinata esse
+            <lb ed="#S" n="32"/>filius dei. eo quod quicquid est persona increata:
+            <lb ed="#S" n="33"/>vel non potest esse filius dei. vt sicut pater et
+            spiritus<lb ed="#S" n="34" break="no"/>sanctus. vel necessario et aeternaliter est filius
+            <lb ed="#S" n="35"/>dei: sicu est persona filii.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1259">
+            ¶ Tertio sic. Quia
+            <lb ed="#S" n="36"/>omnis qui ad aliquid praedestinatur: tempore vel
+            natu<lb ed="#S" n="37" break="no"/>ra praecedit illud ad quod praedestinatur Modo
+            nul<lb ed="#S" n="38" break="no"/>lus homo praecedit filium dei. igitur nullus
+            pre<lb ed="#S" n="39" break="no"/>destinatus est esse filius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1270">
+            ¶ Respondetur ad has
+            <lb ed="#S" n="40"/>rationes.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1275">
+            ¶ Ad primam: negando consequentiam. ille enim
+            <lb ed="#S" n="41"/>syllogismus non est expositorius: nec
+            redu<lb ed="#S" n="42" break="no"/>tibilis ad expositorium. eo quod non omne quod
+            <lb ed="#S" n="43"/>est homo christus: est praedestinatum esse filius dei.
+            <lb ed="#S" n="44"/>Importat enim praedestinatio antecessionem: vt
+            <lb ed="#S" n="45"/>dictum est. quae erat respectu christi hominis
+            ae<lb ed="#S" n="46" break="no"/>ternaliter in deo vsque ad incarnationem. Sed
+            re<lb ed="#S" n="47" break="no"/>spectu filii dei cum aeternus sit esse non
+            po<lb ed="#S" n="48" break="no"/>tuit. et ideo respectu huius verbi communicatio
+            idio<lb ed="#S" n="49" break="no"/>matum non habet locum propter hoc quod
+            anteces<lb ed="#S" n="50" break="no"/>sio potest esse respectu vnius naturae: quamuis
+            <lb ed="#S" n="51"/>non respectu alterius: vt tactum est in prima
+            <lb ed="#S" n="52"/>parte huius primiarticuli. sicut non sequitur
+            <lb ed="#S" n="53"/>preuisio diuina non praecedit christum secundum quod est
+            fili<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>us virginis. ergo praecedit eum secundum quod est filius dei
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1309">
+            <lb ed="#S" n="55"/>¶ Ad secundam: negetur consequentia. et ad probationem cum
+            <lb ed="#S" n="56"/>dicitur quod omnis praedestinatio est respectu
+            per<lb ed="#S" n="57" break="no"/>sonae. dicitur quod hoc non oportet absolute siue
+            lo<lb ed="#S" n="58" break="no"/>quendo simpliciter. sed sufficit quod cum addito sit
+            <lb ed="#S" n="59"/>respectu personae secundum aliquam naturam secundum quam
+            <lb ed="#S" n="60"/>potuit esse praecessio diuini proposi ti
+            proponen<lb ed="#S" n="61" break="no"/>tis illi personae secundum illam naturam dare aliquod
+            <lb ed="#S" n="62"/>bonum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1330">
+            ¶ Sicut etiam non sequitur. antecessio est
+            <lb ed="#S" n="63"/>propositi diuini respectu hominis: vt sit filius dei
+            <lb ed="#S" n="64"/>ergo antecessio respectu persone vt sit filius dei
+            <lb ed="#S" n="65"/>cum nulla antecessio esse possit respectu
+            per<lb ed="#S" n="66" break="no"/>sonae quae est filius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1341">
+            ¶ Forte dicetur quod
+            argu<lb ed="#S" n="67" break="no"/>mentum reducitur ad Disamis sic. Homo est
+            <lb ed="#S" n="68"/>praedestinatus esse filius dei. et omnis homo
+            <lb ed="#S" n="69"/>est persona. ergo aliqua persona est praedestinata
+            es<lb ed="#S" n="70" break="no"/>se filius dei. Et minor est vere de omni. quia
+            <lb ed="#S" n="71"/>omne quod est homo est persona.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1354">
+            ¶ Respondetur
+            pri<lb ed="#S" n="72" break="no"/>mo. prout antecedensteneretur in sensu tertio
+            <lb ed="#S" n="73"/>pura isto. praedestinatum est vt homo sit filius
+            <lb ed="#S" n="74"/>dei. quod argumentum non valet. quia implicatio
+            <lb ed="#S" n="75"/>futuritionis impedit consequentiam in talibus. Sic
+            <lb ed="#S" n="76"/>etiam non sequitur. prouisio diuina prior erat quam
+            ho<lb ed="#S" n="77" break="no"/>minem esse deum. et omnis homo est persona.
+            er<lb ed="#S" n="78" break="no"/>go prior erat quam illam personam esse deum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1372">
+            ¶
+            Se<lb ed="#S" n="79" break="no"/>cundo etiam. Quia in maiore termini
+            viden<lb ed="#S" n="80" break="no"/>tur habere modum suppositionis materialis. et
+            <lb ed="#S" n="81"/>in minore personalis. sicut etiam non sequitur.
+            es<lb ed="#S" n="82" break="no"/>sentialiter homo est rationalis. et omnis homo est
+            colo<lb ed="#S" n="83" break="no"/>raius. ergo essentialiter coloratum est rationale.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1385">
+            ¶ Sed
+            <lb ed="#S" n="84"/>prout maior tenetur in primo sensu. scilicet prout
+            <lb ed="#S" n="85"/>valet hanc. Aliquis homo priusquam esset homo
+            pro<lb ed="#S" n="86" break="no"/>uisus est esse filius dei patet quod argumentum
+            <lb ed="#S" n="87"/>non valet. si addatur minor: omnis homo est
+            per<lb ed="#S" n="88" break="no"/>sona. ergo aliqa persona priusquam est homo
+            proui<lb ed="#S" n="89" break="no"/>sa est esse filius dei cum praemissae sint verae. et
+            con<lb ed="#S" n="90" break="no"/>clusio falsa. et ex consequenti non est in Disamis
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1403">
+            <lb ed="#S" n="91"/>¶ Sed difficile est videre quid deficiat.
+            po<lb ed="#S" n="92" break="no"/>test enim dici quod medium equiuocetur. quia in
+            ma<lb ed="#S" n="93" break="no"/>iore de hoc homine est praedestinatio siue
+            proui<lb ed="#S" n="94" break="no"/>sio respectu significati formalis scilicet inquantum est
+            <lb ed="#S" n="95"/>vel erit vel futurus erat sub humanitate. et
+            <lb ed="#S" n="96"/>in minore est subsumptio respectu
+            significa<lb ed="#S" n="97" break="no"/>ti materialis siue respectu suppositi.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1422">
+            ¶ Unde
+            <lb ed="#S" n="98"/>quod ille homo est persona: hoc non est inquantum
+            <lb ed="#S" n="99"/>est sub bumanitate. sed inquantum est
+            supposi<lb ed="#S" n="100" break="no"/>tum diuinum. modo respectu eius inquantum est
+            sup<lb ed="#S" n="101" break="no"/>positum diuinum nulla erat prouisio vel
+            praede<lb ed="#S" n="102" break="no"/>stinatio.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1435">
+            ¶ Aliter potest dici: et forte melius
+            vel<lb ed="#S" n="103" break="no"/>apparentius. quod ista maior. Homo priusquam
+            e<lb ed="#S" n="104" break="no"/>rat homo: prouisus est esse filius dei. est
+            aequi<lb ed="#S" n="105" break="no"/>ualenter hypothetica valens hanc copulati
+            <lb ed="#S" n="106"/>uam. Iste homo est filius dei. et priusquam esset hoc
+            <pb ed="#S" n="391-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>homo: hoc eratur prouisum a deo. modo in
+            ta<lb ed="#S" n="2" break="no"/>libus hypoteticis: non valent huiusmodi
+            consequen<lb ed="#S" n="3" break="no"/>tiae: propter negationem aliud et ali ud negante.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1457">
+            <lb ed="#S" n="4"/>¶ In simili vt si dicatur. hic homo erit filius dei. et
+            prae<lb ed="#S" n="5" break="no"/>scitum erat: quod esset filius dei: priusquam esset hic
+            <lb ed="#S" n="6"/>homo. et hic homo est persona. ergo priusquam erat haec persona
+            <lb ed="#S" n="7"/>erat prouisum: quod ipsa esset filius dei. patet. quod non
+            <lb ed="#S" n="8"/><sic>saequitur</sic>. quia prouisio de esse filium dei: non erat
+            re<lb ed="#S" n="9" break="no"/>spectu suppositi vel persone absolute sed
+            re<lb ed="#S" n="10" break="no"/>spectu personae humanatae: vel prouisae sub vnio
+            <lb ed="#S" n="11"/>ne humanae naturae. sicut etiam in similibus
+            copu<lb ed="#S" n="12" break="no"/>latiue exponendis. vel equalenter
+            copulati<lb ed="#S" n="13" break="no"/>uis. tale argumentum non valet.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1482">
+            ¶ Unde non
+            <lb ed="#S" n="14"/>sequitur. Iste erat homo: et prius erat homo quam se
+            <lb ed="#S" n="15"/>dens. et illud sedens vel omne sedens est
+            sub<lb ed="#S" n="16" break="no"/>stantia. ergo prius erat homo quam substantia.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1491">
+            ¶ Aliter
+            <lb ed="#S" n="17"/>potest dici quod quia medium non tenetur vniformi
+            <lb ed="#S" n="18"/>ter. non valet modus arguendi: vt in prima
+            so<lb ed="#S" n="19" break="no"/>lutione dictum est. Unde sicut expositorius iste
+            <lb ed="#S" n="20"/>non valet. Iste homo est praedestinatus. et iste
+            ho<lb ed="#S" n="21" break="no"/>mo est persona filii dei. igitur persona filii dei est
+            <lb ed="#S" n="22"/>praedestinata. eo quod maior non est ad vnam de
+            <lb ed="#S" n="23"/>omni reducibilis. Sic etiam prior syllogismus
+            <lb ed="#S" n="24"/>non valuit. quia variatio est medii.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1511">
+            ¶ Unde illa
+            <lb ed="#S" n="25"/>singularis: pro qua verificari deberet haec
+            in<lb ed="#S" n="26" break="no"/>definita. homo est praedestinatus filius dei: non est
+            <lb ed="#S" n="27"/>de omni: nec ad eam reducibilis. non enim omne
+            <lb ed="#S" n="28"/>quod est iste homo: est praedestinatum esse filius
+            <lb ed="#S" n="29"/>dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1525">
+            ¶ Uet fortasse omnes he. de vi
+            sermo<lb ed="#S" n="30" break="no"/>nis sunt verae. filius dei est praedestinatus esse
+            fi<lb ed="#S" n="31" break="no"/>lius dei. persona diuina est praedestinata esse
+            fi<lb ed="#S" n="32" break="no"/>lius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1534">
+            ¶ Sed a doctoribus non conceduntur:
+            <lb ed="#S" n="33"/>ne credatur principium habuisse temporis filius dei.
+            <lb ed="#S" n="34"/>vt posuit Arrius.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1541">
+            ¶ Et motiuum propter quod
+            <lb ed="#S" n="35"/>concederentur: esset. quia filius dei siuem persona filim
+            <lb ed="#S" n="36"/>secundum quod homo: est praedestinatus esse filius dei.
+            <lb ed="#S" n="37"/>multa enim vera sunt in vno sensu: quae tamen ne
+            <lb ed="#S" n="38"/>queunt concedi. quia essent erroris inductiua.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1552">
+            <lb ed="#S" n="39"/>¶ Ad tertiam dicitur: quod omnis quae ad aliquid
+            praede<lb ed="#S" n="40" break="no"/>stinatur: praecedit illud ad quod praedestinatur. quando
+            <lb ed="#S" n="41"/>antecessio inclusa in verbo praedestinationis:
+            <lb ed="#S" n="42"/>refertur super praedicatum. sed quando refertur super
+            subie<lb ed="#S" n="43" break="no"/>ctusm solum. tunc sufficit quod prouisio et
+            anteces<lb ed="#S" n="44" break="no"/>sio praecedat subiectum sub ratione tali: qua de eo
+            <lb ed="#S" n="45"/>dicetur praedicatum: vt ad veritatem huius homo est
+            pro<lb ed="#S" n="46" break="no"/>uisus esse filius dei. vel praedestinatus esse filius
+            <lb ed="#S" n="47"/>dei: sufficit quod prior sit praeuisio: quam quod homo
+            <lb ed="#S" n="48"/>sit deus. vel filius dei. et sic est hic. Hoc de primo
+            <lb ed="#S" n="49"/>articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2cf1r-Dd1e1579">
+          <head xml:id="mdiqss-b2cf1r-Hd1e1581">Articulus 2</head>
+          <head xml:id="mdiqss-b2cf1r-Hd1e1583" type="question-title">Utrum duas filiationes habeat Christus homo</head>
+          <p xml:id="mdiqss-b2cf1r-d1e1586">
+            <lb ed="#S" n="50"/>Quantum ad
+            secun<lb ed="#S" n="51" break="no"/>dum articulum restat videre: Utrum duas
+            fi<lb ed="#S" n="52" break="no"/>liationes habeat christus homo? Ubi primo
+            vi<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>dendum est profundamento: quod in christo sunt duae
+            <lb ed="#S" n="54"/>natiuitates. Secundo vtium illis duabus
+            corre<lb ed="#S" n="55" break="no"/>spondeant duae filiationes.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1603">
+            ¶ Quo ad
+            pri<lb ed="#S" n="56" break="no"/>mum est conclusio responsalis hec. Catholico
+            <lb ed="#S" n="57"/>concedendum est christum esse bis nantum. et eius esse vel
+            <lb ed="#S" n="58"/>fuisse duas natiuitates. Probatur sic. illud
+            <lb ed="#S" n="59"/>quod natum est natiuitate etemna et natiuitate
+            <lb ed="#S" n="60"/>temporali: habet vel habuit duas natiuitates:
+            <lb ed="#S" n="61"/>et est bis natum. sed christus est huiusmodi. igitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1619">
+            ¶
+            Pa<lb ed="#S" n="62" break="no"/>tet maior. quia natiuitas eterna semper est: et
+            <lb ed="#S" n="63"/>semper completa siue perfecta est: vt dictum est per
+            <lb ed="#S" n="64"/>magistrum libro primo di. on. et temporalis non semper
+            <lb ed="#S" n="65"/>este et in tempore incepit. nec ammodo est. sed
+            du<lb ed="#S" n="66" break="no"/>dum ante perfecta est modo quomodo talia essent
+            <lb ed="#S" n="67"/>idem: quorum vnum semper manet: et aliud intem
+            <lb ed="#S" n="68"/>pore incepit: et ex tempore perfectum fuit.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1638">
+            ¶ Di
+            <lb ed="#S" n="69"/>nor nota est. quia christus natus est natiuitate
+            aeter<lb ed="#S" n="70" break="no"/>na ex deo patre. et natiuitate temporali ex
+            virgi<lb ed="#S" n="71" break="no"/>ne matre.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1647">
+            ¶ Unde de natiuitate aeterna dictum
+            <lb ed="#S" n="72"/>est in primo libro per multas auctores sanctorum
+            <lb ed="#S" n="73"/>in pluribus distinctionibus: quinta: sexta:
+            septi<lb ed="#S" n="74" break="no"/>ma et nona. De natiuitate temporali dicitur
+            Lu<lb ed="#S" n="75" break="no"/>ce. i. Quod nascetur ex te vocabitur filius dei.
+            <lb ed="#S" n="76"/>Et Matth. i. Quod enim in ea natum est: de
+            <lb ed="#S" n="77"/>spiritu sancto est. Et in symbolo apostolorum.
+            Na<lb ed="#S" n="78" break="no"/>tus ex maria virgine.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1665">
+            ¶ Confirmatur sic. quia
+            <lb ed="#S" n="79"/>si non esset bis natus: vel duas habens
+            nati<lb ed="#S" n="80" break="no"/>uitates. hoc maxime esset. quia non est
+            nisiso<lb ed="#S" n="81" break="no"/>la persona. et solum vnus filius. sed hoc non
+            ob<lb ed="#S" n="82" break="no"/>stat: quin possit dici bis natus. igitur. Patet
+            ma<lb ed="#S" n="83" break="no"/>ior. quia non aliunde posset ex ratione negari christum
+            <lb ed="#S" n="84"/>esse bis natum. Patet minor. quia idem homo
+            di<lb ed="#S" n="85" break="no"/>citur etiam bis nasci. semel in vtero: et semel
+            <lb ed="#S" n="86"/>ex vtero.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1685">
+            ¶ Correlarium. non videtur esse
+            inconue<lb ed="#S" n="87" break="no"/>niens christum esse ter natum. et eius tres fuisse
+            na<lb ed="#S" n="88" break="no"/>tiuitates. Una aeterna: et vna temporalis in
+            vte<lb ed="#S" n="89" break="no"/>ro. de qua Matth. i. Quod enim in ea natum
+            <lb ed="#S" n="90"/>est: de spiritu sanctoest. et tertia temporalis ex vtero.
+            <lb ed="#S" n="91"/>de qua Matth. ii. Cum natus esset iesus i
+            <lb ed="#S" n="92"/>bethlaeem iudae.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1701">
+            ¶ Forte dicetur. Cuius non est
+            <lb ed="#S" n="93"/>nisi vna hysponstasis eius non erit nisi vna
+            <lb ed="#S" n="94"/>natiuitas. sed christi non est nisi vna
+            hyposta<lb ed="#S" n="95" break="no"/>sis. igitur. Patet maior per Damascenum
+            dicen<lb ed="#S" n="96" break="no"/>tem: quod nasci conuenit hypostasi.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1712">
+            ¶ Secundo quia
+            <lb ed="#S" n="97"/>quomodo quod vna et eadem generatione genera
+            <lb ed="#S" n="98"/>tur semper: posset bis generari siue nasci.
+            mo<lb ed="#S" n="99" break="no"/>do christus generatione aeterna semper generatur.
+            si<lb ed="#S" n="100" break="no"/>cut dicit Mgitur libro. i. dis. ix.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1724">
+            ¶ Tertio. quia
+            <lb ed="#S" n="101"/>sicut propter aequiuocationem homo verus et
+            <lb ed="#S" n="102"/>homo pictus non dicuntur duo homines. ita etiam
+            pro<lb ed="#S" n="103" break="no"/>pter eandem generatio aetema et temporalis non
+            de<lb ed="#S" n="104" break="no"/>bent dici duae generationes: nec natiuitas
+            <lb ed="#S" n="105"/>aeterna et temporalis duae natiuitates. Dicit enim
+            <pb ed="#S" n="391-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>oommentator. quod quae dicuntur de celestibus et
+            in<lb ed="#S" n="2" break="no"/>ferioribus: dicuntur de eis aequiuoce. magis
+            igi<lb ed="#S" n="3" break="no"/>tur quae dicuntur de deo et de temporalibus:
+            <lb ed="#S" n="4"/>dicentur de eis aequaeuoce.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1750">
+            ¶ Quarto. quia
+            nul<lb ed="#S" n="5" break="no"/>lus dicitur nasci propter illud quod aduenit ei post
+            <lb ed="#S" n="6"/>completum eius esse. modo temporalis generatio ad
+            <lb ed="#S" n="7"/>uenit filio dei post completum eius esse. igitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1759">
+            <lb ed="#S" n="8"/>¶ Praeterea. Cuius est tantum vnum esse: eius etiam
+            <lb ed="#S" n="9"/>est tantum vna generatio. sed christi est tantum vnicum
+            <lb ed="#S" n="10"/>esse. igitur patet. maior. quia generatio vadit ad
+            <lb ed="#S" n="11"/>esse. vt dicitur in quinto philopycorum. patet minor. quia
+            <lb ed="#S" n="12"/>vnius rei est tantum vnum esse. modo christus est vnus. In
+            <lb ed="#S" n="13"/>symbolo Athanasii. Item christus non est nisi esse:
+            <lb ed="#S" n="14"/>cum sit deus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1777">
+            ¶ Respondetur ad primam. quod idem
+            sup<lb ed="#S" n="15" break="no"/>positum praesertim cuius duae sunt nature potest
+            <lb ed="#S" n="16"/>bis nasci. secundum illam duplicem naturam. modo christus
+            <lb ed="#S" n="17"/>est suppositum in duabus naturis. diuina scilicet et
+            <lb ed="#S" n="18"/>humana. et ergo secundum illas bis natus est. <sic>naec</sic>
+            con<lb ed="#S" n="19" break="no"/>tra hoc est auctoritas Damasceni.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1793">
+            ¶ Ad
+            se<lb ed="#S" n="20" break="no"/>cundam. quod non est inconueniens: illud quod
+            sem<lb ed="#S" n="21" break="no"/>per generatur. vna et eadem generatione secundum
+            na<lb ed="#S" n="22" break="no"/>turam diuinam: generari simul et ex tempore alia
+            ge<lb ed="#S" n="23" break="no"/>neratione secundum naturam quam assumit.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1804">
+            ¶ Ad
+            ter<lb ed="#S" n="24" break="no"/>ciam. quod non omnis aequocatio impedit
+            vni<lb ed="#S" n="25" break="no"/>uocam praedicationem. sunt enim multa
+            analo<lb ed="#S" n="26" break="no"/>ga quae sunt aequoca non rationis sed perfectionis.
+            <lb ed="#S" n="27"/>qualia sunt omnia genera ad suas species: quae
+            <lb ed="#S" n="28"/>per modum vniuocorum de suis signatis praedicantur.
+            <lb ed="#S" n="29"/>vt cum dicimus. accidens et substantiam esse duo
+            en<lb ed="#S" n="30" break="no"/>tia. scientiam et caliditatem esse duas qualitates.
+            <lb ed="#S" n="31"/>sed aequocatio rationis scilicet a casu et etiam a
+            con<lb ed="#S" n="32" break="no"/>silio: quae etiam dicitur equocatio remota:
+            impe<lb ed="#S" n="33" break="no"/>dit praedicationem ad modum vniuocorum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1829">
+            ¶ Ad
+            <lb ed="#S" n="34"/>quartam. quod si alicui complete existenti in vna
+            <lb ed="#S" n="35"/>natura: adueniret alia natura. sic quod illud
+            <lb ed="#S" n="36"/>simul complete et perfecte subsisteret in illa
+            na<lb ed="#S" n="37" break="no"/>tura. si tunc via generationis adueniret.
+            il<lb ed="#S" n="38" break="no"/>lud diceretur illa noua natura nasci. non enim
+            <lb ed="#S" n="39"/>oportet: quod omnis generatio sit progressio de non
+            <lb ed="#S" n="40"/>esse in esse. sed de non esse indiuiduo talis
+            na<lb ed="#S" n="41" break="no"/>ture ad esse in diuidumu eiusdem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1849">
+            ¶ Christi enim
+            <lb ed="#S" n="42"/>generatio ex virgine fuit de non esse hominem ad
+            <lb ed="#S" n="43"/>esse hominem. et non de non esse ad esse.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1856">
+            ¶ Nec est
+            <lb ed="#S" n="44"/>simile. si diceretur quod eodem modo generatio
+            es<lb ed="#S" n="45" break="no"/>set in dealbatione. quia ibi fit processus de non
+            <lb ed="#S" n="46"/>esse albi ad esse album per aduentum albedinis
+            <lb ed="#S" n="47"/>quae non est proprie. naturaliter nata per se
+            subsi<lb ed="#S" n="48" break="no"/>stere. Hoc de prima parte articuli.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1869">
+            ¶ Quo ad
+            <lb ed="#S" n="49"/>secundam partem scilicet vtrum in christo sint duae
+            filiati<lb ed="#S" n="50" break="no"/>ones proportionabiliter. sicut in eo sunt duae
+            nati<lb ed="#S" n="51" break="no"/>uitates? Recitat Durandus tres
+            opinio<lb ed="#S" n="52" break="no"/>nes. Prima est sancti Lhomae in scripto dis.
+            <lb ed="#S" n="53"/>viii. qui. vnica. articulo. v. et tertia parte sum
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>me. q. xxxv. articulo. v. etdoctoris solemnis quan
+            <lb ed="#S" n="55"/>to quolibet. Bonauenthure: et plurimum
+            ali<lb ed="#S" n="56" break="no"/>orum ponentium. quod sicut christus est vnus filius
+            <lb ed="#S" n="57"/>et non duo. sic sit in eo ctantum vna filiatio realiscilicet
+            <lb ed="#S" n="58"/>aeterna. qua refertur realiter ad patrem. sed
+            tem<lb ed="#S" n="59" break="no"/>poralis filiatio qua refertur realiter ad
+            ma<lb ed="#S" n="60" break="no"/>trem: qua eius filius dicitur: non est in eo secundum rem:
+            <lb ed="#S" n="61"/>sed tantummodo secundum rationem. Probatur. quia proprie
+            <lb ed="#S" n="62"/>tas personalis in vna persona: est tantum modo vna.
+            <lb ed="#S" n="63"/>modo filiatio est proprietas personalis. ergo cum
+            <lb ed="#S" n="64"/>christus est tantum vna persona: tantum vna erit in eo
+            fi<lb ed="#S" n="65" break="no"/>liatio. Maior nota est. quia multiplicata
+            pro<lb ed="#S" n="66" break="no"/>prietate personali: essent multae personae.
+            Di<lb ed="#S" n="67" break="no"/>nor patet. quia a filiatione aliquid dicitur filius. si
+            <lb ed="#S" n="68"/>eut a similitudine simile. nihil autem est filius
+            <lb ed="#S" n="69"/>nisi persona vt supponitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1919">
+            ¶ Secundo sic.
+            suppo<lb ed="#S" n="70" break="no"/>sito aeterno nequit aduenire aliquid reale ex
+            <lb ed="#S" n="71"/>tempore. modo christus est suppositum aeternum: cum
+            <lb ed="#S" n="72"/>sit filius dei. ergo sibi nequit aduenire relatio
+            <lb ed="#S" n="73"/>realis ex tempore. ergo cum filiatio temporalis qua
+            re<lb ed="#S" n="74" break="no"/>fertur ad matrem: sibi ex tempore aduenerit: ipsa
+            <lb ed="#S" n="75"/>nequit esserelatio realis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1935">
+            ¶ Tertio quia si
+            opor<lb ed="#S" n="76" break="no"/>tebit ponere in christo secundam relationem siue
+            fi<lb ed="#S" n="77" break="no"/>liationem realem. hoc est. quia realiter refertur
+            <lb ed="#S" n="78"/>ad matrem. sed propter illud non oportet in eo
+            <lb ed="#S" n="79"/>poni relationem realem. igitur. tenet consequentia. et
+            ma<lb ed="#S" n="80" break="no"/>ior nota est. Et minor declaratur. quia etiam
+            refer<lb ed="#S" n="81" break="no"/>tur ad creaturam: cuius est dominus. et tamen non
+            pro<lb ed="#S" n="82" break="no"/>proter hoc oportet dicere: quod in christo vel in deo
+            <lb ed="#S" n="83"/>in creatione creaturae aduenerit relatio
+            rea<lb ed="#S" n="84" break="no"/>lis. cum ex creatione creaturae non sit facta
+            ali<lb ed="#S" n="85" break="no"/>qua mutatio indeo. igitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1960">
+            ¶ Quarto. quia que
+            <lb ed="#S" n="86"/>cunque realiter ponuntur in cpisto: aliquo modo
+            con<lb ed="#S" n="87" break="no"/>ueniunt naturae. sicut agere: produci etc. quia
+            <lb ed="#S" n="88"/>haec dicuntur neutraliter de natura. modo
+            nul<lb ed="#S" n="89" break="no"/>lo modo conuenit naturae: quod sit filiatio
+            tem<lb ed="#S" n="90" break="no"/>poralis vel duae filiationes. igitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1973">
+            ¶ Quinto
+            <lb ed="#S" n="91"/>quia alii filii non referuntur duplici filiatione ad
+            <lb ed="#S" n="92"/>patrem et ad matrem. ergo nec christus. antecedens patet.
+            <lb ed="#S" n="93"/>quia alis oporteret dici: quod si pater moreretur
+            <lb ed="#S" n="94"/>in India: necessario simul in filio hic
+            exi<lb ed="#S" n="95" break="no"/>stente corrumperetur filiatio: qua referebatur
+            <lb ed="#S" n="96"/>ad patrem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e1989">
+            ¶ Sexto. quare non aeque bene
+            <lb ed="#S" n="97"/>christus vna filiatione referretur ad patrem
+            <lb ed="#S" n="98"/>et ad matrem. sicut vnus pater plures filios
+            <lb ed="#S" n="99"/>habens: ad omnes refertur vna
+            paternita<lb ed="#S" n="100" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2000">
+            ¶ Septimo. vel filiatio temporalis sic
+            es<lb ed="#S" n="101" break="no"/>set in natura diuina. et hoc non. quia nequit
+            <lb ed="#S" n="102"/>recipere. vel <sic>aesset</sic> in humanitate. et cum
+            filia<lb ed="#S" n="103" break="no"/>tio debeat de nominare subiectum inquo est:
+            <lb ed="#S" n="104"/>humanitas christi esset filius vel filia.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2013">
+            <lb ed="#S" n="105"/>¶ Secundus modus est Egidii: Thomae
+            <lb ed="#S" n="106"/>de Argentiss ede d mudo: ueat Alor u bonentium:
+            <pb ed="#S" n="392-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quod in christo sunt realiter due filiationes reales
+            <lb ed="#S" n="2"/>secundum duas reales christi natiuitates. scilicet aeterna: quae
+            <lb ed="#S" n="3"/>fundatur in natura diuina. qua refertur ad
+            pa<lb ed="#S" n="4" break="no"/>trem. et temporalis fundata in
+            humanita<lb ed="#S" n="5" break="no"/>te: qua refertur ad matrem. et huius opinionis
+            <lb ed="#S" n="6"/>rationes facte sunt ante oppositum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2037">
+            ¶ Tertius
+            <lb ed="#S" n="7"/>modus est quasi medius inter istos duos
+            <lb ed="#S" n="8"/>modos distinguens de filiatione: quod potest
+            du<lb ed="#S" n="9" break="no"/>pliciter sumi. Uno modo vt relatio. alio
+            mo<lb ed="#S" n="10" break="no"/>do vt proprietas personalis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2049">
+            ¶ Si accipiatur
+            <lb ed="#S" n="11"/>vt <sic>aest</sic> relatio: dicit quod necesse sit in christo
+            pone<lb ed="#S" n="12" break="no"/>re duas filiationes reales. Unam qua
+            refer<lb ed="#S" n="13" break="no"/>tur ad patrem et aeternam. Et aliam temporalem: qua
+            <lb ed="#S" n="14"/>refertur ad matrem. quia illa est in aliis veris filiis
+            <lb ed="#S" n="15"/>habentibus matrem. quare ergo non esset in
+            chri<lb ed="#S" n="16" break="no"/>sto cum sit vere filius matris.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2067">
+            ¶ Tertio dicunt
+            <lb ed="#S" n="17"/>quod si filiatio sumitur prout est proprietas
+            personalis<lb ed="#S" n="18" break="no"/>tunc in christo non est nisi vna filiatio. scilicet ea quae
+            <lb ed="#S" n="19"/>est persona siue filius dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2076">
+            ¶ Primum probant
+            <lb ed="#S" n="20"/>apparenter. quia non minus filiatio qua christus
+            <lb ed="#S" n="21"/>refertur ad virginem matrem: debet poni
+            rela<lb ed="#S" n="22" break="no"/>tio realis quam maternitas: qua virgo mater
+            <lb ed="#S" n="23"/>refertur ad christum. sed illa maternitas vt
+            om<lb ed="#S" n="24" break="no"/>nes concedunt est realis relatio. ergo et filiatio:
+            <lb ed="#S" n="25"/>qua christus refertur ad virginem matrem. probatur
+            ma<lb ed="#S" n="26" break="no"/>ior. quia vbi producens et productum incidunt in
+            <lb ed="#S" n="27"/>eundem ordinem: praesertim eiusdem naturae secundum
+            <lb ed="#S" n="28"/>speciem. tunc si relatio vnius ad reliquum est
+            <lb ed="#S" n="29"/>realis: tunc etiam alterius erit realis. modo
+            chri<lb ed="#S" n="30" break="no"/>stus et virgo mater habent se vt mater et
+            fi<lb ed="#S" n="31" break="no"/>lius incidentes in eundem ordinem secundum
+            specien<lb ed="#S" n="32" break="no"/>specia lissimam secundum naturam humanam.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2107">
+            ¶ Secundum
+            <lb ed="#S" n="33"/>probant. quia vna persona non habet nisi vnam
+            pro<lb ed="#S" n="34" break="no"/>prietatem personalem: qua constituitur in esse
+            perso<lb ed="#S" n="35" break="no"/>nae.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2116">
+            ¶ Secundo est notandum: quod omnes hae
+            opini<lb ed="#S" n="36" break="no"/>ones sunt probabiles. et ergo eligat quis quam
+            ve<lb ed="#S" n="37" break="no"/>lit iuxta modum inferius expressum: soluendo
+            <lb ed="#S" n="38"/>rationes contrariae opinionis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2125">
+            ¶ Tertio pro
+            ma<lb ed="#S" n="39" break="no"/>iori declaratione harum opinionum praemitto: quod
+            <lb ed="#S" n="40"/>filiatio est illud quo aliquid formaliter dicitur filius:
+            <lb ed="#S" n="41"/>saltem manente eo quod genuit. patet. quia
+            si<lb ed="#S" n="42" break="no"/>militudo est illud quo aliquid formaliter
+            <lb ed="#S" n="43"/>dicitur simile. albedo quo aliquid formaliter
+            <lb ed="#S" n="44"/>dicitur album. et ita in proposito.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2142">
+            ¶ Secundo
+            pre<lb ed="#S" n="45" break="no"/>mitto quod relatio in creaturis non est res
+            distin<lb ed="#S" n="46" break="no"/>cta a rebus absolutis. Ista fuit probata. xxxii
+            <lb ed="#S" n="47"/>qu. primi libri mota circa dist. xxx. articulo. ii.
+            <lb ed="#S" n="48"/>conclusione. ii. et ergo ex hoc sut ponitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2153">
+            ¶ Ex quo
+            <lb ed="#S" n="49"/>sequitur: quod filiatio in creaturis non est res
+            re<lb ed="#S" n="50" break="no"/>spectua distincta a rebus absolutis: quae sunt
+            <lb ed="#S" n="51"/>in filio. patet ex precedente. quia nulla talia
+            <lb ed="#S" n="52"/>sunt in creaturis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2164">
+            ¶ Tertio est suppe
+            non<lb ed="#S" n="53" break="no"/>dum: quod si socrates est filius platonis: res
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>absoluta qua est filius: est sua humanitas.
+            <lb ed="#S" n="55"/>hoc probatur sic. Illo est filius quo
+            manen<lb ed="#S" n="56" break="no"/>te. quamdiu viueret plato: semper maneret eius
+            <lb ed="#S" n="57"/>filius: caeteris exclusis. sed humanitate
+            so<lb ed="#S" n="58" break="no"/>cratis manente: quandiu viueret plato: semper
+            <lb ed="#S" n="59"/>maneret socrates eius filius: etiam omnibus
+            <lb ed="#S" n="60"/>aliis exclusis a socrate: quae non sunt partes
+            <lb ed="#S" n="61"/>humanitatis. igitur. patet maior dese et ex
+            pri<lb ed="#S" n="62" break="no"/>ma suppositione. quia sicut illo est aliquid
+            <lb ed="#S" n="63"/>album: quo manente in ipso: semper diceretur
+            <lb ed="#S" n="64"/>album. sic illud est formaliter filius: quo
+            ma<lb ed="#S" n="65" break="no"/>nente secuumper diceretur filius. minor
+            manife<lb ed="#S" n="66" break="no"/>sta est. qusa quamdiu manet humanitas
+            So<lb ed="#S" n="67" break="no"/>cratis: tamdiu manet socrates filius
+            pla<lb ed="#S" n="68" break="no"/>tonis: platone viuente. Immo seclusis
+            per<lb ed="#S" n="69" break="no"/>intellectum omnibus aliis a socrate: sola
+            huma<lb ed="#S" n="70" break="no"/>nitate eius remanente in proprio supposito.
+            <lb ed="#S" n="71"/>quamdiu plato viuit: platonis filius dicitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2210">
+            <lb ed="#S" n="72"/>¶ Et hoc potest confirmari ex sententia philosophi. v.
+            <lb ed="#S" n="73"/>metaphysice. ca. de ad aliquid. dicentis: quod
+            <lb ed="#S" n="74"/>alia dicuntur aliquid secundum tempus: vt pater
+            ab<lb ed="#S" n="75" break="no"/>aegisse. et filius ex eo quod aliquid passus
+            suae<lb ed="#S" n="76" break="no"/>nt id est ab eo quia genitus est.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2223">
+            ¶ Ex hoc tune
+            <lb ed="#S" n="77"/>arguitur sic. illo suppositum filii. scilicet socratis
+            di<lb ed="#S" n="78" break="no"/>citur filius platonis: quo formaliter
+            geni<lb ed="#S" n="79" break="no"/>tus est a platone. sed sua humanitate
+            for<lb ed="#S" n="80" break="no"/>maliter genitus est a platone. igitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2234">
+            ¶ Patet
+            <lb ed="#S" n="81"/>maior per textum philosophi. quia filius dicitur: eo quo
+            ge<lb ed="#S" n="82" break="no"/>nitus est a patre. Et minor nota est. non enim
+            <lb ed="#S" n="83"/>ex alio dicitur socrates a platone genitus:
+            ni<lb ed="#S" n="84" break="no"/>si quia genuit eius humanitate. scilicet
+            dispo<lb ed="#S" n="85" break="no"/>nendo eius materiam: et eandem
+            ministran<lb ed="#S" n="86" break="no"/>do vt animam reciperet. sicut hoc fit in
+            gene<lb ed="#S" n="87" break="no"/>ratione hominum communiter.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2253">
+            ¶ Benerant enim
+            <lb ed="#S" n="88"/>bruta filium: ministrando et praeparando
+            <lb ed="#S" n="89"/>materiam: et educendo formam virtute
+            semi<lb ed="#S" n="90" break="no"/>nali.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2262">
+            ¶ Homo autem generat filium: generam
+            <lb ed="#S" n="91"/>do eius humanitatem: quam dicitur generare
+            <lb ed="#S" n="92"/>pater praeparando materiam. mater
+            mini<lb ed="#S" n="93" break="no"/>strando et fouendo. non autem animam
+            educen<lb ed="#S" n="94" break="no"/>do. quia anima humana non sic educibilis est
+            <lb ed="#S" n="95"/>propter eius perfectionem. Ideo enim dicit beatus
+            <lb ed="#S" n="96"/>Augustinus. creatur a deo in sua infusione.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2278">
+            <lb ed="#S" n="97"/>¶ Dicet aliquis. Exquo homo non educit
+            <lb ed="#S" n="98"/>animam: non videtur generare humanitatem.
+            <lb ed="#S" n="99"/>quia humanitas est anima vnita corpori seu
+            <lb ed="#S" n="100"/>cum corpore.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2289">
+            ¶ Respondetur. quod consequentia non
+            va<lb ed="#S" n="101" break="no"/>let. quia codem modo probaretur: quod non generaret
+            <lb ed="#S" n="102"/>hominem. quia homo est <sic>aex</sic> anima et corpore.
+            Di<lb ed="#S" n="103" break="no"/>eitur enim generare non educendo: sed
+            mini<lb ed="#S" n="104" break="no"/>strando et praeparando materiam ad
+            recepti<lb ed="#S" n="105" break="no"/>onem formae: tam hominem quam eius
+            huma<lb ed="#S" n="106" break="no"/>nitatem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2307">
+            ¶ Correlarium. in homine que est pura
+            <pb ed="#S" n="392-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>eratura: qui est filius. filiatio est sua
+            huma<lb ed="#S" n="2" break="no"/>nitas. sequitur ex notabili.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2318">
+            ¶ Ex dictis possunt in
+            <lb ed="#S" n="3"/>ferri conclusiones. Prima est. humanitas
+            chri<lb ed="#S" n="4" break="no"/>sti est filiatio: qua ipse est filius virginis
+            ma<lb ed="#S" n="5" break="no"/>rie. probatur sic. eo vel proportiona bili siue
+            simi<lb ed="#S" n="6" break="no"/>li christus est filius marie: quo caeteri homines qui
+            <lb ed="#S" n="7"/>sunt filii: sunt filii suorum parentum. sed
+            quili<lb ed="#S" n="8" break="no"/>bet alius homo quandiu est filius: est sua
+            hu<lb ed="#S" n="9" break="no"/>manitate filius. ergo etc. tenet consequentia. Et
+            ma<lb ed="#S" n="10" break="no"/>ior patet. quia christus vt dictum est prius est verus
+            fi<lb ed="#S" n="11" break="no"/>lius marie. non minus quam alii homines suarum
+            <lb ed="#S" n="12"/>matrum. Et minor patet per correlarium
+            supposi<lb ed="#S" n="13" break="no"/>tionis tertiae.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2345">
+            ¶ Secunda conclusio est. quamuis
+            chri<lb ed="#S" n="14" break="no"/>stus hac hummanitate sit filius virginis. tamen
+            <lb ed="#S" n="15"/>hoc aliquo modo ipse est aliter: quam caeteri
+            ho<lb ed="#S" n="16" break="no"/>mines qui filii sunt: dicuntur filii. patet. quia alii
+            <lb ed="#S" n="17"/>homines eo sunt filii suarum matrum
+            adaequa<lb ed="#S" n="18" break="no"/>te. quo sunt persone. sed christus non est adaequate
+            <lb ed="#S" n="19"/>filius virginis: eo quo est persona. ergo aliquo
+            mo<lb ed="#S" n="20" break="no"/>do aliter quam caeteri.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2363">
+            ¶ Patet maior. quia vt dictum
+            <lb ed="#S" n="21"/>est in tertio notabili et eius correlario in quo
+            <lb ed="#S" n="22"/>libet homine qui est pura creatura: filiatio est
+            <lb ed="#S" n="23"/>sua humanitas. et illa est persona. Immo
+            qua<lb ed="#S" n="24" break="no"/>libet homo qui est pura creatura: sua
+            huma<lb ed="#S" n="25" break="no"/>nitate est persona: et ipse etiam est sua
+            humani<lb ed="#S" n="26" break="no"/>tas. cum presuppositum sit: suppositationem
+            <lb ed="#S" n="27"/>non esse rem superadditam naturae suppositi
+            <lb ed="#S" n="28"/>in creaturis. sicut sua humanitate sunt filii:
+            <lb ed="#S" n="29"/>et ea ipsa adaequate sunt personae: eo quo filii
+            <lb ed="#S" n="30"/>sunt suarum matrum personae sunt.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2387">
+            ¶ Minor
+            <lb ed="#S" n="31"/>pty. quia christus siliatione aeterna <sic>aest</sic> persona. et sic
+            <lb ed="#S" n="32"/>fua diuinitate et hac sua aeterna filiatione:
+            <lb ed="#S" n="33"/>non est filius matris. quia vt dictum est in quarto
+            <lb ed="#S" n="34"/>dubio tertii articuli quaestionis secunde huius
+            ter<lb ed="#S" n="35" break="no"/>cii libri. si humanitatem assumptam
+            dimitte<lb ed="#S" n="36" break="no"/>rer: filius matris esse desineret. Nec de hoc est
+            <lb ed="#S" n="37"/>mirandum. quia aliter se christus habet ad
+            hu<lb ed="#S" n="38" break="no"/>manitatem suam: et aliter caeteri ad suas quia
+            <lb ed="#S" n="39"/>in aliis humanitas est persona et suppositum.
+            <lb ed="#S" n="40"/>In christo autem humanitas iuxta
+            commu<lb ed="#S" n="41" break="no"/>nem opinionem non est suppositum neque
+            perso<lb ed="#S" n="42" break="no"/>na. sed suppositatur a persona verbi. sicut ergo ea
+            <lb ed="#S" n="43"/>humanitate assumpta est homo. ita ea est
+            <lb ed="#S" n="44"/>filius matris.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2422">
+            ¶ Forte dicetur. An verum sit:
+            <lb ed="#S" n="45"/>quod suppositatio socratis sic sua humanitas:
+            <lb ed="#S" n="46"/>Respondeo quod de hoc sunt varii modi dicendi
+            <lb ed="#S" n="47"/>doctorum. et est quaestio methaphysicalis
+            dif<lb ed="#S" n="48" break="no"/>ficilis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2433">
+            ¶ Ego autem reputo simpliciter quod sic.
+            <lb ed="#S" n="49"/>Unde cum socrates sit suppositum. queritur quid
+            <lb ed="#S" n="50"/>est illa suppositatio: qua est suppositum. vtrum
+            <lb ed="#S" n="51"/>sit accidens?. Et hoc non. quia omnibus
+            acciden<lb ed="#S" n="52" break="no"/>tibus ablatis a socrate: adhuc maneret
+            sup<lb ed="#S" n="53" break="no"/>positum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2446">
+            ¶ Uel esset substantia. et tunc
+            queri<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tur. Utrum sit formalis materia? Et nec non.
+            <lb ed="#S" n="55"/>quia non solum forma est suppositum? nec etiam
+            <lb ed="#S" n="56"/>sola materia.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2457">
+            ¶ Uel forte esset tertia
+            substan<lb ed="#S" n="57" break="no"/>tia superaddita. Et hoc non. quia in socrate non
+            <lb ed="#S" n="58"/>sunt nisi duae substantiae essentialiter
+            diuer<lb ed="#S" n="59" break="no"/>sae. scilicet forma et materia. et partes integrales ex
+            <lb ed="#S" n="60"/>hais constitutae.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2468">
+            ¶ Uel est forma cum materia:
+            <lb ed="#S" n="61"/>et haec est humanitas ergo suppositatio qua
+            so<lb ed="#S" n="62" break="no"/>crates est suppositum: est sua humanitas.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2475">
+            <lb ed="#S" n="63"/>¶ Tertia conclusio. in christo sunt duae filiationes.
+            pro<lb ed="#S" n="64" break="no"/>batur sic. quia humanitas in christo est vna
+            filia<lb ed="#S" n="65" break="no"/>tio. et praeter illam est in eo alia realis filiatio.
+            er<lb ed="#S" n="66" break="no"/>go conclusio vera. consequentia nota est. et maior est
+            <lb ed="#S" n="67"/>conclusio prima. Minor patet. quia in christo est
+            filia<lb ed="#S" n="68" break="no"/>tio aeterna. et vtique illa non est humanitas. ergo
+            <lb ed="#S" n="69"/>Maior est nota. quia est aeternus filius: vt in
+            pri<lb ed="#S" n="70" break="no"/>mo dictum est. Et minor patet. quia humanitas
+            <lb ed="#S" n="71"/>est pura creatura et ex tempare.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2497">
+            ¶ Quarta
+            con<lb ed="#S" n="72" break="no"/>clusio. christus quamuis his duabus filiationibus sit
+            <lb ed="#S" n="73"/>duorum diuersorum filius: tamen non est duo
+            fi<lb ed="#S" n="74" break="no"/>lum per easdem. prima pars patet. quia per filiationem
+            <lb ed="#S" n="75"/>aeternam est filius patris. et per humanitatem:
+            <lb ed="#S" n="76"/>quae est filiatio respectu matris: est filius
+            ma<lb ed="#S" n="77" break="no"/>tris.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2513">
+            ¶ Secunda pars patet. quia cum filius sit
+            no<lb ed="#S" n="78" break="no"/>men suppositi: et in christo non sit nisi vnum
+            sup<lb ed="#S" n="79" break="no"/>positum. patet quod in eo non sit nisi vnus filius
+            <lb ed="#S" n="80"/>Unde in symbolo: Non duo tamen sed vnus
+            <lb ed="#S" n="81"/>est christos. Esst enim christus persona in duabus
+            natur<lb ed="#S" n="82" break="no"/>subsistens. diuina scilicet. et secundum hanc est filius
+            pa<lb ed="#S" n="83" break="no"/>eris. et humana: et secundum hanc est filius matris.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2529">
+            <lb ed="#S" n="84"/>¶ Et si quis dicat: quod in christo sunt duae natu
+            <lb ed="#S" n="85"/>uitates: vt in prima parte d ictum est et
+            termi<lb ed="#S" n="86" break="no"/>nus natiuitatis sit esse filius. sicut in christo
+            <lb ed="#S" n="87"/>sunt duae natiuitates: videtur quod duo filii.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2541">
+            <lb ed="#S" n="88"/>¶ Respondetur quod in christo duae natiuitates sunt. et
+            <lb ed="#S" n="89"/>quaelibet earum terminatur ad esse filium. Una
+            <lb ed="#S" n="90"/>patris: et alia matris. tamen est vnus et idem
+            fili<lb ed="#S" n="91" break="no"/>us: qui secundum diuersas suas naturas est
+            termi<lb ed="#S" n="92" break="no"/>nus vtriusque natiuitatis. hoc de secundo huius
+            <lb ed="#S" n="93"/>secundi articuli: et de toto articulo secundo.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2557">
+            ¶ His
+            <lb ed="#S" n="94"/>praemissis videndum est quomodo soluendae
+            <lb ed="#S" n="95"/>sunt rationes hincinde. omnes enim opiniones
+            <lb ed="#S" n="96"/>veritatem babent et bonam intentionem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2566">
+            ¶ Primi
+            <lb ed="#S" n="97"/>enim qui dicunt quod in christo est tantum vna filiatio:
+            lo<lb ed="#S" n="98" break="no"/>quuntur de filiatione prout est proprietas personalis:
+            <lb ed="#S" n="99"/>siue de ea quem constituit personam. et haec in christo
+            <lb ed="#S" n="100"/>non est nisi vna scilicet diuina. humana enim
+            quam<lb ed="#S" n="101" break="no"/>uis constituat filium hominis vel suppositum
+            hu<lb ed="#S" n="102" break="no"/>manum: tamen simpliciter non constituit personam siue
+            <lb ed="#S" n="103"/>suppositum simpliciter. quia aduenit supposito iam
+            <lb ed="#S" n="104"/>constituto: cum quo non constituit nouum: nec aliud
+            <lb ed="#S" n="105"/>suppositum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2588">
+            ¶ Secunda opinio est vera simpliciter. quia
+            <lb ed="#S" n="106"/>consonat dictis in conclusionibus. Et tertiam
+            confor<pb ed="#S" n="393-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>mis est dictis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2597">
+            ¶ Unde et ego etiam cum secunda
+            <lb ed="#S" n="2"/>opinione respondemus ad rationes prime opinionis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2602">
+            <lb ed="#S" n="3"/>¶ Ad primam dicitur: quod non omnis filiatio est proprie
+            <lb ed="#S" n="4"/>tas personalis: nisi cum illa natura quae est filia
+            <lb ed="#S" n="5"/>stio: suffentatur supposito proprio modo
+            natu<lb ed="#S" n="6" break="no"/>ra humana in christo: quae est filiatio. in
+            ordi<lb ed="#S" n="7" break="no"/>ne ad virginem non sustentatur supposito
+            pro<lb ed="#S" n="8" break="no"/>prio: sed supposito filii dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2619">
+            ¶ Ad
+            probatio<lb ed="#S" n="9" break="no"/>nem cum dicitur: quod a filiatione dicitur aliquis filius.
+            <lb ed="#S" n="10"/>hoc est verum. sed non oportet ex hoc: quod ab ea
+            <lb ed="#S" n="11"/>dicatur persona. cum non sit in supposito proprio:
+            <lb ed="#S" n="12"/>sed alieno. sufficit enim quod ab ea illud
+            suppo<lb ed="#S" n="13" break="no"/>situm suppositans dicatur filius hominis. Licet non
+            <lb ed="#S" n="14"/>sit ea persona simpliciter: quamuis cum addito ab ea
+            <lb ed="#S" n="15"/>posset dici persona humanata siue persona
+            <lb ed="#S" n="16"/>genita ab homine.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2639">
+            ¶ Ad secundam dicitur: quod recte
+            fi<lb ed="#S" n="17" break="no"/>liatio aduenit supposito eterno ex
+            tempo<lb ed="#S" n="18" break="no"/>re eo modo quo humanitas. quia est
+            humani<lb ed="#S" n="19" break="no"/>tas.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2648">
+            ¶ Uel secundum alios quos ego non sequor. nec
+            <lb ed="#S" n="20"/>credo huiusmodi esse dictum verum. scilicet est quidam
+            <lb ed="#S" n="21"/>respectus in humanitate christi quo refertur ad
+            <lb ed="#S" n="22"/>matrem. et ergo sibi non aduenit per inhesionem
+            <lb ed="#S" n="23"/>vel compositionem: sed per humanitatis
+            assumpti<lb ed="#S" n="24" break="no"/>onem in vnitatem suppositi: quae est illa filia
+            <lb ed="#S" n="25"/>tio. vel cui inheret: si sit respectu
+            huiusmo<lb ed="#S" n="26" break="no"/>di.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2666">
+            ¶ Ad tertiam conceditur: quod illa secunda filiatio
+            <lb ed="#S" n="27"/>ponatur. quia christus est realiter filius matris. et vt per
+            <lb ed="#S" n="28"/>eam referatur ad matrem. Et negetur: quod non
+            opor<lb ed="#S" n="29" break="no"/>teat eam poni. quia si debeat eius esse filius:
+            opor<lb ed="#S" n="30" break="no"/>tet quod habeat humanitatem sumptam ex
+            ma<lb ed="#S" n="31" break="no"/>tre: modo generationis matemne. et ex
+            consequen<lb ed="#S" n="32" break="no"/>ti oportet quod ea sit filius matris. et quod ipsa sit
+            fi<lb ed="#S" n="33" break="no"/>liatio. vel secundum eos in ea sit filiatio.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2684">
+            ¶ Ad
+            pro<lb ed="#S" n="34" break="no"/>bationem. quia propter relationem ad creaturam non
+            <lb ed="#S" n="35"/>ponitur in eo res relationis noua. Respondetur: quod
+            <lb ed="#S" n="36"/>non est simile. quia in eo quod sit dominus creaturae:
+            nul<lb ed="#S" n="37" break="no"/>la res noua ei aduenit: sed in eo quod sit filius
+            <lb ed="#S" n="38"/>creaturae: aduenit eires noua ex matre per
+            vni<lb ed="#S" n="39" break="no"/>onem hypostaticam. non enim erit filius matris
+            <lb ed="#S" n="40"/>sine aduentu creaturae ad deitatem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2702">
+            ¶ Ad
+            quar<lb ed="#S" n="41" break="no"/>tam: quod non oportet omnia quae ponuntur in
+            chri<lb ed="#S" n="42" break="no"/>sto realiter conuenire deitati siue nature
+            diui<lb ed="#S" n="43" break="no"/>nae nisi ea quae sequuntur naturam diuinam de per
+            <lb ed="#S" n="44"/>se. Quae autem sequuntur humanitatem non
+            conueni<lb ed="#S" n="45" break="no"/>unt deitati in recto sed in obliquo. vel
+            communi<lb ed="#S" n="46" break="no"/>catione idiomatum. vt dicendo: verbum
+            ha<lb ed="#S" n="47" break="no"/>bet humanitatem: animam et carnem. immo et
+            filia<lb ed="#S" n="48" break="no"/>tionem temporalem. vel dicitur ex tempore filius vel
+            ho<lb ed="#S" n="49" break="no"/>mo siue incarnatus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2725">
+            ¶ Non autem oportet quod
+            <lb ed="#S" n="50"/>sit humanitas. quamuis humanitas sit in eo.
+            <lb ed="#S" n="51"/>Ita etiam non oportet quod sit filiatio tempora
+            <lb ed="#S" n="52"/>lis: quae est illa humanitas.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2734">
+            ¶ Uel secundum
+            ali<lb ed="#S" n="53" break="no"/>os in ea: sed sufficit quod ab ea dicatur filius
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>hominis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2743">
+            ¶ Ad quintam contraceditur antecedens
+            <lb ed="#S" n="55"/>quia in aliis filiis non est nisi vna natura.
+            <lb ed="#S" n="56"/>secundum quam semel nati sunt a patre et a matre.
+            <lb ed="#S" n="57"/>et ideo vnica relatione referuntur ad vtrumque.
+            <lb ed="#S" n="58"/>sed negetur consequentia. quod propter hoc non debent
+            <lb ed="#S" n="59"/>in christo esse duae filiationes.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2756">
+            ¶ Ad
+            probati<lb ed="#S" n="60" break="no"/>onem dicitur: quod non est simile de christo et al iis
+            <lb ed="#S" n="61"/>filiis. quia christus duas habet naturas:
+            di<lb ed="#S" n="62" break="no"/>uinam: secundum quam eternaliter nascitur a patre. et
+            <lb ed="#S" n="63"/>humanam: qua temporaliter nascitur ex
+            ma<lb ed="#S" n="64" break="no"/>tre.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2769">
+            ¶ Unde necesse <sic>aest</sic>: quod cum secundum duas
+            na<lb ed="#S" n="65" break="no"/>tiuitates duas habeat naturas: et secundum
+            vtran<lb ed="#S" n="66" break="no"/>que sit filius secundum duas diuersas natiuitates
+            <lb ed="#S" n="67"/>quod sit etiam in eo duplex filiatio. hoc autem
+            <lb ed="#S" n="68"/>in aliis non est.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2782">
+            ¶ Per idem Respondetur ad sex
+            <lb ed="#S" n="69"/>tam: quod vnus pater plures filios habens:
+            <lb ed="#S" n="70"/>ad omnes refertur vna paternitate: eo quod ad
+            <lb ed="#S" n="71"/>omnes refertur vna humanitate: inquantum
+            <lb ed="#S" n="72"/>illa omnes illos filios genuit. christus
+            au<lb ed="#S" n="73" break="no"/>tem non vna natura genitus est ex patre et
+            <lb ed="#S" n="74"/>ex matre: sed duabus naturis et duabus
+            gene<lb ed="#S" n="75" break="no"/>rationibus. secundum quarum quamlibet dicitur ft
+            <lb ed="#S" n="76"/>lius. Et ideo secundum diuersitatem naturarun:
+            <lb ed="#S" n="77"/>quas nascendo suscepit ponuntur in eo diuerse
+            <lb ed="#S" n="78"/>filiationes: quibus diuersorum in diuersis natur est
+            <lb ed="#S" n="79"/>filius esse caepit.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2809">
+            ¶ Ad septimam. quod filiatio
+            tem<lb ed="#S" n="80" break="no"/>poralis christi est in sua <sic>humanitatae</sic>. vel
+            ve<lb ed="#S" n="81" break="no"/>rius: quod est sua humanitas inquantum illam
+            <lb ed="#S" n="82"/>via generationis materne recaepit a matre.
+            <lb ed="#S" n="83"/>Et cum dicitur. quod tunc humanitas deberet
+            di<lb ed="#S" n="84" break="no"/>ci filius vel filia. negetur consequentia. quia illa sunt
+            <lb ed="#S" n="85"/>nomina suppositorum et nomen suppositi: non
+            <lb ed="#S" n="86"/>attribuitur humanitati christi: quae vt dictum ess
+            <lb ed="#S" n="87"/>non est suppositum. sicut ex ipsa non est homo.
+            <lb ed="#S" n="88"/>sed ab ea et in ea filius dei suppositans eam
+            <lb ed="#S" n="89"/>est homo.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2835">
+            ¶ Hoc de rationibus opinionis
+            pri<lb ed="#S" n="90" break="no"/>mae inquantum laborant contra me. vel
+            ali<lb ed="#S" n="91" break="no"/>os doctores: qui sunt de secunda vel tertia
+            <lb ed="#S" n="92"/>opinione.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2844">
+            ¶ Ad rationes principales. Ad
+            pri<lb ed="#S" n="93" break="no"/>mam contra suppositum potest negari consequentia.
+            <lb ed="#S" n="94"/>quia licet diceremus nullum alium hominem
+            praedesti<lb ed="#S" n="95" break="no"/>nari ad esse hominem: eo quod nec tempore nec
+            natu<lb ed="#S" n="96" break="no"/>ra praecedit se esse hominem. tamen quia filius dei
+            pre<lb ed="#S" n="97" break="no"/>cessit se esse hominem. ideo potest dici
+            praedestina<lb ed="#S" n="98" break="no"/>tus ad esse hominem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2860">
+            ¶ Secundo etiam possit
+            ne<lb ed="#S" n="99" break="no"/>gari antecedens. quia potest dici: quod dispositio
+            di<lb ed="#S" n="100" break="no"/>uina quemlibent hominem quae erit predestinauit
+            <lb ed="#S" n="101"/>ad hominem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2869">
+            ¶ Ad improbationem dicitur qud non
+            <lb ed="#S" n="102"/>oportet ipsum praedestinatum in se praecedere illud
+            <lb ed="#S" n="103"/>ad quod praedestinatur: sed sufficit quod dispositio
+            <lb ed="#S" n="104"/>diuina respectu eius ad illud praecedat.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2878">
+            ¶ Ad
+            <lb ed="#S" n="105"/>secundam conceditur consequens: quod filius dei proprie ad
+            ni<lb ed="#S" n="106" break="no"/>hil est praedestinatus: vt prima peraaniculi primi
+            <pb ed="#S" n="393-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>dixit. Et negetur consequentia. ergo non est praedestinatus
+            <lb ed="#S" n="2"/>esse homo: nec ex opposito sequitur oppositum. non
+            <lb ed="#S" n="3"/>enim sequitur: est praedestinatus esse homo. ergo est
+            <lb ed="#S" n="4"/>praedestinatus. ratione negationis inclusae in
+            vir<lb ed="#S" n="5" break="no"/>bo praedestinationis. sicut non sequitur.
+            disposi<lb ed="#S" n="6" break="no"/>tio diuina praecedit filium hominem. ergo praecedit
+            fili<lb ed="#S" n="7" break="no"/>um. est enim coaeterna filio. prior tamen est christo
+            <lb ed="#S" n="8"/>homine: vel filio homine.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2908">
+            ¶ Ad tertiam.
+            concesso<lb ed="#S" n="9" break="no"/>antecedente. negetur consequentia. Et ad probationem
+            <lb ed="#S" n="10"/>dicatur: quod aliquis dicitur praedestinari ad hoc quod
+            <lb ed="#S" n="11"/>conuenit ei per gratiam: respectu illius cuius
+            respe<lb ed="#S" n="12" break="no"/>ctu est antecessio: vel diuina praeuisio. modo
+            <lb ed="#S" n="13"/>haec est respectu hominis christi. homini autem
+            <lb ed="#S" n="14"/>christo per gratiam conuenit gratia vnionis: et
+            gra<lb ed="#S" n="15" break="no"/>tia et gloria. Et ergo predestinatio potest esse
+            de<lb ed="#S" n="16" break="no"/>filio dei respectu esse hominis: eo quod vnio
+            hypo<lb ed="#S" n="17" break="no"/>statica conuenit illi homini vt est homo per
+            <lb ed="#S" n="18"/>gratiam.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2932">
+            ¶ Ad quartam. dictum est illam
+            consequen<lb ed="#S" n="19" break="no"/>tiam non valere. scilicet estpredestinatus esse homo.
+            <lb ed="#S" n="20"/><sic>aergo</sic> est praedestinatus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2940">
+            ¶ Ad probationem
+            di<lb ed="#S" n="21" break="no"/>citur: quod locus a parte iu modo ad totum non
+            <lb ed="#S" n="22"/>valet cum additione distributionis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2947">
+            ¶
+            Si<lb ed="#S" n="23" break="no"/>cut non sequitur. sol est omnis planeta lucidis
+            <lb ed="#S" n="24"/>simus. ergo est omnis planeta. modo
+            praedestina<lb ed="#S" n="25" break="no"/>tionis verbum: signum distributiuum secum
+            <lb ed="#S" n="26"/>portat ratione antecessionis: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2958">
+            <lb ed="#S" n="27"/>¶ Ideo enim dicitur predestinatus esse homo.
+            <lb ed="#S" n="28"/>quia preuisio diuina precessit respectu esse
+            ho<lb ed="#S" n="29" break="no"/>minis in filio. sed praedestinatus sine
+            addi<lb ed="#S" n="30" break="no"/>to: filius dei non dicitur. quia non est antecessio
+            <lb ed="#S" n="31"/>respectu filii dei.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2971">
+            ¶ Ad rationes arguentes
+            pro<lb ed="#S" n="32" break="no"/>quesito: non oporteret me respondere. quia
+            <lb ed="#S" n="33"/>arguunt pro his quae dixit in tertia
+            conclusi<lb ed="#S" n="34" break="no"/>one secunde partis secundi articuli. nihilominus
+            <lb ed="#S" n="35"/>quia non arguunt contra intentionem aliorum
+            te<lb ed="#S" n="36" break="no"/>nentium quod in filio dei non sit nisi vna filiatio. ideo
+            <lb ed="#S" n="37"/>respondetur ad eas.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e2988">
+            ¶ Ad primam negetur
+            ma<lb ed="#S" n="38" break="no"/>ior: quod cuiuscumque sunt duae natiuitates: eius
+            <lb ed="#S" n="39"/>erunt duae filiationes. Et ad probationem: quod
+            <lb ed="#S" n="40"/>multiplicata causa: necessario
+            multiplica<lb ed="#S" n="41" break="no"/>tur effectus. modo natiuitas est causa
+            filia<lb ed="#S" n="42" break="no"/>tionis. Ditatur quod natiuitas constituens
+            sup<lb ed="#S" n="43" break="no"/>positum sit causa filiationis. Et sic in
+            chri<lb ed="#S" n="44" break="no"/>sto est de natiuitate in natura diuina. eo quod
+            <lb ed="#S" n="45"/>filiatio dicitur respectu suppositi. natiuitas
+            <lb ed="#S" n="46"/>autem in natura humana non constituit in christo
+            <lb ed="#S" n="47"/>suppositum: sed supposito aduenit praexistem
+            <lb ed="#S" n="48"/>ti.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3014">
+            ¶ At ideo denominat christum filium
+            homi<lb ed="#S" n="49" break="no"/>nis. nullam tamen filiationem secum portat
+            rea<lb ed="#S" n="50" break="no"/>lem. sicut non importat secum personam vel
+            pro<lb ed="#S" n="51" break="no"/>prietatem personalem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3023">
+            ¶ Et si queratur: qua
+            <lb ed="#S" n="52"/>filiatione christus est filius hominis: si dicitur quod
+            <lb ed="#S" n="53"/>eterna. ergo semper fuisset filius hominis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3030">
+            ¶ Respondetur
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>quod filiatione aeterna incaepit ex tempore esse filius
+            <lb ed="#S" n="55"/>hominis. sicut personalitate aeterna incaepit ex
+            <lb ed="#S" n="56"/>tempore esse persona humanata. vel persona in
+            <lb ed="#S" n="57"/>natura humana. Et ideo negetur hec consequentia:
+            fi<lb ed="#S" n="58" break="no"/>liatione aeterna caepit esse: vel est filius
+            homi<lb ed="#S" n="59" break="no"/>nis. ergo semper fuit rilius hominis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3048">
+            ¶ Sicut non
+            <lb ed="#S" n="60"/>sequitur. potentia aeterna incaepit esse dominus.
+            er<lb ed="#S" n="61" break="no"/>go seper fuit dominus.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3055">
+            ¶ Est tamen filiatio diuina
+            rela<lb ed="#S" n="62" break="no"/>tio realis: respectu patris et natiuitatis diuine:
+            <lb ed="#S" n="63"/>sed est relatio rationis solum: respectu matris.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3063">
+            <lb ed="#S" n="64"/>¶ Ad secundam. quod haec proprie secundum mentem primae
+            <lb ed="#S" n="65"/>opinionis est falsa. in christo <sic>aest</sic> filialio temporalis.
+            <lb ed="#S" n="66"/>licet enim ex tempore sit filius: tamen hoc est filiatione
+            <lb ed="#S" n="67"/>aeterna: qua est persona. nihil enim est filius
+            ni<lb ed="#S" n="68" break="no"/>un periona. Immo filiatione eterna caepit esse
+            <lb ed="#S" n="69"/>filius matris. sicut ea caepit esse suppositum
+            <lb ed="#S" n="70"/>in humana natura.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3083">
+            ¶ Unde haec consequentia non
+            <lb ed="#S" n="71"/>concederetur: est temporaliter filius virginis. ergo in
+            <lb ed="#S" n="72"/>eo est filiatio temporalis. diceretur enim quod
+            filiati<lb ed="#S" n="73" break="no"/>one aeterna: est ex tempore filius virginis: vt
+            di<lb ed="#S" n="74" break="no"/>ctum est: sicut potentia aetema est temporaliter
+            do<lb ed="#S" n="75" break="no"/>minus creaturae.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3096">
+            ¶ Ad confirmationem conceditur
+            <lb ed="#S" n="76"/>quod christus est filius virginis. conceditur etiam quod
+            filia<lb ed="#S" n="77" break="no"/>tione est filius virginis. sed hoc est filiatione
+            aeter<lb ed="#S" n="78" break="no"/>na. Et non sequitur vt dictum est. ergo est semper filius
+            <lb ed="#S" n="79"/>virginis. sicut nec semper est regens ab aeterno.
+            <lb ed="#S" n="80"/>quamuis potentia aeterna sit raegens.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3109">
+            ¶ Ad illud
+            <lb ed="#S" n="81"/>autem quod assumitur: quod non sit natiuitate
+            aeter<lb ed="#S" n="82" break="no"/>na filius virginis. conceditur hoc prout li
+            nati<lb ed="#S" n="83" break="no"/>uitate aeterna determinat hoc quod est filius
+            <lb ed="#S" n="84"/>virginis. quia sic verus esset sensus oppositae
+            <lb ed="#S" n="85"/>quia videlicet sic aeternaliter nasceretur ex
+            virgi<lb ed="#S" n="86" break="no"/>ne. et hoc est falsum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3125">
+            ¶ Sed negetur consequentia. ergo
+            <lb ed="#S" n="87"/>non est filius virginis aeterna filiatione. quamuis
+            <lb ed="#S" n="88"/>enim natiuitas aeterna constituat aeternam
+            filia<lb ed="#S" n="89" break="no"/>tionem. tamen termini illi differenter
+            conno<lb ed="#S" n="90" break="no"/>tant. quia natiuitas magis refertur ad
+            termi<lb ed="#S" n="91" break="no"/>num ex quo procedit. sed filiatio magis
+            refer<lb ed="#S" n="92" break="no"/>tut ad terminum ad quem vadit.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3141">
+            ¶ Et ideo
+            di<lb ed="#S" n="93" break="no"/>cerent isti: quod non sit filius virginis natiuitate
+            <lb ed="#S" n="94"/>aeterna. quia terminus a quo incaepit esse filius
+            <lb ed="#S" n="95"/>virginis: non est aeternus: <sic>essaet</sic> tamen filius
+            virgi<lb ed="#S" n="96" break="no"/>nis filiatione aeterna. quia est suppositum: quod est
+            <lb ed="#S" n="97"/>filius virginis filiatione aeterna: qua ex
+            tempore<lb ed="#S" n="98" break="no"/>incaepit esse filius virginis: sicut ex tempore
+            incae<lb ed="#S" n="99" break="no"/>pit essc suppositum nature humane.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3162">
+            ¶ Ad
+            ter<lb ed="#S" n="100" break="no"/>tiam. dicit beatus Thomas in scripto
+            articu<lb ed="#S" n="101" break="no"/>lo et quaestione praeallegatis: quod quamuis motus
+            diuer<lb ed="#S" n="102" break="no"/>sificentur ex diuersitate terminorum: tamen non
+            <lb ed="#S" n="103"/>oportet ita fieri de relationibus: quibus non
+            <lb ed="#S" n="104"/>oportet diuersitatem rerum respondere: sed solum
+            <lb ed="#S" n="105"/>diuersitatem rationis vel considerationis: secundum quam
+            <lb ed="#S" n="106"/>anima comparat vnam rem alteri.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3180">
+            ¶ Unde in
+            al<pb ed="#S" n="394-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>bedine penitus idem est: similitudo qua similis est
+            <lb ed="#S" n="2"/>albedini secundum speciem: et nigredini secundum genus. quia
+            <lb ed="#S" n="3"/>haec similitudo non est nisi albedo. tamen apud
+            <lb ed="#S" n="4"/>animam vocantur diuersae relationes. quia vna
+            si<lb ed="#S" n="5" break="no"/>militudo specifica: et alia generalis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3196">
+            ¶ Sed
+            <lb ed="#S" n="6"/>quicquid sit de ista responsione: concessa maiore
+            <lb ed="#S" n="7"/>loquendo de relatione filiationis: quae secundum istos
+            <lb ed="#S" n="8"/>non est nisi proprietas personalis. Aliter potest
+            <lb ed="#S" n="9"/>dici. negando minorem. quia filiatio aete. na quae
+            <lb ed="#S" n="10"/>christus est suppositum naturae diuinae: est
+            fi<lb ed="#S" n="11" break="no"/>liatio humana: qua christus est suppositum quod
+            <lb ed="#S" n="12"/>est filius virginis.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3214">
+            ¶ Ad probationem. negetur:
+            <lb ed="#S" n="13"/>quod filiatio humana fundetur in natura
+            huma<lb ed="#S" n="14" break="no"/>na. illa enim non est persona nec suppositum: et
+            <lb ed="#S" n="15"/>ergo nulla filiatio fundatur in ea quandiu est
+            <lb ed="#S" n="16"/>assumpta. quia est proprietas suppositi.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3225">
+            ¶
+            Be<lb ed="#S" n="17" break="no"/>ne tamen conceditur quod filiatio humana
+            conno<lb ed="#S" n="18" break="no"/>tet naturam humanam: sed non fundatur in ea.
+            <lb ed="#S" n="19"/>quia non est persona. fundatur autem solum in
+            perso<lb ed="#S" n="20" break="no"/>na. et ideo filiatio humana est filiatio diuina
+            <lb ed="#S" n="21"/>inquantum illa caepit deus esse suppositum in
+            <lb ed="#S" n="22"/>natura humana.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3241">
+            ¶ Secundo dicitur determinis
+            <lb ed="#S" n="23"/>quod non sit inconueniens eiusdem filiationis esse
+            <lb ed="#S" n="24"/>diuersos terminos. ad quos filius ea refertur.
+            <lb ed="#S" n="25"/>Dum tamen ille filius sit suppositum in di.
+            <lb ed="#S" n="26"/>uersis naturis. sicut eadem filiatione filius
+            <lb ed="#S" n="27"/>refertur ad partem et matrem.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3255">
+            ¶ Ad quartam.
+            con<lb ed="#S" n="28" break="no"/>cessa maiore. negetur minor ad intentionem
+            ar<lb ed="#S" n="29" break="no"/>guentis. quia cum filiatio sit proprietas persona
+            <lb ed="#S" n="30"/>lis. et natura humana in patre incarnato
+            <lb ed="#S" n="31"/>non esset suppositum: filiatio qua pater
+            es<lb ed="#S" n="32" break="no"/>set filius virginis: esset illud quo est
+            supposi<lb ed="#S" n="33" break="no"/>tum humane nature. illud autem esset
+            diui<lb ed="#S" n="34" break="no"/>na paternitas: qua patris suppositum in
+            <lb ed="#S" n="35"/>natura diuina constituitur.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3275">
+            ¶ Et ideo illa
+            fi<lb ed="#S" n="36" break="no"/>liatio patris esset sua eterna paternitas: qua
+            con<lb ed="#S" n="37" break="no"/>stituitur suppositum. sicut filiatio virginis in
+            fi<lb ed="#S" n="38" break="no"/>lio: est sua aeterna filiatio: qua constituitur
+            sup<lb ed="#S" n="39" break="no"/>positum diuine naturae.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3286">
+            ¶ Et ideo licet filia
+            <lb ed="#S" n="40"/>tio patris: qua tunc esset filius virginis: efset alia
+            <lb ed="#S" n="41"/>a filiatione aeterna sui filii. tamen non esset
+            <lb ed="#S" n="42"/>alia a proprietate sui suppositi. sciliccet a
+            pa<lb ed="#S" n="43" break="no"/>ternitate quae dat patri esse suppositum
+            aeter<lb ed="#S" n="44" break="no"/>num: et daret ei esse suppositum in natura
+            <lb ed="#S" n="45"/>humana: quam assumpsisset ex virgine.
+            <lb ed="#S" n="46"/>Sic etiam nunc filiatio humana non esset
+            <lb ed="#S" n="47"/>alia ab eterna filiatione: qua suppositum
+            fi<lb ed="#S" n="48" break="no"/>lum constituitur in natura humana.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3308">
+            ¶
+            Correla<lb ed="#S" n="49" break="no"/>rie. concederetur quod aeterna paternitas potest
+            esserfi<lb ed="#S" n="50" break="no"/>liatio ex tempore. Concederetur tamen
+            argumen<lb ed="#S" n="51" break="no"/>tum quo ad antecedens sicut fit. quia verum est quod
+            <lb ed="#S" n="52"/>pater esset alia filiatione filius: quam filiatione
+            <lb ed="#S" n="53"/>aeterna: sed non esset alia filiatione filius: qua
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>sua proprietate personali qua est suppositum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3326">
+            <lb ed="#S" n="55"/>¶ Et ergo argumentum non valet. si sic formetur
+            si<lb ed="#S" n="56" break="no"/>cut ponitur ante oppositum. quia in patre non esset
+            <lb ed="#S" n="57"/>tunc filiatio aliud nisi proprietas aeterna.
+            si<lb ed="#S" n="58" break="no"/>cut nec nunc in filio.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3337">
+            ¶ Ad quintam dicitur: quod
+            <lb ed="#S" n="59"/>non minus multiplicentur relationes quam earum
+            <lb ed="#S" n="60"/>origines eis proportionatae. modo quamuis gene
+            <lb ed="#S" n="61"/>rationes sint origines filiationum. tamen quia
+            <lb ed="#S" n="62"/>filiatio est nomen suppositi siue proprietas.
+            <lb ed="#S" n="63"/>vbi generatio non constituit suppositum: ibi non
+            <lb ed="#S" n="64"/>est origo filiationis realis: sed tantum
+            denomi<lb ed="#S" n="65" break="no"/>nationis. quia non dat illa natiuitas secundum se
+            <lb ed="#S" n="66"/>suppositum.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3358">
+            ¶ Ad sexram patet per dicta in
+            so<lb ed="#S" n="67" break="no"/>lutione tertie rationis. concessa enm maiore
+            nege<lb ed="#S" n="68" break="no"/>tur secunda pars minoris: quod filiatio qua est
+            fi<lb ed="#S" n="69" break="no"/>lius matris fundetur in creatura. Immo
+            <lb ed="#S" n="70"/>non est creatura: sed est filiatio aeterna: qua
+            <lb ed="#S" n="71"/>christus est suppositum naturae humane
+            <lb ed="#S" n="72"/>ex tempore.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3374">
+            ¶ Ad rationes pro supposito
+            <lb ed="#S" n="73"/>ille conceduntur. quia sunt pro dictis in
+            secun<lb ed="#S" n="74" break="no"/>da parte primi articuli.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3381">
+            ¶ Sed ad rationes
+            <lb ed="#S" n="75"/>factas pro secundo scilicet quesito. quia recte sunt
+            <lb ed="#S" n="76"/>conta dicta in secunda secundi articuli.
+            Re<lb ed="#S" n="77" break="no"/>spondetur ad primam. negetur maior: quod vbi est
+            <lb ed="#S" n="78"/>tantum modo vnus filius: quod ibi sit tantum vna
+            filia<lb ed="#S" n="79" break="no"/>tio. quia sicut vnus filius potest duabus natiui
+            <lb ed="#S" n="80"/>tatibus in duabus naturis et distinctis
+            nati<lb ed="#S" n="81" break="no"/>uitatibus distinctarum personarum esse filius. ita
+            <lb ed="#S" n="82"/>possunt eius esse duae filiationes: vt in
+            vlti<lb ed="#S" n="83" break="no"/>ma conclusione huius secundi articuli dictum fuit.
+            <lb ed="#S" n="84"/>Et haec est ratio. quia natura humana est
+            il<lb ed="#S" n="85" break="no"/>lud: quo iste filius est: formaliter filius
+            ma<lb ed="#S" n="86" break="no"/>tris. et sic est illa filiatio in ordine ad matrem
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3410">
+            <lb ed="#S" n="87"/>¶ Et eodem modo est natura diniua
+            respe<lb ed="#S" n="88" break="no"/>ctu patris. et ergo hoc non ponitur frustra.
+          </p>
+          <p xml:id="mdiqss-b2cf1r-d1e3417">
+            ¶ Ad
+            con<lb ed="#S" n="89" break="no"/>firmationem dictum est in tertia ratione primae
+            <lb ed="#S" n="90"/>opinionis. Hoc de questione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

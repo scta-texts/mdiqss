@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 11</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 11</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="53-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a2xjf7"><!-- l1q11 -->
+        <head xml:id="mdiqss-a2xjf7-Hd1e101">Quaestio 11</head>
+        <head xml:id="mdiqss-a2xjf7-Hd1e103" type="question-title">Utrum potentia generandi in divinis sit aliquid absolutum</head>
+        <p xml:id="mdiqss-a2xjf7-d1e106">
+          <lb ed="#S" n="10"/>Undecimo
+          que<lb ed="#S" n="11" break="no"/>ritur: circa distinctionem septimam
+          <lb ed="#S" n="12"/>Utrum potentia generandi in diuinis
+          <lb ed="#S" n="13"/>sit aliquid absolutum?
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e117">
+          ¶ Primo arguitur. quod sit
+          <lb ed="#S" n="14"/>ad aliquid. quia illud est ad aliquid in diuinis
+          cu<lb ed="#S" n="15" break="no"/>ius intellectus remouetur: remotis personis. sed
+          <lb ed="#S" n="16"/>potentia generandi personis remotis remouetur
+          <lb ed="#S" n="17"/>igitur. etc. maior patet. quia remotis personis ad
+          ima<lb ed="#S" n="18" break="no"/>ginationem adhuc manerent omnia essentialia.
+          <lb ed="#S" n="19"/>cum persone distinguantur per oppositiones relatiuas:
+          <lb ed="#S" n="20"/>et non per essentiam. minor patet. quia remotis
+          per<lb ed="#S" n="21" break="no"/>sonis remouetur generatio: prout notum est. cum ipsa
+          <lb ed="#S" n="22"/>sit patris ad filium. et remota generatione:
+          remo<lb ed="#S" n="23" break="no"/>uetur potentia generandi. cum in deo non differant
+          es<lb ed="#S" n="24" break="no"/>se et posse: ratione immutabilitatis.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e143">
+          ¶ Secundo
+          <lb ed="#S" n="25"/>quia potentiae distinguuntur per actus. ix. meth. sed
+          <lb ed="#S" n="26"/>generare dicitur ad aliquid. ergo et posse generare. et per
+          <lb ed="#S" n="27"/>consequentis etiam potentia generandi. consequentiae notae. et
+          ma<lb ed="#S" n="28" break="no"/>ior similiter. minor patet. quia generare est proprium
+          per<lb ed="#S" n="29" break="no"/>sonae patris respectu filii.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e157">
+          ¶ Tertio. omnis
+          opera<lb ed="#S" n="30" break="no"/>tio propria alicuius rei egreditur a propria fornia
+          <lb ed="#S" n="31"/>eiusdem. sed generare filium in diuinis est propria
+          <lb ed="#S" n="32"/>operatio patris. ergo principium illius erit propria
+          for<lb ed="#S" n="33" break="no"/>ma patris. patet maior. sicut calefactio
+          calefa<lb ed="#S" n="34" break="no"/>cientis a propria forma egreditur: illius quod
+          cale<lb ed="#S" n="35" break="no"/>facit. et minor nota est. Tunc arguitur vlterius
+          <lb ed="#S" n="36"/>sed constat quod haec forma est paternitas: quae relatio
+          quae<lb ed="#S" n="37" break="no"/>dam est. et etiam operationis principium est
+          po<lb ed="#S" n="38" break="no"/>tentia generandi. potentia igitur generandi erit ada
+          <lb ed="#S" n="39"/>liquid.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e181">
+          ¶ Quarto. quia in deo idem est generare
+          <lb ed="#S" n="40"/>et posse generare. sed generare est ad aliquid. igitur.
+          con<lb ed="#S" n="41" break="no"/>sequentia nota. et maior est beati Dyo. de di.
+          no<lb ed="#S" n="42" break="no"/>mi. dicentis. quamuis in creaturis differant virtus
+          <lb ed="#S" n="43"/>et operatio. tamen in deo idem sunt. minor nota.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e192">
+          ¶
+          Qui<lb ed="#S" n="44" break="no"/>to sic. Ratio proprii debet esse propria. sed posse
+          <lb ed="#S" n="45"/>generare est ratio ipsius generare: quod est proprium patri
+          <lb ed="#S" n="46"/>ergo posse generare est etiam eius proprium. Et vlterius
+          <lb ed="#S" n="47"/>ergo ad aliquid. maior patet de se. et minor patet
+          <lb ed="#S" n="48"/>quia ideo pater generat: quia generare potest. vel quia in eo est
+          <lb ed="#S" n="49"/>generandi potentia.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e208">
+          ¶ Sexto. potentia
+          generan<lb ed="#S" n="50" break="no"/>di non est in filio. igitur. consequentia nota. quia omne
+          pro<lb ed="#S" n="51" break="no"/>prium personae dicitur ad aliquid. antecedens patet. quia filius genera
+          <lb ed="#S" n="52"/>tet non potest. ergo ei non conuenit potentia
+          generan<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>di.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e220">
+          ¶ Confirmatur. quandocumque aliquis actus
+          <lb ed="#S" n="54"/>inest alicui supposito: et alteri repugnat.
+          o<lb ed="#S" n="55" break="no"/>portet quod ille actus insit ei: cui inest per rationem:
+          <lb ed="#S" n="56"/>per quam differt ab alio supposito. sed genera
+          <lb ed="#S" n="57"/>re conuenit patri: et non filio. et hoc per potentiam
+          generan<lb ed="#S" n="58" break="no"/>di. ergo potentia generandi eritratio per quam pater
+          dif<lb ed="#S" n="59" break="no"/>fert a filio. ergo erit ad aliquid. Maior patet per
+          <lb ed="#S" n="60"/>philosophum primoaethicorum. vbi volens probare: quod
+          faeli<lb ed="#S" n="61" break="no"/>citas non sit potentiae sensitiuae. arguit: quia non
+          <lb ed="#S" n="62"/>inest brutis: sed homini. ergo inerit homin secundum id:
+          <lb ed="#S" n="63"/>secundum quod homo differta brutis.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e244">
+          ¶ Septimo.
+          pater<lb ed="#S" n="64" break="no"/>nitas est potentia generandi. ergo potentia generandi
+          <lb ed="#S" n="65"/>est ad aliquid. consequentia nota. quia paternitas est
+          ada<lb ed="#S" n="66" break="no"/>liquid. cum sit propria patri. antecedens probatur. quia forma
+          <lb ed="#S" n="67"/>quae dat actum primum: dat etiam actum secundum
+          <lb ed="#S" n="68"/>modo paternitas dat esse patercm. ergo dat generare. et per
+          <lb ed="#S" n="69"/>consequens est potentia generandi.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e261">
+          ¶ Secundo probatur antecedens
+          <lb ed="#S" n="70"/>sic. quia sic actus communis: vt creare requirit
+          principi<lb ed="#S" n="71" break="no"/>um commune: scilicet diuinitatem. ita actus proprius
+          <lb ed="#S" n="72"/>principium proprium. Hoc autem non potest poni: nisi
+          <lb ed="#S" n="73"/>paternitas. ergo paternitas est principium proprium ipsius
+          <lb ed="#S" n="74"/>generare. ergo est potentia generandi.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e274">
+          ¶ Tertio idem
+          <lb ed="#S" n="75"/>Quia sicut se habet pater ad creare: inquantum deus. sic
+          <lb ed="#S" n="76"/>se habebit ad generare: inquantum pater. patet. quia sicut
+          <lb ed="#S" n="77"/>crea re est proprium dei: ita generare est proprium
+          pa<lb ed="#S" n="78" break="no"/>tris. sed pater creat diuinitate. ergo generat
+          patni<lb ed="#S" n="79" break="no"/>tate.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e287">
+          ¶ Quarto. Quia secundum philosophum. v. meth.
+          pro<lb ed="#S" n="80" break="no"/>ducentis et formae quae producit: eadem est relatio.
+          <lb ed="#S" n="81"/>Sed hoc non esset: nisi paternitas esset forma: quae
+          pa<lb ed="#S" n="82" break="no"/>ter in diuinis generat filium. igitur etc. minor patet
+          <lb ed="#S" n="83"/>quia si dicas: essentiam esse formam: quae pater producit:
+          <lb ed="#S" n="84"/>manifestum est: quod illius non est relatio ad filium
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e300">
+          <lb ed="#S" n="85"/>¶ Quinto hoc idem. Quia actiones diunsarum
+          rati<lb ed="#S" n="86" break="no"/>onum requirunt distincta principia secundum rationem. sed
+          <lb ed="#S" n="87"/>generare et spirare sunt actiones ratione differentes
+          <lb ed="#S" n="88"/>igitur oportet: quod earum propria principia erunt
+          differen<lb ed="#S" n="89" break="no"/>tia ratione. Hoc autem non esset: si earum principium
+          <lb ed="#S" n="90"/>esset essentia: quo scilicet fierent. cum ipsa sit in ratione
+          <lb ed="#S" n="91"/>simpliciter vna. ergo ipsius generare principium etit
+          patrni<lb ed="#S" n="92" break="no"/>tas: et ipsius spirare actiua spiratio. et hoc est
+          <lb ed="#S" n="93"/>proposi tum.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e322">
+          ¶ Sexto. quia vnumquodque agens agit
+          <lb ed="#S" n="94"/>eo: quod ipsum formaliter est. sed patris suppositum
+          <lb ed="#S" n="95"/>in diuinis est formaliter paternitate. igitur. maior
+          <lb ed="#S" n="96"/>patet. iii. de anima. quia agit secundum quod in actu.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e331">
+          ¶
+          Se<lb ed="#S" n="97" break="no"/>ptimo. sicut se habet producens absolutum ad ab
+          solu<lb ed="#S" n="98" break="no"/>tum principium quo potest in productum absolutum: sic
+          <lb ed="#S" n="99"/>se debet habere producens relatum: ad principium
+          <lb ed="#S" n="100"/>relatiuum: quo producit suppositum relatiuum.
+          <lb ed="#S" n="101"/>conuenienti similitudine. Sed manifestum
+          <lb ed="#S" n="102"/>est: quod absolutum absoluto principio et non
+          rela<lb ed="#S" n="103" break="no"/>tione producit absolutum. ergo relatum producens
+          <lb ed="#S" n="104"/>relatiuo principio sufficiet in relatiuum
+          produ<lb ed="#S" n="105" break="no"/>ctum. Cum itaque in diuinis pater producens
+          <pb ed="#S" n="54-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>et filius productus sint supposita relatiua
+          <lb ed="#S" n="2"/>sequitur quod principium quo producit debeat esse
+          re<lb ed="#S" n="3" break="no"/>latio: scilicet paternitas. Nec obstat: si quis diceret.
+          <lb ed="#S" n="4"/>quod in creaturis relatio nequit esse principium
+          <lb ed="#S" n="5"/>actionis. et ideo etiam in diuinis non. Hoc enim
+          <lb ed="#S" n="6"/>est ex eoquod in creaturis producitur absolutum. in
+          di<lb ed="#S" n="7" break="no"/>uinis solum relatiuum. Item secundo. quia etiam in
+          cre<lb ed="#S" n="8" break="no"/>aturis relatio non constituit suppositum:
+          sicuta<lb ed="#S" n="9" break="no"/>men facit in diuinis.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e378">
+          ¶ Octauo. Quia omnis
+          <lb ed="#S" n="10"/>actio debet esse conformis suo proprio principio.
+          <lb ed="#S" n="11"/>sed hoc non esset si potentia generandi esset quid ab
+          <lb ed="#S" n="12"/>solutum. igitur. maior nota. minor patet. quia
+          diui<lb ed="#S" n="13" break="no"/>num generare est relatiuum.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e389">
+          ¶ Ultimo patet hoc
+          au<lb ed="#S" n="14" break="no"/>ctoritate beati Aug. li. de fide ad Petrum
+          di<lb ed="#S" n="15" break="no"/>centis. Geneare est opus paterne proprietatis. ergo
+          <lb ed="#S" n="16"/>relationis et non absoluti.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e398">
+          ¶ Confirmatur. quia
+          essen<lb ed="#S" n="17" break="no"/>tia absolute sumpta non potest esse generandi
+          prin<lb ed="#S" n="18" break="no"/>cipium. ergo oportet quod sit proprietas relatiua. tenet
+          <lb ed="#S" n="19"/>consequentia. patet antecedens. quia in omni productione principium
+          <lb ed="#S" n="20"/>productiuum debet esse tale: vt ratione sui productum
+          <lb ed="#S" n="21"/>a producente distinguatur. cum nihil seipsum
+          produ<lb ed="#S" n="22" break="no"/>cat. Modo secundum essentiam absolute filius non
+          di<lb ed="#S" n="23" break="no"/>stinguitur a patre: licet secundum eam assimiletur patri. igitur
+          <lb ed="#S" n="24"/>ipsa vt absolutum nequit esse generandi principium
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e418">
+          <lb ed="#S" n="25"/>¶ Secundo. quia tanti ambitus debet esse actus
+          <lb ed="#S" n="26"/>generationis: quanti ambitus fuerit suum
+          principi<lb ed="#S" n="27" break="no"/>um productiuum. modo essentia absolute est
+          ma<lb ed="#S" n="28" break="no"/>ioris ambitus: quam sit generatio. cum ipsa sit in filio
+          <lb ed="#S" n="29"/>et spiritusancto.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e431">
+          ¶ Tertio. quia idem manens
+          <lb ed="#S" n="30"/>idem. non facit nisi vnum. igitur cum essentia
+          absolu<lb ed="#S" n="31" break="no"/>te maneat semper eadem. si sic fuerit principium
+          <lb ed="#S" n="32"/>generationis iu diuinis. solum vna in deitate
+          pro<lb ed="#S" n="33" break="no"/>ducetur persona.
+        </p>
+        <p xml:id="mdiqss-a2xjf7-d1e442">
+          ¶ In oppositum est magister in
+          litte<lb ed="#S" n="34" break="no"/>ra. dicens in secunda parte. di. vii. quod potentia
+          gene<lb ed="#S" n="35" break="no"/>randi filium est essentia.
+          <lb ed="#S" n="36"/>In hac questione
+          <lb ed="#S" n="37"/>erunt quattuor articuli. In primo recitabuntur
+          <lb ed="#S" n="38"/>diuersi modi dicendi de quaesito. In secundo
+          elicien<lb ed="#S" n="39" break="no"/>do ex eis respondebitur ad quaesitum. In tertio
+          vi<lb ed="#S" n="40" break="no"/>debitur de eo quod tangitur in sexto argumento. vtrum
+          <lb ed="#S" n="41"/>scilicet potentia generandi sit in filio. Et quarto. vtrum
+          <lb ed="#S" n="42"/>per eam filius possit in actum generationis.
+        </p>
+        <div xml:id="mdiqss-a2xjf7-Dd1e465">
+          <head xml:id="mdiqss-a2xjf7-Hd1e467">Articulus 1</head>
+          <head xml:id="mdiqss-a2xjf7-Hd1e469" type="question-title">De diversis modis dicendi de quaesito</head>
+          <p xml:id="mdiqss-a2xjf7-d1e472">
+            ¶ Quo
+            <lb ed="#S" n="43"/>ad primum sciendum. quod vt recitat Bonauen. q.
+            <lb ed="#S" n="44"/>prima praesentis dis. Tres fuerunt modi dicendi de
+            <lb ed="#S" n="45"/>hac quaestione.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e481">
+            ¶ Primus dicit. potentia
+            generan<lb ed="#S" n="46" break="no"/>di potest considerari dupliciter.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e486">
+            ¶ Uno modo prout est
+            <lb ed="#S" n="47"/>nuda potentia. et sic est idem quod essentia et quaed
+            <lb ed="#S" n="48"/>absolutum. vnde sicut secundum eos essentia in tribus
+            per<lb ed="#S" n="49" break="no"/>sonis consistit: ita et haec potentia taliter
+            conside<lb ed="#S" n="50" break="no"/>rata.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e498">
+            ¶ Secundo modo. quod potentia consideretur
+            <lb ed="#S" n="51"/>vt disposita. et sic secundum eos cum in solo patre sit
+            <lb ed="#S" n="52"/>disposita ad generationem. dicunt quod sic sit in
+            so<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>lopatre: et sit ad aliquid. Et sunt verba opinionis
+            <lb ed="#S" n="54"/>satis inepta. credo tamen: quod sanam habeant
+            intenti<lb ed="#S" n="55" break="no"/>onem: scilicet hanc. quod potentia quae pater generat: est
+            <lb ed="#S" n="56"/>in singulis personis: et res absoluta. sed solus
+            <lb ed="#S" n="57"/>pater per eam generat. filius autem ea generatur.
+            <lb ed="#S" n="58"/>et spiritus sanctus ea spiratur. Et sic videtur esse
+            o<lb ed="#S" n="59" break="no"/>pinio magistri.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e521">
+            ¶ Secunda opinio. quod potentia
+            ge<lb ed="#S" n="60" break="no"/>nerandi est absolutum quid: scilicet essentia: tamen per
+            <lb ed="#S" n="61"/>respectum ad personam patris. Unde dicunt. quod in
+            di<lb ed="#S" n="62" break="no"/>uinis sit idem esse et posse: potentia et essentia
+            <lb ed="#S" n="63"/>Et ideo sicut essentia est quid absolutum: ita et
+            <lb ed="#S" n="64"/>potentia. sed sicut cum dicitur: essentia patris trahitur
+            <lb ed="#S" n="65"/>ad personam patris. ita cum dicitur: potentia
+            gene<lb ed="#S" n="66" break="no"/>randi. notatur potentia: tracta tamen ad personam genera
+            <lb ed="#S" n="67"/>re potentem. Et haec videtur opinio magistri.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e541">
+            ¶
+            Ter<lb ed="#S" n="68" break="no"/>tia est opinio quorundam modernorum. dicentium.
+            <lb ed="#S" n="69"/>quod potentia generandi dic at ad aliquid: in diuinis.
+            <lb ed="#S" n="70"/>et sit proprium patri. Motiuum eorum est. quanm
+            po<lb ed="#S" n="71" break="no"/>tentia dicit habitudinem originatur principii ad
+            <lb ed="#S" n="72"/>principiatum. et quandam habitudo potest esse persone
+            <lb ed="#S" n="73"/>ad personam: ideo sic est vere ad aliquid. Etiam
+            <lb ed="#S" n="74"/>essentiae ad creaturam. Et tunc secundum modum
+            intel<lb ed="#S" n="75" break="no"/>ligendi conuenit essentiae: cuius est creare. Ex
+            <lb ed="#S" n="76"/>quo consequenter inferunt. quod sicut principium respectu
+            crea<lb ed="#S" n="77" break="no"/>re est essentiae: ita etiam appropriatum per additio
+            <lb ed="#S" n="78"/>nem personae: appropriatur ad personam. et fit ad aliquid
+            <lb ed="#S" n="79"/>sicut esse patrem. et hanc opinionem laudat
+            Bo<lb ed="#S" n="80" break="no"/>nauentura. dicens. quod potentia generandi non
+            vi<lb ed="#S" n="81" break="no"/>detur dicere: nisi fecunditatem ad actum generationis.
+            <lb ed="#S" n="82"/>et illa est propria patri. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2xjf7-Dd1e577">
+          <head xml:id="mdiqss-a2xjf7-Hd1e579">Articulus 2</head>
+          <head xml:id="mdiqss-a2xjf7-Hd1e581" type="question-title">Utrum potentia generandi dicat quid absolutum vel magis ad aliquid</head>
+          <p xml:id="mdiqss-a2xjf7-d1e584">
+            <lb ed="#S" n="83"/>Quantum ad
+            secun<lb ed="#S" n="84" break="no"/>dum articulum. Noto primo. cum quaeritur. Utrum
+            po<lb ed="#S" n="85" break="no"/>tentia generandi dicat quid absolutum: vel magis
+            <lb ed="#S" n="86"/>ad aliquid. Tantum est quaerere. vtrum hoe complexum
+            <lb ed="#S" n="87"/>scilicet potentia generandi supponat proprie pro
+            essen<lb ed="#S" n="88" break="no"/>tia. et si sic: erit absolutum. Uel supponat
+            pro<lb ed="#S" n="89" break="no"/>prie pro persona patris: sicut ille terminus generans
+            <lb ed="#S" n="90"/>vel pater: et sic esset ad aliquid. quia omne
+            propri<lb ed="#S" n="91" break="no"/>um in diuinis est ad aliquid. cum ibi non nisi
+            <lb ed="#S" n="92"/>vnicum sit esse absolutum: commune tribus
+            perso<lb ed="#S" n="93" break="no"/>nis.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e610">
+            ¶ Secundo noto. licet essentia non generet
+            <lb ed="#S" n="94"/>vt supra dictum est. tamen ipsa est potentia: quae pater
+            ge<lb ed="#S" n="95" break="no"/>nerat. patet. quia fecunditatem quam pater habet
+            <lb ed="#S" n="96"/>generandi filium: et ei communicandi suam essentiam non
+            <lb ed="#S" n="97"/>habet ab alio: sed a seipso est secundus: per suam
+            <lb ed="#S" n="98"/>essentiam benedictam. Unde beatus Augu. in libro
+            <lb ed="#S" n="99"/>de fi. ad Petrum. c. iiii. dicit. Pater deus de nullo
+            ge<lb ed="#S" n="100" break="no"/>nitus deo: selis de sua natura sine initio genuit
+            <lb ed="#S" n="101"/>filium. et assumit magister. di. v. quae quamuis non debeat
+            <lb ed="#S" n="102"/>sic sumi: quod intelligatur natura genuisse. communiter
+            <lb ed="#S" n="103"/>tamen videtur sic sumi: vt natura dicatur potentia quae
+            <lb ed="#S" n="104"/>pater genuit: teste mastro dis. vii. dicente. quod pater
+            <pb ed="#S" n="54-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>non sit potens nisi natura. eius enim potentia
+            <lb ed="#S" n="2"/>natura est vel essentia.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e645">
+            ¶ Tertio noto. quod
+            po<lb ed="#S" n="3" break="no"/>tentia generandi potest exponi sic. potentia qua
+            <lb ed="#S" n="4"/>quis generat. vel sic potentia quae quis generatur.
+            <lb ed="#S" n="5"/>vel sic potentia per quam fit generatio. Prima
+            <lb ed="#S" n="6"/>expositio est: prout verbum gerundiuum descendit
+            <lb ed="#S" n="7"/>ab actiuo. seu prout habet significationem
+            acti<lb ed="#S" n="8" break="no"/>uam. Secunda prout tenetur passiue. Et tertia
+            pro<lb ed="#S" n="9" break="no"/>ut descendit ab impersonali.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e664">
+            ¶ Correlarie. quod
+            <lb ed="#S" n="10"/>recte dicendum est de hoc complexo: potentia
+            ge<lb ed="#S" n="11" break="no"/>nerandi: tenendo li generandi actiue: sicut de hoc
+            <lb ed="#S" n="12"/>complexo: potentia quae est pater: siue de hoc
+            sci<lb ed="#S" n="13" break="no"/>licet: potentia qua generans generat. Et si
+            te<lb ed="#S" n="14" break="no"/>neatur li generandi: passiue: sicut de isto
+            comple<lb ed="#S" n="15" break="no"/>xo: potentia quae est filius. seu de hoc scilicet
+            poten<lb ed="#S" n="16" break="no"/>tia qua filius generatur. Et si impersonaliter: sicut
+            <lb ed="#S" n="17"/>de isto: potentia quae generatur aliquam rem. in
+            qui<lb ed="#S" n="18" break="no"/>bus omnibus apparet manifeste: quod li
+            poten<lb ed="#S" n="19" break="no"/>tia habat se per modum determinabilis: et
+            per<lb ed="#S" n="20" break="no"/>se stantis. et addita per modum determinationis
+            <lb ed="#S" n="21"/>seu adiectiue significant.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e693">
+            ¶ Quarto nota. quod
+            <lb ed="#S" n="22"/>semper aggregatum ex determinabili et
+            determi<lb ed="#S" n="23" break="no"/>natione non ampliante: non diminuente: nec extem
+            <lb ed="#S" n="24"/>dente: nec aliene distrahente: supponit vt de
+            <lb ed="#S" n="25"/>terminabile. sicut homo albus supponit pro homine.
+            <lb ed="#S" n="26"/>In talibus enim est locus a parte in modo ad suum
+            <lb ed="#S" n="27"/>totum. vt bene sequitur: essentia quae est pater: est. ergo
+            <lb ed="#S" n="28"/>essentia est. Similiter essentia quae est filius: est ergo
+            <lb ed="#S" n="29"/>essentia est. Item potentia diuina quae quis generat: est.
+            er<lb ed="#S" n="30" break="no"/>go potentia diuina est. sic et in aliis similiter.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e715">
+            <lb ed="#S" n="31"/>¶ Ex quo sine praeiudicio per modum correlarii in
+            <lb ed="#S" n="32"/>fero. quod generaliter vbi terminus essentialis fuerit
+            <lb ed="#S" n="33"/>determinabile: qualiscumque sit determinatio non
+            <lb ed="#S" n="34"/>distrahens. etc. complexum erit essentiale. non
+            propri<lb ed="#S" n="35" break="no"/>um: nec ad aliquid. Et ex opposito vbicunque
+            <lb ed="#S" n="36"/>terminus relatiuus fuerit determinabile:
+            qua<lb ed="#S" n="37" break="no"/>liscumque sit determinatio non distrahens. etc.
+            com<lb ed="#S" n="38" break="no"/>plexum erit ad aliquid: et non essentiale. Exemplum
+            <lb ed="#S" n="39"/>de primo. vt si dicatur. essentia quae est pater. hoc
+            con<lb ed="#S" n="40" break="no"/>plexum non obstante quod determinabile sit
+            propri<lb ed="#S" n="41" break="no"/>um et ad aliquid. nihilominus complexum manet
+            es<lb ed="#S" n="42" break="no"/>sentiale et non proprium. essentia enim quae est pater: est
+            <lb ed="#S" n="43"/>filius. et etiam spiritus sanctus. Immo est tres
+            perso<lb ed="#S" n="44" break="no"/>nae. et ita in aliis. Econtra etiam si dicatur. pater quie est
+            <lb ed="#S" n="45"/>essentia: vel pater qui est res communis tribus
+            per<lb ed="#S" n="46" break="no"/>sonis vel pater qui est essentia non generans.
+            <lb ed="#S" n="47"/>et quodlibet consimile. non obstante quod determinatio
+            <lb ed="#S" n="48"/>fuerit essentialis: quoniam determinabile est ad
+            <lb ed="#S" n="49"/>aliquid: et proprium: ideo totum est ad aliquid et
+            pro<lb ed="#S" n="50" break="no"/>prium. vnde pater qui est essentia non est filius: ne
+            <lb ed="#S" n="51"/>spiritus sanctus. et sic in aliis. cuius causa dicta est
+            <lb ed="#S" n="52"/>in notabili praecedenti.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e765">
+            ¶ Secundo ex hoc sequitur quod
+            <lb ed="#S" n="53"/>ex sola variatione determinabilis et determina
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>rationis in eisdem terminis fit aliquid complexum
+            <lb ed="#S" n="55"/>vno modo proprium et ad aliquid. alio modo fit
+            com<lb ed="#S" n="56" break="no"/>mune et absolutum. patet ex dictis. Nam si dicatur
+            <lb ed="#S" n="57"/>sic: essentia quae est pater. patet: quod huiusmodi
+            comple<lb ed="#S" n="58" break="no"/>xum sit essentiale: seu subale et commune tribus. Si
+            <lb ed="#S" n="59"/>autem dicatur. pater qui est essentia. vbi non est a
+            pri<lb ed="#S" n="60" break="no"/>ori alia diuersitas: nisi mutatio determina
+            <lb ed="#S" n="61"/>bilis in determinatione: et econtrario: illud
+            con<lb ed="#S" n="62" break="no"/>plexum erit proprium et ad aliquid. quodlibet itaque
+            <lb ed="#S" n="63"/>talium sortitur naturam determinabilis: et non
+            deter<lb ed="#S" n="64" break="no"/>minationis.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e796">
+            ¶ Ultimo noto. sicut in diuinis est
+            <lb ed="#S" n="65"/>non nisi vnus omnipotens: vt dicit symbolum
+            <lb ed="#S" n="66"/>Athanasii. ita non est ibi nisi vna
+            omnipoten<lb ed="#S" n="67" break="no"/>tia. ples enim omnipotentiae: plures redderent omni
+            <lb ed="#S" n="68"/>potentes. Item. ita etiam non est ibi nisi vna
+            poten<lb ed="#S" n="69" break="no"/>tia. patet. quia omnis potentia quae ibi est: est
+            omnipo<lb ed="#S" n="70" break="no"/>tentia. Immo omnis potentia ibi existens est
+            infi<lb ed="#S" n="71" break="no"/>nita. sic quim constat: ibi esse non nisi vnum
+            infi<lb ed="#S" n="72" break="no"/>nitum. sic et vnum solum immenfum.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e816">
+            ¶ Ex quibus
+            infe<lb ed="#S" n="73" break="no"/>ro correlarie. quod iste terminus potentia: in diuinis
+            <lb ed="#S" n="74"/>sit terminus essentialis: nisi appropriate fumere
+            <lb ed="#S" n="75"/>tur. sicut etiam deitas vel sapientia. patet ex notabili.
+            <lb ed="#S" n="76"/>quia ibi est vna potentia communistribus: sicut vna
+            <lb ed="#S" n="77"/>essentia communis tribus. Non tamen intelligatur: quod velim
+            <lb ed="#S" n="78"/>dicere. quod sit terminus aequae absolutus: cum illo
+            ter<lb ed="#S" n="79" break="no"/>mino essentia. cum potentia dicat principium
+            a<lb ed="#S" n="80" break="no"/>gendi. sed tamen est essentialis taliter. quemadmodum
+            <lb ed="#S" n="81"/>li scientia vel sapientia. scilicet quod sit communis trium personarum:
+            <lb ed="#S" n="82"/>et non proprius alicus earum.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e841">
+            ¶ Quibus praemissis videtur
+            <lb ed="#S" n="83"/>mihi cum magistro. quod potentia generandi sit
+            con<lb ed="#S" n="84" break="no"/>munis: et essentia absoluta. probatur sic. quia
+            om<lb ed="#S" n="85" break="no"/>ne complexum in diuinis cuius
+            determinabi<lb ed="#S" n="86" break="no"/>le est essentialis terminus: quali scumque fuit de
+            <lb ed="#S" n="87"/>terminatio: est commune tribus. et dicit quid
+            ab<lb ed="#S" n="88" break="no"/>solutum. sed huius complexi. scilicet potentia
+            generan<lb ed="#S" n="89" break="no"/>di determinabile est terminus essentialis. ergo ipsum
+            <lb ed="#S" n="90"/>est commune tribus: et dicit quid absolutum.
+            Ma<lb ed="#S" n="91" break="no"/>ior patet ex quarto notabili: et suo correlario.
+            <lb ed="#S" n="92"/>minor ex quinto notabili et eius correla.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e865">
+            ¶ Et
+            <lb ed="#S" n="93"/>confirmatur. quia potentia generandi est
+            poten<lb ed="#S" n="94" break="no"/>tia qua pater generat: per tertium notabile. sed
+            <lb ed="#S" n="95"/>ista est communis: eo quod sit essentia: quae
+            commu<lb ed="#S" n="96" break="no"/>nis est: per secundum notabile.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e876">
+            ¶ Sed magis de
+            <lb ed="#S" n="97"/>articulate procedendo cum determinatione magistri
+            <lb ed="#S" n="98"/>Thomae de argentima: erit secunda conclusio.
+            Po<lb ed="#S" n="99" break="no"/>tentia generandi non est relatio formaliter: licet
+            <lb ed="#S" n="100"/>identice possit dici pater: vel paternitas. probatur
+            pri<lb ed="#S" n="101" break="no"/>mo. quia relatio non potest esse principium: vel
+            termi<lb ed="#S" n="102" break="no"/>nus generationis. vii. phisi. modo potentia
+            generan<lb ed="#S" n="103" break="no"/>di est principium generationis: vel saltem illud quo fit
+            <lb ed="#S" n="104"/>generatio.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e896">
+            ¶ Secundo. quia si potentia genera
+            <lb ed="#S" n="105"/>di esset proprium: vt paternitas. et si
+            genera<lb ed="#S" n="106" break="no"/>tio esset vniuoca: pater generaret patrem. s
+            <pb ed="#S" n="55-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>equiuoca foret: sic pater generans. excederet
+            <lb ed="#S" n="2"/>filium genitum. ita nanque est in generatione
+            aequi<lb ed="#S" n="3" break="no"/>uoca: vt generans sit nobilius genito.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e914">
+            ¶
+            Ter<lb ed="#S" n="4" break="no"/>tio. quia cum relationis esse sit adesse: et ad aliquid
+            <lb ed="#S" n="5"/>esse per diffinitionem. ipsa relatio nequit dare
+            <lb ed="#S" n="6"/>esse. ergo neque agere. cum agere praesupponat esse
+            <lb ed="#S" n="7"/>ergo nec potentia generandi est relatio. quia illa
+            <lb ed="#S" n="8"/>datagere.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e927">
+            ¶ Quarto. Si paternitas esset
+            po<lb ed="#S" n="9" break="no"/>tentia generandi: cum ipsa non possit communicari filio:
+            ali<lb ed="#S" n="10" break="no"/>qua potentia non posset communicari filio. ergo
+            fi<lb ed="#S" n="11" break="no"/>lius non esset omnipotens. patet consequentia. quia aliqua
+            <lb ed="#S" n="12"/>potentia non posset ei communicari: nec
+            conue<lb ed="#S" n="13" break="no"/>nire.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e941">
+            ¶ Quinto. Si paternitas esset
+            generan<lb ed="#S" n="14" break="no"/>di principium: vel potentia: sequeretur quod esset
+            fi<lb ed="#S" n="15" break="no"/>liatione perfectior. Probatio consequentiae.
+            pri<lb ed="#S" n="16" break="no"/>mo quia quandocumque forma qua generans
+            gene<lb ed="#S" n="17" break="no"/>rat: non fuerit eiusdem speciei cum forma
+            geniti<lb ed="#S" n="18" break="no"/>ipsa est perfectior ea quam generat. quia eam
+            emi<lb ed="#S" n="19" break="no"/>nenter continet. Modo paternitas per te est
+            po<lb ed="#S" n="20" break="no"/>tentia generandi. ergo est forma quae pater
+            ge<lb ed="#S" n="21" break="no"/>nerat. et a filiatione differt specie. plus enim
+            <lb ed="#S" n="22"/>differt ab ea: quam duae filiationes: vel duae pater
+            <lb ed="#S" n="23"/>nitates. quae tamen differunt numero ergo
+            dif<lb ed="#S" n="24" break="no"/>fert specie ab ea: qua propter erit ea perfectior.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e967">
+            <lb ed="#S" n="25"/>¶ Secundo. quia ipsa suo supposito dat
+            a<lb ed="#S" n="26" break="no"/>gere: scilicet generare. quod non dat filiatio: suo
+            sup<lb ed="#S" n="27" break="no"/>posito. falsitas primi consequentis probatur. quia
+            <lb ed="#S" n="28"/>sic pater esset perfectior filio. patet consequentia. quia
+            <lb ed="#S" n="29"/>a nobiliori forma constitueretur: in suo esse
+            super<lb ed="#S" n="30" break="no"/>positali: scilicet a paternitate quam filius. Haec etiam
+            <lb ed="#S" n="31"/>conclusio magis clare potest deduci: vt
+            dedu<lb ed="#S" n="32" break="no"/>cta est conclusio prima. nam potentia qua pater
+            ge<lb ed="#S" n="33" break="no"/>nerat est sua essentia.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e989">
+            ¶ Tertia conclusio.
+            po<lb ed="#S" n="34" break="no"/>tentia generandi in diuinis quantum ad suum
+            <lb ed="#S" n="35"/>principale signatum dicit essentiam diuinam: siue
+            <lb ed="#S" n="36"/>est essentia diuina. patet primo: sicut
+            conclu<lb ed="#S" n="37" break="no"/>sio prima. Secundo patet. quia cum generatio
+            <lb ed="#S" n="38"/>diuina sit vniuoca: illud est principium seu
+            po<lb ed="#S" n="39" break="no"/>tentia generandi in quo generatum assimilatur
+            <lb ed="#S" n="40"/>generanti. modo huiusmodi est essentia diuina. igitur
+            <lb ed="#S" n="41"/>etc. patet maior. quia in generatione vniuoca
+            <lb ed="#S" n="42"/>gignens et genitum sunt vnius naturae. et ergo
+            <lb ed="#S" n="43"/>oportet quod terminus productus sit eiusdem
+            natu<lb ed="#S" n="44" break="no"/>re cum principio productiuo.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1015">
+            ¶ Forte dicetur. quod
+            ge<lb ed="#S" n="45" break="no"/>neratio diuina non sit vniuoca. Sed hoc
+            vi<lb ed="#S" n="46" break="no"/>detur male sonare. Nam sic non oporteret
+            fili<lb ed="#S" n="47" break="no"/>um esse aequalem patri. quia in. generatione
+            aequo<lb ed="#S" n="48" break="no"/>ca genitum non est aequale generanti.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1026">
+            ¶ Item
+            for<lb ed="#S" n="49" break="no"/>te dices quod in essentia non sit assimilatio in
+            di<lb ed="#S" n="50" break="no"/>uinis: vt quidam dicunt.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1033">
+            ¶ Respondetur. cum
+            sub<lb ed="#S" n="51" break="no"/>stantia diuina sit vna numero in tribus
+            per<lb ed="#S" n="52" break="no"/>sonis. ipsa vt sic conuenit cum prima substantia. et sic
+            <lb ed="#S" n="53"/>tres personae secundum eam dicuntur vnum ens simplex
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>et vnus deus.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1047">
+            ¶ Item quia est eademi in tribus
+            <lb ed="#S" n="55"/>suppositis distinctis: conuenit cum secundis
+            sub<lb ed="#S" n="56" break="no"/>stantiis. quia in pluribus suppositis diuinis est.
+            <lb ed="#S" n="57"/>Et quia illa plura supposita sunt in eadem essentia:
+            <lb ed="#S" n="58"/>et eandem aequae perfecte participantia quasi suam
+            quali<lb ed="#S" n="59" break="no"/>tatem essentialem ipsa sunt ea similia. vt
+            expres<lb ed="#S" n="60" break="no"/>se ponitur Ben. primo. vbi homo ad similitudinem
+            <lb ed="#S" n="61"/>dei dicitur factus. Et magister dis. ii. adducit
+            au<lb ed="#S" n="62" break="no"/>ctoritatem Hilarii: hoc sonantem.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1067">
+            ¶ Secundo quia
+            <lb ed="#S" n="63"/>cum generatio diuina sit substantialis potentia
+            <lb ed="#S" n="64"/>generandi: ideo in ea debet esse substantia. et ibi
+            <lb ed="#S" n="65"/>non est alia substantia quam essentia.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1076">
+            ¶ Tertio. quia
+            <lb ed="#S" n="66"/>personae diuinae conuenit creatio: ratione essentiae.
+            <lb ed="#S" n="67"/>igitur et generatio personae. probatur consequentia. quia non
+            mi<lb ed="#S" n="68" break="no"/>noris dignitatis et perfectionis est continentia
+            di<lb ed="#S" n="69" break="no"/>uina productiua diuins personae: quam productiua
+            <lb ed="#S" n="70"/>creaturae.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1089">
+            ¶ Quarto. quia natura diuina
+            com<lb ed="#S" n="71" break="no"/>municatur productae personae. igitur est principium
+            pro<lb ed="#S" n="72" break="no"/>ductionis. consequentia tenet: in singulis huiusmodi
+            pro<lb ed="#S" n="73" break="no"/>ductionibus.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1098">
+            ¶ Quinto. quia essentia est patri
+            per<lb ed="#S" n="74" break="no"/>fecta ratio intelligendi omnia. igitur est ei
+            poten<lb ed="#S" n="75" break="no"/>tia: perfectum verbum producendi. probatur consequentia. quia
+            <lb ed="#S" n="76"/>tunc perfectum verbum producitur: cum obiectum
+            per<lb ed="#S" n="77" break="no"/>fecte intelligitur. et antecedens patet. quia per nihil
+            ali<lb ed="#S" n="78" break="no"/>ud quam per suam essentiam pater perfecte omnia
+            intel<lb ed="#S" n="79" break="no"/>ligit.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1114">
+            ¶ Ad idem est auctoritas beati Aug. v.
+            <lb ed="#S" n="80"/>de trini. c. x. vbi filium dicit esse natura
+            geni<lb ed="#S" n="81" break="no"/>tum. Et Dama. li. primo. c. viii. dicit. quod
+            genera<lb ed="#S" n="82" break="no"/>tio est sine initio: et aeternum naturae opus
+            exi<lb ed="#S" n="83" break="no"/>stens.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1126">
+            ¶ Item Rich. vi. de trini. c. primo dicit
+            <lb ed="#S" n="84"/>naturale est innascibili: de se procedentem
+            ha<lb ed="#S" n="85" break="no"/>bere. Et. c. ii. sic dicit. Processio prolis a
+            pa<lb ed="#S" n="86" break="no"/>rente in deo est secundum principalem procedendi
+            ori<lb ed="#S" n="87" break="no"/>ginem: et fecundum naturae operationem. Cum igitur
+            genera<lb ed="#S" n="88" break="no"/>tio non conueniat naturaes vt generanti: vt dicituem
+            <lb ed="#S" n="89"/>est dis. v. oportet vt ei conueniat tanquam
+            poten<lb ed="#S" n="90" break="no"/>tiae generandi.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1144">
+            ¶ Quarta conclusio. potentia
+            ge<lb ed="#S" n="91" break="no"/>neradi connotat respectum ad personam: scilicet
+            pa<lb ed="#S" n="92" break="no"/>tris. patet. quia sicut potentia quae est pater:
+            con<lb ed="#S" n="93" break="no"/>notat potentiam patris: ita etiam potentia
+            ge<lb ed="#S" n="94" break="no"/>nerandi saltem actiue intelligendo sed nullus
+            du<lb ed="#S" n="95" break="no"/>bitat: quin hoc complexum potentia quae est pater
+            di<lb ed="#S" n="96" break="no"/>cat personam generantem. igitur. etc. patet maior
+            con<lb ed="#S" n="97" break="no"/>uenienti similitudine. patet minor ratione deter
+            mi<lb ed="#S" n="98" break="no"/>nationis. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2xjf7-Dd1e1165">
+          <head xml:id="mdiqss-a2xjf7-Hd1e1167">Articulus 3</head>
+          <head xml:id="mdiqss-a2xjf7-Hd1e1169" type="question-title">Utrum potentia generandi sit in Filio</head>
+          <p xml:id="mdiqss-a2xjf7-d1e1172">
+            <lb ed="#S" n="99"/>Quantum ad tertium
+            <lb ed="#S" n="100"/>articulum dicit Tho. de argentina. dis. vii. q.
+            <lb ed="#S" n="101"/>vnica. quod si li generandi exponatur actiue:
+            poten<lb ed="#S" n="102" break="no"/>tia generandi est in solo patre. si vero passiue
+            <lb ed="#S" n="103"/>sic sit in solo filio. sed si impersonaliter: tunc sit in
+            <lb ed="#S" n="104"/>tribus personis.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1188">
+            ¶ Cuius reuerentia salla sub
+            ca<pb ed="#S" n="55-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>humilitate est conclusio prima. quod siue actiue:
+            <lb ed="#S" n="2"/>siue passiue: aut impersonaliter accipiatur illud
+            <lb ed="#S" n="3"/>gerundium generandi. potentia generandi est in
+            <lb ed="#S" n="4"/>qualibet trium personarum. et in omnibus tribus
+            si<lb ed="#S" n="5" break="no"/>mul. patet. quia dictum est in prima et tertia
+            con<lb ed="#S" n="6" break="no"/>clusionibus praecedentibus: praecedentis articuli. quod
+            <lb ed="#S" n="7"/>sit essentia diuina. et illa est in omnibus tribus
+            <lb ed="#S" n="8"/>personis: et earum singulis.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1210">
+            ¶ Secundo. quia
+            po<lb ed="#S" n="9" break="no"/>tentia qua quis generat est in filio. igitur
+            conclu<lb ed="#S" n="10" break="no"/>sio vera. consequentia nota est. et antecedens patet.
+            <lb ed="#S" n="11"/>quia essentia diuina est in filio. quae est
+            po<lb ed="#S" n="12" break="no"/>tentia qua quis scilicet pater generat. Similiter
+            <lb ed="#S" n="13"/>probaretur. quod potentia qua quis generatur: sit
+            <lb ed="#S" n="14"/>in patre. Tertio. quia potentia quae est pater
+            <lb ed="#S" n="15"/>est in tribus personis. igitur potentia generandi
+            acti<lb ed="#S" n="16" break="no"/>ua. consequentia tenet. quia idem est.
+            antece<lb ed="#S" n="17" break="no"/>dens patet. quia potentia quae est pater: est
+            fi<lb ed="#S" n="18" break="no"/>lius. vna enim potentia est tres personae. vt dictum
+            <lb ed="#S" n="19"/>est in articulo praecedente notabili quinto. Forte
+            <lb ed="#S" n="20"/>dicetur. quod nullum ad aliquid est commune tribus personis.
+            <lb ed="#S" n="21"/>sed potentia generandi est ad aliquid. igitur. etc.
+            <lb ed="#S" n="22"/>Maior nota est: et minor. et patet per magistrum
+            <lb ed="#S" n="23"/>in littera: dicentem. posse generare non est quid
+            pos<lb ed="#S" n="24" break="no"/>se: sed est posse ad aliquid. ca. primo. dis. praesentis
+            <lb ed="#S" n="25"/>Respondetur quod potentia generandi vt dictum est: sit
+            <lb ed="#S" n="26"/>quid absolutum. quia est potentia diuina
+            con<lb ed="#S" n="27" break="no"/>munis tribus. vt dicit magister in eadem
+            distin<lb ed="#S" n="28" break="no"/>ctione. Nec magister vult quod sit ad aliquid
+            sim<lb ed="#S" n="29" break="no"/>pliciter. sed quod connotet personam patris. sicut
+            <lb ed="#S" n="30"/>si diceretur. potentia quae est pater. vel potentia
+            <lb ed="#S" n="31"/>qua quas generat. Hoc de tertio articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2xjf7-Dd1e1263">
+          <head xml:id="mdiqss-a2xjf7-Hd1e1265">Articulus 4</head>
+          <head xml:id="mdiqss-a2xjf7-Hd1e1267" type="question-title">Utrum per potentiam generandi Filius possit in actum generationis</head>
+          <p xml:id="mdiqss-a2xjf7-d1e1270">
+            <lb ed="#S" n="32"/>Quantum ad quartum
+            <lb ed="#S" n="33"/>articulum: est conclusio prima. Eadem est
+            po<lb ed="#S" n="34" break="no"/>tentia: qua pater generat: et qua filius
+            gene<lb ed="#S" n="35" break="no"/>ratur. et qua spiritus sanctus spiratur. patet conclusio.
+            <lb ed="#S" n="36"/>quia ita dicit magister in littera. dis. vii.
+            Secun<lb ed="#S" n="37" break="no"/>do. quia essentia diuina est potentia quae pater
+            gi<lb ed="#S" n="38" break="no"/>gnit: et qua filius gignitur: et qua spiritus sctuns
+            spi<lb ed="#S" n="39" break="no"/>ratur. vt dictum est in articulo secundo: quaestionis
+            <lb ed="#S" n="40"/>praesentis. Nam cum illa essentia siue potentia
+            <lb ed="#S" n="41"/>sit res absoluta: ipsa est communis omnibus tribus.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1294">
+            <lb ed="#S" n="42"/>¶ Secunda conclusio. licet in filio sit perfecta
+            <lb ed="#S" n="43"/>potentia generandi. tamen nunquam per eam
+            pote<lb ed="#S" n="44" break="no"/>rit generare ad intra: patet. quia non plures
+            <lb ed="#S" n="45"/>tribus possunt esse personae in diuinis. Et
+            con<lb ed="#S" n="46" break="no"/>gruentia assignatur. quia in naturalibus potentia
+            <lb ed="#S" n="47"/>generandi non generatinisi cum dispositionibus
+            con<lb ed="#S" n="48" break="no"/>gruis ad generationem. sicut si ignis denuda
+            <lb ed="#S" n="49"/>tus esset ad imaginationem a calore: non genera
+            <lb ed="#S" n="50"/>ret ignem. sic et essentia diuina quamuis sit
+            poten<lb ed="#S" n="51" break="no"/>tia generandi. non tamen generat nisi quod pater ea
+            <lb ed="#S" n="52"/>generat. quia ibi stat pro persona: cui congruit
+            gene<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>rare per eam. In filio autem stat sub persona: cui non
+            <lb ed="#S" n="54"/>congruit generare per eam: sed generari. et ideo filius num
+            <lb ed="#S" n="55"/>quam poterit generare. et hoc de quarto articulo.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1328">
+            ¶ Ad
+            <lb ed="#S" n="56"/>rationes principales.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1334">
+            ¶ Ad primam: negetur maior.
+            <lb ed="#S" n="57"/>quia sic essentia contracta nomine vel proprietatem
+            plo<lb ed="#S" n="58" break="no"/>nali esset ad aliquid. sicut essentia quae est pater:
+            <lb ed="#S" n="59"/>remota persona patris. hoc remouetur: et
+            tamen<lb ed="#S" n="60" break="no"/>non est ad aliquid. Sed bene verum est: quod tale non
+            <lb ed="#S" n="61"/>sit purissimum absolutum. vt dictum fuit in
+            conclu<lb ed="#S" n="62" break="no"/>sione quarta: articuli secundi. eo quod ratione determina
+            <lb ed="#S" n="63"/>tionis connotet reipectum. Et ad probationem
+            ma<lb ed="#S" n="64" break="no"/>ioris dicatur. quod licet remotis personis manerent
+            <lb ed="#S" n="65"/>essentialia. non tamen manerent respectus
+            importa<lb ed="#S" n="66" break="no"/>ti determinationis. puta per li generandi: vel
+            consi<lb ed="#S" n="67" break="no"/>miles. tales enim termini connotant respectus:
+            <lb ed="#S" n="68"/>quamuis essentiam principaliter importent.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1363">
+            ¶ Ad
+            secun<lb ed="#S" n="69" break="no"/>dam. quod in creaturis potentiae distinguuntur id est
+            inno<lb ed="#S" n="70" break="no"/>tescunt per actus: ad intellectum philosophi. non tamen
+            opor<lb ed="#S" n="71" break="no"/>tet quod potentiae et actus sint in eodem genere
+            praedica<lb ed="#S" n="72" break="no"/>menti. Unde quamuis generare sit ad aliquid: non tamen
+            <lb ed="#S" n="73"/>propter hoc potentia generandi est aliquid.
+            ve<lb ed="#S" n="74" break="no"/>rum est: quod in diuinis non nisi vna est potentia.
+            <lb ed="#S" n="75"/>vt dictum fuit: et ideo non multum est auctoritas
+            <lb ed="#S" n="76"/>ad praesens.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1383">
+            ¶ Ad tertiam dicatur. quod maior non sit
+            <lb ed="#S" n="77"/>vera: nisi in illis quibus natura non est
+            commu<lb ed="#S" n="78" break="no"/>nis pluribus suppositis. sicut est in creaturisr.
+            <lb ed="#S" n="79"/>In diuinis autem operatio propria per se
+            egredi<lb ed="#S" n="80" break="no"/>tur a potentia communi tribus personis. inquantum
+            <lb ed="#S" n="81"/>illa potentia est illa persona: vel coniuncta ipsi. vt
+            <lb ed="#S" n="82"/>natura diuina siue potentia dei inquantum est in
+            <lb ed="#S" n="83"/>patre: est potentia qua generat. et inquantum est in
+            <lb ed="#S" n="84"/>filio: est potentia qua gignitur. et sic natura
+            con<lb ed="#S" n="85" break="no"/>munis in qualibet persona est potentia operandi
+            <lb ed="#S" n="86"/>secundum conditionem et exigentiam illius personae in
+            qua<lb ed="#S" n="87" break="no"/>est.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1409">
+            ¶ Ad quartam. conceditur: quod idem est in re in
+            <lb ed="#S" n="88"/>deo: generare et posse generare. sicut pater et
+            po<lb ed="#S" n="89" break="no"/>tentia qua generat. vnum tamen est ad aliquid.
+            <lb ed="#S" n="90"/>scilicet pater. et aliud non scilicet potentia inquantum est in
+            <lb ed="#S" n="91"/>patre. Non enim valet consequentia haec. illa sunt vnum
+            <lb ed="#S" n="92"/>et idem. et ipsorum vnum est ad aliquid. igitur et aliud
+            <lb ed="#S" n="93"/>est ad aliquid. Nam pater idem est quod essentia
+            <lb ed="#S" n="94"/>et cum pater sit ad aliquid: essentia non est adali
+            <lb ed="#S" n="95"/>quid. sed absolutum.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1429">
+            ¶ Ad quintam. quod non oportet
+            <lb ed="#S" n="96"/>rationem proprii actus esse propriam. vel omnem actum
+            pro<lb ed="#S" n="97" break="no"/>prium: habere proprium principium. sed sufficit quod
+            <lb ed="#S" n="98"/>habeat communem rationem appropriatam: per hoc quod
+            <lb ed="#S" n="99"/>concernit in supposito producente aliquod
+            propri<lb ed="#S" n="100" break="no"/>um sine quo nullo modo progreditur ad actum.
+            <lb ed="#S" n="101"/>vnde sufficit quod principium ipsius generare sit
+            poten<lb ed="#S" n="102" break="no"/>tia communis. et inquantum est in patre: sit ratio quae
+            <lb ed="#S" n="103"/>possit producere filium.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1449">
+            ¶ Ad sextam. negetur
+            ante<lb ed="#S" n="104" break="no"/>cedens. et ad probationem dicatur. quod licet filius
+            <lb ed="#S" n="105"/>non possit generare: in eo tamen est potentia
+            generan<pb ed="#S" n="56-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>di: qua potest generari. quia eadem est potentia quae
+            <lb ed="#S" n="2"/>pater gignit: et qua filius gignitur.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1463">
+            ¶ Ad
+            con<lb ed="#S" n="3" break="no"/>firmationem dicatur. quod maior non est vel iter
+            ve<lb ed="#S" n="4" break="no"/>ra. non enim est necesse: si duo supposita
+            diffe<lb ed="#S" n="5" break="no"/>rant vt producens et productum: quod actus proprius
+            <lb ed="#S" n="6"/>quo producit producens ipsum productum in sit
+            ip<lb ed="#S" n="7" break="no"/>si producenti secundum illam rationem: secundum quam differt
+            a<lb ed="#S" n="8" break="no"/>producto. sed sufficit quod illa ratio connotet aliquid
+            <lb ed="#S" n="9"/>in producente. per quod distinguatur producens a
+            produ<lb ed="#S" n="10" break="no"/>cto. sicut generare connotat in patre
+            paternita<lb ed="#S" n="11" break="no"/>tem: qua distinguitur a filio.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1485">
+            ¶ Ad septimam.
+            ne<lb ed="#S" n="12" break="no"/>getur antecedens: quod paternitas sit potentia generandi: saltem
+            <lb ed="#S" n="13"/>formaliter: seu inquantum paternitas. et ad
+            pro<lb ed="#S" n="14" break="no"/>bationem respondetur: quando dicitur: forma quae dat
+            a<lb ed="#S" n="15" break="no"/>ctum primum. Illa distinguitur. vel per actum
+            pri<lb ed="#S" n="16" break="no"/>mum intelligis actum suppositalem: et incommunicabi
+            <lb ed="#S" n="17"/>lem. sic maior est falsa. quia filiatio dat filio
+            <lb ed="#S" n="18"/>esse primum suppositale: et non dat ei actum
+            se<lb ed="#S" n="19" break="no"/>cundum. cum filius secundum filiationem non agat. nec
+            <lb ed="#S" n="20"/>in creaturis principium indiuiduale dans
+            es<lb ed="#S" n="21" break="no"/>se indiuidui dat actum secundum. quid enim
+            pro<lb ed="#S" n="22" break="no"/>duceret socrates per suum principium
+            indiuidua<lb ed="#S" n="23" break="no"/>le: nisi seipsum. Uel per actum primum intelligis
+            a<lb ed="#S" n="24" break="no"/>ctum communem tribus personis. scilicet esse deum. vel esse
+            <lb ed="#S" n="25"/>ens primum. Et tunc minor est falsa. quia hoc non
+            <lb ed="#S" n="26"/>dat patri paternitas: sed sua deitas. vel sua
+            <lb ed="#S" n="27"/>deitate est hoc.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1522">
+            ¶ Ad secundam probationem.
+            ne<lb ed="#S" n="28" break="no"/>getur maior. non enim oportet actum proprium
+            sup<lb ed="#S" n="29" break="no"/>positi exigere principium proprium sed sufficit
+            con<lb ed="#S" n="30" break="no"/>mune principium appropriatum. Unde pater habet
+            <lb ed="#S" n="31"/>essentiam quae est communis. quam non hacet ab
+            <lb ed="#S" n="32"/>alio: vt ea posset generare filium. et ei illam
+            communi<lb ed="#S" n="33" break="no"/>care. Unde sicut tria supposita vna sunt essentia
+            <lb ed="#S" n="34"/>et ea sunt deus. ita etiam ea vt principio siue
+            po<lb ed="#S" n="35" break="no"/>tentia agunt: quicquid agunt. Intrinsece etsam in
+            es<lb ed="#S" n="36" break="no"/>fe constituuntur ea: illa supposita quae sunt ab alio.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1544">
+            <lb ed="#S" n="37"/>¶ Ad tertiam probationem. etiam negetur maior. quia
+            <lb ed="#S" n="38"/>non est simile. deitas enim quia est quid absolutum: est
+            <lb ed="#S" n="39"/>principium productionis rerum. paternitas autem cum sit
+            <lb ed="#S" n="40"/>relatiuum: non habet esse principium productionis
+            suppo<lb ed="#S" n="41" break="no"/>sitorum: vel filii.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1557">
+            ¶ Ad quartam. quod philosophs in. v. meth. non
+            <lb ed="#S" n="42"/>voluit quod forma quae producens produci referatur ad
+            <lb ed="#S" n="43"/>productum: sic quod ipsa sit de praedicamento relationis per se
+            <lb ed="#S" n="44"/>sed voluit quod ipsa sit relationis fundamentum: quae
+            pro<lb ed="#S" n="45" break="no"/>ducens referatur ad productum. sicut pater et forma quae
+            ge<lb ed="#S" n="46" break="no"/>nerat: sunt fundamentum relationis patris ad filium
+            <lb ed="#S" n="47"/>et ideo ponendo essentiam esse potentiam quae pater
+            pro<lb ed="#S" n="48" break="no"/>ducit filium: et eam esse cum patre fundamentum
+            re<lb ed="#S" n="49" break="no"/>lationis. scilicet paternitatis. magis saluamus textum
+            <lb ed="#S" n="50"/>philosophi: quam ponendo quod paternitas sit potentia
+            genera<lb ed="#S" n="51" break="no"/>tionis.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1581">
+            ¶ Ad quintam. negetur maior. possunt enim
+            <lb ed="#S" n="52"/>actiones diuersarum rationum esse ab vno communi
+            <lb ed="#S" n="53"/>principio: diuersimode tamen accepto. iuxta
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>diuersos modos importatos diuersis
+            pro<lb ed="#S" n="55" break="no"/>prietatibus ei conuenientibus. differentibus in
+            ra<lb ed="#S" n="56" break="no"/>tione. scilicet paternitate qua est principium
+            generan<lb ed="#S" n="57" break="no"/>di. et spiratione actiua qua est principium
+            spi<lb ed="#S" n="58" break="no"/>randi.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1602">
+            ¶ Ad sextam. negetur maior. nec ipsa
+            ha<lb ed="#S" n="59" break="no"/>betur ex. iii. de anima. be ne enim agit: vt sit actu
+            a<lb ed="#S" n="60" break="no"/>ctuatum. scilicet actu qui est communis tribus. Sed non
+            <lb ed="#S" n="61"/>oportet quod agat eo actu: quo formaliter est
+            sup<lb ed="#S" n="62" break="no"/>positum. hoc est enim relatio. cui repugnat esse
+            <lb ed="#S" n="63"/>principium actionis.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1615">
+            ¶ Ad septimam. negetur
+            ma<lb ed="#S" n="64" break="no"/>ior. et ad probationem dicatur. quod non sit similitudo
+            <lb ed="#S" n="65"/>conueniens. Nam omnis productio siue sit
+            suppo<lb ed="#S" n="66" break="no"/>siti relatiui: siue absoluti fundatur in
+            poten<lb ed="#S" n="67" break="no"/>tia absoluta. eo quod relationi non attribuatur
+            a<lb ed="#S" n="68" break="no"/>ctio: vt dictum est in probatione conclusionis.
+            Im<lb ed="#S" n="69" break="no"/>mo nec bene sonaret: quod paternitas diceretur
+            po<lb ed="#S" n="70" break="no"/>tentia productiua. quia cum ipsa in filio non sit:
+            <lb ed="#S" n="71"/>aliqua potentia ei deesset. Sed ad
+            impro<lb ed="#S" n="72" break="no"/>bationem illius quando dicitur. quod non debet sumi argumn
+            <lb ed="#S" n="73"/>tum: a creatura ad diuina. eo quod in creaturis
+            pro<lb ed="#S" n="74" break="no"/>ducitur absolutum: in diuinis relatum. Respondetur quod
+            <lb ed="#S" n="75"/>in hoc oportet nos captiuum habere: et
+            ca<lb ed="#S" n="76" break="no"/>ptiuum seruare intellectum nostru in obsequium
+            fi<lb ed="#S" n="77" break="no"/>dei. eo quod scta mater ecclesia ponit trinitatem
+            <lb ed="#S" n="78"/>personarum in vnitate essentiae simplicis. quod
+            per<lb ed="#S" n="79" break="no"/>intellectum nsstum fragilem saluare non possumus:
+            <lb ed="#S" n="80"/>nisi ponendo dina supposita constitui in esse:
+            propri<lb ed="#S" n="81" break="no"/>etatibus relatinis. Unde si doctores sancti potuissent
+            <lb ed="#S" n="82"/>saluare trinitatem personarum: cum vnitate essentiae
+            <lb ed="#S" n="83"/>in tribus suppositis absolutis: non posuissenc
+            <lb ed="#S" n="84"/>relationem esse constitutiuam suppositi. Sed eaud
+            <lb ed="#S" n="85"/>fides scta nos non cogit ponere. quod relatio
+            a<lb ed="#S" n="86" break="no"/>gat. seu esse principium productiuum. Nam absque
+            <lb ed="#S" n="87"/>hoc saluare possumus omnes productiones diuinas
+            <lb ed="#S" n="88"/>ad intra et ad extra. Et ideo quamuis in
+            obse<lb ed="#S" n="89" break="no"/>quium fidei cogamur concedere: relationem in
+            di<lb ed="#S" n="90" break="no"/>uinis constituere suppositum: quod tamen in creaturis
+            <lb ed="#S" n="91"/>non inuenitur. non tamen cogimur relationi
+            attribue<lb ed="#S" n="92" break="no"/>re actionem. vt dictum est. quanto enim ea quae sancta
+            ma<lb ed="#S" n="93" break="no"/>ter ecclesia reuelata habet: aut quae deus nobs
+            reue<lb ed="#S" n="94" break="no"/>lauit credenda: minus recesserint ab his quae in
+            lumi<lb ed="#S" n="95" break="no"/>ne naturali saluarc possumus. tanto ea libentius
+            fa<lb ed="#S" n="96" break="no"/>cilius et auidius saluare possumus et debemus. Si autem
+            <lb ed="#S" n="97"/>a lumine naturali recedere voluero: dum non
+            co<lb ed="#S" n="98" break="no"/>gor auctoritate eccestiae: nec ratione conuincente vitur quod hoc
+            <lb ed="#S" n="99"/>propria voluntate. et per consequens temerarie faciam. Ad
+            <lb ed="#S" n="100"/>8. dicatur. quod actio debet esse conformis: suo proprio
+            prin<lb ed="#S" n="101" break="no"/>cipio. eo modo quo potest ei conformari. modo quamuis
+            super<lb ed="#S" n="102" break="no"/>positum productum et et iam generare diuinum sit
+            relati<lb ed="#S" n="103" break="no"/>uum. non propter hoc oportet quod principium eius sit relatio
+            <lb ed="#S" n="104"/>cum ipsa non sit nata agere: sed essentia contracta
+            <lb ed="#S" n="105"/>relatione. scilicet prout ipsa essentia est in patre: sit potentia
+            <lb ed="#S" n="106"/>quae sentiat pater quia cum sit quad absolutum: ab ea nata
+            <pb ed="#S" n="56-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>est fieri actio.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1717">
+            ¶ Ad nonam dicitur. quod beatus
+            Au<lb ed="#S" n="2" break="no"/>gustinus vult. quod per potentiam generandi non
+            <lb ed="#S" n="3"/>fiat progressus in actum generationis. nisi
+            pro<lb ed="#S" n="4" break="no"/>ut concernit in supposito generante paternam
+            <lb ed="#S" n="5"/>proprietatem. Als enim beatus Aug. esset
+            con<lb ed="#S" n="6" break="no"/>trarius sibi. xv. de tri. c. xx. prius allegato.
+            vbi<lb ed="#S" n="7" break="no"/>ait. filium dei natura genitum. et in pluribus aliis
+            <lb ed="#S" n="8"/>locis idem sonant verba sua.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1735">
+            ¶ Forte dicetur.
+            <lb ed="#S" n="9"/>si absque paterna proprietate nequit esse gene
+            <lb ed="#S" n="10"/>ratio. ergo illa generationis erit principium
+            <lb ed="#S" n="11"/>Respondetur. illud quod est causa sine quo non: non
+            <lb ed="#S" n="12"/>proprie nominatur causa: nisi cum additione
+            di<lb ed="#S" n="13" break="no"/>minuente. scilicet causa sine qua non. vt bonus pater
+            <lb ed="#S" n="14"/>mali filii causa dicitur: sine qua non. cum tamen
+            pro<lb ed="#S" n="15" break="no"/>prie non sit causa eius malicie. Uel albedo
+            <lb ed="#S" n="16"/>disgregat non absque extensione quaentificatiua
+            <lb ed="#S" n="17"/>et tamen non est verum quod extensio vel quantitas
+            <lb ed="#S" n="18"/>continua sit causa disgregationis. Sic
+            pater<lb ed="#S" n="19" break="no"/>nitas in diuinis potest dici principium sine quo
+            <lb ed="#S" n="20"/>non fit generatio. non tamen est proprie principium
+            <lb ed="#S" n="21"/>eo quod ab ea vt sic non habeat fieri actio.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1766">
+            ¶ Ad
+            <lb ed="#S" n="22"/>confirmationem. negetur antecedens. essentia enim
+            <lb ed="#S" n="23"/>absoluta est potentia generandi: inquantum est in
+            <lb ed="#S" n="24"/>patre. Et ad probationem. quod bene sit de
+            natu<lb ed="#S" n="25" break="no"/>ra agentis: vt productum distinguitur a
+            produ<lb ed="#S" n="26" break="no"/>cente. sed tamen hoc non videtur esse de principali
+            <lb ed="#S" n="27"/>intentione agentis. sed assimilatio passi: cum
+            <lb ed="#S" n="28"/>ista sit finis actionis: vt habetur primo de
+            genera<lb ed="#S" n="29" break="no"/>tione. Et generans intendit sibi simile. vt
+            ha<lb ed="#S" n="30" break="no"/>betur. ii. de anima. Et tunc est perfectum quando
+            <lb ed="#S" n="31"/>tale potest: vt habetur. iiii. metha. Dissimilatio
+            <lb ed="#S" n="32"/>nem autem et distinctionem non intendit principaliter
+            <lb ed="#S" n="33"/>licet quandoque per accidens. etc.. Et si dicatur. quod
+            ge<lb ed="#S" n="34" break="no"/>nitum sit frequenter dissimile. Respondetur. quod hoc
+            <lb ed="#S" n="35"/>sit preter intentionem particulariter
+            generan<lb ed="#S" n="36" break="no"/>tis: sed euenit a casu. vt dicitur. ii. phisicorum
+            <lb ed="#S" n="37"/>de nostris et peccatis naturae. Et ideo cum
+            es<lb ed="#S" n="38" break="no"/>sentia sit causa similitudinis quam intendit
+            <lb ed="#S" n="39"/>pater generans. merito dicitur principium
+            genera<lb ed="#S" n="40" break="no"/>tionis. Forte dices. cum necessaria sit
+            distin<lb ed="#S" n="41" break="no"/>ctio: non videtur intenta per accidens: sed per se
+            <lb ed="#S" n="42"/>Respondetur quod necessitas non tollit intentionem
+            <lb ed="#S" n="43"/>per accidens. quia generans naturaliter necessario
+            <lb ed="#S" n="44"/>se corrumpit. quod tamen non primo nec per se
+            in<lb ed="#S" n="45" break="no"/>tendit. sed potius per accidens.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1821">
+            ¶ Ad secundum.
+            <lb ed="#S" n="46"/>quod essentia diuina sit potentia generandi
+            ac<lb ed="#S" n="47" break="no"/>tiue: prout subest paternitati. et vt sic non est
+            ma<lb ed="#S" n="48" break="no"/>ioris ambitus quam actus generationis. qui est a
+            <lb ed="#S" n="49"/>patre per eam. inquantum ei subsistit.
+          </p>
+          <p xml:id="mdiqss-a2xjf7-d1e1833">
+            ¶ Ad
+            terti<lb ed="#S" n="50" break="no"/>um. Non est inconueniens idem alio et alio
+            mo<lb ed="#S" n="51" break="no"/>do sumptum esse principium diuersorum. vt
+            cali<lb ed="#S" n="52" break="no"/>ditas caliditatem generat. inquantum est agens
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="53"/>reale: agens ad sui similis generationem
+            ge<lb ed="#S" n="54" break="no"/>nerat etiam speciem sensibilem: alio modo scilicet actione
+            <lb ed="#S" n="55"/>speciali que est ad sensus immutationem. ita
+            es<lb ed="#S" n="56" break="no"/>sentia principium est generandi: inquantum est
+            <lb ed="#S" n="57"/>cum paternitate. et spirandi inquantum est cum
+            <lb ed="#S" n="58"/>spiratione actiua. Sed forte dicetur. quis est
+            <lb ed="#S" n="59"/>terminus generationis. exquo secundum te essentia
+            <lb ed="#S" n="60"/>est potentia generandi. et principium quo pater
+            <lb ed="#S" n="61"/>generat. Respondetur: quod filius est terminus
+            pro<lb ed="#S" n="62" break="no"/>ductus. et principium seu potentia qua gignitur.
+            <lb ed="#S" n="63"/>et etiam terminus quo sub filiatione constituitur
+            <lb ed="#S" n="64"/>est essentia: prout est in filio. Et si dicatur
+            con<lb ed="#S" n="65" break="no"/>tra. Quia terminus generationis et eius
+            prin<lb ed="#S" n="66" break="no"/>cipium debent esse distincta. Respondetur vt
+            eti<lb ed="#S" n="67" break="no"/>am dicit magister Thomas de argentina quod
+            <lb ed="#S" n="68"/>hoc sit verum: quando producens et productum
+            <lb ed="#S" n="69"/>distinguuntur in natura. Si enim ignem
+            gene<lb ed="#S" n="70" break="no"/>rans ignis suam naturam in numero eandem ei
+            con<lb ed="#S" n="71" break="no"/>municaret: pateret quod terminus productionis
+            <lb ed="#S" n="72"/>esset natura ignis: prout est in genito. et non
+            <lb ed="#S" n="73"/>productus: sed communicatus genito. et eadem
+            na<lb ed="#S" n="74" break="no"/>tura ignis esset principium productionis:
+            pro<lb ed="#S" n="75" break="no"/>ut est in generante. Modo fide tenendum
+            <lb ed="#S" n="76"/>est patrem suam naturam communicasse. est ergo ipsa
+            <lb ed="#S" n="77"/>finis generationis et principium. Ratio post
+            op<lb ed="#S" n="78" break="no"/>positum auctoritatis magistri est pro dictis
+            <lb ed="#S" n="79"/>Haec de quaestione hac vndecima.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

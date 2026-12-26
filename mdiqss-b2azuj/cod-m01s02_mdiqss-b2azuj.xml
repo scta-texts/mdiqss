@@ -1,0 +1,2121 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Quaestio 6</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Quaestio 6</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="382-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2azuj"><!-- l3q6 -->
+        <head xml:id="mdiqss-b2azuj-Hd1e101">Quaestio 6</head>
+        <head xml:id="mdiqss-b2azuj-Hd1e103" type="question-title">Utrum sicut in Christo non sunt duo supposita, sic Deum esse hominem sit propositio vera</head>
+        <p xml:id="mdiqss-b2azuj-d1e106">
+          <lb ed="#S" n="3"/>SExto
+          queri<lb ed="#S" n="4" break="no"/>tur circa quintam sextam et
+          septi<lb ed="#S" n="5" break="no"/>mam distinctiones. Utrum sicut
+          <lb ed="#S" n="6"/>in christo non sunt duo
+          sup<lb ed="#S" n="7" break="no"/>posita: sic deum esse hominem sit propositio
+          ve<lb ed="#S" n="8" break="no"/>ra? Quae quaestio vnum supponit. quod in christo
+          <lb ed="#S" n="9"/>non sint duo supposita. et ex consequenti quod
+          hu<lb ed="#S" n="10" break="no"/>manitas in christo non sit suppositum.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e126">
+          ¶
+          Con<lb ed="#S" n="11" break="no"/>tra quod fuit argutum in quaestione prima
+          du<lb ed="#S" n="12" break="no"/>bio secundo articuli primi tribus rationibus: quae
+          fue<lb ed="#S" n="13" break="no"/>runt ibi solutae.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e135">
+          ¶ Sed dimissis illis contra
+          <lb ed="#S" n="14"/>ipsum arguitur sic. Christus est duo. ergo est duo
+          <lb ed="#S" n="15"/>supposita. consequentia tet. quia quicquid est christus est
+          <lb ed="#S" n="16"/>suppositum. antecedens probatur primo auctoritate beati Hilarii
+          <lb ed="#S" n="17"/>ix. de trini. dicentis. Mediator dei et
+          homi<lb ed="#S" n="18" break="no"/>num homo christus Iesus quamuis aliud sit de
+          <lb ed="#S" n="19"/>patre aliud de matre: non tamen alius. Sed quod
+          <lb ed="#S" n="20"/>est aliud et aliud: est duo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e154">
+          ¶ Secundo.
+          auctori<lb ed="#S" n="21" break="no"/>tate Augustini ad Faelicianum dicentis.
+          Ali<lb ed="#S" n="22" break="no"/>ud est filius dei: aliud est filius hominis. ergo
+          <lb ed="#S" n="23"/>cum christus est filius dei et est filius
+          homi<lb ed="#S" n="24" break="no"/>nis: ipse est aliad et aliud. ergo duo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e165">
+          ¶
+          Ter<lb ed="#S" n="25" break="no"/>tio auctoritate Athanasii dicentis: quod sicut
+          <lb ed="#S" n="26"/>anima rationalis et caro vnus est homo: ita
+          <lb ed="#S" n="27"/>deus et homo vnus est christus. sed certum est
+          <lb ed="#S" n="28"/>quod vnus homo est duo: in eo quod est anima
+          ratio<lb ed="#S" n="29" break="no"/>nalis et caro. ergo christus est duo: in eo quod est
+          <lb ed="#S" n="30"/>deus et homo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e181">
+          ¶ Quarto auctoritate beati Augu.
+          <lb ed="#S" n="31"/>in enchiridion: dicentis. Diuina substantia et
+          hu<lb ed="#S" n="32" break="no"/>mana vtra que est dei filius. sed aliud propter
+          ver<lb ed="#S" n="33" break="no"/>bum et aliud propter hominem. ergo christus est aliud
+          <lb ed="#S" n="34"/>et aliud: et sic duo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e192">
+          ¶ Item si dei filius est
+          di<lb ed="#S" n="35" break="no"/>uina substantia et humanas vt dicit auctoritas) quis
+          <lb ed="#S" n="36"/>dubitat quaen sit duo:
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e199">
+          ¶ Quinto auctoritate
+          sancti<lb ed="#S" n="37" break="no"/>Leonis in quadam epistula dicentis. quod vnum isto
+          <lb ed="#S" n="38"/>rum choruscat miraculis. et aliud succumbit
+          iniu<lb ed="#S" n="39" break="no"/>runs. ergo vult quod aliud est quod choruscat
+          mira<lb ed="#S" n="40" break="no"/>culis et aliud est quod patitur iniurias.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e210">
+          ¶
+          Se<lb ed="#S" n="41" break="no"/>cundo sic. Christus assumpsit hominem. et ille
+          <lb ed="#S" n="42"/>non est nisi natura humana. ergo natura hum
+          a<lb ed="#S" n="43" break="no"/>na in christo est homo. et vltra. ergo suppositum
+          <lb ed="#S" n="44"/>sed natura diuina in christo est etiam
+          supposi<lb ed="#S" n="45" break="no"/>tum. ergo in christo sunt duo supposita. consequentiae sunt
+          <lb ed="#S" n="46"/>notae. Et maior patet in hymno: Te dum
+          lau<lb ed="#S" n="47" break="no"/>damus. vbi dicitur. Tu ad liberandum
+          susceptu<lb ed="#S" n="48" break="no"/>rus hominem. Et pa. Beatus quem elegisti et
+          <lb ed="#S" n="49"/>assumpsisti: habitabit in atriis tuis. et loquae
+          <lb ed="#S" n="50"/>tur de christo homine.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e235">
+          ¶ Et confirmatur sic. quia
+          <lb ed="#S" n="51"/>christus est homo. vel ergo est homo quem
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>assumpsit: et habetur propositum. vel est homo
+          <lb ed="#S" n="53"/>quem non assumpsit. et si sic: eternaliter
+          fuis<lb ed="#S" n="54" break="no"/>set homo. quia quicquid est quod non
+          assum<lb ed="#S" n="55" break="no"/>psit: aeternaliter fuit.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e251">
+          ¶ Tertio sic. In christo
+          <lb ed="#S" n="56"/>est suppositum humanum. et in eo est
+          supposi<lb ed="#S" n="57" break="no"/>tum diuinum. sed suppositum humanum non est
+          <lb ed="#S" n="58"/>suppositum diuinum. ergo in christo sunt duo
+          <lb ed="#S" n="59"/>supposita. consequentia tenet. et maior patet. quaa
+          <lb ed="#S" n="60"/>christus est homo. modo omnis homo est
+          sup<lb ed="#S" n="61" break="no"/>positum humanum. Eodem modo probatur quod
+          <lb ed="#S" n="62"/>in eo sit suppositum diuinum.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e269">
+          ¶ Quarto sic. in
+          <lb ed="#S" n="63"/>christo sunt duo indiuidua. ergo duo
+          suppo<lb ed="#S" n="64" break="no"/>sita. consequentia tenet. quia videtur quod omne
+          indi<lb ed="#S" n="65" break="no"/>uiduum sit suppositum. antecedens patet. quia in
+          <lb ed="#S" n="66"/>christo natura humana est indiuiduum. quia
+          <lb ed="#S" n="67"/>vnum in numero: sicut etiam natura diuina est
+          <lb ed="#S" n="68"/>vnum i numero.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e285">
+          ¶ Confirmatur sic. quia
+          natu<lb ed="#S" n="69" break="no"/>ra humana in christo est indiuiduum. ergo
+          <lb ed="#S" n="70"/>suppositum. probatur consequentia. quia esse
+          suppo<lb ed="#S" n="71" break="no"/>situm est naturae humanae magis proprium quae
+          es<lb ed="#S" n="72" break="no"/>se indiuiduum. cum hoc scilicet esse
+          indiuidu<lb ed="#S" n="73" break="no"/>um in accidentibus reperiatur. modo quantoaliquid
+          a<lb ed="#S" n="74" break="no"/>licui est magis proprium tanto minus videtur
+          <lb ed="#S" n="75"/>ab eo seperabile. antecedens est prius probatum.
+          <lb ed="#S" n="76"/>quia est vnum in numero.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e305">
+          ¶ Quinto sic. non
+          <lb ed="#S" n="77"/>minus duae naturae quarum quaelibet est nata
+          <lb ed="#S" n="78"/>esse suppositum: sunt natae dare esse duorum
+          <lb ed="#S" n="79"/>suppositorum: quam vns trium. sed vna natura. scilicet
+          <lb ed="#S" n="80"/>diuina dat esse tribus suppositis. scilicet patri:
+          <lb ed="#S" n="81"/>filio: et spiritui sancto. ergo a fortiori duae naturae
+          <lb ed="#S" n="82"/>facient esse duo supposita. Modo manifestum
+          <lb ed="#S" n="83"/>est quod in christo suut duae naturae quarum quae
+          <lb ed="#S" n="84"/>libet nata est esse suppositum. igitur.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e325">
+          ¶ Sexto.
+          <lb ed="#S" n="85"/>quia natura humana in christo est homo.
+          er<lb ed="#S" n="86" break="no"/>go suppositum. ergo erunt in eo duo
+          suppo<lb ed="#S" n="87" break="no"/>sita. consequentia prima tenet. quia homo est
+          no<lb ed="#S" n="88" break="no"/>men suppositi.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e337">
+          ¶ Et antecedens probatur primo
+          <lb ed="#S" n="89"/>quia est substantia sensitiua rationalis. ergo homo per
+          <lb ed="#S" n="90"/>definitionem hominis. antecedens notum est. quia
+          <lb ed="#S" n="91"/>habet animam rationalem.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e346">
+          ¶ Et confirmatur. qua
+          na<lb ed="#S" n="92" break="no"/>tura humana in christo non videtur inniti
+          al<lb ed="#S" n="93" break="no"/>teri supposito. ergo est suppositum.
+          consequen<lb ed="#S" n="94" break="no"/>tia nota est. Et antecedens probatur. quia sicut
+          ani<lb ed="#S" n="95" break="no"/>ma separata non est suppositum: eo quod secundum suam
+          <lb ed="#S" n="96"/>naturam tendentiam habet ad subiectum. ita
+          vi<lb ed="#S" n="97" break="no"/>detur quod tota humana natura vbicumque
+          pona<lb ed="#S" n="98" break="no"/>tur nulli alteri suppositanti possit inniti.
+          pro<lb ed="#S" n="99" break="no"/>batio istius. quia non minus naturale videtur
+          <lb ed="#S" n="100"/>esse toti naturae humanae inniti propriae
+          sup<lb ed="#S" n="101" break="no"/>positationi: quam anime inniti corpori. quia sepius
+          <lb ed="#S" n="102"/>anima est sine corpore: quam natura humana de
+          <lb ed="#S" n="103"/>suppositata. sed ab anima setiam si ponatur in
+          cae<lb ed="#S" n="104" break="no"/>lonequit tolli quin innitatur corperinaturali tem
+          <pb ed="#S" n="382-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>dentia. ergo nulo modo videtur posse tolli
+          ana<lb ed="#S" n="2" break="no"/>tura humana inniti propriae suppositationi.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e385">
+          <lb ed="#S" n="3"/>¶ Septimo. In christo sunt duae hypostases.
+          <lb ed="#S" n="4"/>ergo duo supposita. consequentia tenet. quia
+          vi<lb ed="#S" n="5" break="no"/>detur quod idem sit hypostasis apud grecos: et
+          sup<lb ed="#S" n="6" break="no"/>positum apud latinos. vt etiam in primo dictum
+          fu<lb ed="#S" n="7" break="no"/>it. Antecedens probatur auctoritate Boetii in li. de natura
+          <lb ed="#S" n="8"/>et persona dicentis. quod omnis substantia particularis secundum
+          <lb ed="#S" n="9"/>proprietatem vocabuli potest dici hypostasis. sed
+          <lb ed="#S" n="10"/>modo manifestum est quod in christo sunt duae substantiae
+          par<lb ed="#S" n="11" break="no"/>ticulares.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e407">
+          ¶ Deinde arguitur contra quesitum. scilicet quod
+          <lb ed="#S" n="12"/>haec non sit vera. deus est homo. quia deus non
+          <lb ed="#S" n="13"/>potest eam facere veram. ergo non est vera.
+          consequen<lb ed="#S" n="14" break="no"/>tia nota est. et antecedens probatur. quia deus non
+          <lb ed="#S" n="15"/>potest hanc facere veram. homo est non homo
+          <lb ed="#S" n="16"/>vt notum est. ergo nec hanc. deus est homo.
+          pro<lb ed="#S" n="17" break="no"/>batio consequentiae. quia plus distant deus et
+          ho<lb ed="#S" n="18" break="no"/>mo: quam homo et non homo. si igitur nequeat
+          face<lb ed="#S" n="19" break="no"/>re quod ea quae minus distant sibi conueniant.
+          <lb ed="#S" n="20"/>nec poterit facere quod ea sibi conueniant quae
+          ma<lb ed="#S" n="21" break="no"/>gis distant.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e431">
+          ¶ Secundo sic. Maior est vnio
+          <lb ed="#S" n="22"/>diuinarum personarum in vna natura diuina:
+          <lb ed="#S" n="23"/>quam sit duarum naturarum in vna persona christi
+          <lb ed="#S" n="24"/>sed tamen propter illam vnionem vna persona nequit
+          di<lb ed="#S" n="25" break="no"/>ci alia: vt sancta fides asserit. crgo nec
+          pro<lb ed="#S" n="26" break="no"/>pter vnionem naturarum in christo erit
+          conceden<lb ed="#S" n="27" break="no"/>dum: quod deus est homo. tenet consequentia. quia si
+          <lb ed="#S" n="28"/>maior vnitas stat cum distinctione: quare
+          mi<lb ed="#S" n="29" break="no"/>nor vnitas seu vnio distinctionem tolleret:
+          <lb ed="#S" n="30"/>et poneret vnitatem. At maior nota est. quia (vt
+          <lb ed="#S" n="31"/>dicit beatus Bernardus) vnitas diuina
+          ar<lb ed="#S" n="32" break="no"/>cem tenet super omnes vnitates. minor est
+          fi<lb ed="#S" n="33" break="no"/>dei nostrae.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e460">
+          ¶ Tertio. Anima vnita
+          corpo<lb ed="#S" n="34" break="no"/>ri non est corpus. ergo nec deus homo.
+          proba<lb ed="#S" n="35" break="no"/>tio consequentiae. quia anima et corpus plus
+          conue<lb ed="#S" n="36" break="no"/>niunt quam diuinitas et humanitas. ergo si illa
+          <lb ed="#S" n="37"/>sic vnita adhuc non communicant sibi sua
+          prae<lb ed="#S" n="38" break="no"/>dicata. nec diuinitas et humanitas sibi
+          communi<lb ed="#S" n="39" break="no"/>cabunt: quae magis distantia sunt. antecedens
+          pa<lb ed="#S" n="40" break="no"/>tet. quia conueniunt in vna persona et in vna
+          na<lb ed="#S" n="41" break="no"/>ra. scilicet in natura humanitatis vnius. non
+          <lb ed="#S" n="42"/>autem sic conueniunt humanitas et
+          diuini<lb ed="#S" n="43" break="no"/>tas. nisi in persona tantum.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e485">
+          ¶ Quarto. Si haec
+          <lb ed="#S" n="44"/>est vera. deus est homo. vel li homo tenetur
+          ae<lb ed="#S" n="45" break="no"/>quiuoce et aliter quam in hac: petrus est homo. et
+          <lb ed="#S" n="46"/>si sic: christus homo non pertinebit ad veram
+          specien<lb ed="#S" n="47" break="no"/>hominum: exquo non praedicatur homo de eo et
+          a<lb ed="#S" n="48" break="no"/>liis hominibus vna ratione. Ulli homo
+          tene<lb ed="#S" n="49" break="no"/>tur vniuoce sicut in alia. et si sic: tunc aliquid
+          <lb ed="#S" n="50"/>praedicabitur vniuoce de creatore et de creatura.
+          <lb ed="#S" n="51"/>cuius contrarium videtur velle Dyonisius.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e505">
+          ¶ Item
+          <lb ed="#S" n="52"/>tunc sicut petrus est essentialiter homo: ita et christus
+          <lb ed="#S" n="53"/>et ex consequenti sicut petrus non potest manere nisi sit
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>homo: inta ne christus poterit manere et non esse
+          ho<lb ed="#S" n="55" break="no"/>mo. quod falsum est. quia quandoque fuit et non fuit
+          <lb ed="#S" n="56"/>homo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e521">
+          ¶ Quinto. quia vel haec est per se. christus est
+          <lb ed="#S" n="57"/>homo. et si sic: cum non sit de secundo modo
+          persei<lb ed="#S" n="58" break="no"/>tatis praedicatum erit de esse subiecti. et ex
+          consequen<lb ed="#S" n="59" break="no"/>ti non stabit filium dei esse nisi sit homo. quod falsum
+          <lb ed="#S" n="60"/>est. Uel est per accidens: et quomodo species praedicaretur
+          <lb ed="#S" n="61"/>de suo indiuiduo per accidens?
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e534">
+          ¶ Confirmatur
+          <lb ed="#S" n="62"/>Quaerendo de ista. deus est homo: si sit per se. tunc
+          <lb ed="#S" n="63"/>omnis persona diuina erit homo. eo quod
+          praedica<lb ed="#S" n="64" break="no"/>tio per se de primo modo supponit de omni. Ul
+          <lb ed="#S" n="65"/>erit per accidens: et quomodo in deo erit accidens:
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e545">
+          <lb ed="#S" n="66"/>¶ Aonfirmatur tertio. quia vel li homo de deo
+          prae<lb ed="#S" n="67" break="no"/>dicaretur secundum substantiam. et si sic: quaelibet persona
+          ei<lb ed="#S" n="68" break="no"/>set deus: per venerabilem Anselmum dicentem.
+          <lb ed="#S" n="69"/>quod in diuinis omnia sunt idem. in quibus non
+          occur<lb ed="#S" n="70" break="no"/>rit relationis oppositio. Uel dicitur homo de deo
+          <lb ed="#S" n="71"/>secundum relationem. modo hoc non videtur. quid enim esset
+          <lb ed="#S" n="72"/>eius correlatiuum.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e563">
+          ¶ Confirmatur quarto. quia
+          si<lb ed="#S" n="73" break="no"/>li homo praedicatur vere de deo: vel predicatur
+          <lb ed="#S" n="74"/>conuertibiliter. et sic quilibet homo esset deus. vel
+          <lb ed="#S" n="75"/>vt magis commune et tunc omnis deus esset homo
+          <lb ed="#S" n="76"/>vel vt minus commune. et sic omnis homo esset deus.
+          <lb ed="#S" n="77"/>vt prius.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e577">
+          ¶ Et quinto. quia quaeritur a te. vtrum
+          <lb ed="#S" n="78"/>haec praedicatio sit per essentiam. et sic deus esset per
+          <lb ed="#S" n="79"/>essentiam homo. vel per inhaerentiam. et sic homo
+          <lb ed="#S" n="80"/>inhaereret deo. vel per causam. et sic non plus esset
+          <lb ed="#S" n="81"/>deus homo quam lapis. quia sicut est causa hominis
+          <lb ed="#S" n="82"/>ita est causa lapidis.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e590">
+          ¶ Sexto. Si haec est
+          <lb ed="#S" n="83"/>vera. deus est homo. vel li deus supponit
+          pro<lb ed="#S" n="84" break="no"/>persona filii. et sic sic: eadem ratione supposiit
+          pro<lb ed="#S" n="85" break="no"/>persona patris: in ista. deus non est he mo. et sic
+          <lb ed="#S" n="86"/>cum pater non sit homo: erunt ambe vere.
+          de<lb ed="#S" n="87" break="no"/>us est homo et deus non est homo. ergo erunt
+          <lb ed="#S" n="88"/>duo dii: quorum vnus est homo et alius non.
+          <lb ed="#S" n="89"/>Uel non supponit li homo pro persona filii. et
+          <lb ed="#S" n="90"/>si sic: ipsa non poterit esse vera. quia in nla alia
+          <lb ed="#S" n="91"/>per sona facta est vnio
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e612">
+          ¶ Septimo sequitur
+          <lb ed="#S" n="92"/>Deus est homo. ergo des est corps MHodo consequentis vidcis
+          <lb ed="#S" n="93"/>simpliciter falsum. quia tunc deus videtur esse
+          ma<lb ed="#S" n="94" break="no"/>teria. quia corpus est materia in christo. Item tunc
+          <lb ed="#S" n="95"/>esset longus latus et profundus: quod nature
+          di<lb ed="#S" n="96" break="no"/>uinae repugnat. Item esset substantia corporea. et est
+          ta<lb ed="#S" n="97" break="no"/>men incorporea. ergo dioturae oppositae verificarentur
+          <lb ed="#S" n="98"/>de eodem. consequentia tamen tenet. quia arguitur ab
+          inferio<lb ed="#S" n="99" break="no"/>ri ad superius. homo enim est species corporis. sicut patet
+          <lb ed="#S" n="100"/>in abore porphyriana.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e634">
+          ¶ Confirmatur sic. quia
+          <lb ed="#S" n="101"/>si deus est homo: deus est compositus. falsitas
+          <lb ed="#S" n="102"/>patet. quia deus est omnino simplex. et consequentia tenet per
+          <lb ed="#S" n="103"/>hoc medium. omnis homo est compositus ex
+          a<lb ed="#S" n="104" break="no"/>nima rationali et corpore. per de sinitionem etc.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e645">
+          ¶ Qc
+          <lb ed="#S" n="105"/>tauo. Haec: deus est homo. est in materia
+          <lb ed="#S" n="106"/>remota et affirmatiua. ergo falsa. consequentia nota est
+          <pb ed="#S" n="383-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>et antecedens apparet. quia quae possunt esse
+          ma<lb ed="#S" n="2" break="no"/>gis remota quam natura diuina et humus.
+          ho<lb ed="#S" n="3" break="no"/>mo autem dicitur ab humo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e663">
+          ¶ Confirmatur. quia si
+          li<lb ed="#S" n="4" break="no"/>homo vere praedicatur de deo. quaeritur in quo
+          genere<lb ed="#S" n="5" break="no"/>praedicatorum philosophi primo topico. non enim vt genus
+          <lb ed="#S" n="6"/>nec vt definitio. quod manifestum est. nec vt
+          pro<lb ed="#S" n="7" break="no"/>prium. quia non semper conuenit. nec vt <sic>accidaens</sic>
+          <lb ed="#S" n="8"/>quia homo est spes substantiae.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e680">
+          ¶ Sed pro
+          suppo<lb ed="#S" n="9" break="no"/>sito est Boetius li. de duabus naturis et vna
+          <lb ed="#S" n="10"/>persona in christo: determinans. quod in christo non
+          <lb ed="#S" n="11"/>est nisi vna persona. ergo etiam non est ibi nisi vnum
+          <lb ed="#S" n="12"/>suppositum.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e691">
+          ¶ Et in symbolo dicitur. quod non duo
+          <lb ed="#S" n="13"/>sed vnus est christus. Modo si in christo essent duo
+          <lb ed="#S" n="14"/>supposita: christus esset duo
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e698">
+          ¶ Item pro quaesito
+          <lb ed="#S" n="15"/>est symbolum dicens. Est ergo fides recta
+          <lb ed="#S" n="16"/>vt credamus et confiteamur: quia dominus noster
+          Ie<lb ed="#S" n="17" break="no"/>sus christus deus et homo est. hoc autem non
+          ha<lb ed="#S" n="18" break="no"/>beremus confiteri: nisi haec esset vera. deus est
+          <lb ed="#S" n="19"/>domo.
+        </p>
+        <p xml:id="mdiqss-b2azuj-d1e711">
+          ¶ In rationibus huius quaestionis plures
+          du<lb ed="#S" n="20" break="no"/>bitationes de modo loquendi respiciente hanc bene
+          <lb ed="#S" n="21"/>dictam vnionem humanitatis cum diuinitate
+          <lb ed="#S" n="22"/>rememoratae sunt. Et ideo in quaestione sic volo
+          pro<lb ed="#S" n="23" break="no"/>cedere. quod primo volo videre de supposito.
+          se<lb ed="#S" n="24" break="no"/>cundo de quaesito. an haec sit vera. deus est
+          ho<lb ed="#S" n="25" break="no"/>mo. et tertio de multiplici dubio in arguendo
+          <lb ed="#S" n="26"/>tacto: vt melius habeamus modum loquendi
+          <lb ed="#S" n="27"/>de ista benedicta vnione.
+        </p>
+        <div xml:id="mdiqss-b2azuj-Dd1e731">
+          <head xml:id="mdiqss-b2azuj-Hd1e733">Articulus 1</head>
+          <p xml:id="mdiqss-b2azuj-d1e735">
+            <lb ed="#S" n="28"/>Quantum ad
+            pri<lb ed="#S" n="29" break="no"/>mum est aduertendum pro fundamento. quod christus
+            <lb ed="#S" n="30"/>non est duae naturae. Ron manifesta est. quia
+            <lb ed="#S" n="31"/>christus est filius dei. Lucae primo. Quod nascetur ex
+            <lb ed="#S" n="32"/>te sanctum vocabitur filius dei. modo inimagina
+            <lb ed="#S" n="33"/>bue est proprie: tam philosophis qui deum ponunt
+            <lb ed="#S" n="34"/>omnino simplicem: quam catholicis. quod filius dei
+            <lb ed="#S" n="35"/>qui deus est sit duae distinctae res absolutae
+            <lb ed="#S" n="36"/>vel duae naturae. Summa enim simplicitas
+            <lb ed="#S" n="37"/>non compatitur se esse duas res absolutas. eo quod
+            <lb ed="#S" n="38"/>inimaginabile est: quin maior sit simplicitas
+            <lb ed="#S" n="39"/>in vna re absoluta: quam in duabus. vnde etiam
+            <lb ed="#S" n="40"/>istud nullus posuit.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e766">
+            ¶ Secundo etiam est
+            notan<lb ed="#S" n="41" break="no"/>dum. quod christus non est duae personae. Nam ( vt dicit
+            <lb ed="#S" n="42"/>Damascenus) christum esse duas personas fuit
+            er<lb ed="#S" n="43" break="no"/>ror Nestorii. et est manifestum quod sit error. quia
+            <lb ed="#S" n="44"/>(vt dictum est) christus est filius deim et deus. deus
+            <lb ed="#S" n="45"/>autem non est aggregatus ex persona ceata et in
+            <lb ed="#S" n="46"/>creata. Unde in concilio Constantinopolitano
+            <lb ed="#S" n="47"/>damnata est opinio: ponens in christo duas
+            per<lb ed="#S" n="48" break="no"/>sonas sub his verbis. Si quis introducere
+            cone<lb ed="#S" n="49" break="no"/>tur in mysterio christi duas subsistentias aut
+            <lb ed="#S" n="50"/>duas personas: anathema sit. sumitur autem ibi
+            <lb ed="#S" n="51"/>subsistentia qro supposito.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e792">
+            ¶ Tertio est nota
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>dum. quod opinio prima quam recitat magister dist.
+            <lb ed="#S" n="53"/>vi. non dirit aliquod istorum. sed quia supposuit
+            a<lb ed="#S" n="54" break="no"/>nimam christi cum corpore componere ipsum.
+            repu<lb ed="#S" n="55" break="no"/>tauit quod in christo illud compositum esset hoc
+            ho<lb ed="#S" n="56" break="no"/>mo pure creatus vel pura <sic>craeatura</sic>.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e810">
+            ¶ Unde
+            <lb ed="#S" n="57"/>consequenter dicebat: in christo esse duo
+            suppo<lb ed="#S" n="58" break="no"/>sita. scilicet increatum quod est verbum. et creatum quod
+            <lb ed="#S" n="59"/>est hic homo. Et quamuis christum non diceret
+            <lb ed="#S" n="60"/>duas personas. eo quod hic homo sustentetur
+            <lb ed="#S" n="61"/>a verbo. et sic non est nulli innitens: quod
+            tamen<lb ed="#S" n="62" break="no"/>ad personam requiritur. nec esse duas naturas.
+            <lb ed="#S" n="63"/>dicebat tamen ipsum esse duo supposita vel
+            du<lb ed="#S" n="64" break="no"/>as res naturae. ex quo enim ratione diuinae
+            natu<lb ed="#S" n="65" break="no"/>rae est deus. et ratione humanae naturae homo.
+            vole<lb ed="#S" n="66" break="no"/>bant dicere. quod esset duae res naturae. vel duo
+            <lb ed="#S" n="67"/>supposita. quia deus et homo. et quod propter vnitatem
+            <lb ed="#S" n="68"/>persone vna res praedicetur de alia. vt quod hic deus
+            <lb ed="#S" n="69"/>est hic homo. et econtra. hic homo est hic
+            de<lb ed="#S" n="70" break="no"/>us.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e844">
+            ¶ Quarto est notandum. quod mihi videtur
+            <lb ed="#S" n="71"/>quod haec opinio non possit defendi bono modo.
+            <lb ed="#S" n="72"/>Ratuio efficax. quia ponit. quod hic deus est iste
+            <lb ed="#S" n="73"/>homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e853">
+            ¶ Uel in illa volunt. quod li hic homo stet
+            <lb ed="#S" n="74"/>pro verbo. ergo hic homo erit idem suppositum
+            <lb ed="#S" n="75"/>cum verbo. ergo non erunt ibi duo supposita. quia
+            <lb ed="#S" n="76"/>verbum et hic homo sunt idem suppositum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e862">
+            ¶ Ul
+            <lb ed="#S" n="77"/>volunt quod li hic homo stet pro supposito: quod est
+            <lb ed="#S" n="78"/>pura creatura. et cum verbum non sit
+            creatu<lb ed="#S" n="79" break="no"/>ra: illa propositio est indubitanter falsa. quaa est
+            <lb ed="#S" n="80"/>vna affirmatiua cuius extrema non
+            suppo<lb ed="#S" n="81" break="no"/>nunt pro eodem. Unde etiam moderno tempoe nullus
+            <lb ed="#S" n="82"/>mihi visus est qui hanc defendat opinionem
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e878">
+            <lb ed="#S" n="83"/>¶ Illis praemissis est conclusio responsalis. Iti christo
+            <lb ed="#S" n="84"/>non sunt plura supposita. Probatur sic. quia
+            <lb ed="#S" n="85"/>humana natura in christo non constituit
+            sup<lb ed="#S" n="86" break="no"/>positum. ergo conclusio vera. probatur consequentia. quia si
+            debe<lb ed="#S" n="87" break="no"/>rent in eo esse plra supposita quam verbum: hoe
+            <lb ed="#S" n="88"/>necessario esset ex eo quod humana natura
+            con<lb ed="#S" n="89" break="no"/>stitueret in christo suppositum. quod falsum esse
+            pro<lb ed="#S" n="90" break="no"/>batur. quia ipsa suppositatur a verbo. alias enim
+            ab<lb ed="#S" n="91" break="no"/>ea verbum non posset dici homo. non enim potest dici
+            <lb ed="#S" n="92"/>quod verbum sit humanitas nec homo qui est
+            hu<lb ed="#S" n="93" break="no"/>manitas: vt iam argutum est in quarto nota
+            <lb ed="#S" n="94"/>bili. ergo si est homo. oportet quod ille homo non sit
+            <lb ed="#S" n="95"/>creatura: sed creator.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e909">
+            ¶ Secundo probatur
+            ante<lb ed="#S" n="96" break="no"/>cedens sic. Si humanitas christi esset
+            suppo<lb ed="#S" n="97" break="no"/>situm: in christo essent duae personae. falsitas consequentis
+            <lb ed="#S" n="98"/>patet. quia ille est error Nestorii. probatur
+            consequen<lb ed="#S" n="99" break="no"/>tia. quia illud suppositum esset suppositum
+            rati<lb ed="#S" n="100" break="no"/>onale. Modo omne suppositum rationale est
+            per<lb ed="#S" n="101" break="no"/>sona. ergo esset persona. patet maior. quia haberet
+            <lb ed="#S" n="102"/>animam rationalem. patet minor. quia persona nihil
+            <lb ed="#S" n="103"/>addit super suppositum: nisi rationalitatem: vt in
+            pri<lb ed="#S" n="104" break="no"/>mo libro dictum est quia de ratione suppositi est esse
+            <pb ed="#S" n="383-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>inconicabile: sicut deratione persone.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e938">
+            ¶ Tertio.
+            <lb ed="#S" n="2"/>Quia vel humanitas christi subsistit per se sine
+            <lb ed="#S" n="3"/>innixu alicuius alterius suppositantis. et sic
+            <lb ed="#S" n="4"/>non esset plus assumpta: quam humanitates alio
+            <lb ed="#S" n="5"/>rum hominum. vel innititur alteri suppositanti. et
+            <lb ed="#S" n="6"/>tunc non est suppositum plus quam partes
+            inniten<lb ed="#S" n="7" break="no"/>tes supposito totius. quia sicut illae alteri
+            inni<lb ed="#S" n="8" break="no"/>tuntur suppositanti: sic etiam humanitas christi.
+            <lb ed="#S" n="9"/>Non tamen negare volo quin in christo sint tria
+            <lb ed="#S" n="10"/>supposita diuina per viam circuminsessionis. vt
+            <lb ed="#S" n="11"/>in primo libro dictum est. Sed volo quod non sint
+            <lb ed="#S" n="12"/>in christo plura supposita pertinentia ad
+            suppo<lb ed="#S" n="13" break="no"/>situm christi hominis. Hoc de. i.t arter.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2azuj-Dd1e968">
+          <head xml:id="mdiqss-b2azuj-Hd1e970">Articulus 2</head>
+          <head xml:id="mdiqss-b2azuj-Hd1e972" type="question-title">Utrum haec sit vera: Deus est homo</head>
+          <p xml:id="mdiqss-b2azuj-d1e975">
+            <lb ed="#S" n="14"/>Quantum ad
+            secun<lb ed="#S" n="15" break="no"/>dum articulum: est conclusio responsalis. Haec
+            proposi<lb ed="#S" n="16" break="no"/>tio. Deus est homo est propositio vera. probatur sic.
+            <lb ed="#S" n="17"/>quia deus est homo. ergo haec propositio: deus est
+            <lb ed="#S" n="18"/>homo (cum hoc praecise significet quod deus sit homo)
+            <lb ed="#S" n="19"/>est vera. consequentia tenet. quia ab eo quod res est
+            <lb ed="#S" n="20"/>vel non est: oratio dicitur vera vel falsa. vt dicitur in
+            <lb ed="#S" n="21"/>praedicamentis. ancedens patet in symbolo
+            A<lb ed="#S" n="22" break="no"/>thanasii. vbi dicitur. quod dominus noster Iesus
+            chri<lb ed="#S" n="23" break="no"/>stus est perfectus deus et perfectus homo. Modo
+            expo<lb ed="#S" n="24" break="no"/>sitorie sequitur. hic est perfectus homo. et est
+            per<lb ed="#S" n="25" break="no"/>fectus deus. ergo perfectus deus est perfectus homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1004">
+            <lb ed="#S" n="26"/>¶ Item illa conclusio est de mente Dan.
+            di<lb ed="#S" n="27" break="no"/>centis. quod deus accepit hominem in atomo id est
+            <lb ed="#S" n="28"/>in suo indiuiduali et materiali supposito.
+            <lb ed="#S" n="29"/>nec aliquis christianus de hoc permittitur dubitare
+            <lb ed="#S" n="30"/>Quid enim alis esset vnio hypostatica: nisi
+            <lb ed="#S" n="31"/>vnio huiusmodi qua deus est homo et homo deuf?
+            <lb ed="#S" n="32"/>Item omnis filius hominis est homo. Sed deus est
+            <lb ed="#S" n="33"/>filius hominis. ergo est homo. patet maior de se. et
+            <lb ed="#S" n="34"/>minor patet. quia filius virginis est deus. Luci i.
+            <lb ed="#S" n="35"/>quia est filius dei. ergo deus. Item estrvnum cum
+            <lb ed="#S" n="36"/>patre. ergo deus. antecedens est Ioh. x. Hoc de. ii. ar.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2azuj-Dd1e1032">
+          <head xml:id="mdiqss-b2azuj-Hd1e1034">Articulus 3</head>
+          <p xml:id="mdiqss-b2azuj-d1e1036">
+            <lb ed="#S" n="37"/>Quantum ad tertium
+            <lb ed="#S" n="38"/>articulum est primum dubium hoc. Utrum
+            conceden<lb ed="#S" n="39" break="no"/>dum sit quod cristus sit duo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1045">
+            ¶ Ubi prima
+            pro<lb ed="#S" n="40" break="no"/>positio est. In christo sunt duo vel due
+            natu<lb ed="#S" n="41" break="no"/>rae vel tres res. patet secunda pars. quia ibi sunt
+            natu<lb ed="#S" n="42" break="no"/>ram diuina et humana. patet tertia pars. quia in christo
+            <lb ed="#S" n="43"/>est diuinitas. alis non esset deus. Item est in eo
+            <lb ed="#S" n="44"/>vera anima rationalis. et verum corpus. alias non
+            es<lb ed="#S" n="45" break="no"/>set verus homo. quia a sola anima non diceretur homo
+            <lb ed="#S" n="46"/>nec etiam a solo corpore. Sed prima pars patet. quaa
+            <lb ed="#S" n="47"/>bene sequitur. In christo sunt duae res. ergo in eo sunt
+            <lb ed="#S" n="48"/>duo neutraliter. quia idem est dicere duo et duae res
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1067">
+            <lb ed="#S" n="49"/>¶ Secunda propositio. Cprieus non est duo vel dug
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="50"/>res. probatur sic. quia vel esset duae nature. et
+            <lb ed="#S" n="51"/>hoc repugnat summae simplicitati. vel duae
+            <lb ed="#S" n="52"/>personae. et est error Nestorii. vel duo
+            suppo<lb ed="#S" n="53" break="no"/>sita. et hoc non: per dicta in primo articulo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1083">
+            ¶
+            Ter<lb ed="#S" n="54" break="no"/>tia. Quamuis christus secundum quod homo sit ex duabus
+            re<lb ed="#S" n="55" break="no"/>bus. scilicet corpore et anima. et tamen non secundum quod homo est
+            <lb ed="#S" n="56"/>corpus et anima. patet prima pars in symbolo
+            vbi<lb ed="#S" n="57" break="no"/>dicitur. quod est ex anima rationali et humana carne
+            sub<lb ed="#S" n="58" break="no"/>sistens. ergo est ex duabus rebus. non enim
+            pos<lb ed="#S" n="59" break="no"/>set esse homo nisi esset ex humanitate
+            ani<lb ed="#S" n="60" break="no"/>mam rationalem et corpus includentem. patet
+            secun<lb ed="#S" n="61" break="no"/>da pars. quia si secundum quod homo esset anima et corpus: tunc
+            <lb ed="#S" n="62"/>esset anima et corpus: et sic esset duae res. quod
+            pri<lb ed="#S" n="63" break="no"/>us improbatum est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1108">
+            ¶ Secundum dubium iuxta
+            ma<lb ed="#S" n="64" break="no"/>teriam secundi artidi. Utrum filius dei assumpserit
+            ho<lb ed="#S" n="65" break="no"/>minem? Pro cuius solutione est aduertendum. quod
+            <lb ed="#S" n="66"/>via naturae esse eius quod assumitur praecedit suam
+            <lb ed="#S" n="67"/>assumptionem. praesupponit enim intellectus
+            assun<lb ed="#S" n="68" break="no"/>ptionis: intellectum eius quod assumitur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1121">
+            ¶
+            Exqui<lb ed="#S" n="69" break="no"/>sequitur. quod si christus assumpsit hominem: quod ille
+            ho<lb ed="#S" n="70" break="no"/>mo fuit prius natura quam assumeretur in
+            existen<lb ed="#S" n="71" break="no"/>tia particulari et actuali. eo quod vniur sale non est
+            <lb ed="#S" n="72"/>assumibile: cum in re nihil sit.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1132">
+            ¶ Ex quo sequitur
+            <lb ed="#S" n="73"/>secundo. quod si filius dei qui semper est actu:
+            assum<lb ed="#S" n="74" break="no"/>psisset hominem etiam actu existentem: haec
+            assum<lb ed="#S" n="75" break="no"/>ptio non potuit fuisse facta: nisi quia vel vnus
+            <lb ed="#S" n="76"/>actus aduenisset alteri per viam alicuius
+            coniun<lb ed="#S" n="77" break="no"/>ctionis accidentalis: sicut tunica aduenit indu
+            <lb ed="#S" n="78"/>enti eam. quae est vnio secundum habitum: quam ponit
+            ter<lb ed="#S" n="79" break="no"/>cia opinio
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1150">
+            ¶ Uel per viam aggregationis. quo
+            mo<lb ed="#S" n="80" break="no"/>do vnus lapis alteri lapidi: sic persona
+            perso<lb ed="#S" n="81" break="no"/>nae. quem modum posuit Nestorius: vt dicit
+            Da<lb ed="#S" n="82" break="no"/>mascenus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1159">
+            ¶ Uel ratione venientis accidentalis.
+            <lb ed="#S" n="83"/>quo modo homo bonus vnitur deo per gratiam.
+            Mo<lb ed="#S" n="84" break="no"/>do in nullo horum modorum fit proprie vnlo. sicut
+            <lb ed="#S" n="85"/>patet intuenti.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1168">
+            ¶ Secundo est notandum. quod vt dicit
+            <lb ed="#S" n="86"/>magister in litera dis. ii. quod filius dei simul assumpserit
+            <lb ed="#S" n="87"/>carnem et animam. et non ante fuerunt quam
+            assum<lb ed="#S" n="88" break="no"/>pta.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1178">
+            ¶ Ex quo sequitur primo. quod hec humanitas
+            <lb ed="#S" n="89"/>quae est in christo: semper fuerit assumpta postquam
+            fu<lb ed="#S" n="90" break="no"/>it.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1185">
+            ¶ Secundo. quod num quam fuerit suppositata
+            sup<lb ed="#S" n="91" break="no"/>posito humanae nature proprio. sed semper fuit
+            <lb ed="#S" n="92"/>suppositata supposito diuino.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1192">
+            ¶ Tertio quod
+            <lb ed="#S" n="93"/>ipsa numquam fuerit homo sicut nec adhuc est homo
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1197">
+            <lb ed="#S" n="94"/>¶ Quarto sequitur conclusio responsalis. quod filius
+            dei<lb ed="#S" n="95" break="no"/>non assum prserit hominem. patet ex dictis. quia non
+            as<lb ed="#S" n="96" break="no"/>sumpsit hominem: nisi assumendo hanc
+            huma<lb ed="#S" n="97" break="no"/>nitatem. vt supponitur. modo illa nunquam fuit homo
+            <lb ed="#S" n="98"/>vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1210">
+            ¶ Confirmatur. quia si assumpsisset
+            <lb ed="#S" n="99"/>hominem: vel assumpsisset hominem quae
+            <lb ed="#S" n="100"/>est deus: et hoc non. quia quod est deus:
+            <lb ed="#S" n="101"/>non est a deo assumibile. Uel hominem
+            <lb ed="#S" n="102"/>qui est creatura. modo nullus talis est in
+            ero<pb ed="#S" n="384-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>nec vnquam fuit. cum humanitas christi non snt
+            <lb ed="#S" n="2"/>nec vnquam fuerit homo. Sed dicetur. Utrum
+            <lb ed="#S" n="3"/>possit assumere hominem? Respondetur iuxta dictia
+            <lb ed="#S" n="4"/>in quaestione. iii quod quemlibet hominem potest
+            as<lb ed="#S" n="5" break="no"/>sumere. sic tamen quod ipse non maneat homo. patet
+            <lb ed="#S" n="6"/>quia demonstrando cuiussibet hominis naturam
+            <lb ed="#S" n="7"/>haec est vera. hanc humanitatem filius dei
+            po<lb ed="#S" n="8" break="no"/>test assumere. et haec humanitas est homo.
+            er<lb ed="#S" n="9" break="no"/>go hunc hominem potest assumere. verum est quod tunc
+            <lb ed="#S" n="10"/>non manebit ho.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1245">
+            ¶ Secunda conclusio videtur
+            mi<lb ed="#S" n="11" break="no"/>hi vera. quod implicat contradictionem: quod verbum dei
+            <lb ed="#S" n="12"/>assumat hominem in vnitatem suppositi sui. et
+            <lb ed="#S" n="13"/>quod ille maneat homo. probatur sic. sequitur. iste est
+            <lb ed="#S" n="14"/>assumptus in vnitatem suppositi diuini.
+            er<lb ed="#S" n="15" break="no"/>go ipse non est suppositum. patet consequentia. quia quicquid
+            <lb ed="#S" n="16"/>est suppositum: hoc non inniritur alteri supposito.
+            <lb ed="#S" n="17"/>et ex consequenti non est assumptum in vnitatem
+            <lb ed="#S" n="18"/>suppositi diuini: quod est oppositum
+            anteceden<lb ed="#S" n="19" break="no"/>tis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1268">
+            ¶ Uitra sequitur. Iste non est suppositum.
+            <lb ed="#S" n="20"/>ergo non est homo. et per aduersarium mansit
+            ho<lb ed="#S" n="21" break="no"/>m mo. ergo est homo et non est homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1275">
+            ¶ Tertium
+            <lb ed="#S" n="22"/>dubium. Utrum in christo sit suppositum humanum
+            <lb ed="#S" n="23"/>Respondetur. quod aliqui istud simpliciter negant: eo quod
+            <lb ed="#S" n="24"/>christus est suppositum diuinum tantum. vt eis
+            vi<lb ed="#S" n="25" break="no"/>detur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1286">
+            ¶ Mihi vero videor quod sit distinguenda
+            <lb ed="#S" n="26"/>illa locutio. Quia vel intelligitur: vtrum christus
+            <lb ed="#S" n="27"/>siue filius dei vel in christo sit suppositum
+            hu<lb ed="#S" n="28" break="no"/>manae speciei proprium: sic quod sit humanae speciei: et
+            nul<lb ed="#S" n="29" break="no"/>lius alterius.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1297">
+            ¶ Et hoc modo manifestum est:
+            <lb ed="#S" n="30"/>quod christus non sit suppositum humanum. eo quod
+            neces<lb ed="#S" n="31" break="no"/>sarium est quod sit suppositum diuinum. nec in christo
+            <lb ed="#S" n="32"/>sic est suppositum humanae speciei proprium. eo quod
+            <lb ed="#S" n="33"/>ibi non sit aliud suppositum quam christus. vt in
+            pri<lb ed="#S" n="34" break="no"/>mo articulo dictum est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1310">
+            ¶ Alio modo potest intel
+            <lb ed="#S" n="35"/>liai. vtrum sit suppositum humanum sine exelu
+            <lb ed="#S" n="36"/>sione aliarum specierum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1317">
+            ¶ Et sic mihi videtur. quod sicut est
+            <lb ed="#S" n="37"/>homo: ita conuenienter possit dici
+            supposi<lb ed="#S" n="38" break="no"/>tum humanum. praedicatur cnim de eo species humana:
+            <lb ed="#S" n="39"/>sicut de alio vero homine.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1327">
+            ¶ Uel distingui
+            <lb ed="#S" n="40"/>tur sic. Suppositum humanum potest capi
+            pro<lb ed="#S" n="41" break="no"/>supposito quod constituit natura humana in
+            <lb ed="#S" n="42"/>sua specie proprium. sic quod illi et non alteri speciei
+            conue<lb ed="#S" n="43" break="no"/>niat.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1338">
+            ¶ Et hoc modo christus non est suppositum
+            <lb ed="#S" n="44"/>humanum. eo quod humanitas non constituit
+            sup<lb ed="#S" n="45" break="no"/>positum humanae speciei proprium in christo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1345">
+            ¶ Alio
+            <lb ed="#S" n="46"/>modo prout diceretur suppositum quod est homo et
+            ab<lb ed="#S" n="47" break="no"/>humanitate de nominatum taliter. et sic mihi
+            vi<lb ed="#S" n="48" break="no"/>deor. quod absque periculo possit concedi: quod christus est
+            <lb ed="#S" n="49"/>suppositum humanum. Et est vtriusque
+            distincti<lb ed="#S" n="50" break="no"/>onis idem sensus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1358">
+            ¶ Si dicatur. quod tunc christus
+            <lb ed="#S" n="51"/>esset diuersarum specierum. exquo simul et semel
+            <lb ed="#S" n="52"/>esset suppositum diuinum et humanum. quia inquam
+            <lb ed="#S" n="53"/>tum diuinum est de specie dei. et inquantum
+            huma<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>num est de specie hominum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1370">
+            ¶ Secundo. quia tunc christus
+            <lb ed="#S" n="55"/>videretur esse duo supposita. probatio consequentiae. quia non
+            <lb ed="#S" n="56"/>est idem indiuiduum siue suppositum
+            huma<lb ed="#S" n="57" break="no"/>num et diuinum. probatio. quia sicut natura ad
+            na<lb ed="#S" n="58" break="no"/>turam: ita suppositum naturae ad suppositum
+            <lb ed="#S" n="59"/>naturae. modo non est eadem natura humana et
+            di<lb ed="#S" n="60" break="no"/>uina
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1386">
+            ¶ Respondetur ad talia facile: catholico
+            <lb ed="#S" n="61"/>supposito fundamento. vidlcet quod filius dei dicitur
+            <lb ed="#S" n="62"/>suppositum diuinum per naturam propriam et non ex
+            <lb ed="#S" n="63"/>accidenti. Et dicitur suppositum humanum ratione
+            as<lb ed="#S" n="64" break="no"/>sumptionis humanitatis in idem suppositum
+            <lb ed="#S" n="65"/>et sic quasi ex accidente et quaedam denominatione
+            se<lb ed="#S" n="66" break="no"/>quente assumptionem naturae.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1403">
+            ¶ Tunc perh
+            <lb ed="#S" n="67"/>dicatur. concedendo consequentiam et consequentes. quia sicut in
+            sup<lb ed="#S" n="68" break="no"/>posito filum dei sunt duae naturae quarum quae
+            <lb ed="#S" n="69"/>libet illi supposito dat esse specificum. scilicet
+            di<lb ed="#S" n="70" break="no"/>uina formaliter et per essentiam. et humana ex
+            ac<lb ed="#S" n="71" break="no"/>cidenti et quasi denominatione ad uenticia. et quod sic
+            <lb ed="#S" n="72"/>christus est diuersarum specierum. quia de specie diuina ratione
+            <lb ed="#S" n="73"/>diuinitatis. et de specie humana ratione
+            humani<lb ed="#S" n="74" break="no"/>tatis. de prima per essentiam. et de secunda per
+            deno<lb ed="#S" n="75" break="no"/>minationem et ratione assumptionis. sicut etiam
+            ho<lb ed="#S" n="76" break="no"/>mo creatus est essentialiter de specie animatorum. et
+            <lb ed="#S" n="77"/>denominatiue de specie calidorum vel extensorum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1429">
+            <lb ed="#S" n="78"/>¶ Ad secundam negetur consequentia. et ad probationem
+            ne<lb ed="#S" n="79" break="no"/>getur quod assumitur. scilicet quod non sit idem suppositum
+            <lb ed="#S" n="80"/>diuinum et humanum. Immo sicut filius dei est
+            <lb ed="#S" n="81"/>deus et homo: ita est et diuinum suppositum et
+            <lb ed="#S" n="82"/>humanum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1442">
+            ¶ Et ad probationem illius negetur: quod
+            <lb ed="#S" n="83"/>sicut se habet natura ad naturam quod ita se
+            ha<lb ed="#S" n="84" break="no"/>beat suppositum ad suppositum. quia hoc non
+            ha<lb ed="#S" n="85" break="no"/>bet locum in his quae per denominationem praedicantur
+            <lb ed="#S" n="86"/>Non enim oportet quod sicut se habet humanitas in
+            so<lb ed="#S" n="87" break="no"/>crate respectu caliditatis. quod ita se habeat
+            sup<lb ed="#S" n="88" break="no"/>positum humanum ad suppositum calidum
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1458">
+            <lb ed="#S" n="89"/>¶ Quartum dubium. Utrum in christo debeant
+            con<lb ed="#S" n="90" break="no"/>cedi duae hypostases: vel etiam duo
+            indiui<lb ed="#S" n="91" break="no"/>dua: duo particularia: duo singularia: vel
+            eti<lb ed="#S" n="92" break="no"/>am duae res naturae?
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1469">
+            ¶ Ad istud facile
+            dici<lb ed="#S" n="93" break="no"/>tur. quod omnia singularia existentia possent nominari per
+            <lb ed="#S" n="94"/>respectum ad naturam speciei vel generis tam
+            noin<lb ed="#S" n="95" break="no"/>bus primae intentionis: sicut cum vocatur res
+            natu<lb ed="#S" n="96" break="no"/>rae suppositum hypostasis. etc. quam etiam per
+            nomi<lb ed="#S" n="97" break="no"/>na secundae intentionis vel secundae impositionis
+            <lb ed="#S" n="98"/>vel ab eis ortum habentibus. vt cum dicitur
+            indiui<lb ed="#S" n="99" break="no"/>duum: singulare etc. Haec autem nomina pro eodem
+            sup<lb ed="#S" n="100" break="no"/>ponentia saepe sunt ista: quae a rebus capiuntur
+            si<lb ed="#S" n="101" break="no"/>gnatis: res naturae: hypostasis: suppositum:
+            <lb ed="#S" n="102"/>persona. et hoc est in rationibus participare. Similier
+            <lb ed="#S" n="103"/>quae assumuntur a nominibus secundae intentionis. vt int
+            <lb ed="#S" n="104"/>diuiduum: singulare. etc. Dicitur enim
+            indiuidu<lb ed="#S" n="105" break="no"/>um quia in se indiuisum et per terminum
+            in<lb ed="#S" n="106" break="no"/>diuidualem exprimibile. Dicitur singulare inquam
+            <pb ed="#S" n="384-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>tum est distinctum ab aliis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1508">
+            ¶ Est autem
+            diffe<lb ed="#S" n="2" break="no"/>rentia inter huiusmodi nomina. quia quaedam sunt quae
+            <lb ed="#S" n="3"/>in solo genere substiae reperiuntur habere suas res. vt res
+            <lb ed="#S" n="4"/>naturae: suppositum: hypostasis: persona Alia
+            <lb ed="#S" n="5"/>quae habent tam in substantiis quam in aliis
+            generi<lb ed="#S" n="6" break="no"/>bus. vt particulare: singulare: aut indiuiduum
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1522">
+            <lb ed="#S" n="7"/>¶ Tertio est notandum. quod ea quae in substantiis
+            <lb ed="#S" n="8"/>dicuntur: solum videntur importare rem completam:
+            nul<lb ed="#S" n="9" break="no"/>li innitenrem vt suppositanti. Unde partes non
+            di<lb ed="#S" n="10" break="no"/>cuntur res nature. neque dicuntur supposita:
+            hy<lb ed="#S" n="11" break="no"/>postases: vel persona. Alia autem dicuntur de his
+            <lb ed="#S" n="12"/>et de subiectis completis. potest enim quaelibet pars
+            vo<lb ed="#S" n="13" break="no"/>cari particulare. inquantum non est communis.
+            Singula<lb ed="#S" n="14" break="no"/>re inquantum ab aliis distinguitur. Indiuiduum
+            <lb ed="#S" n="15"/>inquantum singulariter ett intelligibili.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1544">
+            ¶ Per hoc
+            <lb ed="#S" n="16"/>sunt duae conclusiones ad dubium.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1549">
+            ¶ Prima. in
+            <lb ed="#S" n="17"/>christo non sunt plures hypostases: neque plures res
+            <lb ed="#S" n="18"/>naturae. patet ex primo arter. quia in eo non sunt
+            plu<lb ed="#S" n="19" break="no"/>ra supposita: sicut nec plures personae.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1558">
+            ¶
+            Secun<lb ed="#S" n="20" break="no"/>da conclusio. Sicut christus est indiuiduum
+            particu<lb ed="#S" n="21" break="no"/>lare et singulare: sic in eo sunt plra indiuidua:
+            <lb ed="#S" n="22"/>plua particularia: et plura singularia.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1567">
+            ¶ Prima pars
+            <lb ed="#S" n="23"/>patet. quia sicut christus est vna persona vel vna
+            hypo<lb ed="#S" n="24" break="no"/>stasis siue suppositum: sic est vnum
+            indiuidu<lb ed="#S" n="25" break="no"/>um: vnum particulare: et vnum singulare.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1576">
+            ¶ Patet
+            se<lb ed="#S" n="26" break="no"/>cunda pars. Nam quaelibet pars humanitatis
+            chri<lb ed="#S" n="27" break="no"/>sti potest vocari indiuiduum: particulare: vel
+            sin<lb ed="#S" n="28" break="no"/>gulare. non minus quam quodlibet accnecens. Et ergo cum
+            <lb ed="#S" n="29"/>in assumpta humanitate quae est in christo sint
+            <lb ed="#S" n="30"/>plures partes: possunt in eo dici plura indiuidua
+            <lb ed="#S" n="31"/>particularia et singularia. Hoc etiam dicit sanctus
+            <lb ed="#S" n="32"/>Thomas in scripto super. iii. dis. vi. q. ii. ar i est
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1595">
+            <lb ed="#S" n="33"/>¶ Quintum dubium. Utrum persona christi possit
+            di<lb ed="#S" n="34" break="no"/>cicor parea:. Respondetur quod compositio capitur dupliciter
+            <lb ed="#S" n="35"/>Uno modo proprie et sic est vnio plurium
+            haben<lb ed="#S" n="36" break="no"/>tium mutuam inclinationem ad constitutionem
+            ter<lb ed="#S" n="37" break="no"/>cii. Secundo modo compositio sumitur large. et sic
+            <lb ed="#S" n="38"/>est simul positio plurium.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1611">
+            ¶ Tunc sunt duae
+            con<lb ed="#S" n="39" break="no"/>clusiones.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1616">
+            ¶ Prima est. quod persona christi non est
+            <lb ed="#S" n="40"/>composita primo modo. patet. quia est deus cui omnis
+            <lb ed="#S" n="41"/>compositio repugnat quia est summe simplex.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1623">
+            <lb ed="#S" n="42"/>¶ Secundo. Quia si esset in ea compositio ex
+            di<lb ed="#S" n="43" break="no"/>uina natura et humana. cum compositio
+            muta<lb ed="#S" n="44" break="no"/>tionem secum portet eorum quae componuntur: iam
+            perso<lb ed="#S" n="45" break="no"/>na verbi in compositione fuisset mutata.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1634">
+            ¶
+            Se<lb ed="#S" n="46" break="no"/>cundo. quia non esset eterna. cum nullum compositum
+            <lb ed="#S" n="47"/>sit aetemum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1641">
+            ¶ Tertio. Non esset deus: cum nullum
+            <lb ed="#S" n="48"/>compositum sit deus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1647">
+            ¶ Quarto. quod non esset
+            ho<lb ed="#S" n="49" break="no"/>mo. quia compositum ex diuinitate et humanitate
+            <lb ed="#S" n="50"/>non est alterum componentium.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1654">
+            ¶ Secunda conclusio
+            <lb ed="#S" n="51"/>quod capiendo compositionem large. prout videt
+            que<lb ed="#S" n="52" break="no"/>libet personalis vnio dicatur compositio. sic et
+            per<lb ed="#S" n="53" break="no"/>sona christi dici potest aliqui modo composita. patet. quia. sic
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>dixit secunda opinio seu positio: quam magister
+            re<lb ed="#S" n="55" break="no"/>citat dis. vi. quam etiam communiter doctores
+            sequun<lb ed="#S" n="56" break="no"/>tur. Non tamen sic quod persona verbi siue christi sit ex
+            <lb ed="#S" n="57"/>pluribus constituta. quia hoc nullo modo conuenit deo.
+            <lb ed="#S" n="58"/>christus autem est deus. Sed quia persona verbi ante
+            in<lb ed="#S" n="59" break="no"/>carnationem erat in vna sola natura
+            consti<lb ed="#S" n="60" break="no"/>tuta. et post incarnationem in supposito
+            ver<lb ed="#S" n="61" break="no"/>bi natura humana fuit vnita diuinae. Et sic in
+            <lb ed="#S" n="62"/>verbus dicitur esse large cotrapositio. quia vnio siue
+            <lb ed="#S" n="63"/>simul in eodem supposito positio duarum
+            na<lb ed="#S" n="64" break="no"/>turarum. non quod christus sit illa vnita: ideo compositus
+            <lb ed="#S" n="65"/>dicatur. sed quia in sua persona illae duae naturae
+            <lb ed="#S" n="66"/>vniebantur. et sic aliquo modo ab illa vnione
+            compo<lb ed="#S" n="67" break="no"/>situs appellatur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1696">
+            ¶ Tertia conclusio. Moder
+            <lb ed="#S" n="68"/>no tempore non admittitur quod persona christi sit
+            composi<lb ed="#S" n="69" break="no"/>ta. ratio. quia compositionis nomen ad
+            imperfecti<lb ed="#S" n="70" break="no"/>onem sonat. et comniter capitur compositio secundum
+            pri<lb ed="#S" n="71" break="no"/>mum modum. ideo ille modus loquendi non
+            ad<lb ed="#S" n="72" break="no"/>mittitur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1709">
+            ¶ Contra conclusionem. quia sequi videtur.
+            perso<lb ed="#S" n="73" break="no"/>na filii est passa. ergo composita. quia nullum
+            indiui<lb ed="#S" n="74" break="no"/>sibile patitur. antecedens est in symbolo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1716">
+            ¶ Et
+            confir<lb ed="#S" n="75" break="no"/>matur. Humanitas assumpta denominat eum
+            <lb ed="#S" n="76"/>hominem. ergo compositio eius denominabit eum
+            composi<lb ed="#S" n="77" break="no"/>tum. consequentia videtur tenere a simili. non enim videtur
+            poti<lb ed="#S" n="78" break="no"/>or ratio de vno quam de alio. antecedens est manifestum
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1727">
+            <lb ed="#S" n="79"/>¶ Pro istis est aduertendum: quod exquo verbum
+            suppo<lb ed="#S" n="80" break="no"/>sitat humanitatem: omnia nomina suppositalia quae
+            <lb ed="#S" n="81"/>sumuntur ab ea ratione vnionis: dicuntur deverbo.
+            <lb ed="#S" n="82"/>vt esse hominem. esse personam rationalem: esse animal etc.
+            <lb ed="#S" n="83"/>Sicut etiam ratione eiusdem vnionis nomina
+            suppo<lb ed="#S" n="84" break="no"/>siti diuini dicuntur de illo homine. sed non de
+            hu<lb ed="#S" n="85" break="no"/>mana natura.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1746">
+            ¶ Secundo pro regula est notandum
+            <lb ed="#S" n="86"/>quod nomina quae conueniunt humane naturae in
+            age<lb ed="#S" n="87" break="no"/>re vel pati: ita quod si in proprio supposito
+            exi<lb ed="#S" n="88" break="no"/>steret: ab eis denominaretur agere vel pati. ead
+            <lb ed="#S" n="89"/>etiam nomina per comincationem idiomatum possnt
+            dici<lb ed="#S" n="90" break="no"/>de diuina. et econtrario vt hae conceduntur. deus
+            <lb ed="#S" n="91"/>est passus. deus esuriit. etc. et demonstrando
+            chri<lb ed="#S" n="92" break="no"/>stum. iste homo creauit mundum. iste homo est
+            <lb ed="#S" n="93"/>aeternus. etc. Et haec sibi sic conueniunt ratione
+            <lb ed="#S" n="94"/>comincationis idiomatum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1768">
+            ¶ Est enim comincatio
+            <lb ed="#S" n="95"/>idiomatum praedicatum quod vni primo et immedia.
+            <lb ed="#S" n="96"/>te conuenit comnicari alteri et ei mediate
+            con<lb ed="#S" n="97" break="no"/>uenire. Et hoc intelligo iuxta modum vnionis
+            <lb ed="#S" n="98"/>iam factae in qua natura haec non solum diuina: sed
+            <lb ed="#S" n="99"/>etiam humana semper fuit bata. Non enim ae stino ( vt
+            <lb ed="#S" n="100"/>prius dictum est) quin de absoluta dei potentia
+            <lb ed="#S" n="101"/>possit deus naturam humanam in vnitatem
+            <lb ed="#S" n="102"/>suppositi assumere: et eam assumptam
+            di<lb ed="#S" n="103" break="no"/>mittere liberam ad peccandum et eam <sic>peccarae</sic>. vt
+            <lb ed="#S" n="104"/>dictum est ante. Et quamuis posset peccare: et
+            pec<lb ed="#S" n="105" break="no"/>caret: non credo quod propterea proprie de beret
+            di<lb ed="#S" n="106" break="no"/>ci verbum peccare: quod declaratum est antea. a. in
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1799">
+            <pb ed="#S" n="385-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>¶ Sed tercia sunt nomina propria naturae de quorum
+            <lb ed="#S" n="2"/>ratione non est vt denominent illud christi suppositum
+            <lb ed="#S" n="3"/>sicut esse creaturam dependens seu compositum esse
+            <lb ed="#S" n="4"/>partem componere etc. sicut etiam incaepisse esse: esse
+            <lb ed="#S" n="5"/>aliud a deo. esse hic et non alibi et huiusmodi. In
+            <lb ed="#S" n="6"/>natura diuina esse trinum et vnum. esse filium
+            <lb ed="#S" n="7"/>esse spiritum sanctum. haec nomina non conueniunt illi
+            sup<lb ed="#S" n="8" break="no"/>posito. quia non est de ratione: suppositihaec
+            no<lb ed="#S" n="9" break="no"/>mina conuenire supposito vel personae.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1825">
+            ¶ Per hoc
+            <lb ed="#S" n="10"/>ad formam. conceditur quod persona verbi sit passa. et
+            <lb ed="#S" n="11"/>negetur consequentia: quod sit composita. Ad probationem dicitur
+            <lb ed="#S" n="12"/>quod aliquid indiuisibile et impassibile secundum
+            na<lb ed="#S" n="13" break="no"/>turam diuinam patitur ratione naturae assumptae quam
+            <lb ed="#S" n="14"/>habet.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1838">
+            ¶ Ad confirmationem patet quid sit dicendum.
+            <lb ed="#S" n="15"/>quia non est simile de nomine suppositi. scilicet esse
+            ho<lb ed="#S" n="16" break="no"/>minem. et de nomine naturae: quod est esse compositum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1845">
+            <lb ed="#S" n="17"/>¶ Sextum dubium circa secundum artidum. An cum
+            <lb ed="#S" n="18"/>dicimus: deus est homo. li homo praedicetur vniuoce et
+            <lb ed="#S" n="19"/>eodem modo de deo: sicut vniuoce praedicatur de aliis
+            <lb ed="#S" n="20"/>homibo: iuxta quartam rationem argumentorum
+            <lb ed="#S" n="21"/>ad quaestum?
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1859">
+            ¶ Et vidcitur primo quod non. quia cum
+            dici<lb ed="#S" n="22" break="no"/>mus. filius dei est homo. li homo supponit pro
+            cre<lb ed="#S" n="23" break="no"/>atore: connotando humanitatem. Modo sic non
+            <lb ed="#S" n="24"/>supponit cum dicimus. petrus est homo. igitur. patet
+            <lb ed="#S" n="25"/>maior. quia filius dei est per accidens homo. scilicet
+            in<lb ed="#S" n="26" break="no"/>quantum suppositat humanitatem. Et mior patet. quia
+            <lb ed="#S" n="27"/>cum dicitur: petrus est homo: praedicatio essenrialiest
+            <lb ed="#S" n="28"/>nihil connotantibus eius exrremis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1877">
+            ¶
+            Opposi<lb ed="#S" n="29" break="no"/>tum videtur. quia si aequoce diceretur homo: tunc non esset
+            <lb ed="#S" n="30"/>verus homo. cuius contrarium dictum est in secundo ar. et
+            <lb ed="#S" n="31"/>consequentia tenet. quia non ea ratione esset hoomo: quae
+            ccteri<lb ed="#S" n="32" break="no"/>homines.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1888">
+            ¶ Ad hoc dubium dicitur. quod catholicus
+            habe<lb ed="#S" n="33" break="no"/>at concedere: quod homo vniuoce praedicetur de deo et
+            <lb ed="#S" n="34"/>aliis hominibus. sicut ratio post oppositum
+            argue<lb ed="#S" n="35" break="no"/>bat. Unde cum homo sit nomen suppositi habentis
+            <lb ed="#S" n="36"/>humanitatem: ideo de quocunque huiusmodi
+            praedicabi<lb ed="#S" n="37" break="no"/>le est vniuoce. ergo etiam sic praedicabitur de christo
+            ho<lb ed="#S" n="38" break="no"/>mine. quia est suppositum habens humanitatem. hoc
+            <lb ed="#S" n="39"/>antem commune deo et caetis hominibus. quaecqid ergo dicitur homo ideo
+            <lb ed="#S" n="40"/>dicitur homo. quia est suppositum nulli alteri supposi
+            <lb ed="#S" n="41"/>tanti innixum et hoc est signatum huius termini res
+            <lb ed="#S" n="42"/>pro quae homo supponit. siue signatum
+            materia<lb ed="#S" n="43" break="no"/>le huius termini. scilicet homo
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1914">
+            ¶ Secundo connotat
+            hu<lb ed="#S" n="44" break="no"/>manitatem. scilicet animam rationalem esse inhaerentem
+            <lb ed="#S" n="45"/>corpori. Et hoc est huius termini homo signatum
+            for<lb ed="#S" n="46" break="no"/>male.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1923">
+            ¶ Et si dicatur. quod hic terminus homo est de
+            <lb ed="#S" n="47"/>praedicamento subtaiae: et sic nihil connotans.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1928">
+            ¶ Pater quod
+            <lb ed="#S" n="48"/>huiusmodi concreta rotalitatem vel suppositationem
+            <lb ed="#S" n="49"/>in suppositione materiali importantia non sunt
+            <lb ed="#S" n="50"/>de praedicamento substantiae. eo quod connotant vltra rem
+            <lb ed="#S" n="51"/>pro quae supponunt. sed magis habent modum
+            signi<lb ed="#S" n="52" break="no"/>ficandi praedicamenti ad aliquid. sicut etiam hoc
+            no<lb ed="#S" n="53" break="no"/>men totum. quod dicit respectum carentiae partialitatis
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1945">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>¶ Secundo dicitur. quod quauis eodem modo et vniupeepre
+            <lb ed="#S" n="55"/>dicetur de deo et homine alio ( iuxa modum iam
+            di<lb ed="#S" n="56" break="no"/>ctum) tamen ex parte rei est quadam varietas. Nam alii
+            <lb ed="#S" n="57"/>homines dicuntur homines ab humanitatibus quae non
+            <lb ed="#S" n="58"/>distinguuntur ab ipsis. socrates enim sicut est homod
+            <lb ed="#S" n="59"/>ita est sua humanitas: iuxtar opinionem probabiliorem
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1963">
+            <lb ed="#S" n="60"/>¶ Sic autem non est de filio dei. est enim homo: et
+            ha<lb ed="#S" n="61" break="no"/>bet humanitatem. sed illa humanitas non est ipse.
+            <lb ed="#S" n="62"/>vnde quialibet aliorum dicitur homo: humanitate quae est
+            sup<lb ed="#S" n="63" break="no"/>positata supposito suo proprio. Filius autem
+            dei<lb ed="#S" n="64" break="no"/>est homo humanitate suppositata supposito
+            a<lb ed="#S" n="65" break="no"/>lieno. scilicet verbi.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1979">
+            ¶ Tertio concedendum. quod est
+            possi<lb ed="#S" n="66" break="no"/>bile quod hoc terminus homo hodie praedicetur de vno. et
+            <lb ed="#S" n="67"/>cras illo remanente non praedicetur de eo. sed de
+            to<lb ed="#S" n="68" break="no"/>taliter alio nulla facta noua impositione. Ut
+            huma<lb ed="#S" n="69" break="no"/>nitas petri est nunc homo. et si cras ipsa assumeretur
+            <lb ed="#S" n="70"/>a verbo: ipsa remaneret. et non esset homo: sed verbum esset
+            <lb ed="#S" n="71"/>ea homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e1995">
+            ¶ Ad rationem in contrarium cum dicitur quod in hat
+            <lb ed="#S" n="72"/>filius dei est homo. li homo supponit pro creatore. Ditur
+            <lb ed="#S" n="73"/>quod hoc est per accidens. sed de per se vbicumque ponatur:
+            <lb ed="#S" n="74"/>supponit pro supposito humanitatis. Et ita
+            e<lb ed="#S" n="75" break="no"/>tiam supponit quando dicitur. petius est homo scilicet pro
+            supposi<lb ed="#S" n="76" break="no"/>to humanitatis petri.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2008">
+            ¶ Et quando dicitur. quod vt sic
+            termi<lb ed="#S" n="77" break="no"/>ni nihil connotant. Respondetur: negando. quia iam
+            sub<lb ed="#S" n="78" break="no"/>iectum quam praedicatum vt sic connotat suppositati
+            <lb ed="#S" n="79"/>onem scilicet nul alteri inniti vt supposito. Uerum
+            <lb ed="#S" n="80"/>est quod est praedicatio essentialis quia termini habent eumd
+            <lb ed="#S" n="81"/>vel proporcionabilem modum secandi. Et sic etiam
+            <lb ed="#S" n="82"/>est haec praedicatio esenfialis. Iesus est hom
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2024">
+            ¶ Sed
+            <lb ed="#S" n="83"/>si lonco subiecti poneretur terminus non habens sise
+            mo<lb ed="#S" n="84" break="no"/>dum significandi cum praedicato: sic esset praedicatio
+            <lb ed="#S" n="85"/>accidentat. vt si dicitur. Hoc sedens est homo.
+            demon<lb ed="#S" n="86" break="no"/>ftando petrum: illa est denominatina. sicuthc. filtus dei
+            <lb ed="#S" n="87"/>est homo
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2038">
+            ¶ Septimum dubium eirca eundem. Utrum
+            <lb ed="#S" n="88"/>sicut conceditur quod christus est homo sic concedi debeat. quod crists
+            <lb ed="#S" n="89"/>est corpus:
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2045">
+            ¶ Ad hoc respondetur. quod prout corpus est per se
+            <lb ed="#S" n="90"/>superius ad hominem: sic sicut christus dicitur homo ab vnione
+            <lb ed="#S" n="91"/>humanitatis cum ditate: ita animal praet diciose
+            con<lb ed="#S" n="92" break="no"/>iunctionem animalitatis cum natura diuina et etiam
+            di<lb ed="#S" n="93" break="no"/>ei potest corpus ob communiuncraionem corpeitatis cum
+            <lb ed="#S" n="94"/>sua natura. Sed prout corpus dicit partem humanae
+            na<lb ed="#S" n="95" break="no"/>turae assumptae: sic sicut christo non est humanitas: ita
+            <lb ed="#S" n="96"/>non est corpus neque anima. Sed prout corpus furit
+            depre<lb ed="#S" n="97" break="no"/>dicamento quaentitat.s scilicet corpus quod est longum larum
+            <lb ed="#S" n="98"/>et profundum. sic mihi videor quod christus sicut fuit lon
+            <lb ed="#S" n="99"/>gus latus et profundus: quod ita fuit corpus in
+            gene<lb ed="#S" n="100" break="no"/>re quaenritatis. videor enim mihi quod ille sint dno
+            <lb ed="#S" n="101"/>minationes suppositi. et ideo non reputo quod sint
+            <lb ed="#S" n="102"/>de supposito christi negandae: ratione comunicationis
+            <lb ed="#S" n="103"/>idiomatum. Secus si corpus diceretur
+            abstracti<lb ed="#S" n="104" break="no"/>ue: longitudo cum latitudine et profunditate.
+            <lb ed="#S" n="105"/>sic christus non est corpus sicut nec humanitas.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2082">
+            ¶
+            Octa<lb ed="#S" n="106" break="no"/>uum dubium. Utrum haeesit vera. deus est perfectus homoe
+            <pb ed="#S" n="385-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Respondetur quod illa propstio habetmliplicen sensum. co quod
+            <lb ed="#S" n="2"/>li factus potest cadere super totam propositionem. et erit
+            sen<lb ed="#S" n="3" break="no"/>sus. factum est: quod deus est homo. Et est sensus verus.
+            <lb ed="#S" n="4"/>quia hoc factum est in incarnatione verbi. Sed hoc
+            sen<lb ed="#S" n="5" break="no"/>sua est improprius. quia factus cum sit adiectum
+            ma<lb ed="#S" n="6" break="no"/>sculini generis. necessario habet subiectum vel
+            praedi<lb ed="#S" n="7" break="no"/>catum pro substantiuo: et sic non determinat
+            compo<lb ed="#S" n="8" break="no"/>sitionem. Nec etiam est modus natus facere
+            pro<lb ed="#S" n="9" break="no"/>positionem modalem. Nam si sic: adhuc quia
+            poni<lb ed="#S" n="10" break="no"/>tur ad copulam: maneret sensus diuisus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2113">
+            ¶
+            Se<lb ed="#S" n="11" break="no"/>cundo modo potest li factus determinare solum
+            praedi<lb ed="#S" n="12" break="no"/>catum: et erit sensus. deus est homo factus id est
+            de<lb ed="#S" n="13" break="no"/>us est homo productus: vel bomo quo productus est. Et
+            <lb ed="#S" n="14"/>hunc sensum concedit Bonauentu. dis. on.
+            hu<lb ed="#S" n="15" break="no"/>ius tertii. i. prima ar. ii. Sed beatus Thon.
+            <lb ed="#S" n="16"/>dis. it. in scripto. i. ii. ar. primo negat eam. quia
+            <lb ed="#S" n="17"/>dicit quod ille homo quo est deus est aetemus: et sic non
+            fa<lb ed="#S" n="18" break="no"/>ctus. quod sine dubio verum est. quia est deus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2133">
+            ¶ Sed
+            <lb ed="#S" n="19"/>isti doctores non sunt in isto multum diursi. quia
+            <lb ed="#S" n="20"/>Bonauem. vult quod bec est vera. deus est factus
+            <lb ed="#S" n="21"/>homo: prout factus se tenm a parte praedicati. vt
+            <lb ed="#S" n="22"/>sit sensus quod aliqua factio concurrit ad hoc quod
+            de<lb ed="#S" n="23" break="no"/>us est homo. et hoc vtique verum est. Btuns Tho.
+            <lb ed="#S" n="24"/>vult. quod deus non est homo productus. sed est homo qui
+            <lb ed="#S" n="25"/>fuit ab aeterno. et ergo intentiones eorum non
+            repu<lb ed="#S" n="26" break="no"/>gnant.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2153">
+            ¶ Sed quis est sensus magis verus: Ui
+            <lb ed="#S" n="27"/>detur mihi: quod prout factus se tenet a parte praedica
+            <lb ed="#S" n="28"/>ti: quod sensus beati Thomae sit sanior. prout
+            loqui<lb ed="#S" n="29" break="no"/>mur iuxta secundam opinionem quam recitat magister
+            <lb ed="#S" n="30"/>dis. vi. quam sequuntur vtrique. Quod patet. quia haec
+            <lb ed="#S" n="31"/>est falsa. factus homo est deus. quia nullus factus homo
+            <lb ed="#S" n="32"/>est deus. et ergo etiam haec est falsa. deus est factus
+            <lb ed="#S" n="33"/>homo. quia de conuertente et conuersa in
+            indefini<lb ed="#S" n="34" break="no"/>tis est idem iudicium. et si conuertens falsa est. et
+            con<lb ed="#S" n="35" break="no"/>uersa falsa erit. Si ant li factus respiceret
+            sub<lb ed="#S" n="36" break="no"/>iectum: tunc esset sensus. quod ille qui est deus factus
+            <lb ed="#S" n="37"/>est hoomo. modo ipossibilae est aliquid esse deum fcnn
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2180">
+            <lb ed="#S" n="38"/>¶ Et ergo prout factum tenet se simplitera parte
+            subie<lb ed="#S" n="39" break="no"/>etir vel praedicati: credo quod vterque sensus sit
+            fal<lb ed="#S" n="40" break="no"/>sus. Nisi vellemus dicere iuxta primam
+            opini<lb ed="#S" n="41" break="no"/>onem. quod humanitas est homo in christo. et quod tamen
+            pro<lb ed="#S" n="42" break="no"/>ptei vnitatem personae haec esset vera. deus est homo
+            <lb ed="#S" n="43"/>tunc concederetur quod deus est homo productus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2196">
+            ¶
+            Ter<lb ed="#S" n="44" break="no"/>cio modo li factus ponit rem suam per comparationem
+            sub<lb ed="#S" n="45" break="no"/>iecti ad praedicatum. et sic concedunt ambo
+            docto<lb ed="#S" n="46" break="no"/>res dicti quod sit vera. et dicit Gonauem. quod sit
+            sen<lb ed="#S" n="47" break="no"/>sus. deus fecit secpieum hominem. sicut ftudendo
+            ali<lb ed="#S" n="48" break="no"/>quis facit seipsum scientem.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2209">
+            ¶ Dicit tamen Bona. quod
+            <lb ed="#S" n="49"/>aliquid babeat improprietatis. quia in tali
+            locu<lb ed="#S" n="50" break="no"/>tione signatur antecessio subiecti: et incae ptio
+            praedi<lb ed="#S" n="51" break="no"/>cati. saltem quo ad suum connotatum siue formole
+            <lb ed="#S" n="52"/>praedicatum. et mutatio subiectiua in subiecto et ter
+            <lb ed="#S" n="53"/>minatiua in praedicato. Modo certum est quod in
+            dco<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>non potest esse muratto. Et ergo dicit quod ibi facus
+            ca<lb ed="#S" n="55" break="no"/>dit a propriia significatione. scilicet quo ad
+            transmuta<lb ed="#S" n="56" break="no"/>tionem. et importat vnionem. Factus enim est homo
+            <lb ed="#S" n="57"/>vnione: non sui mutatione. Et est bene et probabiliter
+            <lb ed="#S" n="58"/>dictum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2234">
+            ¶ Sed aduertendum quod non oportet ad tantum
+            <lb ed="#S" n="59"/>transire. quia factus non solum est deriuatum a facio
+            <lb ed="#S" n="60"/>secundum quem modum procedunt haec quae dicta
+            sunta<lb ed="#S" n="61" break="no"/>Bonauem: sed etiam a fio. non enim habet fio aliud
+            prae<lb ed="#S" n="62" break="no"/>teritum: quam factussum. Modo quando a fio descendit
+            <lb ed="#S" n="63"/>nullam mutationem in subiecto ponit. saltem
+            ne<lb ed="#S" n="64" break="no"/>cessario. sed solum in altero extremo. Nam deus
+            <lb ed="#S" n="65"/>fiebat dominus quando fiebat creatura sibi seruiens. et
+            <lb ed="#S" n="66"/>album fit simile albo quod de nouo dealbatur.
+            quan<lb ed="#S" n="67" break="no"/>uis ipsum non mutetur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2256">
+            ¶ Et ex hoc finaliter dicitur. quod
+            pro<lb ed="#S" n="68" break="no"/>ut li factus est praeteritum perfectum huius verbi fio:
+            <lb ed="#S" n="69"/>haec de vi sermonis prout li factus est signat
+            com<lb ed="#S" n="70" break="no"/>parationem subiecti ad praedicatum) est vera: deus
+            <lb ed="#S" n="71"/>est factus homo. Nec li factus est aliquam
+            mutati<lb ed="#S" n="72" break="no"/>onem importat circa subiectum: saltem necessario
+            <lb ed="#S" n="73"/>iuxtar vim significationis termini: sed solum in
+            praedi<lb ed="#S" n="74" break="no"/>cato. patet. quia in instanti assumptionis humanitatis
+            <lb ed="#S" n="75"/>haec erat vera propriissime: deus fit homo. Et non in
+            <lb ed="#S" n="76"/>portabat illa oratio ex modo suae. significationis
+            <lb ed="#S" n="77"/>aliquam mutationem in deo: saltem necessario.
+            <lb ed="#S" n="78"/>sed suffecit mutatio connotati per praedicatum et
+            <lb ed="#S" n="79"/>vnio humanitatis. Ita etiam ista de praeterito est
+            <lb ed="#S" n="80"/>vera. deus est factus homo. et est li homo praedicatum. et li
+            <lb ed="#S" n="81"/>deus subiectum. et hoc totum. factus est: vel est factus:
+            co<lb ed="#S" n="82" break="no"/>pula de praeterito hus verbi fio. Nec aliquam
+            mu<lb ed="#S" n="83" break="no"/>tationem devi seruiusmodis importat circa subiectum. sicut
+            <lb ed="#S" n="84"/>nec iste. a fit simile vel aequale b. stat enim tales
+            lo<lb ed="#S" n="85" break="no"/>cutiones esse veras: propter mutationem in altero
+            ex<lb ed="#S" n="86" break="no"/>tremo. quia vnso quae deus est factus homo dicit relatio
+            <lb ed="#S" n="87"/>nem: non passionem in deo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2302">
+            ¶ Nonum dubium et
+            vl<lb ed="#S" n="88" break="no"/>timum hus quaestionis. Utrum haec sit concedenda.
+            ho<lb ed="#S" n="89" break="no"/>mo est factus deus: Uidetur quod sic. auctoritate Aug.
+            di<lb ed="#S" n="90" break="no"/>centis. quod talis fuit illa vnio: vt faceret deum
+            ho<lb ed="#S" n="91" break="no"/>minem. et hominem deum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2314">
+            ¶ Confirmatur. quia homo est
+            de<lb ed="#S" n="92" break="no"/>us. et non speri suit deus. ergo est factus des Et tercio
+            <lb ed="#S" n="93"/>in dubio praecedenti concessum est quod des est factus homo
+            <lb ed="#S" n="94"/>conuerte. et sequitur. quod homo est factus des. Et quarto haec
+            <lb ed="#S" n="95"/>homo est deus: est tempaliter vera. ergo est factum: quod est vera. ergo homo
+            fa<lb ed="#S" n="96" break="no"/>ctus est des.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2327">
+            ¶ Sed in oppositum victur. quia sequitur. homo
+            <lb ed="#S" n="97"/>est factus deus. ergo aliquid est factum deus. ab inferiori ac
+            <lb ed="#S" n="98"/>superius. modo consequens est falsum. quia nibilem factum deus.
+            <lb ed="#S" n="99"/>quia omne quod est deus vel fuit deus: eternaliter fuit deus. et non
+            <lb ed="#S" n="100"/>per factionem est des.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2338">
+            ¶ Secundo quia dicit Danm. quod non
+            <lb ed="#S" n="101"/>dicimus hominem deificatum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2343">
+            ¶ Et tertio. si bom est
+            <lb ed="#S" n="102"/>factus deus: filius dei est factus deus: ratione
+            communica<lb ed="#S" n="103" break="no"/>tionis idiomatum. quia quod de homine et de filio
+            <lb ed="#S" n="104"/>dicitur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2352">
+            ¶ Rend. quod haec propooto etiam disiinsuenda est quia
+            vel<lb ed="#S" n="105" break="no"/>li factum determinat totam propositionem. et est sens
+            <lb ed="#S" n="106"/>factum ests homo est dcus. et tate semust vcrus.
+            fi<pb ed="#S" n="386-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>proprius. vt in praecedenti dubio dicebatur. et est
+            <lb ed="#S" n="2"/>clarus sensus iste. factum est quod homo est deus id est
+            ali<lb ed="#S" n="3" break="no"/>qua factio praecessit ratione cuius baec est vera.
+            ho<lb ed="#S" n="4" break="no"/>mo est deus. vel idem est: homo et deus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2370">
+            ¶ Alio modo. si
+            <lb ed="#S" n="5"/>li factum se teneat ab altero extremorum: tunc
+            pro<lb ed="#S" n="6" break="no"/>positio iuxa secundam et tertiam opiniones est falsa.
+            <lb ed="#S" n="7"/>Falsum enim est. quod homo est deus factus: cum nihil sit
+            <lb ed="#S" n="8"/>deus factus. Item falsum est. quod homo factus sit deus
+            <lb ed="#S" n="9"/>et aliquis qui est homo productus est deus. cum nullum
+            <lb ed="#S" n="10"/>productum ex tempore siue etiam nihil factum sit deus
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2387">
+            <lb ed="#S" n="11"/>¶ Si autem li factus est significet habitudinem subnie
+            <lb ed="#S" n="12"/>cti ad praedicatum. tunc est sensus. quod ille quae prius
+            fu<lb ed="#S" n="13" break="no"/>it homo fiebat postea deus. et hoc simpliciter falsum est
+            <lb ed="#S" n="14"/>Nihil enim vnquam fiebat deus. cum omne id quod est
+            <lb ed="#S" n="15"/>deus: aeternaliter est et fuit deus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2400">
+            ¶ Unde in creaturis
+            <lb ed="#S" n="16"/>licet adueniente habitudine res praecedens dicatur
+            <lb ed="#S" n="17"/>fieri. vt homo. xx. annorum fit sedens vel calidus.
+            <lb ed="#S" n="18"/>tmen non dicimus quod aliquod calidum fiat homo quae est
+            <lb ed="#S" n="19"/>xx. annorum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2411">
+            ¶ Et ideo si in scripturis alicubi
+            inue<lb ed="#S" n="20" break="no"/>niatur. quod homo factus est deus: hoc intelligendum est iuxta
+            sen<lb ed="#S" n="21" break="no"/>sum compositum id est factum est quod homo est deus. Alii
+            sen<lb ed="#S" n="22" break="no"/>sus vitandi sunt: sicut etiam rationes ad oppositum
+            <lb ed="#S" n="23"/>dubii concluserunt. Unde si homo factus esset deus: vel
+            <lb ed="#S" n="24"/>homo qui est creatura. et hoc non. cum creatura
+            neque<lb ed="#S" n="25" break="no"/>at esse deus. Ul homo quae est creator. et ille non est
+            fa<lb ed="#S" n="26" break="no"/>ctus deus. cum ipse semper fuerit deus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2429">
+            ¶ Ad rationes
+            fa<lb ed="#S" n="27" break="no"/>ctas pro dubio.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2434">
+            ¶ Ad primam beati Aug. patet. quod
+            <lb ed="#S" n="28"/>loquitur iutm sensum compositum. doctor enim
+            excel<lb ed="#S" n="29" break="no"/>lens. scilicet beatus Aug. caute loquebatur. dicit enim. vt
+            <lb ed="#S" n="30"/>faceret hominem deum id est factum est quod homo esset deus.
+            <lb ed="#S" n="31"/>et ita est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2445">
+            ¶ Ad primam confirmationem primo dicitur
+            <lb ed="#S" n="32"/>quod minor devi semonis est falsa. homo enim semper fuit
+            <lb ed="#S" n="33"/>deus. quia demonstrando filium dei. hec est vera. hoc semper
+            fu<lb ed="#S" n="34" break="no"/>it deus. sed certum est quod hoc est homo ergo homo semper fuit deus
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2455">
+            <lb ed="#S" n="35"/>¶ Secundo dicitr quod huiusmodi consequntae non valent: vbi
+            subiici<lb ed="#S" n="36" break="no"/>tur terminus connotatiuus. vt sedens est num c vel
+            <lb ed="#S" n="37"/>hodie socrates. et sedens ante non fuit ipse. ergo se
+            <lb ed="#S" n="38"/>dens est nunc: lie hodie factus socrates. quia forte
+            ni<lb ed="#S" n="39" break="no"/>hilest hodie factum socrates. quamuis socrates
+            <lb ed="#S" n="40"/>sit factus sedens.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2471">
+            ¶ Et praesertim si verbum praeteritum
+            prae<lb ed="#S" n="41" break="no"/>cederet. sicut non sequitur. creator anime huius
+            <lb ed="#S" n="42"/>pueri est nunc deus. et non semper fuit creator animae
+            <lb ed="#S" n="43"/>huius pueri deus. quia contradictoria est falsa.
+            spri<lb ed="#S" n="44" break="no"/>fuit creator huius pueri deus. signat enim
+            <lb ed="#S" n="45"/>de vi sermonis. quod semper fuerit creatio
+            hu<lb ed="#S" n="46" break="no"/>ius pueri. quod falsum est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2487">
+            ¶ Ad terciam. quod
+            il<lb ed="#S" n="47" break="no"/>la de praeterito: deus est factus homo: non
+            de<lb ed="#S" n="48" break="no"/>bet sic conuerti. ergo homo factus est deus
+            <lb ed="#S" n="49"/>sed sic. quod factum est homo: est vel fuit
+            de<lb ed="#S" n="50" break="no"/>us. vt in simili ista. homo factus est sciens.
+            <lb ed="#S" n="51"/>non sic conuertitur. quod sciens sit factus homo.
+            <lb ed="#S" n="52"/>sed quod qui factus est sciens: est vel fuit
+            ho<lb ed="#S" n="53" break="no"/>mo. ne determinatio factionis varietur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2505">
+            ¶ Ad
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>quartam conceditur prima consequentia et
+            conse<lb ed="#S" n="55" break="no"/>quens. quod factum est in tempore: et quod homo est
+            <lb ed="#S" n="56"/>deus. sed negetur consequentia secunda: qua
+            <lb ed="#S" n="57"/>infertur. ergo homo in tempore est factus deus.
+            <lb ed="#S" n="58"/>Ut in simili non sequitur. factum est quod sciens
+            <lb ed="#S" n="59"/>est homo. ergo sciens est factus homo.
+            mani<lb ed="#S" n="60" break="no"/>festum est enim quod in omnibus talibus mutatur de
+            <lb ed="#S" n="61"/>terminatio factionis. quia in primis
+            determi<lb ed="#S" n="62" break="no"/>nat compositionem. et in secundis determinat
+            <lb ed="#S" n="63"/>factionem humanitatis vel deitatis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2531">
+            ¶ Ron
+            <lb ed="#S" n="64"/>tiones etiam ad oppositum contra primum
+            sen<lb ed="#S" n="65" break="no"/>sum non concludunt.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2538">
+            ¶ Unde ad primam. non
+            se<lb ed="#S" n="66" break="no"/>quitur. factum est quod homo est deus. ergo factum
+            <lb ed="#S" n="67"/>est quod aliquid est deus. quia factum negationem
+            <lb ed="#S" n="68"/>secum portat. ideo ab inferiori ad superius
+            ta<lb ed="#S" n="69" break="no"/>le argumentum non valet. Dicere enim factum
+            <lb ed="#S" n="70"/>est quod homo est deus. est dicere: factio
+            pre<lb ed="#S" n="71" break="no"/>cessit propter quam haec ita est quod homo est
+            de<lb ed="#S" n="72" break="no"/>us. quod tamen ante non erat ita. et sic est
+            ma<lb ed="#S" n="73" break="no"/>nifesta inclusio negationis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2559">
+            ¶ Ad secundam.
+            <lb ed="#S" n="74"/>quod Damascenus dicit verum. quia de
+            viser<lb ed="#S" n="75" break="no"/>monis et in tertio sensu est falsa: vt dictum
+            <lb ed="#S" n="76"/>est. et de illo ipse loquitur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2568">
+            ¶ Ad tertiam
+            ne<lb ed="#S" n="77" break="no"/>getur haec consequentia. factum est quod homo
+            <lb ed="#S" n="78"/>est deus. ergo factum est quod filius dei est
+            de<lb ed="#S" n="79" break="no"/>us. quia propter inclusam negationem de vi sermo
+            <lb ed="#S" n="80"/>nis talisconsequentia impeditur. sicut patet intuenti. Hoc de
+            ter<lb ed="#S" n="81" break="no"/>tio aruculo.
+            <lb ed="#S" n="82"/>Ad rationes
+            princi<lb ed="#S" n="83" break="no"/>pales. Ad primam pro supposito negetur quod christus
+            <lb ed="#S" n="84"/>est duo. Et ad auctoritatem Hilarii ditur quod illa
+            locu<lb ed="#S" n="85" break="no"/>tio intelligitur sic. quod christus secundum aliud scilicet naturam
+            <lb ed="#S" n="86"/>diuinam est de patre. et secundum aliud. scilicet
+            natu<lb ed="#S" n="87" break="no"/>ram humanam est de marre. tamen est vnus
+            <lb ed="#S" n="88"/>et idem homo. vel vna et eadem persona quae
+            <lb ed="#S" n="89"/>secundum naturam dei est deus: et secundum naturam
+            <lb ed="#S" n="90"/>humanam est homo. non autem voluit quod
+            es<lb ed="#S" n="91" break="no"/>set aliud et aliud in recto.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2603">
+            ¶ Ad secundam
+            pro<lb ed="#S" n="92" break="no"/>bationem scilicet auctoritatem Augusti. recte per idem
+            <lb ed="#S" n="93"/>quod ille sermo est secundum vim vocis minus aptus.
+            <lb ed="#S" n="94"/>sed sanctus Augustinus voluit. quod secundum aliud
+            <lb ed="#S" n="95"/>et aliam naturam christus est filius dei. et secundum aliud
+            <lb ed="#S" n="96"/>est filius hominis id est secundum naturam aliam contra
+            haere<lb ed="#S" n="97" break="no"/>ticos volentes. quod sicut christus est vna persona quod
+            <lb ed="#S" n="98"/>sic etiam esset in eo vna tantum natura.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2621">
+            ¶ Ad
+            <lb ed="#S" n="99"/>terciam auctoritatem. scilicet sicut anima rationalis et caro
+            <lb ed="#S" n="100"/>vnus est homo: ita deus et homo vnus est christus
+            <lb ed="#S" n="101"/>dicitur quod symbolum non vult ibi habere omni
+            <lb ed="#S" n="102"/>modam similitudinem: sed aliquam hanc. scilicet quod
+            <lb ed="#S" n="103"/>sicutanima et caro sunt vnus homo et non plures: sic
+            <lb ed="#S" n="104"/>christus est deus et homo: vnus tamenin persona: et
+            <pb ed="#S" n="386-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>non duo. non tamen intelligit quod sicut
+            caro<lb ed="#S" n="2" break="no"/>et homo duo sunt. sic in christo deus et homo
+            <lb ed="#S" n="3"/>sunt duo. quia hoc esset falsum. sic enim deus non esset
+            <lb ed="#S" n="4"/>homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2650">
+            ¶ Ad quartam auctoritatem. ad illud scilicet Aug.
+            diui<lb ed="#S" n="5" break="no"/>na substantia et humana vtrumque est dei filius. sed aliud
+            <lb ed="#S" n="6"/>propter verbum et aliud propter hominem. Dtur quod
+            bea<lb ed="#S" n="7" break="no"/>tus Augs ibi loquitur multum explicite: propter
+            hae<lb ed="#S" n="8" break="no"/>reses dogmatisantes in christo tantum vnam
+            natu<lb ed="#S" n="9" break="no"/>ram: sicut est in eo vna persona. et ergo de vi sermonis
+            <lb ed="#S" n="10"/>non est accipienda haec eius aueoritas. quia sic non
+            <lb ed="#S" n="11"/>esset vera: sed quod in recto ponitur: in obliqui
+            intel<lb ed="#S" n="12" break="no"/>ligitur sic. scilicet quod in christo est diuina substantia et humana. et
+            <lb ed="#S" n="13"/>secundum vtramque denominatur dei filius. deus scilicet secundum diuinam
+            <lb ed="#S" n="14"/>et homo secundum humanam. et secundum aliud denominatur verbum
+            <lb ed="#S" n="15"/>puta diuinam. et secundum aliud denominatur homo scilicet secundum
+            <lb ed="#S" n="16"/>humanam.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2679">
+            ¶ Ad quintam. quod ex auctoritate Leonis
+            <lb ed="#S" n="17"/>non sequitur quod christus sit duo. sed quod in eo sunt duae
+            <lb ed="#S" n="18"/>naturae. quarum vna choruscat: sicut et persona
+            <lb ed="#S" n="19"/>christi miraculis. et alia succumbit iniuriis. scilicet
+            huma<lb ed="#S" n="20" break="no"/>na natura: sicut et christus. Congrue et catholice
+            di<lb ed="#S" n="21" break="no"/>ci potest quod in christo sunt duo: quorum vnum
+            choru<lb ed="#S" n="22" break="no"/>scat miracus scilicet dinitas. et aliud succumbit
+            in<lb ed="#S" n="23" break="no"/>iuriis. scilicet humanitas. Nec ex hoc sequitur christum
+            <lb ed="#S" n="24"/>esse duo. sed in eo esse duo. secundum quae denominatur
+            <lb ed="#S" n="25"/>diuersis nominibus personae. scilicet deus et homo. quamu enim
+            <lb ed="#S" n="26"/>in vtraque natura sit vna persona. scilicet filius dei
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2704">
+            <lb ed="#S" n="27"/>¶ Ad secundam rationem principalem negetur antecedens scilicet
+            <lb ed="#S" n="28"/>quod christus assumpsit hominem. sicut etiam dictum est in
+            <lb ed="#S" n="29"/>seundo dubio tertim ar. quod illa falsa est. Ad
+            pro<lb ed="#S" n="30" break="no"/>bationem ad illam auctoritatem scilicet in hymno sanctorum
+            <lb ed="#S" n="31"/>Augu. et Ambro. Tu ad liberandum
+            suscep<lb ed="#S" n="32" break="no"/>turus hominem. et ad omnes consimiles dicitur. quod ibi
+            poni<lb ed="#S" n="33" break="no"/>tur concretum pro abstracto id est suscepturus humani
+            <lb ed="#S" n="34"/>tatem quae futurus eras homo. Ad illud psalmi
+            <lb ed="#S" n="35"/>stae. Ituns quem elegisti et assumpsisti. etc id est cuius
+            <lb ed="#S" n="36"/>humanitatem assumere voluisti.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2728">
+            ¶ Ad
+            confirmati<lb ed="#S" n="37" break="no"/>onem dicitur: quod christus est homo quem non assumpsit.
+            <lb ed="#S" n="38"/>sed illius hominis humanitatem assumpsit et ea est
+            <lb ed="#S" n="39"/>factus homo. Ad impbationem cum infertur. quod
+            <lb ed="#S" n="40"/>tunc aeternaliter fuisset homo. negetur consequentia. et ad
+            <lb ed="#S" n="41"/>probationem. quicquid est quod non assumpsit: ab
+            <lb ed="#S" n="42"/>aeterno fuit. haec mihi videtur vera. quia
+            distribu<lb ed="#S" n="43" break="no"/>tio fit tantum pro illo quod essentialiter est christus.
+            conce<lb ed="#S" n="44" break="no"/>dendo etiam minorem quod christus est homo. quem non
+            as<lb ed="#S" n="45" break="no"/>sumpsit. Et nego consequentiam: cum infertur. ergo ab aetr
+            <lb ed="#S" n="46"/>no fuit homo. nam in minore est subsumptio
+            <lb ed="#S" n="47"/>connotatiue. quia iste terminus bomo non
+            praedi<lb ed="#S" n="48" break="no"/>catur essentialiter de filio dei: cum quando quia est homo
+            <lb ed="#S" n="49"/>et quandoque non fuit homo. vnde mutatur quid in quaele
+            <lb ed="#S" n="50"/>quia haec praedicatio. christus est homo quem non
+            assum<lb ed="#S" n="51" break="no"/>psit habet respectu suppositi pro quo supponit secundum
+            <lb ed="#S" n="52"/>modum significandi denomnatum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2765">
+            ¶ Sid enict
+            <lb ed="#S" n="53"/>iuceatuis non sequitur. quicquid est hoc
+            ve<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>stitum est natum de muliere. sed hoc
+            vesti<lb ed="#S" n="55" break="no"/>tum est indutum vestibus. ergo est natum indutum
+            <lb ed="#S" n="56"/>vestibus de muliere.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2777">
+            ¶ Uel similiter. non sequitur
+            <lb ed="#S" n="57"/>quicquid est filius quod non assumpsit fuit ab
+            <lb ed="#S" n="58"/>aeterno. sed ipse est deus creans quem non
+            assum<lb ed="#S" n="59" break="no"/>psit. ergo ab aeterno fuit deus creans.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2786">
+            ¶ Ad. e
+            <lb ed="#S" n="60"/>conceditur ad intellectum concessum in tercio
+            du<lb ed="#S" n="61" break="no"/>bio. quod in christo est suppositum humanum. sed
+            nege<lb ed="#S" n="62" break="no"/>tur quod suppositum humanum non est
+            supposi<lb ed="#S" n="63" break="no"/>tum diuinum. et illa non fuit ibi probata. sed
+            pro<lb ed="#S" n="64" break="no"/>bata fuit in tertio dubio in replicatione
+            con<lb ed="#S" n="65" break="no"/>tra ipsum et ibi soluta.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2802">
+            ¶ Ad quartam. conceditur quod in
+            <lb ed="#S" n="66"/>christo sunt duo indiuidua. vt in secunda condusi
+            <lb ed="#S" n="67"/>one quarti dubii dictum est. et negetur consequentia. quod
+            er<lb ed="#S" n="68" break="no"/>go supposita plura. Et ad probationem
+            nege<lb ed="#S" n="69" break="no"/>tur: quod omne indiuiduum sit suppositum. Sune
+            <lb ed="#S" n="70"/>enim indiuidua in partibus integralibus et
+            essen<lb ed="#S" n="71" break="no"/>tialibus. Item in accidentalibus in quibus non sunt
+            <lb ed="#S" n="72"/>supposita. vbi enim sunt genera et species: ibi etiam
+            <lb ed="#S" n="73"/>sunt indiuidua.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2823">
+            ¶ Ad confirma. concedo: quod
+            <lb ed="#S" n="74"/>natura humana in christo est indiuiduum. et ne
+            <lb ed="#S" n="75"/>go consequentiam. ergo est suppositum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2830">
+            ¶ Ad probationem
+            <lb ed="#S" n="76"/>primo potest dici. quod esse suppositum non est
+            na<lb ed="#S" n="77" break="no"/>turae humanae magis proprium. quia non omni
+            conue<lb ed="#S" n="78" break="no"/>nit. non enim conuenit naturae humanae in verbo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2839">
+            <lb ed="#S" n="79"/>¶ Secundo. quia accidentaliter conuenit. potest enim
+            na<lb ed="#S" n="80" break="no"/>tura humana manere et non esse suppositum.
+            <lb ed="#S" n="81"/>et talia non vocantur recte propria.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2848">
+            ¶ Sed
+            ad<lb ed="#S" n="82" break="no"/>misso quod talia largo modo possint dici propria
+            <lb ed="#S" n="83"/>non sequitur tamen quod sint minus separabilia. quia quae
+            <lb ed="#S" n="84"/>magis communia sunt: minus a rebus separi possunt. et
+            <lb ed="#S" n="85"/>tamen talia minus propria sunt. Modo esse
+            suppo<lb ed="#S" n="86" break="no"/>situm est minus commune. quia non reperitur nisi in substantuns
+            <lb ed="#S" n="87"/>totalibus. Esse indiuiduum in illis et in alis
+            <lb ed="#S" n="88"/>reperitur scilicet accenentalibus et in partibus. Et ergo ma g potest
+            <lb ed="#S" n="89"/>remoueri esse suppositum: quam esse indiuiduum
+            <lb ed="#S" n="90"/>Aqua enim diuisa ab aliis: est suppositum. si
+            <lb ed="#S" n="91"/>coniungatur alteri aquae: sic quod innitatur roti
+            suppo<lb ed="#S" n="92" break="no"/>sitanti: desmit esse suppositum. sed manet
+            indi<lb ed="#S" n="93" break="no"/>uiduum. Exemplum in aliis. coloraro est magis
+            <lb ed="#S" n="94"/>proprium esse visibile quamem equale. et tamen facilius fierar
+            <lb ed="#S" n="95"/>nn visibile quam non quaele.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2881">
+            ¶ Ad x. dicitur primo. quod duae
+            <lb ed="#S" n="96"/>naturae quae sunt in christo secundum suas nalulas: si humana es
+            <lb ed="#S" n="97"/>ser sibi derelicta: esent natae dare esse duorum
+            <lb ed="#S" n="98"/>suppositorum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2890">
+            ¶ Secundo. quod natura humana de
+            <lb ed="#S" n="99"/>facto non dat esse suppositale distinctum contra
+            <lb ed="#S" n="100"/>suppositum verbi. quia ab eo suppositatur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2898">
+            ¶
+            Ter<lb ed="#S" n="101" break="no"/>tio quod econtrario est hic: et in immensitate
+            <lb ed="#S" n="102"/>benedictae naturae diuinae. ibi enim ex
+            faecundi<lb ed="#S" n="103" break="no"/>tate illius naturae sunt tria suppositai vna
+            <lb ed="#S" n="104"/>natura simplicissima. Econtrario est hic
+            <lb ed="#S" n="105"/>quia hoc est vnum supe positum in tribo natur. scilicet
+            dig<lb ed="#S" n="106" break="no"/>nitate: anima: et corpore.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2914">
+            ¶ Per hoc ad formam
+            <pb ed="#S" n="387-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>argumenti: ad mentem argumenti respondendo
+            <lb ed="#S" n="2"/>negetur maior: quod vbicumque sunt duae naturae:
+            <lb ed="#S" n="3"/>quarum qualibet est nata esse suppositum: ibi non
+            <lb ed="#S" n="4"/>minus debent dare duo esse suppositalia quam
+            <lb ed="#S" n="5"/>vna natura diuina trium. quia natura diuina
+            <lb ed="#S" n="6"/>nopotest desuppositari: et ex faecunditate sua hoc
+            <lb ed="#S" n="7"/>habet quod naturaliter est in tribus suppositis. Duae
+            <lb ed="#S" n="8"/>autem naturae in verbo (quamuis quaelibet earum sibi de
+            <lb ed="#S" n="9"/>relicta) esset nata dare esse suppositi. Tnn
+            <lb ed="#S" n="10"/>quia hb ana natura desuppositata est. et
+            sup<lb ed="#S" n="11" break="no"/>positatur a verbo. ideo non dant verbo: nisi vnicum
+            <lb ed="#S" n="12"/>e esse suppositi. et ideo non est simile.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2947">
+            ¶ Ad sextam.
+            <lb ed="#S" n="13"/>negetur antecedens. quod humanitas christi est homo. Ad
+            pro<lb ed="#S" n="14" break="no"/>dationem. concedo quod est substantia sensitiua rationalis
+            <lb ed="#S" n="15"/>et nego consequentiam. quod ergo sit homo. haec enim non est
+            de<lb ed="#S" n="16" break="no"/>finitio hominis praecise: sed humanitatis. Unde
+            vl<lb ed="#S" n="17" break="no"/>tra omnia illa ibi accepta dicit iste terminus homo
+            <lb ed="#S" n="18"/>esse suppositum. siue nulli alteri vt
+            supposi<lb ed="#S" n="19" break="no"/>tanti inniti. Et si petatur. quad plus appostioni deberet
+            <lb ed="#S" n="20"/>Respondeo quod deberet apponi esse suppositum vel
+            <lb ed="#S" n="21"/>r nuili inniti alteri vt suppositanti.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2969">
+            ¶ Ad
+            con<lb ed="#S" n="22" break="no"/>firmationem. negetur antecedens. ad probationem cum
+            pro<lb ed="#S" n="23" break="no"/>batur. quod quia anima separata innititur alteri suppositam
+            <lb ed="#S" n="24"/>ti: ideo non est suppositum etc. Ditur quod non est simile:
+            <lb ed="#S" n="25"/>deanima separata quo ad inniti corpori. quia hoc est ei
+            na<lb ed="#S" n="26" break="no"/>turale. nec deus hoc vult auferre. et de
+            humanita<lb ed="#S" n="27" break="no"/>te christi quo ad inniti propriae suppositationi. Nam
+            <lb ed="#S" n="28"/>anima separata minus benem habet: ex eo quod est
+            si<lb ed="#S" n="29" break="no"/>ne suo subiecto: cum quo multas operationes potest quaes
+            <lb ed="#S" n="30"/>sine eo non potest.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e2991">
+            ¶ Per contrarium. humanitas
+            chri<lb ed="#S" n="31" break="no"/>sti per suppositationem verbi ab omni malo libera
+            <lb ed="#S" n="32"/>tur: quod sibi dimissa posset committere. ad omne
+            <lb ed="#S" n="33"/>bonum habilitatur. nec ab aliquo opere quod esset
+            si<lb ed="#S" n="34" break="no"/>bicongruum quomodlibet impeditur.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3002">
+            ¶ Secundo. quia cum
+            <lb ed="#S" n="35"/>sit in potentia obedientiali maiestatis deus vult
+            <lb ed="#S" n="36"/>eam totam inniti verbo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3010">
+            ¶ Tertio. quia summis
+            <lb ed="#S" n="37"/>donis priuilegiis et honoribus exaltatur et
+            subli<lb ed="#S" n="38" break="no"/>matur. quia maius donum de ordinata potentia dei
+            <lb ed="#S" n="39"/>nulla pura creatura vnquam suscipit nec
+            susci<lb ed="#S" n="40" break="no"/>pere potest. slante lege ista.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3021">
+            ¶ Et ergo in nllo modo
+            pro<lb ed="#S" n="41" break="no"/>prie suppositationi innititur. de quae ante dictum est.
+            <lb ed="#S" n="42"/>quod nihil perfectionis secum portat. immo doleret:
+            <lb ed="#S" n="43"/>si a verbo deberet dimitti.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3030">
+            ¶ Ad septimam
+            ne<lb ed="#S" n="44" break="no"/>getur antecedens. quia in christo sunt duae hypostases. Ad
+            <lb ed="#S" n="45"/>Boetium dicitur. quod per substantiam particularem intelligit
+            sub<lb ed="#S" n="46" break="no"/>stantiam nulli alteri innixam vt supposito. non
+            <lb ed="#S" n="47"/>enim vit quod partes essentiales vel integnoles sint
+            hy<lb ed="#S" n="48" break="no"/>postases. sed particulares et suppositales.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3043">
+            ¶ Ad
+            <lb ed="#S" n="49"/>rationes factas contra quaesitum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3048">
+            ¶ Ad primam. negetur
+            <lb ed="#S" n="50"/>quod deus non possit eam facere veram. Ad
+            proba<lb ed="#S" n="51" break="no"/>tionem dicitur. quod deus de non homine potest
+            fa<lb ed="#S" n="52" break="no"/>ccre hominem. vel saltem hominem aliquem
+            <lb ed="#S" n="53"/>qui nunc non est homo: potest farere
+            homi<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>nem. vel de nouo producendo. vel etiam
+            hu<lb ed="#S" n="55" break="no"/>manitatem in personam patris quae non est
+            ho<lb ed="#S" n="56" break="no"/>mo in vnitatem suppositi recipiendo. Uerum
+            <lb ed="#S" n="57"/>est tamen. quod respectu eiusdem temporis
+            adaequa<lb ed="#S" n="58" break="no"/>te vel instantis eiusdem non potest facere quod idem
+            <lb ed="#S" n="59"/>sit homo et non homo. non propter distantiam
+            <lb ed="#S" n="60"/>rerum quae sunt homo et nonhomno. sed propter
+            forma<lb ed="#S" n="61" break="no"/>lem oppriositionem terminorum in supponendo
+            <lb ed="#S" n="62"/>quia nequeunt simul conuenire eidem.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3080">
+            ¶
+            Per<lb ed="#S" n="63" break="no"/>hoc ad formum dicitur. quod verum est quod adaequate
+            respe<lb ed="#S" n="64" break="no"/>ctu eiusdem temporis non potest hanc facere veram.
+            <lb ed="#S" n="65"/>homo est non homo. et negetur consequentia: cum infertur
+            <lb ed="#S" n="66"/>ergo nec hanc: deus est homo. Ad probationes
+            <lb ed="#S" n="67"/>conceditur quod quaelibet homo qui est pura
+            creatu<lb ed="#S" n="68" break="no"/>ra et deus plus distant in perfectione essentialiquam
+            <lb ed="#S" n="69"/>homo et non homo qui non est deus. et ergo sicut deus
+            po<lb ed="#S" n="70" break="no"/>test facere quod deus sit homo: ita potest facere quod
+            <lb ed="#S" n="71"/>res quae non est homo fuerit homo. sed quod illam non
+            <lb ed="#S" n="72"/>potest facere veram. homo est non homo: non est ex
+            di<lb ed="#S" n="73" break="no"/>stantia rerum: sed ex formali repugnantia
+            termi<lb ed="#S" n="74" break="no"/>norum in standosimul pro eodem.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3110">
+            ¶ Ad secundam.
+            con<lb ed="#S" n="75" break="no"/>ceditur totum antecedens. et negetur consequentia. quia male infertur.
+            <lb ed="#S" n="76"/>deberet enim inferri. quod deus non possit quod vna
+            <lb ed="#S" n="77"/>natura esset alia. sicut non potest facere quod vna
+            <lb ed="#S" n="78"/>persona sit alia. exqua naturae plus distant in
+            vna<lb ed="#S" n="79" break="no"/>persona christi quam personae in vna natura diuina.
+            <lb ed="#S" n="80"/>Unde si tale argumentum valeret: probaretur quod
+            ni<lb ed="#S" n="81" break="no"/>hil posset esse album. quia plus vniuntur pater et filius in
+            <lb ed="#S" n="82"/>essentia diuina: quam substantia et albedo in sua
+            essen<lb ed="#S" n="83" break="no"/>tia. Sed deus nequit facere quod persona patris sit
+            <lb ed="#S" n="84"/>persona filii. ergo nec poterit facere quod substantia sit
+            al<lb ed="#S" n="85" break="no"/>ba. patet quod male concluditur. deberet enim sic
+            infer<lb ed="#S" n="86" break="no"/>ri. ergo nec poterit facere quod substantia sit albedo. et
+            <lb ed="#S" n="87"/>sic esset probatio ad propositum. quia sicut maior vni
+            <lb ed="#S" n="88"/>tas in natura diuina stat cum distinctione
+            <lb ed="#S" n="89"/>personarum: ita minor vnitas stat cum
+            distin<lb ed="#S" n="90" break="no"/>ctione naturarum in homine christo. christum
+            <lb ed="#S" n="91"/>enim esse deum et hominem non tollit distinctionem
+            <lb ed="#S" n="92"/>naturarum: sed inferr humanam naturam non
+            con<lb ed="#S" n="93" break="no"/>stituere suppositum proprium.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3154">
+            ¶ Ad terciam eode
+            <lb ed="#S" n="94"/>modo negetur consequentia. et ad probationem conceditur quod plus
+            <lb ed="#S" n="95"/>anima et corpus conueniunt: quam diuinitas et
+            huma<lb ed="#S" n="96" break="no"/>nitas. et ex hoc sicut anima non est corpus:
+            <lb ed="#S" n="97"/>sic nec diuinitas est humanitas. sed non
+            se<lb ed="#S" n="98" break="no"/>quitur quin deus vel diuinitas sit homor
+            <lb ed="#S" n="99"/>ab assumpta humanitate. plus etiam
+            di<lb ed="#S" n="100" break="no"/>stant subiectum et albedo: quam anima et corpus
+            <lb ed="#S" n="101"/>Et non sequitur. si anima non sit corpus: quod
+            sub<lb ed="#S" n="102" break="no"/>iectum non sit album. quamuis bene sequatur.
+            <lb ed="#S" n="103"/>quod subiectum non sit albedo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3178">
+            ¶ Ad quartam
+            <lb ed="#S" n="104"/>dictum est in septimo dubio. quod in hac.
+            de<lb ed="#S" n="105" break="no"/>us est homo: li homo praedicatur vniuoce de deo
+            <lb ed="#S" n="106"/>sicut praedicatur de aliis hominibus in aliis propositionibus.
+            <pb ed="#S" n="387-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>et ideo consequenter concedendum est quod homo
+            prae<lb ed="#S" n="2" break="no"/>dicatur vniuoce de creatore et de creatura.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3196">
+            ¶
+            Hy<lb ed="#S" n="3" break="no"/>onisius autem et alii qui dicunt contrarium illius:
+            lo<lb ed="#S" n="4" break="no"/>quuntur de praedicatis de deo secundum rationem essentiae
+            <lb ed="#S" n="5"/>diuinae. Et quomodo talia dicta debeant intelligi
+            <lb ed="#S" n="6"/>supra dictum est dis. viii. primi in quae. propria. vbi
+            <lb ed="#S" n="7"/>videbatur. Utrum deus possit dici in genere. Ad
+            <lb ed="#S" n="8"/>secundam improbationem conceditur. cum dicitur. quod tunc
+            <lb ed="#S" n="9"/>sicut petrus est essentialiter homo: sic et christus
+            <lb ed="#S" n="10"/>Est enim praedicatio ista aeque essentialis: petrus
+            <lb ed="#S" n="11"/>est homo: sicut illa. christus est homo. quia vtraque est speciei
+            <lb ed="#S" n="12"/>de indiuiduo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3220">
+            ¶ Et sicut haec condicionalis est
+            <lb ed="#S" n="13"/>necessaria. si petrus est: petrus est homo. ita et
+            <lb ed="#S" n="14"/>illa est necessaria si christus est: christus est homo.
+            <lb ed="#S" n="15"/>suppono tamen in hoc quod christus sit loco proprii
+            no<lb ed="#S" n="16" break="no"/>minis iesu. scilicet hominis christi Iesu. Et ideo conceditur
+            <lb ed="#S" n="17"/>sicut petrus non potest manere petrus: nisi sit
+            ho<lb ed="#S" n="18" break="no"/>mo. ita et Iesus christus non potest manere Iesus
+            <lb ed="#S" n="19"/>christus: nisi esset homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3238">
+            ¶ Et cum dicitur quod christus
+            <lb ed="#S" n="20"/>quandoque fuerit: quando non fuit homo. scilicet ante
+            as<lb ed="#S" n="21" break="no"/>sumptionem humanitatis verum est: sed tunc non
+            <lb ed="#S" n="22"/>fuit Iesus christus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3248">
+            ¶ Ita etiam petrus potest
+            mane<lb ed="#S" n="23" break="no"/>re. et non esse vel non manere homo. vt si
+            assu<lb ed="#S" n="24" break="no"/>meretur in vnitatem alterius suppositi. petrus
+            <lb ed="#S" n="25"/>postea erit. et tamen non homo. sicut etiam post
+            as<lb ed="#S" n="26" break="no"/>sumptionem non erit petrus. scilicet sub ratione petri
+            <lb ed="#S" n="27"/>prioris: seu hominis propria.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3261">
+            ¶ Per illud respondetur
+            <lb ed="#S" n="28"/>ad quintam. quod haec est per se. christus est homo: vt
+            <lb ed="#S" n="29"/>dictum est. et quod est de primo modo perieitatis. quia est
+            <lb ed="#S" n="30"/>praedicatio essentialis speciei scilicet de suo indiuiduo
+            <lb ed="#S" n="31"/>sicut et haec. album est coloratum. conceditur
+            consequen<lb ed="#S" n="32" break="no"/>ter. quod praedicatum est de esse subiecti. et essentialiter
+            <lb ed="#S" n="33"/>praedicatur de subiecto. et conceditur quod eadem essentia
+            <lb ed="#S" n="34"/>importatur per subiectum et praedicatum: quo ad
+            con<lb ed="#S" n="35" break="no"/>notationem vel formalem significationem. scilicet
+            huma<lb ed="#S" n="36" break="no"/>nitas christi. Et idem est suppositum pto quo
+            praedi<lb ed="#S" n="37" break="no"/>catum supponit et subiectum. scilicet suppositum
+            ver<lb ed="#S" n="38" break="no"/>bi dei habens in se humanitatem.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3287">
+            ¶ Ad
+            impro<lb ed="#S" n="39" break="no"/>bationem cum dicitur. quod non stabit filium dei esse: nisi
+            <lb ed="#S" n="40"/>sit homo. illam consequentiam nego. quia licet haec sit per
+            <lb ed="#S" n="41"/>se: christus est homo. non tamen propter hoc sequitur
+            <lb ed="#S" n="42"/>quod haec sit perse. filius dei est homo.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3298">
+            ¶ immo illa
+            <lb ed="#S" n="43"/>apud me est per accidens. sicut ista. substantia est
+            co<lb ed="#S" n="44" break="no"/>lorata: est per accidens. quamuis haec sit per se.
+            al<lb ed="#S" n="45" break="no"/>bum est coloratum. et in re possibile est: quod illud
+            <lb ed="#S" n="46"/>album sit substantia. Est enim in ista s album est
+            colo<lb ed="#S" n="47" break="no"/>ratum)praedicatio essentialis: propter hoc quia est
+            ge<lb ed="#S" n="48" break="no"/>neria de specie et ideo est proporcionabilis modus
+            <lb ed="#S" n="49"/>suppositionis et fignificationis praedicati et subiecti.
+            <lb ed="#S" n="50"/>Sed haec: substantia est colorata scum subiectum
+            sitiab<lb ed="#S" n="51" break="no"/>solutum et praedicatum connotatiuum) non est talis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3320">
+            <lb ed="#S" n="52"/>¶ Immo si sit album et coloratum. non necessario
+            <lb ed="#S" n="53"/>sequitur. si sit susantia quod sit colorata.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3327">
+            ¶ Sic
+            simi<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>limodo in proposito. haec est per se. christus est homo. qua
+            <lb ed="#S" n="55"/>speciei de indiuiduo. sed haec per accidens: filius dei
+            <lb ed="#S" n="56"/>est homo. quia non proporcionabiliter significat
+            <lb ed="#S" n="57"/>li christus et li filius dei. Et si christus est: homo est: sed
+            <lb ed="#S" n="58"/>non si filius dei est: homo est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3342">
+            ¶ Pet hoc ad
+            confir<lb ed="#S" n="59" break="no"/>mationem dicitur. quod haec est per accidens. deus est
+            <lb ed="#S" n="60"/>homo. non quia in deo est accidens: sed quia ex
+            tempo<lb ed="#S" n="61" break="no"/>re et libere humanitatem assumpsit sine qua
+            fu<lb ed="#S" n="62" break="no"/>it deus. et posset manere deus ea dimissa. sicut
+            <lb ed="#S" n="63"/>etiam per accidens est dominus vel creator.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3355">
+            ¶ Ad
+            <lb ed="#S" n="64"/>terciam confirmationem. quod praedicari secundum
+            substan<lb ed="#S" n="65" break="no"/>tiam vno modo significat praedicationem essentia
+            <lb ed="#S" n="66"/>lem. et sic non valet definitio. non enim omne quod
+            prae<lb ed="#S" n="67" break="no"/>dicatur secundum substantiam praedicatur essentialiter vel
+            relati<lb ed="#S" n="68" break="no"/>ue.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3368">
+            ¶ Alio modo dicitur aliquid praedicari de deo secundum
+            <lb ed="#S" n="69"/>substantiam. quia praedicatur ratione naturae diuinae. sic quod
+            <lb ed="#S" n="70"/>non conueniat aliis personis: nisi ratione essentiae
+            <lb ed="#S" n="71"/>diuine. sicut esse vnum: omnipotentem: immensum
+            <lb ed="#S" n="72"/>etc. et esse dominum: esse causam etc.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3379">
+            ¶ Et hoc modo dicnum
+            <lb ed="#S" n="73"/>est. quod hoc praedicatum homo: non dicitur de deo secundum
+            sub<lb ed="#S" n="74" break="no"/>stantiam. quia
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3386">
+            ¶ vt in primo arti. secundae quaestionis
+            <lb ed="#S" n="75"/>huius tertii ) dcetm est: vnio hypostatica
+            im<lb ed="#S" n="76" break="no"/>mediata terminata est ad personam filii et non
+            <lb ed="#S" n="77"/>ad essentiam. quia sibi non conuenit nisi ratione
+            <lb ed="#S" n="78"/>suppositi filii identitate.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3397">
+            ¶ Et secundum hunc
+            mo<lb ed="#S" n="79" break="no"/>dum potest concedi. quod hic terminus homo praedicatur de
+            <lb ed="#S" n="80"/>deo secundum relationem. non quod sit terminus relati
+            <lb ed="#S" n="81"/>uus. quia est terminus supponens essentiam
+            hu<lb ed="#S" n="82" break="no"/>manam esse in supposito proquo supponit. sed
+            <lb ed="#S" n="83"/>ideo: quia vnio vel suppositatio naturae
+            huma<lb ed="#S" n="84" break="no"/>nae ad diuina dicit relationem. puta personam
+            <lb ed="#S" n="85"/>dei se habere aliqualiter ad eam. vt ab ea dicitur homo: pst
+            <lb ed="#S" n="86"/>vnionem: quomodo ante vnionem non dicebatur. Et de
+            <lb ed="#S" n="87"/>hoc satis supra dictum est. quod viccet illa vnio esset
+            re<lb ed="#S" n="88" break="no"/>latio.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3422">
+            ¶ Posset etiam dici praedicatio secundum
+            essen<lb ed="#S" n="89" break="no"/>tiam. quia supponit realem essentiam. Et secundum hoc
+            pos<lb ed="#S" n="90" break="no"/>set dici. quod homo praedicatur secundum essentiam de deo. non
+            <lb ed="#S" n="91"/>dinam: sed humanam. in quae natura humana huiusmodi
+            prae<lb ed="#S" n="92" break="no"/>dicatio presupponit esse deum. Denum ant Ans. quod
+            <lb ed="#S" n="93"/>allegatur: non est contra illud. quia loquitur de his quae
+            praedi<lb ed="#S" n="94" break="no"/>cantur de deo ad intra. non ratione actionis facte
+            cir<lb ed="#S" n="95" break="no"/>ca creaturam. Ad. a. confirmationem patet. quod non
+            <lb ed="#S" n="96"/>vet diuisio. quae enim praedicantur denominatie: saepe
+            praedi<lb ed="#S" n="97" break="no"/>cantur: nec conuntibiliter: nec vt superius: nec vt inferius
+            <lb ed="#S" n="98"/>vt album de homine. non cnum omnis homo est albus: nc omne
+            <lb ed="#S" n="99"/>album est homo. ita nec omnis deus est homo. personaliter
+            te<lb ed="#S" n="100" break="no"/>nendo li deus. nec omnis homo est dees.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3451">
+            ¶ Ad. x.
+            confir<lb ed="#S" n="101" break="no"/>mationem loquendo de mododis praedicandi Arist if.
+            <lb ed="#S" n="102"/>posterio. secundum quem ibidem omnis praedicatio dnomina
+            <lb ed="#S" n="103"/>tiua vocatur per inhaerentiam. dicitur quod homo praedicatur de deo
+            <lb ed="#S" n="104"/>per inhaerentiam. non quia homo inhaeret deo: sed quia de
+            <lb ed="#S" n="105"/>nominat deum. vt deus dicatur dominus: praedicatio secundum
+            <lb ed="#S" n="106"/>philosophum est denominatiua: et per inherenu
+            <pb ed="#S" n="388-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>am dicta: non realem: sed logicalem
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3473">
+            ¶ Ad sexram
+            <lb ed="#S" n="2"/>conceditur. quod haec est vera. deus est homo. prout li
+            de<lb ed="#S" n="3" break="no"/>us supponit pro persona filii. Et conceditur quod pro
+            per<lb ed="#S" n="4" break="no"/>sona patris: haec est etiam vera. deus non est
+            ho<lb ed="#S" n="5" break="no"/>mo. Et quod illae subcontrariae sunt ambae verae: de
+            <lb ed="#S" n="6"/>vi sermonis. deus genuit deum. deus no
+            ge<lb ed="#S" n="7" break="no"/>nuit deum. Sed prohibetur secunda: <sic>proptaer</sic> simplices
+            <lb ed="#S" n="8"/>et propter haereticos. ne videamur negare
+            ge<lb ed="#S" n="9" break="no"/>nerationem in diuinis. et quia haeretici possent
+            <lb ed="#S" n="10"/>simplicibus instillare quod poneremus ples deos
+            <lb ed="#S" n="11"/>Ita haec quod de vi sermonis esset vera. deus
+            <lb ed="#S" n="12"/>non est homo. personaliter tenendo li deus: tamen eam in
+            <lb ed="#S" n="13"/>communi vsu ponere non debemus sine restrictione.
+            <lb ed="#S" n="14"/>ne videamur negare inca. nationem: vel
+            pone<lb ed="#S" n="15" break="no"/>re plalitatem deorum Attamen cum moderatione
+            <lb ed="#S" n="16"/>bene possumus dicere. deus pater non est
+            ho<lb ed="#S" n="17" break="no"/>mo. et deus filius est homo. Sed cum infertur. ergo sunt
+            <lb ed="#S" n="18"/>plures dii. quorum vnus est homo etc. potest negari
+            <lb ed="#S" n="19"/>consequentia: eo quod ibi communiter tenetur deus essentialiter
+            <lb ed="#S" n="20"/>et non personaliter. et sic aequocatur deus in antecedente et
+            <lb ed="#S" n="21"/>consequente.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3521">
+            ¶ Conceditur tamen quod ples sunt personae
+            <lb ed="#S" n="22"/>diuinae. quarum vna est homo: et alia non. sicut
+            <lb ed="#S" n="23"/>non sequitur etiam aliquis deus genuit. et aliquis
+            de<lb ed="#S" n="24" break="no"/>us non genuit. ergo sunt plures dii. quia ibi arguitur a
+            <lb ed="#S" n="25"/>suppositione pro persona: ad suppositionem pro essentia.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3532">
+            <lb ed="#S" n="26"/>¶ Ad septimam respondetur iuxta dicta in nono
+            du<lb ed="#S" n="27" break="no"/>bio. quod deus est corpus. prout corpus est in
+            pre<lb ed="#S" n="28" break="no"/>dicamento substantiae. Et negetur consequentia quae infertur. ergo deus
+            <lb ed="#S" n="29"/>est materia. et concesso quod corpus christi sit
+            mate<lb ed="#S" n="30" break="no"/>ria: non tamen poterit valere argumentum. quod et praes
+            <lb ed="#S" n="31"/>propterea sit materia. quia erit ex indefinitis et
+            <lb ed="#S" n="32"/>si maior fieret vniunmsalis. vt quod diceretur. dcus
+            <lb ed="#S" n="33"/>est omne corpus. illa esset falsa. de hoc etiam
+            supra<lb ed="#S" n="34" break="no"/>dictum est in dicto dubio.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3554">
+            ¶ Ad secundum quod
+            in<lb ed="#S" n="35" break="no"/>fertur. conceditur quicquid sit de consequentia. sicut enim christus
+            <lb ed="#S" n="36"/>dicitur homo ab humanitate: et corpus a
+            corporei<lb ed="#S" n="37" break="no"/>tate quam assumpsit: ita dicitur longus vel latus
+            <lb ed="#S" n="38"/>etc a quantitate: quae iam humanitatem extendit. ad
+            <lb ed="#S" n="39"/>im probationem dicitur: quod et si naturae diuinae
+            repu<lb ed="#S" n="40" break="no"/>gnet habere extensionem in se: non rmon repugnath
+            <lb ed="#S" n="41"/>naturae humanae assumptae: a qua christus dicitur homo
+            <lb ed="#S" n="42"/>et ex cuius quantitate dicitur magnus vel quantus in
+            genere<lb ed="#S" n="43" break="no"/>quaentitatis corporalis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3577">
+            ¶ Forte dicetur Gi christus est lon
+            <lb ed="#S" n="44"/>gus: tunc habet partes. et si habet partes est
+            compo<lb ed="#S" n="45" break="no"/>situs. cuius contrarium est dictum in primo articulo. et
+            <lb ed="#S" n="46"/>patet vltima consequentia quia omne habens partes est
+            compo<lb ed="#S" n="47" break="no"/>situm.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3588">
+            ¶ Secundo. quia esset diuisibilis. quia omne
+            <lb ed="#S" n="48"/>habens partes est diuisibile.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3593">
+            ¶ Respondetur. quod
+            cre<lb ed="#S" n="49" break="no"/>do catholice concedendum esse quod et praes habeat
+            <lb ed="#S" n="50"/>partes. quia ille habuit partes. habuit enim
+            <lb ed="#S" n="51"/>caput: manus: genas: oculos: latus sicut
+            ce<lb ed="#S" n="52" break="no"/>teri homines. et hoc ratione humanitatis
+            assun<lb ed="#S" n="53" break="no"/>sese sicut ergo habet duas naturas: ita habet
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>multas partes naturae humanae. Et ideo
+            ne<lb ed="#S" n="55" break="no"/>getur secunda consequentia: cum infert. quod est compositus
+            <lb ed="#S" n="56"/>non enim omne habens partes est compositum. sicut non
+            om<lb ed="#S" n="57" break="no"/>ne habens naturam humanam ers compositum.
+            <lb ed="#S" n="58"/>quia nec natura assumpta est suppositum. nec
+            <lb ed="#S" n="59"/>eius partes sunt suppositum.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3622">
+            ¶ Per illud idem
+            <lb ed="#S" n="60"/>patet ad secundum. quia neganda est consequentia. quia non
+            om<lb ed="#S" n="61" break="no"/>ne habens partes est diuisibile. potest enim aliquod
+            <lb ed="#S" n="62"/>habens partes non componi ex illis partibus.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3631">
+            ¶ Ad
+            <lb ed="#S" n="63"/>tertium consequens cum infertr. quod christus esset substantia
+            corpo<lb ed="#S" n="64" break="no"/>rea. potest dici. quod illa definitio est definitio
+            ab<lb ed="#S" n="65" break="no"/>stracti. scilicet corpereitatis. et non concreti. et sic
+            nega<lb ed="#S" n="66" break="no"/>returconsequentia. quia licet christus sit suppositum habens
+            corpo<lb ed="#S" n="67" break="no"/>reitatem: tamen non est corporeitas. sicut non est
+            huma<lb ed="#S" n="68" break="no"/>nitas.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3647">
+            ¶ Secundo modo dicitur. quia consequentes non est
+            mul<lb ed="#S" n="69" break="no"/>tum consuetum: ne aequiuocatio in intellectu
+            <lb ed="#S" n="70"/>faciat obscuritatem potest distingui
+            con<lb ed="#S" n="71" break="no"/>sequens. christus est substantia corporea. quia vel intel
+            <lb ed="#S" n="72"/>ligiturconcretiue. quod est substantia habens corpore
+            <lb ed="#S" n="73"/>itatem. et tunc consequentia est bona. et antecedens verum. sicut
+            eti<lb ed="#S" n="74" break="no"/>am est substantia habens humanitatem.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3664">
+            ¶ Ul
+            <lb ed="#S" n="75"/>intelligitur abstractiue. vt sic est substantia corpea
+            <lb ed="#S" n="76"/>id est. quod est substantia quae est corporeitas. et sicut
+            ne<lb ed="#S" n="77" break="no"/>getur consequentia. quia sicut non est humanitas: ita non
+            <lb ed="#S" n="78"/>est corporeitas.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3675">
+            ¶ Ad im probationem consequentis
+            con<lb ed="#S" n="79" break="no"/>ceditur. quod christus in re est substantia incorporea. immo est in
+            <lb ed="#S" n="80"/>corporeitas. Et non est inconueniens quod
+            incorpo<lb ed="#S" n="81" break="no"/>reitas sit suppositum habens corporeitatem. et sic
+            in<lb ed="#S" n="82" break="no"/>corporeitas verificatur de christo in recto. et
+            corpo<lb ed="#S" n="83" break="no"/>reitas in obliquo: scilicet mediante hoc verbo habere
+            <lb ed="#S" n="84"/>vel assumpsisse. et talia non sunt opposita.
+            be<lb ed="#S" n="85" break="no"/>ne enim stat quod incorporeitas assumat
+            corpeita<lb ed="#S" n="86" break="no"/>tem. sicut etiam diuina natura quae non est
+            humani<lb ed="#S" n="87" break="no"/>tas: humanitatem.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3697">
+            ¶ Ad confirmationem negetur
+            <lb ed="#S" n="88"/>prima consequentia. et ad probationem negetur illa quae
+            assu<lb ed="#S" n="89" break="no"/>mitur. scilicet quod omnio homo est compositus ex anima rationali et
+            <lb ed="#S" n="90"/>corpore.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3706">
+            ¶ Secundo dicitur quod illa de finitio non est
+            bo<lb ed="#S" n="91" break="no"/>na definitio causalis hominis. sed haec animal habens
+            <lb ed="#S" n="92"/>animam rationalem in corpore. non enim oportet ad hoc
+            <lb ed="#S" n="93"/>quod aliquid sit homo. ipsum esse conpositum. sed sufficit quod
+            <lb ed="#S" n="94"/>sua humanitas sic sit composita. et ideo definitio
+            <lb ed="#S" n="95"/>quae assumitur: non praecise est hominis. licet omnibus hominibus
+            <lb ed="#S" n="96"/>aliis a christo conueniat. sed est bona definitio
+            huma<lb ed="#S" n="97" break="no"/>nitatis.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3724">
+            ¶ Ad. viii. negetur maior siue prima pers
+            <lb ed="#S" n="98"/>antecedentis. quomodo enim esset in materia remota: cum
+            praedica<lb ed="#S" n="99" break="no"/>tum et subiectum supponunt pro eode? et sit vera.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3731">
+            ¶ Et
+            <lb ed="#S" n="100"/>ad probationem conceditur quod natura diuina et
+            hu<lb ed="#S" n="101" break="no"/>mus ex qui est corpus hominis: immo et tota
+            humani<lb ed="#S" n="102" break="no"/>tas bene sunt remota ab inuicem. et ergo haec
+            <lb ed="#S" n="103"/>est materia remota. diuinitas est
+            humani<lb ed="#S" n="104" break="no"/>tas. sicut etiam hec. anima est scientia. sed cum hoc
+            <lb ed="#S" n="105"/>stat quod haec non sit in materia remota. deus
+            <lb ed="#S" n="106"/>est homo. vbi concretam praedicatur de concreto.
+            sci<pb ed="#S" n="388-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>lice. deus est homo. sicut nec illa. scilicet anima est
+            <lb ed="#S" n="2"/>sciens.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3756">
+            ¶ Immo haec. deus est homo est in
+            <lb ed="#S" n="3"/>materia contingenti. et haec. Iesus est homo.
+            <lb ed="#S" n="4"/>est in materia naturali.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3763">
+            ¶ Ad confirmationem
+            <lb ed="#S" n="5"/>dicitur. quod omnes praedicationes de simplici
+            inhae<lb ed="#S" n="6" break="no"/>rentia: etiam si definitio praedicaretur de definito
+            <lb ed="#S" n="7"/>vel genus de specie reducuntur ad problema
+            acci<lb ed="#S" n="8" break="no"/>dentis. cuius est simplciter inesse vel praedicari de
+            <lb ed="#S" n="9"/>subiecto. Unde philosophus in. ii. topicorum vbi de
+            pro<lb ed="#S" n="10" break="no"/>blemate accidentis et de eius determinatione
+            <lb ed="#S" n="11"/>considerat: de omnibus illis determinat.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3781">
+            ¶ Et ex
+            <lb ed="#S" n="12"/>consequenti ista. deus est homo. est problema
+            acci<lb ed="#S" n="13" break="no"/>dentis: nec mirum. quia (vt dictum est) vere per
+            ac<lb ed="#S" n="14" break="no"/>cidens est. Immo etiam ista Iesus est homo. aua
+            <lb ed="#S" n="15"/>est in primo modo dicendi per se: est problema
+            acci<lb ed="#S" n="16" break="no"/>dentis: sicut et ista. homo est animal: cum sit de
+            <lb ed="#S" n="17"/>simplici inhaerentia.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3797">
+            ¶ Nec valet quod obiicitur
+            <lb ed="#S" n="18"/>homo est species substantiae. ergo non facit
+            problema<lb ed="#S" n="19" break="no"/>accidentis. cum omne praedicatum primae intentionis
+            <lb ed="#S" n="20"/>faciat problema accidentis. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2azuj-d1e3806">
+            ¶
+            Ra<lb ed="#S" n="21" break="no"/>tiones post oppositum illae auctores sunt pro
+            di<lb ed="#S" n="22" break="no"/>ctis in primis duobus articulis. Hoc de
+            quae<lb ed="#S" n="23" break="no"/>stione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

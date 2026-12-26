@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 8</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 8</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="45-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a2upwl"><!-- l1q8 -->
+        <head xml:id="mdiqss-a2upwl-Hd1e101">Quaestio 8</head>
+        <head xml:id="mdiqss-a2upwl-Hd1e103" type="question-title">Utrum Deus genuerit Deum</head>
+        <p xml:id="mdiqss-a2upwl-d1e106">
+          <lb ed="#S" n="43"/>OCtauo
+          queri<lb ed="#S" n="44" break="no"/>tur circa distinctionem quartam. vtrum
+          <lb ed="#S" n="45"/>deus genuerit deum.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e115">
+          ¶ Arguitur
+          pri<lb ed="#S" n="46" break="no"/>mo quod non. quia in diuinis non est generatio. igitur. consequentia
+          <lb ed="#S" n="47"/>tenet. et probatur antecedens primo. quia generatio est quadam
+          spe<lb ed="#S" n="48" break="no"/>cies mutationis: vte. v. philosoph. modo in diuinis
+          ne<lb ed="#S" n="49" break="no"/>quit esse mutatio. Malach. iii. Ego deus et
+          <lb ed="#S" n="50"/>non mutor. igitur ibi non est generatio.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e128">
+          ¶ Secundo sic
+          <lb ed="#S" n="51"/>Gener atio videtur solum ideo reperiri: quia species
+          ne<lb ed="#S" n="52" break="no"/>quit in indiuiduo perpetuari. Sed deus est aeter
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="53"/>nus. igitur. Maior patet. ii. de generatione. ca. penli
+          <lb ed="#S" n="54"/>vbi dicitur. quia corporalia nequeunt semper esse eadem
+          <lb ed="#S" n="55"/>numero: alio modo suppleuit esse deus: dans
+          <lb ed="#S" n="56"/>continuam generationem: vt maneant eadem in specie.
+          <lb ed="#S" n="57"/>Minor nota est quia aeternus pater: aeternus filius
+          <lb ed="#S" n="58"/>eternus spiritus sanctus.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e151">
+          ¶ Tertio. quia in
+          creatu<lb ed="#S" n="59" break="no"/>ris perfectioribus non inuenitur generatio. ergo nec in
+          <lb ed="#S" n="60"/>deo probatur consequentia. quia quanto creaturae fuerint
+          perfe<lb ed="#S" n="61" break="no"/>ctiores: tanto magis accedent ad dei
+          similitudi<lb ed="#S" n="62" break="no"/>nem. quod ergo ex maiori perfectione reperitur: non in eis:
+          <lb ed="#S" n="63"/>sed solum in inferioribus minus perfectis non debet
+          <lb ed="#S" n="64"/>reperiri in deo. et minor patet. quia angeli non
+          gene<lb ed="#S" n="65" break="no"/>rant.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e169">
+          ¶ Quarto. quia generatio videtur esse actus
+          me<lb ed="#S" n="66" break="no"/>dius: inter generantem et genitum. sed nihil
+          medi<lb ed="#S" n="67" break="no"/>at inter prem et filium ergo in diuinis non est
+          ge<lb ed="#S" n="68" break="no"/>neratio. Maior patet. quia est actus per quem filius
+          <lb ed="#S" n="69"/>exit de substantia patris. modo tale videtur esse medium
+          in<lb ed="#S" n="70" break="no"/>ter terminum a quo et terminum ad quem.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e182">
+          ¶
+          Quin<lb ed="#S" n="71" break="no"/>to si in diuinis sit generatio: vel generans generat
+          <lb ed="#S" n="72"/>essentiam: distinctam a sua. sed hoc non. quia sic
+          plu<lb ed="#S" n="73" break="no"/>res essent essentiae diuinae. vel generat praecise eandem
+          <lb ed="#S" n="74"/>essentiam: quae est ipsum. quod si sic: generaret seipsum:
+          con<lb ed="#S" n="75" break="no"/>tra beatum Aug. primo de tri. c. primo dicentem.
+          ni<lb ed="#S" n="76" break="no"/>hil generat seipsum. Uel generat aliquid aliud in
+          es<lb ed="#S" n="77" break="no"/>sentia eadem. et sic ibi esset compositio in genito:
+          <lb ed="#S" n="78"/>ex essentia quae est in patre: et ex eo quod in ea generatur
+          <lb ed="#S" n="79"/>scilicet filio. Uel simplciter nihil generat: et sic habetur
+          pro<lb ed="#S" n="80" break="no"/>positum.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e206">
+          ¶ Secundo principaliter arguitur sic. Aliquis
+          <lb ed="#S" n="81"/>deus non generat deum. et non nisi vnus est deus. ergo
+          nul<lb ed="#S" n="82" break="no"/>lus deus generat deum. Maior patet. quia aliquis
+          de<lb ed="#S" n="83" break="no"/>us est tota trinitas: pater: filius: et spiritus sctus: per magstere
+          <lb ed="#S" n="84"/>in litera. et ipse non genuit deum. quia est essentia diuina: qua
+          <lb ed="#S" n="85"/>non generat: nec gunatur. vt infra dicit magister di. quinta.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e219">
+          <lb ed="#S" n="86"/>¶ Confirmatur. quia demonstrando filium: iste deus non
+          <lb ed="#S" n="87"/>generat deum. igitur. minor patet Deuter. vi. Audi isrilis
+          <lb ed="#S" n="88"/>dominus des tuus vnus est.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e228">
+          ¶ Confirmatur. Si deus
+          genu<lb ed="#S" n="89" break="no"/>it deum. vel omnis. et hoc non. quia iam est hoc improbatum. vel
+          <lb ed="#S" n="90"/>nullus: et habetr propositum. vel aliquis deus genuit: et
+          a<lb ed="#S" n="91" break="no"/>liquis non genuit. et erunt plures dii.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e238">
+          ¶ Tertio sic.
+          <lb ed="#S" n="92"/>In omni generatione distinguitur generans a generato. igitur
+          <lb ed="#S" n="93"/>si deus generat deum: deus distinguitur a deo. et deus erit
+          <lb ed="#S" n="94"/>alius a deo. quod non conceditur.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e247">
+          ¶ Quarto per rationem
+          <lb ed="#S" n="95"/>magistri. Si deus genuit deum: vel genuit se deum:
+          <lb ed="#S" n="96"/>vel alium deum. sed nlo modorum. ergo etc. patet maior
+          <lb ed="#S" n="97"/>quia idem et diuersum sufficienter diuidunt ens. modo se est
+          <lb ed="#S" n="98"/>relatnm identitatis. et alius est relatum diunsitatis. ergo
+          <lb ed="#S" n="99"/>diuisio maioris est sufficiens. minor patet in litera. non enim
+          <lb ed="#S" n="100"/>genuit se. quia nihil generat seipsum: vt dictem est prius. nec
+          <lb ed="#S" n="101"/>alium. quia sic plures essent dii.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e265">
+          ¶ Confirmatur. quia alius
+          <lb ed="#S" n="102"/>videtur retrahere hunc terminum deus:
+          pradiun<lb ed="#S" n="103" break="no"/>cto notionali. scilicet pro persona. igitur vt sic haec erit
+          <lb ed="#S" n="104"/>vera. deus genuit alium deum. sic haec scilicet. deus
+          ge<lb ed="#S" n="105" break="no"/>nuitaliam personam: a persona generante.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e276">
+          ¶
+          Confir<pb ed="#S" n="46-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>matur iterum. vel li deus sumitur pro essentia: et sic
+          fal<lb ed="#S" n="2" break="no"/>sum erit quod deus genuerit deum. vel pro persona: sic
+          <lb ed="#S" n="3"/>verum videbitur: quod deus genuit alium dum. sicut
+          perso<lb ed="#S" n="4" break="no"/>na genuit aliam personam.
+        </p>
+        <p xml:id="mdiqss-a2upwl-d1e289">
+          ¶ Quinto sic. Si deus
+          <lb ed="#S" n="5"/>genuit deum: vel ergo deum qui e deus pater. et si sic. pater se
+          <lb ed="#S" n="6"/>ipsum genuisset. vel deum qui non est deus pater. ergo
+          <lb ed="#S" n="7"/>cum genuerit deum: genuit deum alium a deo patre.
+          <lb ed="#S" n="8"/>ergo erit vnus deus quae est pt. et alius deus genitus
+          <lb ed="#S" n="9"/>qui non est deus pater: a deo patre. et sic erunt duo
+          <lb ed="#S" n="10"/>dii. In op positum est magister in litera et
+          symbo<lb ed="#S" n="11" break="no"/>lum Nicenum: quod canit ecclesia. Deum de deo.
+          lu<lb ed="#S" n="12" break="no"/>men de lumine.
+          <lb ed="#S" n="13"/>In hac questione
+          <lb ed="#S" n="14"/><sic>aerunt</sic> tres articuli breues. Primus de eo quod
+          <lb ed="#S" n="15"/>tangitur in primo argumento. Secundus de quaesito.
+          <lb ed="#S" n="16"/>Tertius de modo soluendi paralogismos in
+          di<lb ed="#S" n="17" break="no"/>uinis.
+        </p>
+        <div xml:id="mdiqss-a2upwl-Dd1e321">
+          <head xml:id="mdiqss-a2upwl-Hd1e323">Articulus 1</head>
+          <p xml:id="mdiqss-a2upwl-d1e325">
+            ¶ Quo ad primum sciendum est secundum beatum
+            <lb ed="#S" n="18"/>Tho. circa hanc distinctionem. qui. prima. arter. primo
+            <lb ed="#S" n="19"/>quod cum non sit aliqua imperfectio in deo: sed summa
+            per<lb ed="#S" n="20" break="no"/>fectio. quicquid est perfectio simpliciter in creaturus:
+            <lb ed="#S" n="21"/>deo attribui potest. Et si aliquod praedicatum deo
+            at<lb ed="#S" n="22" break="no"/>tributum perfectionem importet vna cum
+            imperfe<lb ed="#S" n="23" break="no"/>ctione. hoc seclusa omni imperfectione solum potest in
+            <lb ed="#S" n="24"/>deo inueniri. Si vero nomen deo attribuarur:
+            <lb ed="#S" n="25"/>quod simpliter ab imperfectione suscipitur sicut esse
+            la<lb ed="#S" n="26" break="no"/>pidem: vel leonem. hoc deo attribuitur
+            metaphori<lb ed="#S" n="27" break="no"/>ce: et non iuxta suam primariam significationem
+            <lb ed="#S" n="28"/>conuenit tamen deo huiusmodi significatio
+            metapho<lb ed="#S" n="29" break="no"/>rica feedm aliquem modum multo eminentiorem: quam
+            fue<lb ed="#S" n="30" break="no"/>rit modus: in creatura inuentus a quae huiusmodi
+            metapho<lb ed="#S" n="31" break="no"/>rica sunitur. vt fortitudo maior in deo est seu in christo
+            <lb ed="#S" n="32"/>quam in leone vero.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e360">
+            ¶ Secundo est notam. quod nomina imponuntur
+            <lb ed="#S" n="33"/>proprie specialia: secundum rationem diturnae: quam habet specis. non
+            <lb ed="#S" n="34"/>atem secundum rationem generis.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e367">
+            ¶ Ex quibust sequitur quod dum genus
+            <lb ed="#S" n="35"/>imperfectionem denotauerit: et dfeintia perfectionem. si
+            <lb ed="#S" n="36"/>nomen impositum a dfemientia deo atterbuatur non erit secum
+            <lb ed="#S" n="37"/>id sumenda: quod est generis. sed secundum differentiam quae est
+            perfe<lb ed="#S" n="38" break="no"/>ctionis. vt cum scientia in genere sit habitus: qui acctens est
+            <lb ed="#S" n="39"/>non secundum hoc dicitur in deo scientia. sicet cum secundum differentiam hanc
+            <lb ed="#S" n="40"/>fuit scognitiuum certitudinaliter et sine
+            formidi<lb ed="#S" n="41" break="no"/>ne sic in deo dicitur scientia. Sic ecia generatio prout est species
+            <lb ed="#S" n="42"/>mutationis. dicit exitum de potentia ad actum et
+            ma<lb ed="#S" n="43" break="no"/>terialitatem in genito: et mulriplicationem et diuisio
+            <lb ed="#S" n="44"/>nem essentiae in diuersis suppositis: iuxta suam
+            significa<lb ed="#S" n="45" break="no"/>tionem genericam quare vt sic erit imperfectionis simpliciter. et
+            <lb ed="#S" n="46"/>per consequens non erit attribuenda deo. cum deus sit seper
+            pu<lb ed="#S" n="47" break="no"/>rissimus actus. Sed quo ad rationem completiuam
+            generati<lb ed="#S" n="48" break="no"/>onis quandam includit perfectionem scilicet acceptionem
+            es<lb ed="#S" n="49" break="no"/>sentiae ei communicatae in silitudine perfecta. saltem genera
+            <lb ed="#S" n="50"/>tio filii passiuem accepta. cus communicationem dicit:
+            si<lb ed="#S" n="51" break="no"/>acume sumatur et haec non sunt imperfectionis.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e406">
+            ¶ Ilo prae
+            <lb ed="#S" n="52"/>misso: erit conclusio inponsali. licet generatio in dinuis
+            effi<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>caci ratione naturaliter non possit probari: tamen simplic
+            <lb ed="#S" n="54"/>ter concedenda est a nobis. Prima pars patet per ea quae dicta
+            <lb ed="#S" n="55"/>sunt in. q 3. praecedente. quomodo in lumine naturali
+            tri<lb ed="#S" n="56" break="no"/>nitas in diuinis conuinci non possit: ratione
+            efficac<lb ed="#S" n="57" break="no"/>Secunda pars patet Esaye vlter. domino dicente. Numquid
+            <lb ed="#S" n="58"/>ego qui alios parere facio: ipse non pariam? etc.
+            <lb ed="#S" n="59"/>Item quia scriptra ponit ibi patres et filium. etc. Et haec de
+            <lb ed="#S" n="60"/>primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2upwl-Dd1e431">
+          <head xml:id="mdiqss-a2upwl-Hd1e433">Articulus 2</head>
+          <p xml:id="mdiqss-a2upwl-d1e435">
+            <lb ed="#S" n="61"/>Quantum ad secundum
+            <lb ed="#S" n="62"/>articulum. Sciendum est quod hoc nomen deus praesupponit
+            <lb ed="#S" n="63"/>essentiam. et supponit pro persona: et pro essentia
+            indistin<lb ed="#S" n="64" break="no"/>cte. Unde quandoque stat pro vna persona. vt cum dicius.
+            <lb ed="#S" n="65"/>deus est pater. vel deus generat. et etiam quandoque pro pluribus
+            <lb ed="#S" n="66"/>supponit personis. vt cum dixerimus: deus est tres
+            per<lb ed="#S" n="67" break="no"/>sonae. pro personis tamen. quia per se stat: et li deus
+            substanti<lb ed="#S" n="68" break="no"/>ue significat: primaria sua significatione stare
+            <lb ed="#S" n="69"/>videtur. pro essentia vero ratione diuinae simplicitatis.
+            <lb ed="#S" n="70"/>quia ibi non est distinctio nature: supponit. ab eo
+            <lb ed="#S" n="71"/>quod per naturam est suppositatum.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e461">
+            ¶ Per hoc ponitur
+            con<lb ed="#S" n="72" break="no"/>clusio responsali. quod haec est simpliciter vera: deus generat deum
+            <lb ed="#S" n="73"/>patet per rationem post oppositum. quia persona patris quae
+            <lb ed="#S" n="74"/>est deus: generat personam filii quae est deus. Secundo. quia
+            <lb ed="#S" n="75"/>perfectissimus actus est summe sui communicatiuus. et non
+            <lb ed="#S" n="76"/>in creatura. ergo in persona diuina. patet maior. quia de
+            ratio<lb ed="#S" n="77" break="no"/>ne actus est agere: et se communicare. patet minor. quia
+            cre<lb ed="#S" n="78" break="no"/>atura non eandem cum deo naturam habet. ergo ad eam
+            <lb ed="#S" n="79"/>non erit diuinae naturae summa communicatio. quia eam
+            crea<lb ed="#S" n="80" break="no"/>tura non habet. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2upwl-Dd1e484">
+          <head xml:id="mdiqss-a2upwl-Hd1e486">Articulus 3</head>
+          <head xml:id="mdiqss-a2upwl-Hd1e488" type="question-title">De modo solvendi paralogismos in divinis</head>
+          <p xml:id="mdiqss-a2upwl-d1e491">
+            <lb ed="#S" n="81"/>Quo ad tertium
+            ar<lb ed="#S" n="82" break="no"/>ticulum est sciendum: quod venerabilis Ansel. li. suo de
+            <lb ed="#S" n="83"/>proces scilieilicic. ii. in sententia dicit. Cauendum est in paralogismn
+            <lb ed="#S" n="84"/>terminorum diuinorum. ne ex essentiae summa
+            simplici<lb ed="#S" n="85" break="no"/>tate concedatur vel infra tur consequens: repugnans
+            per<lb ed="#S" n="86" break="no"/>sonarum pluralitati et etiam econtra ne ex personarum
+            plali<lb ed="#S" n="87" break="no"/>tate concedatur: vel inferatur consequens essentiae
+            simplicita<lb ed="#S" n="88" break="no"/>ti repugnans. Unde propter primum illud est argumentum
+            <lb ed="#S" n="89"/>sophisticum. omnis pater in diuinis generat. et essentia
+            di<lb ed="#S" n="90" break="no"/>uina est pater in diuinis. ergo diuina essentia generat. Nam
+            <lb ed="#S" n="91"/>si valeret ex pluralitate personarum inferenda veniret
+            <lb ed="#S" n="92"/>essentiarum diuinarum plalitas. si enim essentia generaret
+            <lb ed="#S" n="93"/>et non scipam. quia nihil seipsum producm in esse: generaret
+            <lb ed="#S" n="94"/>aliam essentiam et sic parres essent esntiae diuinae. Eodem
+            <lb ed="#S" n="95"/>modo non valeret econtra arguendo. haec essentia diuina
+            <lb ed="#S" n="96"/>est pater et hec essentia diuina est filius in dinis. ergo filius in
+            <lb ed="#S" n="97"/>diuinis est pater. Ibi enim ex essentiae vnitate interimitur
+            <lb ed="#S" n="98"/>personarum pluralitas. Ubicumque ergo sic obuiat
+            re<lb ed="#S" n="99" break="no"/>lationis op positio: quae ex vnitate essentiae
+            interimi<lb ed="#S" n="100" break="no"/>tur personarum pluralitas. vel ex personarum praelalitate
+            <lb ed="#S" n="101"/>essentie vnitas. ipsum argumentum non valet.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e539">
+            <lb ed="#S" n="102"/>¶ Secundo est notandum. quod duo sunt
+            mo<lb ed="#S" n="103" break="no"/>di generales exprimendi defectus parato gaictr
+            <pb ed="#S" n="46-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>morum peccantium in materia trinitatis.
+            Pri<lb ed="#S" n="2" break="no"/>mus er: quando in terminis communibus praemissa
+            vnium<lb ed="#S" n="3" break="no"/>salis non habet vere dici de omni: si fuerit affirmatiua.
+            <lb ed="#S" n="4"/>aut vere dici de nullo: si sit negatiua.
+            Exem<lb ed="#S" n="5" break="no"/>plum de affirmatiuis. Omnis essentia diuina est pater
+            <lb ed="#S" n="6"/>Haec quamuis secundum communem loquendi modum videatur
+            <lb ed="#S" n="7"/>esse de omni. non tamen habet vere dici de omni. cum aliquod
+            <lb ed="#S" n="8"/>sit subiecti suppositum: de quo praedicatum non vere
+            di<lb ed="#S" n="9" break="no"/>catur. puta filius vel spiritus sanctus. Eodem modo in
+            <lb ed="#S" n="10"/>aliis. Omnis patr in diuis generat: non habet dici
+            ve<lb ed="#S" n="11" break="no"/>re de omni. Nam de essentia dicitur subiectum: de qua
+            <lb ed="#S" n="12"/>non dicitur praedicatum. essentia enim non generat. nec
+            pro<lb ed="#S" n="13" break="no"/>positio denotat: quod praedicatum dicatur de essentia.
+            <lb ed="#S" n="14"/>Eodem modo est in dici de nullo. vt si dicatur.
+            nul<lb ed="#S" n="15" break="no"/>lus filius in diuinis est pater. quod non sit sufficiens
+            <lb ed="#S" n="16"/>dici de nullo. propositio enim non denotat hoc: quod de
+            <lb ed="#S" n="17"/>essentia negetur pater de qua tamen dicitur subiectum. Per hoc
+            <lb ed="#S" n="18"/>multi soluuntur paralogismi. vt hic. omnis essentia
+            <lb ed="#S" n="19"/>diuina est pater. dei filius est essentia diuina.
+            <lb ed="#S" n="20"/>ergo dei filius est pater. Et hic. Omnis pater in diuinis
+            <lb ed="#S" n="21"/>generat. et essentia diuina est pater in diuinis. igitur
+            <lb ed="#S" n="22"/>essentia diuina generat. In omnibus talibus est
+            falla<lb ed="#S" n="23" break="no"/>cia accidentis. maiores enim ipsorum non sunt
+            perfe<lb ed="#S" n="24" break="no"/>cte vnum sales. ideoque in ipsis non est verum
+            dici<lb ed="#S" n="25" break="no"/>de omni. Similiter et in negatiuis. Nulla essentia
+            di<lb ed="#S" n="26" break="no"/>uina generat. omnis pater in diuinis est essentia diuina. igitur
+            <lb ed="#S" n="27"/>nullus pater in diuinis generat. In maiori non est
+            <lb ed="#S" n="28"/>verum dici de nullo. quaere non valebit syllogismus
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e611">
+            <lb ed="#S" n="29"/>¶ Ex hoc secundo diceretur. quod omnes syllogismi
+            omni<lb ed="#S" n="30" break="no"/>um figurarum tenent etiam in diuinis terminis:
+            <lb ed="#S" n="31"/>dummodo fiat debita distributio: in praemissa
+            re<lb ed="#S" n="32" break="no"/>gulante syllogismum. ita quod in ea sit verum
+            dici<lb ed="#S" n="33" break="no"/>de omni. vel verum dici de nullo. quia sic videbitur
+            <lb ed="#S" n="34"/>non reperiri instantia. Sed diceret aliquis. qualia
+            <lb ed="#S" n="35"/>erunt illa signa. etc. Respondetur quod illa. scilicet. Omne
+            <lb ed="#S" n="36"/>quod est. nihil quod est. omnes res quae sunt. nullae res
+            <lb ed="#S" n="37"/>quae sunt. Uel haec. Omne idem. omnes res eedem
+            <lb ed="#S" n="38"/>nihil idem. nuliae res eaedem.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e636">
+            ¶ Sed si contradiceret quis
+            <lb ed="#S" n="39"/>Uidetur quod etiam cum illam vniuersaliter non teneant. non
+            <lb ed="#S" n="40"/>enim sequitur. Omne illud quod generat: generat. sed
+            <lb ed="#S" n="41"/>omne illud quod est essentia diuina: est illud quod
+            <lb ed="#S" n="42"/>generat. ergo omne illud quod est essentia diuina:
+            <lb ed="#S" n="43"/>generat. vt notum est.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e649">
+            ¶ Secundo diceret. quod omnes
+            <lb ed="#S" n="44"/>perfectas et debitas arguendi formas syllogisti
+            <lb ed="#S" n="45"/>cas tradidit Aristoteles. et tamen illis numquaem vsus
+            <lb ed="#S" n="46"/>est signis. sed aliis. scilicet omnis. nullus. vt patet
+            per<lb ed="#S" n="47" break="no"/>totum librum priorum.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e660">
+            ¶ Respondetur ad primum.
+            conceden<lb ed="#S" n="48" break="no"/>do huiusmodi formam non valere. nec ibi debite
+            ar<lb ed="#S" n="49" break="no"/>guitur per dicta signa. licet enim ibi ponantur illi
+            ter<lb ed="#S" n="50" break="no"/>mini. scilicet illud quod. ipsi tamen ponuntur vt partes
+            sub<lb ed="#S" n="51" break="no"/>iecti: non vt distribuentia. quare adhuc talis non
+            <lb ed="#S" n="52"/>erit complete de omni. Unde si diceretur. Omne quod
+            <lb ed="#S" n="53"/>est illud quod generat: generat. vel etiam omne idem
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>illi quod generat: generat. etc. discunsus fieret
+            bo<lb ed="#S" n="55" break="no"/>nus. sed maior falsa pro essentia.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e682">
+            ¶ Forte dicetur
+            <lb ed="#S" n="56"/>quod sit idem dicere. Omne quod est essentia: et omnis
+            <lb ed="#S" n="57"/>essentia. ergo si primum facit propositionem vere de omni
+            <lb ed="#S" n="58"/>etiam hoc faciet secundum. consequentia nota est. et antecedens
+            pro<lb ed="#S" n="59" break="no"/>batur. quia dicere. Omne quod est essentia. valet idem
+            <lb ed="#S" n="60"/>dicere. omne ens quod est essentia. modo ens quod
+            <lb ed="#S" n="61"/>est essentia: et essentia conuertuntur. Tum quia
+            <lb ed="#S" n="62"/>vnum aliter de se verificantur. tum quia ens est
+            neutri<lb ed="#S" n="63" break="no"/>us generis in grammatica. ideo pro essentia
+            so<lb ed="#S" n="64" break="no"/>nat. et in diuinis non sunt plra entia: sicut nec
+            plu<lb ed="#S" n="65" break="no"/>res essentiae.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e706">
+            ¶ Respondetur quod quicquid sit de isto
+            con<lb ed="#S" n="66" break="no"/>sequente vltimo: quod ibi falsum assumitur: cum dicitur
+            <lb ed="#S" n="67"/>quod haec scilicet. omne quod est. valeat tantum vt omne
+            <lb ed="#S" n="68"/>ens quod est. quia li ens habet rationem partis subiecti. sed
+            li<lb ed="#S" n="69" break="no"/>omne quod est: habet rationem puri signi: facientis verum
+            <lb ed="#S" n="70"/>dici de omni. distribuit enim terminum cui
+            addi<lb ed="#S" n="71" break="no"/>tur: pro omni eo de quo dicitur respectu copulae. Ta
+            <lb ed="#S" n="72"/>le etiam signum est apud animam incomplexum: quamuis
+            <lb ed="#S" n="73"/>in voce non habeamus incomplexum ei correspondens
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e726">
+            <lb ed="#S" n="74"/>¶ Ad secundum quod Aristoteles nesciuit: huiusmodi
+            tri<lb ed="#S" n="75" break="no"/>nitatis mysterium. et ideo vsus est signis
+            consue<lb ed="#S" n="76" break="no"/>tis. Uel melius. quod Aristoteles non expresse
+            communie<lb ed="#S" n="77" break="no"/>vtitur illis signis. scilicet omnis nullus. sed potius istis scilicet
+            <lb ed="#S" n="78"/>si a omni ei in quo est b. et b omni ei in quo est
+            <lb ed="#S" n="79"/>c. Et per illa signa sic expressa circumloquitur et
+            intel<lb ed="#S" n="80" break="no"/>ligit signa: vera dici de omni facientia: et etiam
+            <lb ed="#S" n="81"/>verum dici de nullo. Tertio proporcionabiliter
+            <lb ed="#S" n="82"/>diceretur. quod simile esset in syllogismo expositorio
+            <lb ed="#S" n="83"/>videlicet quod sit bonus: inquantum regulatur per huiusmodi
+            <lb ed="#S" n="84"/>signa. puta quod a termino singulariter tento sit
+            <lb ed="#S" n="85"/>bona consequentia: ad ipsum sumptum cum huiusmodi
+            <lb ed="#S" n="86"/>dici de omni. vt haec essentia diuina est pater. si
+            de<lb ed="#S" n="87" break="no"/>bet ex ea fieri illatio: oportet quod accipiatur loco
+            <lb ed="#S" n="88"/>istius. omne quod est haec essentia dina: est pater. vel ex
+            <lb ed="#S" n="89"/>pressius vt alim etiam in plurali numero dicunt.
+            <lb ed="#S" n="90"/>et omnes res quae sunt haec essentia dina: sunt pater
+            <lb ed="#S" n="91"/>vel etiam in singulari. Omnis res quae est haec
+            essen<lb ed="#S" n="92" break="no"/>tia diuina est pater. et nullae res sunt haec essentia
+            <lb ed="#S" n="93"/>diuina: quin ipse sint pater. Alio modo dicunt
+            a<lb ed="#S" n="94" break="no"/>lii. quod huiusmodi syllogismi valent: cum signis communibo
+            <lb ed="#S" n="95"/>dummodo debite subsumatur: sub distributione
+            maio<lb ed="#S" n="96" break="no"/>ris. Unde dicunt quod illa sit de omni: in quae subiectum ex
+            <lb ed="#S" n="97"/>vi setmonis pro nullo supponere denotatur: quin
+            <lb ed="#S" n="98"/>praedicatum conueniat eidem. sed non oporteat: quod
+            conue<lb ed="#S" n="99" break="no"/>niat omni illi: quod res significata fuerit per
+            subie<lb ed="#S" n="100" break="no"/>ctum. Nec feper propositio illud dinotat. vnde haec
+            <lb ed="#S" n="101"/>Omnis diuinitas est pater. est vniuersalis: et de omni. et si non
+            <lb ed="#S" n="102"/>nisi vnam habeat singularem: hanc scilicet. haec
+            di<lb ed="#S" n="103" break="no"/>uinitas communis est pater. Et quando obiicitur. quod filius
+            <lb ed="#S" n="104"/>sit diuinitas. respondent quod bhoc sit verum. sed pro filio
+            <lb ed="#S" n="105"/>non steterit subiectum in maiore. nec pro aliqua
+            per<lb ed="#S" n="106" break="no"/>sona inquantum talis. sed pro essentia absolute.
+            <pb ed="#S" n="47-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Similiter haec. Omne illud quod est pater est
+            <lb ed="#S" n="2"/>pater. subiectum non supponit pro filio. licet filius
+            <lb ed="#S" n="3"/>sit illud ens: quod est pater. Nam maior illa
+            ve<lb ed="#S" n="4" break="no"/>ra non esset: si subiectum supponeret pro filio. Et
+            <lb ed="#S" n="5"/>ideo si filius subsumatur: filius est illud ens quod
+            <lb ed="#S" n="6"/>est pater. vera est minor. sed syllogismus non est
+            <lb ed="#S" n="7"/>bo nus. quia sub distributione maioris non fit
+            sub<lb ed="#S" n="8" break="no"/>sumptio in minore. Forte dices. Omne illud
+            <lb ed="#S" n="9"/>quod est pater est pater. sed omne illud quod est
+            es<lb ed="#S" n="10" break="no"/>sentia: est illud quod est pater. Nonne hoc fit debita
+            <lb ed="#S" n="11"/>subsumptio. Rno quod non. quia in maiore est
+            distri<lb ed="#S" n="12" break="no"/>butio tantum modo pro patre. et in minore est
+            sub<lb ed="#S" n="13" break="no"/>sumptio pro tribus personis. sicut si li quilibet
+            restrin<lb ed="#S" n="14" break="no"/>geret ad masculos. vt quidam in alia scientia
+            di<lb ed="#S" n="15" break="no"/>cunt. et diceretur sic. qualibet homo est mulier. et
+            om<lb ed="#S" n="16" break="no"/>ne animal rationale est homo. patet quod syllogismus
+            <lb ed="#S" n="17"/>non valeret: propter subsumptionem excedentem
+            <lb ed="#S" n="18"/>distributionem maioris. Item modus secundum adam
+            <lb ed="#S" n="19"/>est subtilis. sed ego non bene intelligo eum. nec est
+            <lb ed="#S" n="20"/>communis. Immo veritatem dicendo. si ego
+            di<lb ed="#S" n="21" break="no"/>cerem. omnis essentia diuina est substantia: seu est
+            per<lb ed="#S" n="22" break="no"/>sona. constat quod ibi essentia supponeret pro
+            tri<lb ed="#S" n="23" break="no"/>bus personis. Similiter si dicerem: in propositione
+            fal<lb ed="#S" n="24" break="no"/>sa. Omnis essentia diuina est lignum. quare
+            <lb ed="#S" n="25"/>ergo non etiam sic supponit in ista: omnis essentia
+            <lb ed="#S" n="26"/>est pater. quid enim restringit illum terminum
+            es<lb ed="#S" n="27" break="no"/>sentia. Uerum est quod Adam diceret. quod.
+            distri<lb ed="#S" n="28" break="no"/>butio sit solum pro re absoluta: et non pro persona
+            <lb ed="#S" n="29"/>Sed tunc satis est mirandum: quomodo terminus
+            <lb ed="#S" n="30"/>distribuatur pro re absoluta: et non pro persona. et
+            <lb ed="#S" n="31"/>tamen illa res absoluta est eadem personae. si enim
+            <lb ed="#S" n="32"/>socrates sedeat. et distributio fiat pro socrate:
+            <lb ed="#S" n="33"/>etiam fit pro sedente. Studiosus tamen ex his
+            eli<lb ed="#S" n="34" break="no"/>gat modum magis placentem ei. Ego sto in
+            pri<lb ed="#S" n="35" break="no"/>mo. Hoc de tertio articulo. Similia dicta sunt
+            <lb ed="#S" n="36"/>supra. q. vi. in solutione quaerti argumenti.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e883">
+            ¶ Ad
+            <lb ed="#S" n="37"/>rationes principales.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e888">
+            ¶ Ad primam: negetur antecedens. et
+            <lb ed="#S" n="38"/>ad probationem per dicta primi articuli. quod huiusmodi
+            <lb ed="#S" n="39"/>termini. scilicet generatio: scientia. etc. qui deo attribuuntur:
+            <lb ed="#S" n="40"/>circunscriptis imperfectionibus attribuunr ei. nam
+            <lb ed="#S" n="41"/>scientia dei non est habitus: vel qualitas. sed
+            cer<lb ed="#S" n="42" break="no"/>ta cognitio. Similiter diuina generatio est: non
+            <lb ed="#S" n="43"/>eius mutatio: sed productio filii secludens
+            soli<lb ed="#S" n="44" break="no"/>tudinem. quae productio est perfectionis. scilicet acceptio
+            fi<lb ed="#S" n="45" break="no"/>lii in omnimoda similitudine essentiae patris. et
+            <lb ed="#S" n="46"/>haec est absque mutatione.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e910">
+            ¶ Ad secundam quod
+            <lb ed="#S" n="47"/>in creaturis in quibus est generatio:
+            imperfe<lb ed="#S" n="48" break="no"/>ctionem includens ordinata est generatio: in speciei
+            <lb ed="#S" n="49"/>perpetuationem. quae non proprie in indiuiduo
+            cre<lb ed="#S" n="50" break="no"/>ato esse potest. Sed in deo vbi est
+            perfectissi<lb ed="#S" n="51" break="no"/>ma generatio: quia alterius personae productio a
+            perso<lb ed="#S" n="52" break="no"/>na patris in eadem omnimode substantia est generatio
+            <lb ed="#S" n="53"/>ex perfectissima perfectione diuinatis. in quae non
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>esse debent nec esse potest solitudo suppositi. nec
+            <lb ed="#S" n="55"/>essentiarum multitudo.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e934">
+            ¶ Ad tertiam: negando
+            <lb ed="#S" n="56"/>consequentiam. quia generatio plurium suppositorum in eaud
+            <lb ed="#S" n="57"/>essentia in nullo nisi in solo deo potest
+            reperi<lb ed="#S" n="58" break="no"/>ri. generatio autem imperfecta et imperfectionem
+            inclu<lb ed="#S" n="59" break="no"/>dens est in creaturis inferioribus ratione
+            indigen<lb ed="#S" n="60" break="no"/>tiae: quam non habent creaturae perfectiores. ergo in
+            <lb ed="#S" n="61"/>ipsis non est aliqua generatio subalis. puta in angel
+            <lb ed="#S" n="62"/>etc.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e952">
+            ¶ Ad quartam. In creaturis vbi in
+            geni<lb ed="#S" n="63" break="no"/>to fuerit ex materia et forma compositio:
+            gene<lb ed="#S" n="64" break="no"/>ratio aliqui modo mediat inter generantem: tamn
+            <lb ed="#S" n="65"/>quam causam efficientem a qua fit generatio: et
+            geni<lb ed="#S" n="66" break="no"/>tum tanquam terminum ad quem generatio vadit.
+            <lb ed="#S" n="67"/>sed haec generatio imperfectionis est: et in diuinis
+            <lb ed="#S" n="68"/>non habet locum sed ibi generatio non addit aliquid
+            <lb ed="#S" n="69"/>essentiae diuinae in persona genita: per quod
+            distin<lb ed="#S" n="70" break="no"/>guatur a generante. sed ex ipso quod accipit a
+            ge<lb ed="#S" n="71" break="no"/>nerante: proprietate personali esse ab ipso
+            generan<lb ed="#S" n="72" break="no"/>te: distinguitur scilicet filiatione quae est eadem essentia.
+            <lb ed="#S" n="73"/>vt dictum est in quaestione de trinitate personarum.
+            <lb ed="#S" n="74"/>et ideo nulla est ibi compositio.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e981">
+            ¶ Ad quintam
+            ne<lb ed="#S" n="75" break="no"/>getur diuisio. non enim generat essentiam: nec
+            ali<lb ed="#S" n="76" break="no"/>quid additum essentiae: nec aliquid aliud. sed
+            pa<lb ed="#S" n="77" break="no"/>ter generans generat alium: scilicet filium. cui communicat totum
+            <lb ed="#S" n="78"/>suum perfectum esse. et sic cessat omnis compositio. genera
+            <lb ed="#S" n="79"/>tur enim persona filii: proprietate filiationis. quae non
+            <lb ed="#S" n="80"/>distinguitur ab essentia: nisi formaliter. prout
+            <lb ed="#S" n="81"/>supra dictum est.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e1000">
+            ¶ Ald secundam rationem principalem
+            <lb ed="#S" n="82"/>cum dicitur. Aliquis deus non genuit deum. dicunt
+            <lb ed="#S" n="83"/>Occam et Petris aureoli. di. iiii. q. i. et adam
+            <lb ed="#S" n="84"/>di. xxxiii. q. ii. quod illa de vi sermonis sit vera. quia
+            <lb ed="#S" n="85"/>filius non genuit deum: nec spiritus sanctus. etiam si
+            <lb ed="#S" n="86"/>deus teneatur essentialiter: iterum deus non
+            ge<lb ed="#S" n="87" break="no"/>nuit deum: cum essentia non generat. Eodem modo
+            con<lb ed="#S" n="88" break="no"/>cedendae essent hae de vi secuiusmodis. deus non est
+            <lb ed="#S" n="89"/>pater. deus non est filius. tenendo li deus a parte
+            sub<lb ed="#S" n="90" break="no"/>iecti personaliter. Sed vt dicunt: ecclesia nullam
+            <lb ed="#S" n="91"/>earum admittit: ad vitandas haereticorum
+            versu<lb ed="#S" n="92" break="no"/>cias: coram simplicibus. qui in eodem sensu vtuntur
+            <lb ed="#S" n="93"/>indefinitis et vnum salibus. scilicet istis. deus non
+            ge<lb ed="#S" n="94" break="no"/>nuit deum. et nullus deus genuit deum. deus non est
+            <lb ed="#S" n="95"/>pater. et nullus deus est pater. De quo est Aug.
+            <lb ed="#S" n="96"/>exemplum. si quareretur vtrum columba furit in arca noe
+            <lb ed="#S" n="97"/>et diceretur: quod columba non fuit ibi. intelligeretur.
+            <lb ed="#S" n="98"/>quasi nulla columba ibidem fuisset. non de vi
+            vo<lb ed="#S" n="99" break="no"/>cis: sed ex vsus ipsius accomodatione. Et ergo vt
+            <lb ed="#S" n="100"/>sic negetur maior. non quia falsa: sed quia in
+            sim<lb ed="#S" n="101" break="no"/>plicium auribus male sonans eam vniuersaliter
+            su<lb ed="#S" n="102" break="no"/>mentium. Forte replicabitur. ergo maior est vera.
+            <lb ed="#S" n="103"/>et similiter minor vera. scilicet quod nonnisi vnus sit deus.
+            se<lb ed="#S" n="104" break="no"/>quitur ergo: quod de vi sermonis haec eritvra: scilicet
+            <lb ed="#S" n="105"/>nullus deus genuit deum. Respondetur:
+            negan<lb ed="#S" n="106" break="no"/>do discursum. quia li deus in maiore et
+            con<pb ed="#S" n="47-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>clusione stat pro personis: et non notionaliter. et
+            <lb ed="#S" n="2"/>in minore stat essentialiter. sic que aequocatio
+            im<lb ed="#S" n="3" break="no"/>pedit consequentiam. minor enim ssili deus teneretur
+            per<lb ed="#S" n="4" break="no"/>sonaliter) falsa esset. vt si diceretur: quod non sit nisi
+            <lb ed="#S" n="5"/>vnus deus: sic intelligendo quod non sit nisi vna
+            per<lb ed="#S" n="6" break="no"/>sona diuina: seu quod nonisi vnicum sit
+            supposi<lb ed="#S" n="7" break="no"/>tum diuinum. Unde valebit in sententia istum
+            paralogis<lb ed="#S" n="8" break="no"/>mum. Aliquod suppositum diuinum non genuit
+            de<lb ed="#S" n="9" break="no"/>um. et non est nisi vna deitas. ergo nullum
+            supposi<lb ed="#S" n="10" break="no"/>tum diuinum genuit deum. Eodem modo non valeret:
+            <lb ed="#S" n="11"/>sili deum in ambabus praemissis teneretur
+            essentia<lb ed="#S" n="12" break="no"/>liter. sicut non sequitur: deitas non genuit deum. et non
+            <lb ed="#S" n="13"/>est nisi vna deitas. ergo nullum suppositum
+            diui<lb ed="#S" n="14" break="no"/>num genuit deum. Per illud patet: quid sit dicendum.
+            <lb ed="#S" n="15"/>si sic argueretur. Si deus genuit deum: vel
+            er<lb ed="#S" n="16" break="no"/>go omnis deus genuit deum. vel aliquis deus
+            ge<lb ed="#S" n="17" break="no"/>nuit deum. et aliquis deus non genuit deum. vel
+            <lb ed="#S" n="18"/>nullus deus genuit deum. dicendum quod secunda pars
+            <lb ed="#S" n="19"/>de vi sermonis vera sit. vt dictum est: et diuisio
+            <lb ed="#S" n="20"/>bona. quam tamen propter causam dictam sine
+            distincti<lb ed="#S" n="21" break="no"/>one ecclesia non admittit. non quasi secunda pars
+            <lb ed="#S" n="22"/>sit falsa: sed quia coram simplicibus errorinis
+            occasi<lb ed="#S" n="23" break="no"/>onem facile induceret. Et si obiiciatur. quod alia
+            me<lb ed="#S" n="24" break="no"/>lior diuisio fieri non possit. Dicatur negando.
+            <lb ed="#S" n="25"/>Nam explicando terminos sic. ergo vel aliqua
+            per<lb ed="#S" n="26" break="no"/>sona diuina genuit deum. et aliquae persona quae
+            de<lb ed="#S" n="27" break="no"/>us est: non genuit deum. et illa est vera.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e1117">
+            ¶ Ad
+            ter<lb ed="#S" n="28" break="no"/>tiam. concessa maiore negetur consequentia. licet enim pater
+            di<lb ed="#S" n="29" break="no"/>stinguatur filio: non tamen sequitur. quod ergo deus sit
+            ali<lb ed="#S" n="30" break="no"/>us a deo. quemadmodum tamen homo generatus est alius
+            <lb ed="#S" n="31"/>ab homine generante. vte ex dictis.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e1128">
+            ¶ Ad quartam
+            <lb ed="#S" n="32"/>respondet magister. negando consequentiam. quia falsum est consequentes
+            <lb ed="#S" n="33"/>pro vtraque partium. Falsum enim est quod deus
+            genu<lb ed="#S" n="34" break="no"/>it se deum. quia cum se sit pronomen reciprocum:
+            sen<lb ed="#S" n="35" break="no"/>sus esset. quod pat generans seipsum generaret. Est et
+            se<lb ed="#S" n="36" break="no"/>cunda falsa. scilicet deus pater genuit alium deum.
+            <lb ed="#S" n="37"/>cum li alium sit relatiuum diuersitatis: et additur
+            <lb ed="#S" n="38"/>Huic quod est deum. nomin scilicet essentiali. fieret
+            sen<lb ed="#S" n="39" break="no"/>sus. quod genuisset alium deus in essentia. Et
+            er<lb ed="#S" n="40" break="no"/>go non genuit se deum eundem in persona. nec alium
+            <lb ed="#S" n="41"/>deum genuit in essentia. sed bene econtra
+            genu<lb ed="#S" n="42" break="no"/>it non eundem. sed alium in persona: et eundem in
+            es<lb ed="#S" n="43" break="no"/>sentia.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e1157">
+            ¶ Ad confirmationem. quod li alius importat
+            <lb ed="#S" n="44"/>distinctionem in communi seu generali. quando itaque additur
+            <lb ed="#S" n="45"/>termino personali: importat distinctionem
+            perso<lb ed="#S" n="46" break="no"/>nalem. quando termino essentiali importabit
+            diuer<lb ed="#S" n="47" break="no"/>sitatem essentiae. cum ergo li deus sit terminus essentialis:
+            <lb ed="#S" n="48"/>sensus fieret. quod generaret aliam essentiam quae esset deis
+            <lb ed="#S" n="49"/>Per idem patet ad aliam confirmationem. quando. scilicet li deum
+            <lb ed="#S" n="50"/>a parte subiecti capitur personaliter: et tamen a parte
+            predi<lb ed="#S" n="51" break="no"/>cati capitur essentialiter: ideoque vt sic erit falsa.
+          </p>
+          <p xml:id="mdiqss-a2upwl-d1e1177">
+            <lb ed="#S" n="52"/>¶ Ad quintam respondet magister: distinguendo hanc: deus
+            <lb ed="#S" n="53"/>genuit deum: quae non est deus pater. quia si intelligatur sic:
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>genuit deum filium: quinon est pater. qui tamen pater est
+            <lb ed="#S" n="55"/>deus. est sensus diuisus et verus. Alio
+            mo<lb ed="#S" n="56" break="no"/>do sic. genuit deum qui non est deus qui est patr. et
+            <lb ed="#S" n="57"/>hic sensus est compositus et falsus. Auctoritas
+            <lb ed="#S" n="58"/>post oppositum est pro dictis in secundo articulo
+            <lb ed="#S" n="59"/>Haec pe quaestione octaua.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

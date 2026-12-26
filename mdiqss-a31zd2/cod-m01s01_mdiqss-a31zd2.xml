@@ -1,0 +1,885 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 16</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 16</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="72-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a31zd2"><!-- l1q16 -->
+        <head xml:id="mdiqss-a31zd2-Hd1e101">Quaestio 16</head>
+        <head xml:id="mdiqss-a31zd2-Hd1e103" type="question-title">Utrum processio Spiritus Sancti, quae non est generatio, realiter differat a generatione Filii</head>
+        <p xml:id="mdiqss-a31zd2-d1e106">
+          <lb ed="#S" n="102"/>DEcimosexto
+          <lb ed="#S" n="103"/>quaeritur circa distinctionem
+          <lb ed="#S" n="104"/>decimamtertiam. Utrum
+          pro<lb ed="#S" n="105" break="no"/>cessio. spiritus sancti. quae non est generatio realiter
+          <pb ed="#S" n="72-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>differat a generatione filii? Quae vnum
+          sup<lb ed="#S" n="2" break="no"/>ponit: scilicet quod processio non sit generatio.
+          Secun<lb ed="#S" n="3" break="no"/>do quaerit: an realiter differat a generatione filii
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e128">
+          <lb ed="#S" n="4"/>¶ Contra suppositum arguitur sic. Omnis
+          produ<lb ed="#S" n="5" break="no"/>ctio ad substantiam est generatio. sed processio
+          <lb ed="#S" n="6"/>spiritus sancti est productio ad substantiam. ergo.
+          ma<lb ed="#S" n="7" break="no"/>ior patet per philosophum. v. phisicorum dicentem. quod genera
+          <lb ed="#S" n="8"/>tio sit ad substantiam mutatio. minor patet. quia
+          <lb ed="#S" n="9"/>processio est productio qua persona accipit
+          sub<lb ed="#S" n="10" break="no"/>stantiam diuinam. Forte dicetur. quod hoc sit verum in
+          <lb ed="#S" n="11"/>his creaturis. non autem sic videtur in personis
+          di<lb ed="#S" n="12" break="no"/>uinis. Sed contra. videtur quod in illis nomen
+          gene<lb ed="#S" n="13" break="no"/>rationis sumptum sit a generatione quam videmus
+          <lb ed="#S" n="14"/>in his inferioribus: per actionem substantiae. qua
+          <lb ed="#S" n="15"/>re ergo non erit ibi similiter.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e157">
+          ¶ Secundo. quia
+          Da<lb ed="#S" n="16" break="no"/>masce. diffinit generare per hoc quod simile in
+          sub<lb ed="#S" n="17" break="no"/>stantia producere. sed productio spiritus sancti est
+          pro<lb ed="#S" n="18" break="no"/>ductio sibi similis in substantia. igitur est generatio.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e167">
+          <lb ed="#S" n="19"/>¶ Tertio. quia mutatio et actio de nominantur
+          a<lb ed="#S" n="20" break="no"/>termino ad quem: ergo quarum est idem terminus
+          <lb ed="#S" n="21"/>ad quem: simili debent denominatione denominari. sed
+          <lb ed="#S" n="22"/>filii generatio et spiritu s sancti processio conueniunt
+          <lb ed="#S" n="23"/>in eodem termino ad quem: quem habent per
+          produ<lb ed="#S" n="24" break="no"/>ctionem. igitur. Illa maior est philosophi. iii. phisicorum.
+          <lb ed="#S" n="25"/>et minor patet. quia vterque sua productione ac cipit
+          <lb ed="#S" n="26"/>esse deum seu diuinam essentiam.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e187">
+          ¶ Quarto. cum
+          <lb ed="#S" n="27"/>productio vel processio sit superior ad
+          genera<lb ed="#S" n="28" break="no"/>tionem: et omnis generatio est processio. ergo per
+          con<lb ed="#S" n="29" break="no"/>uersionem: processio est generatio. videtur itaque quod
+          spi<lb ed="#S" n="30" break="no"/>ritus sancti processio sic generatio. forte dicetur.
+          <lb ed="#S" n="31"/>quod productio quae est processio approprietur
+          spiri<lb ed="#S" n="32" break="no"/>tui sancto. Contra. quia ratio procedendi videtur
+          es<lb ed="#S" n="33" break="no"/>se secundum rationem intelligendi. quae magis est in filio
+          <lb ed="#S" n="34"/>quam in spiritusancto. filius enim procedit per
+          mo<lb ed="#S" n="35" break="no"/>dum intellectus.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e209">
+          ¶ Quinto. Quia generans est
+          <lb ed="#S" n="36"/>spirans. ergo genitus est spiritus. ergo generatio
+          passi<lb ed="#S" n="37" break="no"/>ua est spiratio. consequentia tenet: per locum a coniugatis
+          <lb ed="#S" n="38"/>antecedens patet: de patre.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e218">
+          ¶ Secundo loco arguitur
+          <lb ed="#S" n="39"/>pro parte afefeiermatiua quaesiti. Primo sic.
+          perso<lb ed="#S" n="40" break="no"/>nae distinguuntur suis emanationibus. ergo emana
+          <lb ed="#S" n="41"/>tiones per prius distinguuntur. sed omni intellectu
+          <lb ed="#S" n="42"/>creato circumscripto: adhuc personae sunt
+          distin<lb ed="#S" n="43" break="no"/>ctae. ergo emanationes adhuc distinctae erunt.
+          <lb ed="#S" n="44"/>et per consequentes emanationes distinguuntur realiter
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e234">
+          <lb ed="#S" n="45"/>¶ Secundo. Illa videntur realiter differre: quae sunt
+          <lb ed="#S" n="46"/>a diuersis principiis naturaliter. Sed generatio est
+          <lb ed="#S" n="47"/>a solo patre. et spiratio est a patere et filio. igitur
+          <lb ed="#S" n="48"/>patet maior. quia sicut idem inquantum idem semper
+          <lb ed="#S" n="49"/>facit non nisi idem. ii. de generatione. ita diusa in
+          <lb ed="#S" n="50"/>quantum diuersa videntur semper non nisi diuersa
+          <lb ed="#S" n="51"/>facere. simli ratione.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e252">
+          ¶ Tertio. Illa videntur
+          differ<lb ed="#S" n="52" break="no"/>re quorum vnum procedit per modum voluntatis: et
+          <lb ed="#S" n="53"/>aliud per modum naturae. Modo processio spiritus
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>sancti est per modum voluntatis. et generatio
+          fi<lb ed="#S" n="55" break="no"/>lii per modum naturae. igitur. Patet maior. quia
+          <lb ed="#S" n="56"/>quod per modum voluntueratis procedit: libere
+          proce<lb ed="#S" n="57" break="no"/>dit: sicut quod procedit vt creatura. Minor
+          vi<lb ed="#S" n="58" break="no"/>detur concessa communiter. Nam communiter dicitur: quod processio
+          <lb ed="#S" n="59"/>spiritus sancti sit per modum amoris et voluntatis.
+          <lb ed="#S" n="60"/>et generatio filii per modum naturae.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e277">
+          ¶ Sed
+          pro<lb ed="#S" n="61" break="no"/>parte affirmatiua primi suppositi est magister in
+          <lb ed="#S" n="62"/>littera. c. iii. huius dis. xiii. Et beatus Aug. xv.
+          <lb ed="#S" n="63"/>de trini. dicens. Sicut filio praestat essentiam: sine
+          <lb ed="#S" n="64"/>vllo temporis initio: et absque vlla mutatione
+          ge<lb ed="#S" n="65" break="no"/>neratio. ita spiritui sancto processio. Modo notum est
+          <lb ed="#S" n="66"/>quod non sit idem: illud quod prestat essentiam
+          dua<lb ed="#S" n="67" break="no"/>bus personis distinctis.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e295">
+          ¶ Pro parte negatiua
+          <lb ed="#S" n="68"/>quesiti arguitur sic. Pater spirat et generat: in
+          <lb ed="#S" n="69"/>quantum vnus. ergo spiratio et generatio sunt idem
+          rea<lb ed="#S" n="70" break="no"/>liter. probatur consequentia. quia ex quo pater et filius spirant
+          <lb ed="#S" n="71"/>inquantum vnum sunt principium: eorum vnica erit
+          <lb ed="#S" n="72"/>spiratio. ergo similiter si pater spirat et generat
+          <lb ed="#S" n="73"/>inquantum vnum: etiam vnica erit processio realiter
+          <lb ed="#S" n="74"/>ipsa generatio et spiratio. Ancedens probatur. quia vel
+          spi<lb ed="#S" n="75" break="no"/>rat et generat inquantum vnum: et habebitur propositum
+          <lb ed="#S" n="76"/>aut inquantum diuersa vel plura: et hoc non. quia sic
+          <lb ed="#S" n="77"/>pater esset compositus.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e319">
+          ¶ Secundo. quia ratione
+          vo<lb ed="#S" n="78" break="no"/>luntatis inquantum est faecunda: spirat. et in ratio
+          <lb ed="#S" n="79"/>ne naturae inquantum est faecunda: generat. sed idem
+          <lb ed="#S" n="80"/>est in deo: voluntas et natura. ergo idem est
+          ge<lb ed="#S" n="81" break="no"/>neratio et spiratio. Consequentia videtur tenere: et
+          <lb ed="#S" n="82"/>praesertim quo ad rem. quia quae ab eodem
+          princi<lb ed="#S" n="83" break="no"/>cipio sunt: simplicissimo in essentia:
+          simplici<lb ed="#S" n="84" break="no"/>ter videntur esse idem. cum idem inquantum idem: semper
+          <lb ed="#S" n="85"/>natum est facere idem. vt habetur. ii. de
+          generati<lb ed="#S" n="86" break="no"/>one. antecedens communiter a doctoribus concessum est.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e341">
+          ¶
+          Ter<lb ed="#S" n="87" break="no"/>tio sic. Plus differt a creatura filius: quam a
+          spi<lb ed="#S" n="88" break="no"/>ritusancto prout notum est. ergo productio actima
+          <lb ed="#S" n="89"/>filii plus differt a productione actiua
+          creatu<lb ed="#S" n="90" break="no"/>rae: quam a productione actiua spiritus sancti. consequentia
+          te<lb ed="#S" n="91" break="no"/>net. plus enim differunt productiones illae:
+          qua<lb ed="#S" n="92" break="no"/>rum termini plus differunt. Tunc vlterius.
+          pro<lb ed="#S" n="93" break="no"/>ductio actinma filii non realiter differt a productione
+          <lb ed="#S" n="94"/>actiua creaturae. ergo nem ab actiua productione spiritus scienti.
+          <lb ed="#S" n="95"/>consequentia nnota est. quia si ea quae magis videm
+          <lb ed="#S" n="96"/>differre non differant: nec ea quae minus
+          differ<lb ed="#S" n="97" break="no"/>re videntur. Est patet assumptum. quia productio
+          in<lb ed="#S" n="98" break="no"/>trinseca seu actiua creaturae est ipsa essentia.
+          <lb ed="#S" n="99"/>qua non differt realiter productio filii.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e372">
+          ¶
+          Quar<lb ed="#S" n="100" break="no"/>to sic. Si differant generatio et spiratio. aut
+          er<lb ed="#S" n="101" break="no"/>go substantiali differentia: aut accidentali. non
+          pri<lb ed="#S" n="102" break="no"/>mum. quia huiusmodi substantialis differentia non est in do
+          <lb ed="#S" n="103"/>neque secundum. non enim est in eo accidens.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e383">
+          ¶ Quin
+          <lb ed="#S" n="104"/>to. Si differant generatio et spiratio: vel ergo
+          se<lb ed="#S" n="105" break="no"/>ipsis: vel aliis. Non seipsis. quia emanationes non
+          <lb ed="#S" n="106"/>seipsis distinguuntur: sicut nec seipsis sunt. Ne
+          <pb ed="#S" n="73-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>aliis: eo quod nec essentia: nec personis: nec noti
+          <lb ed="#S" n="2"/>onibus. Non primum: quia vnica est essentia. Neque
+          <lb ed="#S" n="3"/>secundum: quia earum esse distingui non videtur. Neque
+          <lb ed="#S" n="4"/>tercium: quia sic notionis esset alia notio: et sic esset
+          <lb ed="#S" n="5"/>processus in infinitum.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e408">
+          ¶ Sexto. quia emanationes
+          <lb ed="#S" n="6"/>distinguuntur penes terminos. sed omnino idem
+          <lb ed="#S" n="7"/>est: quod est principium a quo procedunt: scilicet pater. et etiam
+          om<lb ed="#S" n="8" break="no"/>nino idem est: quod dat pater filio. scilicet essentia. ergo non
+          <lb ed="#S" n="9"/>realiter differunt.
+        </p>
+        <p xml:id="mdiqss-a31zd2-d1e419">
+          ¶ Septimo. Spiritus scitus est
+          <lb ed="#S" n="10"/>genitus. ergo spiratio est generatio.
+          Consequen<lb ed="#S" n="11" break="no"/>tia nota est. quia si terminus sit idem: etiam
+          emana<lb ed="#S" n="12" break="no"/>tio erit eadem. Sed antecedens probatur: quia aut
+          spi<lb ed="#S" n="13" break="no"/>ritus sanctus est genitus: aut ingenitus: cum sint conrdi
+          <lb ed="#S" n="14"/>ctorie opposita. sed magister in hac distinctione
+          ne<lb ed="#S" n="15" break="no"/>gat ipsum esse ingenitum. ergo erit genitus. quod est
+          <lb ed="#S" n="16"/>propositum.
+          <lb ed="#S" n="17"/>In hac questione
+          <lb ed="#S" n="18"/>erunt tres articuli. In primo videbitur de
+          suppo<lb ed="#S" n="19" break="no"/>sito. In secundo de quaesito. et tercio de eo quod tangitur
+          <lb ed="#S" n="20"/>in vltimo argumento: vicicet an spiritus sanctus
+          pos<lb ed="#S" n="21" break="no"/>sit dici ingenitus?
+        </p>
+        <div xml:id="mdiqss-a31zd2-Dd1e448">
+          <head xml:id="mdiqss-a31zd2-Hd1e450">Articulus 1</head>
+          <head xml:id="mdiqss-a31zd2-Hd1e452" type="question-title">Utrum processio Spiritus Sancti non sit generatio</head>
+          <p xml:id="mdiqss-a31zd2-d1e455">
+            ¶ Uidendo igitur. an
+            proces<lb ed="#S" n="22" break="no"/>sio spiritus sancti non sit generatio. est conclusio responsa
+            <lb ed="#S" n="23"/>lis. quod processio spiritus sancti non sit generatio. patet
+            <lb ed="#S" n="24"/>quia omnes catholici doctores in hoc conueniunt: quod
+            <lb ed="#S" n="25"/>duae sint processiones in diuinis. scilicet generatio filii
+            <lb ed="#S" n="26"/>et processio seu spiratio spiritus sancti. He autem non
+            es<lb ed="#S" n="27" break="no"/>sent duae: si processio esset generatio. igitur etc.
+            con<lb ed="#S" n="28" break="no"/>sequentia et maior notae sunt: et similiter minor. quia si
+            <lb ed="#S" n="29"/>processio spiritus sancti esset generatio: sic in diuinis
+            so<lb ed="#S" n="30" break="no"/>la esset generatio. et sic non essent duae processiones
+            <lb ed="#S" n="31"/>seu emanationes. sed solum vna estmanatio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e479">
+            <lb ed="#S" n="32"/>¶ Et potest confirmari. Quia sicut se habet filius
+            <lb ed="#S" n="33"/>ad spiritum sanctum: ita generatio ad spirationem. sed
+            <lb ed="#S" n="34"/>omnes concedunt filium non esse spiritum sanctum. ergo nec
+            gene<lb ed="#S" n="35" break="no"/>ratio erit spiratio. Patet maior. quia sicut
+            perso<lb ed="#S" n="36" break="no"/>na producta se habet ad personam productam: ita se
+            <lb ed="#S" n="37"/>habent notiones: quibus producuntur. Et patet minor
+            <lb ed="#S" n="38"/>de se. Hoc de primo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a31zd2-Dd1e498">
+          <head xml:id="mdiqss-a31zd2-Hd1e500">Articulus 2</head>
+          <p xml:id="mdiqss-a31zd2-d1e502">
+            <lb ed="#S" n="39"/>Quantum ad
+            secun<lb ed="#S" n="40" break="no"/>dum articulum. est sciendum. quod quamuis omnia dei sint
+            <lb ed="#S" n="41"/>eadem suae benedictae essentiae: nihilominus stat: quod
+            <lb ed="#S" n="42"/>aliquae res in deo: sint inter se distinctae. quod patet
+            <lb ed="#S" n="43"/>de personis. quamuis enim earum quaelibet sit essentia:
+            v<lb ed="#S" n="44" break="no"/>na tamen ipsarum non est alia. et ita de diuersis
+            no<lb ed="#S" n="45" break="no"/>tionibus. quamuis nanque inter se distinctae sint: ipsae
+            <lb ed="#S" n="46"/>tamen et earum qualibet est idem illi essentiae.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e522">
+            ¶ Quo
+            praemis<lb ed="#S" n="47" break="no"/>so. sit haec conclusio responsalis. Processio
+            spiritus<lb ed="#S" n="48" break="no"/>sancti: et generatio filii realiter distinguuntur.
+            <lb ed="#S" n="49"/>Probatur sic. non minus distinguuntur hae
+            processi<lb ed="#S" n="50" break="no"/>ones: quam personae procedentes. Modo: non videtur
+            du<cb ed="#S" n="b"/><lb ed="#S" n="51" break="no"/>bium: quin personae procedentes distinguantur. igitur. Patet
+            <lb ed="#S" n="52"/>maior. quia cum humilitate loquendo: non video
+            <lb ed="#S" n="53"/>quin spiratio passiua: siue processio spiritus setin
+            pas<lb ed="#S" n="54" break="no"/>siua: sit ipse spiritus sanctus. et generatio passiua
+            <lb ed="#S" n="55"/>filius productus. ergo distinguuntur: sicut filius et
+            <lb ed="#S" n="56"/>spiritus sanctus. Tenet conse quaentia. et assumptum patet
+            <lb ed="#S" n="57"/>Quia in creaturis processio passiua est res quae
+            <lb ed="#S" n="58"/>procedit. vt generatio caliditatis est ipsa
+            ca<lb ed="#S" n="59" break="no"/>liditas fluens. Et si hoc naturali ratione conuincatur
+            <lb ed="#S" n="60"/>ita esse in creaturis: quanto magis illud concedi
+            <lb ed="#S" n="61"/>debet in generatione diuina. vbi omni modo cauenda
+            <lb ed="#S" n="62"/>est rerum pluralitas: nisi ea quae per reuelationem
+            diui<lb ed="#S" n="63" break="no"/>narum scripturarum est expressa. scilicetrinitas personarum: quae
+            <lb ed="#S" n="64"/>diuinae simplicitati non repugnat.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e565">
+            ¶ Quod autem
+            <lb ed="#S" n="65"/>in creaturis: processio passiua sit res quae
+            proce<lb ed="#S" n="66" break="no"/>dit: vt generatio caliditatis: caliditas quae
+            ge<lb ed="#S" n="67" break="no"/>neratur: in adbreuiatis physicorum multipliciter
+            <lb ed="#S" n="68"/>probaui: et potest earundem rationum vna hic
+            re<lb ed="#S" n="69" break="no"/>sumi. Quia illud est generatio caliditatis: quo
+            <lb ed="#S" n="70"/>posito: ponitur: omnibus aliis: praeter deum: et
+            subie<lb ed="#S" n="71" break="no"/>cto exclusis. et quo amoto: omnibus aliis positis
+            <lb ed="#S" n="72"/>remouetur. sed sic est: quod posita caliditate per partem
+            <lb ed="#S" n="73"/>post partem in subiecto: quamuis etiam nullum sit
+            ali<lb ed="#S" n="74" break="no"/>ud ens: nisi ipsa talis: et deus producens: et
+            sub<lb ed="#S" n="75" break="no"/>iectum manens. manet et est ipsa generatio
+            cali<lb ed="#S" n="76" break="no"/>ditatis. quia de potentia subiecti exit de non esse in
+            <lb ed="#S" n="77"/>esse. et ea caliditate sola remota: positis omnibus
+            <lb ed="#S" n="78"/>caeteris: non est nec manet generatio caliditatis
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e598">
+            <lb ed="#S" n="79"/>¶ Confirmatur. Quia si generatio poneretur res
+            <lb ed="#S" n="80"/>distincta: a forma quae generatur: certum est quod
+            ipsa<lb ed="#S" n="81" break="no"/>hberet esse post non esse. ergo ipsa generaretur. quaritur
+            igi<lb ed="#S" n="82" break="no"/>tur: an seipsa generetur: quod si sic: eadem ratione: sic
+            <lb ed="#S" n="83"/>erat dicendum in primo. eodem enim modo laluari
+            po.<lb ed="#S" n="84" break="no"/>tuit. quod scilicet forma quae generatur: sit sua generatio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e615">
+            <lb ed="#S" n="85"/>¶ Uel iterum generatur alia generatione. et sic
+            fie<lb ed="#S" n="86" break="no"/>ret processus in infinitum.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e622">
+            ¶ Item creatio
+            passi<lb ed="#S" n="87" break="no"/>ua quid aliud est? quam res quae creatur. quare ergo
+            ge<lb ed="#S" n="88" break="no"/>neratio passiua non esset similiter res quae generatur
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e629">
+            <lb ed="#S" n="89"/>¶ Sed contra istam subsumptionem arguitur sic.
+            Pro<lb ed="#S" n="90" break="no"/>prietas quae filius constituitur in esse: non videtur esse
+            fili<lb ed="#S" n="91" break="no"/>us. Sed generatio passiua est proprietas quae
+            <lb ed="#S" n="92"/>constituitur filius in esse igitur non est filius. Maior patet
+            <lb ed="#S" n="93"/>quia nihil seipso constituitur in esse: sicut nihil
+            seip<lb ed="#S" n="94" break="no"/>sum producit. et minor patet per magistrum in litera. eo
+            <lb ed="#S" n="95"/>enim filius est: quia genitus est.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e647">
+            ¶ Ad hanc et consiles
+            ratio<lb ed="#S" n="96" break="no"/>nes: quae fieri possent: de creaturis. vt in creatione
+            <lb ed="#S" n="97"/>angeli: vel alterius creaturae: posset dici: quod
+            cre<lb ed="#S" n="98" break="no"/>atione constituatur in esse. quamuis ipsa creatio
+            ange<lb ed="#S" n="99" break="no"/>lus sit: vel alia creatura quae creatur. Respondendum est:
+            <lb ed="#S" n="100"/>quod omnes tales locutiones: conceduntur ad talem vel
+            con<lb ed="#S" n="101" break="no"/>similem intellectum. creatione creatura constituitur in
+            <lb ed="#S" n="102"/>esse: vel creatione angeli fitangelus: generatione
+            <lb ed="#S" n="103"/>caliditatis fit caliditas id est creatura incipit esset
+            <pb ed="#S" n="73-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quia creatur. angelus fit quia creatur. caliditas fit quaa
+            <lb ed="#S" n="2"/>generatur. et ita in similibus. Nisi enim sic venirent
+            in<lb ed="#S" n="3" break="no"/>telligendae: sequeretur quod li creatione et generatione
+            di<lb ed="#S" n="4" break="no"/>cerent causam mediam inter creans et
+            gene<lb ed="#S" n="5" break="no"/>rans tanquam terminum a quo. et rem creatam vel
+            ge<lb ed="#S" n="6" break="no"/>nitam tanquam terminum ad quem. puta quod inter
+            <lb ed="#S" n="7"/>deum creantem et angelum qui creatur: creatio esset
+            <lb ed="#S" n="8"/>quaedam habitudo media: quae deus crearet et
+            an<lb ed="#S" n="9" break="no"/>gelus crearetur. Sed hoc omnino frustra poneretur. potest
+            <lb ed="#S" n="10"/>enim deus creando immediade producere angelum. sic quod
+            <lb ed="#S" n="11"/>creatio ipsius angeli sit ipse angelus qui creatur. sic
+            <lb ed="#S" n="12"/>generatio caliditatiscaliditas quae producitur Ita
+            <lb ed="#S" n="13"/>videtur mihis salua saniori emendatione) quod inter
+            <lb ed="#S" n="14"/>patrem generantem et eius filium consubalem quae generatur:
+            ge<lb ed="#S" n="15" break="no"/>neratio non mediet tanquam procedens a patre et
+            consti<lb ed="#S" n="16" break="no"/>tuens filium quasi medium distinctum: contra personam
+            ge<lb ed="#S" n="17" break="no"/>nerantem et personam genitam. sed in re. puto quod sit
+            ge<lb ed="#S" n="18" break="no"/>neratio passiua persona genita: sicut spiratio
+            <lb ed="#S" n="19"/>passiua persona spirata.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e712">
+            ¶ Per hoc ad formam
+            <lb ed="#S" n="20"/>rationis dico. quamuis ille terminsgenerari seu
+            ge<lb ed="#S" n="21" break="no"/>neratio sit proprietas seu proprium filio. haec tamen
+            ge<lb ed="#S" n="22" break="no"/>neratio passiua est proprietas qua filius constituitur in
+            <lb ed="#S" n="23"/>esse. Et a doctoribus non nisi ad istum intellectum
+            <lb ed="#S" n="24"/>ponitur: quod filius ideo filius sit: quia genitus vel quia
+            ge<lb ed="#S" n="25" break="no"/>neratur: vt dictum est. persona enim filii nullo ei super
+            <lb ed="#S" n="26"/>addito constituitur in esse. sed a patere immediate
+            <lb ed="#S" n="27"/>sua potentia generatiua generatur filius. nec
+            me<lb ed="#S" n="28" break="no"/>diat ibi generatio passiua inter eum et patrem
+            <lb ed="#S" n="29"/>producentem.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e736">
+            ¶ Sed forte dicetur. Cum spiritus sanctus
+            <lb ed="#S" n="30"/>non sit minus similis patri quam filius: quomodo est quod ipse non
+            <lb ed="#S" n="31"/>sit filius: nec genitus. sed est spiratus: et est spiritus
+            san<lb ed="#S" n="32" break="no"/>ctus? Respondetur cum magistro in litera. quod in hac vita
+            <lb ed="#S" n="33"/>non sit illud sufficienter explicabile: nec sit
+            no<lb ed="#S" n="34" break="no"/>bis comprehensibile. qualiter scilicet et quomodo
+            illae<lb ed="#S" n="35" break="no"/>duae processiones inter se distinguuntur.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e753">
+            ¶ Et hoc
+            <lb ed="#S" n="36"/>dicit etiam beatus Aug. xv. de trini. ca. xxv.
+            con<lb ed="#S" n="37" break="no"/>tra Maximianum: vt magister assumit in
+            <lb ed="#S" n="38"/>littera.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e762">
+            ¶ Scimus ergo recta fide: quod dnae sunt
+            <lb ed="#S" n="39"/>processiones. et duae personae productae. filius et
+            spi<lb ed="#S" n="40" break="no"/>ritus sanctus. Modum autem in prae senti vita
+            in<lb ed="#S" n="41" break="no"/>telligere non valemus: quomodo personae inter se
+            distin<lb ed="#S" n="42" break="no"/>guuntur: et processiones diuersificentur. Idem dicit
+            Da<lb ed="#S" n="43" break="no"/>ma. li i. ca. ii.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e775">
+            ¶ Quidam tamen assignant
+            diffe<lb ed="#S" n="44" break="no"/>rentiam ex parte producentium. quia filius est a solo
+            pa<lb ed="#S" n="45" break="no"/>tre. spiritus sanctus est non solum ex patre: sed ex
+            pa<lb ed="#S" n="46" break="no"/>tre et filio. Non autem est possibile: quod idem sit duo
+            <lb ed="#S" n="47"/>rum filius. nisi vnus illorum esset pater: et alter
+            <lb ed="#S" n="48"/>mater. quod in trinitate imaginari nefas est
+            <lb ed="#S" n="49"/>Haec ratio est beati Aug. xv. de triniter. ca.
+            xx<lb ed="#S" n="50" break="no"/>vii. Et Ansel. Mono. lv.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e793">
+            ¶ Sed baec ratio
+            <lb ed="#S" n="51"/>quamuis ex veris et creditis procedat: non
+            tamen<lb ed="#S" n="52" break="no"/>satisfacit. quia modum non exprimit: propter quem
+            <lb ed="#S" n="53"/>aliquia nequit esse genitum a duobus. Noa
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>enim videmus in creaturis eandem saepe calidt
+            <lb ed="#S" n="55"/>tatem in numero fieri a pluribus calefancientibus
+            <lb ed="#S" n="56"/>equallter concurrentibus ad eius generationem. si enim
+            <lb ed="#S" n="57"/>aequaliter productum est a duobo penitus eodem modo
+            <lb ed="#S" n="58"/>sic quod non alio modo ab vno quam ab alio: nec
+            <lb ed="#S" n="59"/>plus a duobus siml quam ab altero tantum: sed ab eis simil
+            <lb ed="#S" n="60"/>suam substantiam elargientibus. quare non possit aequaliter
+            <lb ed="#S" n="61"/>dici genitum a duobus sicut ab vno: mens non
+            <lb ed="#S" n="62"/>capiat. ideoque satis sit inexplicabile
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e824">
+            ¶ Alii
+            <lb ed="#S" n="63"/>dicunt differre istas productiones. quia filius
+            pro<lb ed="#S" n="64" break="no"/>ducitur per modum intellectus. et spiritus sanctus per
+            <lb ed="#S" n="65"/>modum voluntatis.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e833">
+            ¶ Quod licet verum sit ad
+            <lb ed="#S" n="66"/>intellectum doctorum. cum tamen omnimode idem sit
+            in<lb ed="#S" n="67" break="no"/>tellectus et voluntas: et deus pater aeternaliter
+            vo<lb ed="#S" n="68" break="no"/>luntate concomitante vtramque personam produxerit: quae
+            <lb ed="#S" n="69"/>re et quali modo possumus nos perpendere quod vnam
+            <lb ed="#S" n="70"/>personam genuerit per modum intellectus: et aliam
+            pro<lb ed="#S" n="71" break="no"/>duxerit per modum voluntatis. nisi quia fide
+            cre<lb ed="#S" n="72" break="no"/>dimus. et exprimimus modo dicto distinctionem
+            <lb ed="#S" n="73"/>balbutiendo.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e854">
+            ¶ Tercii sequuntur beatum Augt.
+            <lb ed="#S" n="74"/>v. de tri. ca. xiiii. dicentem. distingui illas
+            pro<lb ed="#S" n="75" break="no"/>cessiones in modo procedendi. quia filius
+            proce<lb ed="#S" n="76" break="no"/>dit quomodo natus. spiritus vero sanctus quomodo datus seu
+            <lb ed="#S" n="77"/>donum.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e865">
+            ¶ Sed istud aeque difficile est sicut
+            pri<lb ed="#S" n="78" break="no"/>mum. quia non est comprehensibile nobis: quomodo dif
+            <lb ed="#S" n="79"/>ferat sic procedere vt natus: et vt donum. cum
+            na<lb ed="#S" n="80" break="no"/>tura sit simplicissima: et eadem in omnibus
+            perso<lb ed="#S" n="81" break="no"/>nis: in qua natura huiusmodi est productio. ipsi qui
+            <lb ed="#S" n="82"/>que producti sunt simillimi
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e878">
+            ¶ Quarti assignant
+            <lb ed="#S" n="83"/>drfoerentam ex personis productis. dicentes quod filius
+            <lb ed="#S" n="84"/>sit verbum: quod pater intelligendo se produxit
+            <lb ed="#S" n="85"/>Sed spiritus sanctus sit donum quo pater et filius seinuicem
+            <lb ed="#S" n="86"/>amando producunt. et quod verbum inquantum est verbum
+            <lb ed="#S" n="87"/>sit simile rei intellectae cuius est verbum. Sed
+            do<lb ed="#S" n="88" break="no"/>num inquantum est donu: non necesse sit esse simile.
+            <lb ed="#S" n="89"/>sed posset esse dissimile producenti Modo
+            produ<lb ed="#S" n="90" break="no"/>ctio viuentis simile producentis vocetur generatio
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e898">
+            <lb ed="#S" n="91"/>¶ Subdunt. quod licet spiritus sanctus qui est donum patris
+            <lb ed="#S" n="92"/>et filii: non minus sit similis patri et filio. quam filio
+            <lb ed="#S" n="93"/>patri quia tamen non est similis ea ratione qua donum
+            <lb ed="#S" n="94"/>ideoque ipsius productio non sit generatio. quae
+            <lb ed="#S" n="95"/>sumitur ab Ansel. mone. lv. ca.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e911">
+            ¶ Sed nec ista est
+            <lb ed="#S" n="96"/>differentia satis manifesta. quia per aeque
+            igno<lb ed="#S" n="97" break="no"/>ta procedit. aequa enim ignotum est nobis: quod
+            spiritus<lb ed="#S" n="98" break="no"/>sanctus non sit verbum patris: cum per omnia similis sit
+            <lb ed="#S" n="99"/>patri sicut filius. et quod eius productio non sit
+            <lb ed="#S" n="100"/>generatio. Quomodo enim poterimus intelligere
+            <lb ed="#S" n="101"/>quod spiritus sanctus qui per omnia similis est verbo: non sit
+            pa<lb ed="#S" n="102" break="no"/>tris et filii verbum: quod aeternaliter amando se
+            pro<lb ed="#S" n="103" break="no"/>ducunt. sicut filius est verbum patris: quod ipse
+            aeter<lb ed="#S" n="104" break="no"/>naliter se intelligendo producit.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e933">
+            ¶ Potest igitur
+            <lb ed="#S" n="105"/>conuenienter dici. quod de natura maiestatis sit quod
+            <lb ed="#S" n="106"/>patraeternaliter se intelligendo generet filium
+            aequa<pb ed="#S" n="74-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>lem sibi. et haec via originis est prima processio: quae
+            <lb ed="#S" n="2"/>proprie vocatur generatio. Et vt pater et filius
+            ge<lb ed="#S" n="3" break="no"/>nitus mutuo se diligendo vnica voluntate in
+            <lb ed="#S" n="4"/>suam bonitatem inclinati spirent spiritum sanctum. et quod
+            <lb ed="#S" n="5"/>haec sit secunda productio in deo. quod que haec
+            spira<lb ed="#S" n="6" break="no"/>tio non sit generatio: nec econtra. sicut persona
+            spi<lb ed="#S" n="7" break="no"/>rata non est genita. et quomodo hae duae processiones
+            di<lb ed="#S" n="8" break="no"/>stinguantur: quamuis diuinarum scripturarum
+            reuela<lb ed="#S" n="9" break="no"/>tione cognoscamus firma fide quia sunt:
+            expri<lb ed="#S" n="10" break="no"/>mere non valemus. nec in lumine viatorum
+            con<lb ed="#S" n="11" break="no"/>prehendere. Non enim comprehensibile est neque
+            <lb ed="#S" n="12"/>memorabile: sicut nec filii aeterna generatio
+            <lb ed="#S" n="13"/>de qua Esa. liii. Generationem eius quis
+            enar<lb ed="#S" n="14" break="no"/>rabit et Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a31zd2-Dd1e973">
+          <head xml:id="mdiqss-a31zd2-Hd1e975">Articulus 3</head>
+          <head xml:id="mdiqss-a31zd2-Hd1e977" type="question-title">Utrum Spiritus Sanctus possit dici ingenitus</head>
+          <p xml:id="mdiqss-a31zd2-d1e980">
+            <lb ed="#S" n="15"/>Uenio ad tercium
+            <lb ed="#S" n="16"/>articulum. scilicet an spiritus sanctus possit dici ingenituse
+            <lb ed="#S" n="17"/>Pro quo noto quod aliquid dici ingenitum potest
+            capi<lb ed="#S" n="18" break="no"/>dupliciter. Uno modo prout negatio est priuans.
+            <lb ed="#S" n="19"/>Allio modo prout est negans.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e993">
+            ¶ Si priuans: sic
+            pro<lb ed="#S" n="20" break="no"/>prie dicitur ingenitum quod non est genitum: sed aptum
+            <lb ed="#S" n="21"/>generari. Si neganter teneatur. vel est negatio
+            <lb ed="#S" n="22"/>contradictoria pure: sic valet tantum quantum non
+            <lb ed="#S" n="23"/>genitum. Uel negatio negat esse ab alio
+            vni<lb ed="#S" n="24" break="no"/>uersaliter: nihil ponendo. vel negat esse ab
+            <lb ed="#S" n="25"/>alio: et ponit quod aliquid vel aliqua persona sit
+            <lb ed="#S" n="26"/>ab eo. sicut magister dicit accipiendum esse in
+            <lb ed="#S" n="27"/>genitum. Et accepit hoc ab Aug. xv. de trini.
+            <lb ed="#S" n="28"/>ca. lxxviii. vbi dicit solum patrem ingenitum.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1015">
+            <lb ed="#S" n="29"/>¶ His praemissis sit haec conclusio prima.
+            Su<lb ed="#S" n="30" break="no"/>mendo ingenitum primo modo: scilicet priuatiue:
+            <lb ed="#S" n="31"/>uulla persona diuina est ingenita. Nec
+            eti<lb ed="#S" n="32" break="no"/>am essentia. patet. non enim filio conuenit eo quod
+            <lb ed="#S" n="33"/>sit vnigenitus. Patri essentiae et spiritui sancto non
+            <lb ed="#S" n="34"/>conuenit: eo quod non sint apta generari.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1032">
+            ¶
+            Se<lb ed="#S" n="35" break="no"/>cunda propositio. Capiendo ingenitum secundo
+            <lb ed="#S" n="36"/>modo: prout contradictorie opponitur genito:
+            con<lb ed="#S" n="37" break="no"/>mune est spiritui sancto: patri et essentiae. patet:
+            <lb ed="#S" n="38"/>quia nullum istorum est genitum.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1043">
+            ¶ Tercia
+            propo<lb ed="#S" n="39" break="no"/>sitio. Capiendo ingenitum tercio modo prout
+            ne<lb ed="#S" n="40" break="no"/>gat esse vniuersaliter ab alio: vt nihil
+            po<lb ed="#S" n="41" break="no"/>nat. non conuenit spiritui sancto. sed commune est
+            <lb ed="#S" n="42"/>patri et essentiae. Patet prima pars. quia
+            spiritus<lb ed="#S" n="43" break="no"/>sanctus est ab alio. Similiter patet et secunda ps
+            <lb ed="#S" n="44"/>quia nec pater nec essentia est ab alio
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1059">
+            ¶
+            Quar<lb ed="#S" n="45" break="no"/>ta propositio. Capiendo ingenitum quarto modo
+            <lb ed="#S" n="46"/>prout scilicet negat esse ab alio: et ponit aliam
+            <lb ed="#S" n="47"/>personam esse ab eo sic est proprium soli patri
+            <lb ed="#S" n="48"/>quia eius persona non est ab alio: vt notum est.
+            <lb ed="#S" n="49"/>et ab eo est persona filii. Sed filio et
+            spirituisan<lb ed="#S" n="50" break="no"/>cto non conuenit. quia ab alio sunt: scilicet a
+            pa<lb ed="#S" n="51" break="no"/>tre. Essentiae non conuenit: quia ab ea non est
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>alia persona. cum nec generet nec generetur: nec
+            <lb ed="#S" n="53"/>spiret nec spiretur. Hoc de tercio articulo.
+            <lb ed="#S" n="54"/>Ad rationes factas
+            <lb ed="#S" n="55"/>contra suppositum. Ad primam: negando
+            ma<lb ed="#S" n="56" break="no"/>iorem. non enim omnis productio ad substantiam
+            <lb ed="#S" n="57"/>est generatio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1092">
+            ¶ Pro cuius pleniori intellectu est
+            <lb ed="#S" n="58"/>notandum: vt dicit Bonauem. Aliqua est
+            pro<lb ed="#S" n="59" break="no"/>ductio substantiae dissimilis. sicut in creatione.
+            <lb ed="#S" n="60"/>cum deus creauerat celum: et haec non est
+            genera<lb ed="#S" n="61" break="no"/>tio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1103">
+            ¶ Secunda est productio substantiae simil
+            <lb ed="#S" n="62"/>per modum voluntatis: vt cum diuina voluntas
+            <lb ed="#S" n="63"/>de latere dormientis Adae produxit Euam. et nec
+            <lb ed="#S" n="64"/>ibi fuit proprie generatio. nisi caperemus genera
+            <lb ed="#S" n="65"/>tiouem nimis communiter.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1114">
+            ¶ Et est tercia productio
+            si<lb ed="#S" n="66" break="no"/>milis per modum naturae: vt Adam et Eua
+            produ<lb ed="#S" n="67" break="no"/>xerunt Abel. et haec dicitur generatio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1122">
+            ¶ Uerum in
+            <lb ed="#S" n="68"/>actione creaturo omnis actio similis est generatio
+            di<lb ed="#S" n="69" break="no"/>cta: eo quod limitatae potentiae sit: et ad vnum
+            termina<lb ed="#S" n="70" break="no"/>ta. ideo aliter agere non potest. secus de potentia
+            di<lb ed="#S" n="71" break="no"/>uina quae propter illimitationem diuersimode potest
+            <lb ed="#S" n="72"/>agere. et productio personae quae est substantia: in diuinis per
+            mo<lb ed="#S" n="73" break="no"/>dum faecunditatis naturae illa est generatio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1138">
+            ¶ Sed
+            <lb ed="#S" n="74"/>productio spiritus sancti qui est substantia et non accidens: est per
+            <lb ed="#S" n="75"/>modum amoris et voluntatis. et ista est spiratio
+            <lb ed="#S" n="76"/>non generatio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1147">
+            ¶ Ad secundum ad diffinitionem
+            da<lb ed="#S" n="77" break="no"/>ma. quam ponit de generare. dicendum per idem. quod
+            <lb ed="#S" n="78"/>scilicet intelligat per modum faecunditatis naturae. non per
+            <lb ed="#S" n="79"/>modum voluntatis vel concordiae.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1156">
+            ¶ Ad terciam.
+            <lb ed="#S" n="80"/>quod productiones in diuinis non proprie terminantur ad
+            na<lb ed="#S" n="81" break="no"/>turam. sed ita est in productione creaturarum. immo in
+            di<lb ed="#S" n="82" break="no"/>uinis terminantur ad supposita siue personas
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1165">
+            <lb ed="#S" n="83"/>¶ Unde concessa prima consequentia et eius consequente negetur
+            <lb ed="#S" n="84"/>minor. quod scilicet filii generatio et spiritus sancti processio
+            ter<lb ed="#S" n="85" break="no"/>minentur ad eundem terminum. Nam filii
+            proces<lb ed="#S" n="86" break="no"/>sio terminatur ad personam filii. sed spiritus scientipcessio ad
+            <lb ed="#S" n="87"/>personam spiritus scienti. Et ad probationem eius concedatur quod vt
+            <lb ed="#S" n="88"/>que accipiat diuinam essentiam. illa tamen non est
+            termi<lb ed="#S" n="89" break="no"/>nus generationis senprocessionis. sed persona cui
+            <lb ed="#S" n="90"/>communicatur a producente principio ipsa diuia natura
+            <lb ed="#S" n="91"/>non vt terminus productionis: sed vt illud quod ei
+            pro<lb ed="#S" n="92" break="no"/>ductione elargitur
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1189">
+            ¶ Ad quartam dicatur. quod processio
+            <lb ed="#S" n="93"/>dupliciter sumitur in diuinis. vno modo vt est commune ad omnem
+            <lb ed="#S" n="94"/>emanationem personae procedentiab alia Et hocmusmo
+            <lb ed="#S" n="95"/>generatio filii est processio. non autem propterea oportet
+            <lb ed="#S" n="96"/>quod processio spiritus sancti sit generatio. sicut licet
+            produ<lb ed="#S" n="97" break="no"/>ctio hominis sit productio animalis: non tamen oportet quod
+            pro<lb ed="#S" n="98" break="no"/>ductio animalis rationem non habentis sit generatio hominis
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1206">
+            <lb ed="#S" n="99"/>¶ Alio modo sumitur processio appropriatiue ad
+            <lb ed="#S" n="100"/>spiritum scum. et sic sumitur a magistro. illo quim modo est
+            pro<lb ed="#S" n="101" break="no"/>prium spiritus scienti. nec sic generatio filii est processio
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1215">
+            <lb ed="#S" n="102"/>¶ Et si obuiciatur quod processio mas appropranda
+            <pb ed="#S" n="74-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>videatur filio: eo quod secundum rationem intelligendi. estpopnu. quod
+            <lb ed="#S" n="2"/>processio approprata spiritui sco non sumatur secundum rato
+            <lb ed="#S" n="3"/>nem intelligendi: sed potius secundum rationem
+            proceden<lb ed="#S" n="4" break="no"/>di per modum amoris. De causa autem appropriatio
+            <lb ed="#S" n="5"/>nis diuersimode dicitur a doctoribus. quarum
+            poti<lb ed="#S" n="6" break="no"/>or est ista. quod sicut pater dicitur proprie ingenitus: eo quod
+            <lb ed="#S" n="7"/>ab eo remoueatur omnis ratio generandi: siue omnis
+            ge<lb ed="#S" n="8" break="no"/>neratio passiua. quia nec generatur: nec est a
+            ge<lb ed="#S" n="9" break="no"/>nerato. ita spiritus sanctus appropriate dicitur
+            proce<lb ed="#S" n="10" break="no"/>des. quia in eo est simul omnis ratio procedendi. quia non
+            so<lb ed="#S" n="11" break="no"/>lum a patre procedit: sed etiam a filio procedente. et sic
+            <lb ed="#S" n="12"/>procedit a persona procedente: et a persona alia non
+            <lb ed="#S" n="13"/>procedente: quo modo non procedit filius. licet enim
+            <lb ed="#S" n="14"/>procedat a patere: non tamen est a procedente.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1254">
+            ¶ Uel
+            <lb ed="#S" n="15"/>dic quod ideo appropriatur spiritui sancto: quia
+            completissi<lb ed="#S" n="16" break="no"/>ma ratio processionis sumitur penes processum
+            du<lb ed="#S" n="17" break="no"/>orum ad inuicem reciprocum. et talis conuenit spiritui
+            <lb ed="#S" n="18"/>sancto respectu patris et filii. cum sit nexus et
+            amor<lb ed="#S" n="19" break="no"/>pa tris ad filium. et econtra. Filio autem conuenit
+            pro<lb ed="#S" n="20" break="no"/>cessus a patre: sed non sic complete: cum ei non
+            att<lb ed="#S" n="21" break="no"/>buatur esse amorem reciprocum duarum personarum ad
+            <lb ed="#S" n="22"/>inuicem.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1274">
+            ¶ Ad quintum. negetur consequentia prima. et
+            <lb ed="#S" n="23"/>ad locum a coniugatis dicatur. quod non nisi in
+            essen<lb ed="#S" n="24" break="no"/>tialibus praedicationibus teneat. Non enim
+            opor<lb ed="#S" n="25" break="no"/>tet: si album sit frigidum quod albedo sit frigiditas
+            <lb ed="#S" n="26"/>Modo hec propositio generans est spirans: non est de
+            <lb ed="#S" n="27"/>essentiali praedicatione: sed denominatiua vera. est
+            <lb ed="#S" n="28"/>enim vera pro patre in ordine ad diuersas quae
+            <lb ed="#S" n="29"/>sunt ab eo processiones.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1292">
+            ¶ Ad rationes quae
+            fi<lb ed="#S" n="30" break="no"/>unt pro parte negatiua quaesiti.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1297">
+            ¶ Ad primam:
+            ne<lb ed="#S" n="31" break="no"/>getur antecedens. scilicet quod pater spiret et generet
+            inquanm<lb ed="#S" n="32" break="no"/>tum vnum. quia cum li inquantum sit specificatiuum
+            spe<lb ed="#S" n="33" break="no"/>cificare est proprie exprimere rationem: secundum quam
+            <lb ed="#S" n="34"/>pater spirat. et illa nulla est proprie. cum nullae siut
+            <lb ed="#S" n="35"/><sic>propriae</sic> loquendo dei rationes assignande.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1312">
+            ¶ Et ad
+            pro<lb ed="#S" n="36" break="no"/>bationem negetur diuisio: quod spiret et generet
+            inquan<lb ed="#S" n="37" break="no"/>tum vnum: vel inquantum plura. Sed in ordine ad
+            <lb ed="#S" n="38"/>nostrum obscurum modum intelligendi dicimus. inquam
+            <lb ed="#S" n="39"/>tum alia et alia faecunditate naturaliter producit
+            <lb ed="#S" n="40"/>diusis modis producendi diusas hypostases
+            <lb ed="#S" n="41"/>filium generando per modum naturae: et spiritum sanctum
+            <lb ed="#S" n="42"/>spirando per modum amoris seu doni. vel per
+            mo<lb ed="#S" n="43" break="no"/>dum intellectus dicit filium. et per modum voluntatis
+            con<lb ed="#S" n="44" break="no"/>cordis cum filio spirat spiritum sanctum. Nec talis
+            diui<lb ed="#S" n="45" break="no"/>sio per opposita specificare ditera: proprie habet vbique
+            <lb ed="#S" n="46"/>locum. Nam caliditas calefacit non inquantum homo
+            <lb ed="#S" n="47"/>vt notum est. nec inquantum non homo. quia sic esse non hominem
+            <lb ed="#S" n="48"/>esset propria ratio calefactionis. quod falsum es
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1343">
+            ¶ Nec talis
+            <lb ed="#S" n="49"/>diffinitio est per conrdictoria: cum ambae partes sint
+            af<lb ed="#S" n="50" break="no"/>firmatiuae. pater itaque inquantum alia et alia faecundita
+            <lb ed="#S" n="51"/>te producitur: non in re essentiali: sed in ordine ad nostrum
+            <lb ed="#S" n="52"/>intelligere: diusas producit personas. inquantum ant
+            <lb ed="#S" n="53"/>pater et filius vno codem modo spirant: inquantu. scilicet vna
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>concordi voluntate conueniunt: spirant spiritum sanctum.
+            <lb ed="#S" n="55"/>quia vt vnum et per modum vnius spirant eundem: vt
+            di<lb ed="#S" n="56" break="no"/>ctum est.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1365">
+            ¶ Ad secundum conceditur antecedens quo ad omnes
+            <lb ed="#S" n="57"/>partes. et negetur consequentia cum infertur. ergo idem est
+            <lb ed="#S" n="58"/>generatio et spiratio: loquendo de identitate
+            <lb ed="#S" n="59"/>processionis.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1374">
+            ¶ Et ad probatione eius dicatur quod ab
+            <lb ed="#S" n="60"/>eodem principio simplicissimo tanquam principio
+            quo<lb ed="#S" n="61" break="no"/>fit productio: diunsae possunt esse productiones seu
+            pro<lb ed="#S" n="62" break="no"/>cessiones: propter diuersas faecunditates in eo
+            in<lb ed="#S" n="63" break="no"/>clusas: quibus personae diuersimode
+            produce<lb ed="#S" n="64" break="no"/>re valent. licet namque idem sint: alium tamen et aline
+            ha<lb ed="#S" n="65" break="no"/>bent respectum: intellectus siue natura et
+            volun<lb ed="#S" n="66" break="no"/>tas. vt pluries dictum est. Unde voluntas habet
+            ra<lb ed="#S" n="67" break="no"/>tionem principiandi per modum voluntatis respectu
+            <lb ed="#S" n="68"/>creaturae: natura vero non habet rationem
+            principi<lb ed="#S" n="69" break="no"/>andi creaturam per modum naturae.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1398">
+            ¶ Eodem modo
+            <lb ed="#S" n="70"/>quia natura et voluntas comparantur in diuinis: has
+            <lb ed="#S" n="71"/>duas inuenimus emanationes per modum
+            prin<lb ed="#S" n="72" break="no"/>cipii seu sub ratione principiandi. Ideoque non est in
+            <lb ed="#S" n="73"/>conueniens: has duas emanationes differre:
+            <lb ed="#S" n="74"/>quamuis idem sint in subantia natura et voluntas
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1411">
+            ¶ Ad
+            <lb ed="#S" n="75"/>tercium. Concesso primo antecedente distinguitur consequens
+            <lb ed="#S" n="76"/>quia productio actiua creaturae potest comparari ad
+            pro<lb ed="#S" n="77" break="no"/>ductionem actiuam spiritus sancti: vel filii dupliciter. Uel
+            <lb ed="#S" n="78"/>enim penes terminum: et sic est verum. et hoc modo
+            conce<lb ed="#S" n="79" break="no"/>diturconsequentia prima: quod scilicet in ordine ad terminum plus
+            <lb ed="#S" n="80"/>differant: productio actiua spiritus sancti et
+            creatu<lb ed="#S" n="81" break="no"/>rae: quam productio actiuafilii et spussciti. Et
+            pro<lb ed="#S" n="82" break="no"/>batio in eo sensu habet veritatem. quia sicut termini ita et
+            <lb ed="#S" n="83"/>productiones terminorum se habent. inquantum
+            consideran<lb ed="#S" n="84" break="no"/>tur in ordine ad ipsos terminos. Et negetur consequentia qua
+            <lb ed="#S" n="85"/>infertur. productio actua filii non differt realit
+            <lb ed="#S" n="86"/>a productione actiua internseca creaturae. ergo nec a
+            <lb ed="#S" n="87"/>productione spiritus sancti. Quia quamuis ex parte
+            termi<lb ed="#S" n="88" break="no"/>norum plus differant: non tamen propterea oportet: quod int
+            <lb ed="#S" n="89"/>se plus differant.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1447">
+            ¶ Alio modo potest comparari productio
+            <lb ed="#S" n="90"/>act iua creaturae ad productionem actiuam
+            spiritus<lb ed="#S" n="91" break="no"/>sancti: in ordine ad id quod ipsa est intrinsece. et in
+            or<lb ed="#S" n="92" break="no"/>dine ad id pro quo supponunt etc. et sic negetur
+            con<lb ed="#S" n="93" break="no"/>sequentia prima. quia licet respectu termini sui plus
+            <lb ed="#S" n="94"/>differant. non tamen propter hoc oportet principeria
+            pro<lb ed="#S" n="95" break="no"/>ducentia terminos plus differre.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1463">
+            ¶ Uel
+            produ<lb ed="#S" n="96" break="no"/>ctiones quo ad id quod ipsae sunt intrinsece. productio
+            <lb ed="#S" n="97"/>enim iutriseca actiua creaturae est essentia: et
+            filum<lb ed="#S" n="98" break="no"/>pater vel paternitas. et spiritus sancti est pater et filius spirantes.
+            <lb ed="#S" n="99"/>non magis est diferentia inter patrem ex vna parte
+            <lb ed="#S" n="100"/>et filium ex alia parte: quam inter personam et essentiam:
+            <lb ed="#S" n="101"/>quae sunt idem essentialiter. non autem est pater idem
+            <lb ed="#S" n="102"/>filio et patri nisi identice.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1481">
+            ¶ Ad quartam ante
+            di<lb ed="#S" n="103" break="no"/>ctum est. quod differant substantiali differentia: vocando
+            <lb ed="#S" n="104"/>omnem illam suba lem quae non fuerit accidentalis: est enim per
+            <lb ed="#S" n="105"/>suarum et emanationum: quarum quaelibet est
+            sub<lb ed="#S" n="106" break="no"/>stantia. quia earum nulla est accidens. Ul aliter secundum
+            <pb ed="#S" n="75-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>beatum Aug. v. de trini. quod sit diuisio insufficiens
+            <lb ed="#S" n="2"/>quia in diuinis est differentia relationum. quae non est
+            <lb ed="#S" n="3"/>proprie substantialis vel accidentalis. sed
+            ma<lb ed="#S" n="4" break="no"/>gis est originalis seu originalis vocata
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1505">
+            ¶ Ad
+            <lb ed="#S" n="5"/>quintam: quod processiones seipsis differunt
+            immedi<lb ed="#S" n="6" break="no"/>ate. conceditur tamen quod processiones passiuae non
+            <lb ed="#S" n="7"/>habeant esse a seipsis. et potest negari consequentia.
+            <lb ed="#S" n="8"/>quod ergo non distinguantur. Non enim oportet in
+            ori<lb ed="#S" n="9" break="no"/>ginali suo principio res habere distinctionem in
+            si<lb ed="#S" n="10" break="no"/>mili: vt differentiae in genere a quo descendunt non
+            <lb ed="#S" n="11"/>habent differentiam. immo creaturae im mediate a deo
+            <lb ed="#S" n="12"/>dependentes non a seipsis habent esse. et tamen
+            seip<lb ed="#S" n="13" break="no"/>sis distinguuntur. quamuis enim a deo sint: tamen proprie
+            <lb ed="#S" n="14"/>loquendo in deo non habent distinctionem.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1529">
+            ¶
+            Pos<lb ed="#S" n="15" break="no"/>set etiam dici: quod distinctionem originalem
+            habe<lb ed="#S" n="16" break="no"/>rent emanationes passiuae suis principiis
+            acti<lb ed="#S" n="17" break="no"/>uis. scilicet generatio a patre a quo est. et spiratio a
+            <lb ed="#S" n="18"/>patre et filio: a quibus tanquam ab vno principio
+            <lb ed="#S" n="19"/>est.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1542">
+            ¶ Et quando dicitur quod personae magis eis
+            distin<lb ed="#S" n="20" break="no"/>guantur. R. quod hoc sit verum: inquantum per eas constitu
+            <lb ed="#S" n="21"/>untur. Sed pater non emanat. Filius etiam inquantum est
+            <lb ed="#S" n="22"/>principium spiritus sancti: non constituitur spiratione
+            passi<lb ed="#S" n="23" break="no"/>ua: sed eam agit.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1554">
+            ¶ Nec est inconueniens quod
+            perso<lb ed="#S" n="24" break="no"/>na filii vna emanatione constituatur in esse. et quod
+            <lb ed="#S" n="25"/>tamen per eam vt per principium productiuum alterius
+            ema<lb ed="#S" n="26" break="no"/>nationis processio spiritus sancti a generatione
+            distin<lb ed="#S" n="27" break="no"/>guatur.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1565">
+            ¶ Ad sextam dicatur. quod distinctio emana
+            <lb ed="#S" n="28"/>tionum penes terminos ad quos est a
+            posteri<lb ed="#S" n="29" break="no"/>ori: quia a constituto. Nam a priori magis proprie
+            <lb ed="#S" n="30"/>sumitur distinctio.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1574">
+            ¶ Secundo dicatur. quod licet
+            neu<lb ed="#S" n="31" break="no"/>traliter idem sit a quo procedunt. quia diuina
+            essen<lb ed="#S" n="32" break="no"/>tia est identice omnis processio quae est in diuinis
+            <lb ed="#S" n="33"/>tamen personaliter non est omnino id est principium
+            pro<lb ed="#S" n="34" break="no"/>ductiuum vtriusque. quia pater vnius est. et filius cum
+            <lb ed="#S" n="35"/>patre est alterius.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1587">
+            ¶ Et tercio. licet idem sit
+            <lb ed="#S" n="36"/>essentialiter quod filius accipit: et quod accipit
+            <lb ed="#S" n="37"/>spiritus sanctus. proprii tamen termini
+            emanati<lb ed="#S" n="38" break="no"/>onum sunt supposita: quae sunt distincta.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1596">
+            ¶ Ad
+            <lb ed="#S" n="39"/>septimam. negetur antecedens: quicquid sit de
+            conse<lb ed="#S" n="40" break="no"/>quentia. Et ad probationem quid sit dicendum: patet
+            <lb ed="#S" n="41"/>per tercium articulum. spiritus sanctus namque ingenitus est:
+            <lb ed="#S" n="42"/>prout li ingenitus opponitur ei quod est genitus
+            contra<lb ed="#S" n="43" break="no"/>dictorie. Mgati vero negat eum ingenitum: prout
+            <lb ed="#S" n="44"/>ingenitum negat omnem modum essendi ab alio.
+            <lb ed="#S" n="45"/>sicut dictum est.
+          </p>
+          <p xml:id="mdiqss-a31zd2-d1e1614">
+            ¶ Rationnes factae ad aliam partem quae
+            <lb ed="#S" n="46"/>siti: et pro parte negatiua suppositi: sunt pro dictis
+            <lb ed="#S" n="47"/>Haec de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

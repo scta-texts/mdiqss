@@ -1,0 +1,805 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 19</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 19</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="80-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3650w"><!-- l1q19 -->
+        <head xml:id="mdiqss-a3650w-Hd1e101">Quaestio 19</head>
+        <head xml:id="mdiqss-a3650w-Hd1e103" type="question-title">Utrum Spiritus Sanctus illas species in quibus visibiliter missus est in suppositi unitatem assumpserit</head>
+        <p xml:id="mdiqss-a3650w-d1e106">
+          <lb ed="#S" n="94"/>QUeritur
+          de<lb ed="#S" n="95" break="no"/>cimonono circa di. xvi. vtrum spiritus
+          <lb ed="#S" n="96"/>sanctus illas species in quibus visibiliter
+          <lb ed="#S" n="97"/>missus est in suppositi vnitatem assumpserit?
+          <lb ed="#S" n="98"/>Quae supponit spiritum sanctum visibiliter missum: et
+          quae<lb ed="#S" n="99" break="no"/>rit. vtrum species in quibus missus est: in suppositi sui
+          as<lb ed="#S" n="100" break="no"/>sumpserit vnitatem?
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e124">
+          ¶ Contra primum. scilicet suppositum
+          <lb ed="#S" n="101"/>arguitur sic. Spiritus sanctus in omnicreatura visibili
+          <lb ed="#S" n="102"/>semper est eodem modo. ergo numquam visibiliter mittitur. consequentia
+          <lb ed="#S" n="103"/>probatur. quia persona dicitur mitti secundum quod in creatura
+          ince<lb ed="#S" n="104" break="no"/>pit essealiquo modo: quo in ea antea non erat. Antecedens patet
+          <pb ed="#S" n="80-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>quia in creatura visibili irrationali non videtur
+          spiritus<lb ed="#S" n="2" break="no"/>sanctus esse aliter quam per praesentiam: essentiam et potentiam. et
+          <lb ed="#S" n="3"/>illis modis in qualibet tali est: non vno tempore
+          <lb ed="#S" n="4"/>plus quam alio.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e148">
+          ¶ Secundo. Si missio
+          visibi<lb ed="#S" n="5" break="no"/>lis fieret personae spiritus sancti: hoc potissime
+          fie<lb ed="#S" n="6" break="no"/>ret quando in visibili creatura manifestaretur eius
+          <lb ed="#S" n="7"/>praesentia vt sanctificatiua creaturae. Sed non
+          <lb ed="#S" n="8"/>sic est missio spiritus sancti. igitur etc. Paturt maior per
+          <lb ed="#S" n="9"/>magistrum in litera. Minor patet. quia in sacramentis
+          <lb ed="#S" n="10"/>signatur gratia spiritus sancti: et tamen in eis non dicitur
+          <lb ed="#S" n="11"/>esse missio.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e167">
+          ¶ Secundo quia pater auditus est
+          <lb ed="#S" n="12"/>praesens in voce: vt patet Mat. iii. et Ioh. iii. et tamen
+          <lb ed="#S" n="13"/>secundum beatum Aug. uunquam dicetur sensibiliter
+          mis<lb ed="#S" n="14" break="no"/>sus.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e176">
+          ¶ Tercio. nihil fit frustra. sed visibilis
+          vi<lb ed="#S" n="15" break="no"/>sio esset frustra. ergo non erit ponenda. Patet maior
+          <lb ed="#S" n="16"/>per philosophum. iii. de anima. Patet minor. quia inuisibilis
+          <lb ed="#S" n="17"/>ad omnia sufficit. Sufficit enim reuocare
+          creatu<lb ed="#S" n="18" break="no"/>ram a terrenis ad caelestia. ad quod secundum Ansel.
+          <lb ed="#S" n="19"/>principaliter fit mission.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e189">
+          ¶ Contra secundum videtur in
+          <lb ed="#S" n="20"/>congruenter facta. immo quod fieri non debuit in
+          il<lb ed="#S" n="21" break="no"/>lis speciebus. Quia cum mittitur spiritus ad
+          mani<lb ed="#S" n="22" break="no"/>festationem: debet apparere in creaturis magis
+          <lb ed="#S" n="23"/>nobilibus. Sed manifestum est quod stelle sint
+          no<lb ed="#S" n="24" break="no"/>biliores quam ignis vel nubes: in quibus dicitur
+          ap<lb ed="#S" n="25" break="no"/>paruisse. ergo debuit apparuisse in illis Patet
+          ma<lb ed="#S" n="26" break="no"/>ior. quia magis nobilis magis repraesentaret
+          bo<lb ed="#S" n="27" break="no"/>nitatem. vt patet minor de se.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e209">
+          ¶ Secundo. creaturae in
+          <lb ed="#S" n="28"/>quibus apparuit non significabant praesentiam spiritus
+          <lb ed="#S" n="29"/>sancti. ergo non apparuit: nec mittebatur in illis.
+          <lb ed="#S" n="30"/>Tenet consequentia. quia ad hoc fit missio vt
+          ma<lb ed="#S" n="31" break="no"/>nifestaretur spiritus praesens ad sanctificandum. patet
+          <lb ed="#S" n="32"/>antecedens. quia creatura hoc non significabat
+          na<lb ed="#S" n="33" break="no"/>turaliter. cum nunc talia ctiam si apparerent non
+          <lb ed="#S" n="34"/>significarent. Nec ad placitum: quia non ab aliquo
+          <lb ed="#S" n="35"/>imponebantur ad sic significandum.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e229">
+          ¶ Ad
+          quaesi<lb ed="#S" n="36" break="no"/>tum arguitur sic. Sicut se habet missio filii ad
+          car<lb ed="#S" n="37" break="no"/>nem: sic se habebit missio spiritus sancti ad illas
+          spe<lb ed="#S" n="38" break="no"/>cies in quibus apparuit. Sed missio filii in
+          car<lb ed="#S" n="39" break="no"/>nem fuit: assumendo carnem in vnitatem suppositi.
+          <lb ed="#S" n="40"/>igitur etc. Patet maior. quia vtraque est missio visibilis
+          <lb ed="#S" n="41"/>personae. ergo sicut vnius species visibilis se habet ad
+          per<lb ed="#S" n="42" break="no"/>sonam missam: ita et alia. Patet minor per illud
+          <lb ed="#S" n="43"/>Ioh i. Et verbum caro factum est.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e249">
+          ¶ Secundo. Quia
+          <lb ed="#S" n="44"/>vel ille creaturae erant verae creaturae vel non.
+          <lb ed="#S" n="45"/>Si non: ergo fuissent fictae tantum. quod non deceret
+          <lb ed="#S" n="46"/>spiritum veritatis Ioh. xv. Si sic: vel erant diumr
+          <lb ed="#S" n="47"/>sificatae. et si sic: habetur propositum quod fuerint
+          as<lb ed="#S" n="48" break="no"/>sumpaterae. Si non: sic non plus fuissent signum
+          <lb ed="#S" n="49"/>praesentiae spiritus sancti quam quaelibet alia creatura.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e266">
+          ¶ Sed
+          <lb ed="#S" n="50"/>in oppisositum suppositorum est magister dist. praesenti. xvi.
+          <lb ed="#S" n="51"/>I oppositum quaesiti similiter: ca. iiii. Et arguitur
+          <lb ed="#S" n="52"/>nonc.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e275">
+          ¶ Si illa in suppositi vnitatem assumpta
+          es<lb ed="#S" n="53" break="no"/>sent tunc spiritus sciuns fuisset liguae igneae: fuisset
+          co<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>lumba: et sic de aliis. Falsitas consequentis patet. quia sicut
+          <lb ed="#S" n="55"/>filius dicitur mino: patre: secundum quod filius homo est: vt vuit. b.
+          <lb ed="#S" n="56"/>Aug. i. de tri. docet magister in di. praesenti. ca. v. ita
+          <lb ed="#S" n="57"/>etiam spiritus sanctus diceretur mino: patre secundum quod
+          colun<lb ed="#S" n="58" break="no"/>ba eadem ratione. Hoc autem usquae legitur. ideque hocas
+          <lb ed="#S" n="59"/>serere esset temerarium. Unde b. Augs. ii. de tri. ca.
+          <lb ed="#S" n="60"/>vi. Nusquam scriptum est quod deus pater sit maior spiritu
+          <lb ed="#S" n="61"/>sancto vel spiritus sanctus minor deo patre. Et patet
+          con<lb ed="#S" n="62" break="no"/>sequentia. Eadem ratio esset de columba si asumpta
+          <lb ed="#S" n="63"/>esset: quae est de assumpta humanitate: vt vult. b.
+          <lb ed="#S" n="64"/>Augtin. ii. li. de tri. ca. v. quem etiam magister assumit
+          <lb ed="#S" n="65"/>di. praesenti. ca. iiii.
+          <lb ed="#S" n="66"/>In hac questione
+          <lb ed="#S" n="67"/>erunnt. iiii. articuli. In primo videbitur de primo
+          <lb ed="#S" n="68"/>supposito. an videt spiritus sanctus sit visibiliter
+          mis<lb ed="#S" n="69" break="no"/>sus. et quid sit missio visibilis.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e315">
+          ¶ Secundo de secundo.
+          <lb ed="#S" n="70"/>in quibus speciebus missus sit.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e320">
+          ¶ Et tercio de quaesito
+          <lb ed="#S" n="71"/>an illae species fuerint assumptae in vnitatem
+          supposi<lb ed="#S" n="72" break="no"/>ti.
+        </p>
+        <p xml:id="mdiqss-a3650w-d1e327">
+          ¶ Quarto autem monebuntur dubia cirea
+          di<lb ed="#S" n="73" break="no"/>cta.
+        </p>
+        <div xml:id="mdiqss-a3650w-Dd1e332">
+          <head xml:id="mdiqss-a3650w-Hd1e334">Articulus 1</head>
+          <head xml:id="mdiqss-a3650w-Hd1e336" type="question-title">Utrum Spiritus Sanctus sit visibiliter missus et quid sit missio visibilis</head>
+          <p xml:id="mdiqss-a3650w-d1e339">
+            ¶ Quantum ad primum sciendum est. quod
+            mis<lb ed="#S" n="74" break="no"/>sio visibilis praesupponit inuisibilem. Unde omnia
+            <lb ed="#S" n="75"/>quae ad inuisibilem missionem requiruntur: etiam
+            <lb ed="#S" n="76"/>requiruntur ad visibilem. et cum hoc aliquid vel
+            <lb ed="#S" n="77"/>tra: videlicet quod manifestatio spiritus fiat in signo
+            vi<lb ed="#S" n="78" break="no"/>sibili.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e352">
+            ¶ Cum itaque dictum sit quod missio
+            inuisi<lb ed="#S" n="79" break="no"/>bilis dicat emanationem personae missae:
+            sancti<lb ed="#S" n="80" break="no"/>ficationem et inhabitationem personae cui fit
+            mis<lb ed="#S" n="81" break="no"/>sio. et manifestationem seu apparitionem
+            perso<lb ed="#S" n="82" break="no"/>nae missae. ideoque omnia haec ad visibilem etiam
+            <lb ed="#S" n="83"/>missionem requiruntur: sed non sufficutiunt. vltra
+            <lb ed="#S" n="84"/>enim requiritur quod haec fiant in signo visibili: aut
+            <lb ed="#S" n="85"/>potius sensibili. Capitur enim visibile
+            large<lb ed="#S" n="86" break="no"/>in praesenti. vt se extendat ad omne
+            cognoscibi<lb ed="#S" n="87" break="no"/>le per sensum.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e374">
+            ¶ Ex hoc missio visibilis potest
+            <lb ed="#S" n="88"/>sic describi. est destinatio diuinae personae sub
+            <lb ed="#S" n="89"/>signo visibili: apto manifestare aliquomdo modo
+            <lb ed="#S" n="90"/>emanationem persone quae mittitur: et
+            sanctifica<lb ed="#S" n="91" break="no"/>tionem eius ad quem mittitur. Unde ( vt dictum
+            <lb ed="#S" n="92"/>est missio visibilis tria dicit: quae exprimit
+            prae<lb ed="#S" n="93" break="no"/>sens descriptio. scilicet personae missae aeternam
+            emanati<lb ed="#S" n="94" break="no"/>onem: et personae cui mittitur internam
+            sanctifica<lb ed="#S" n="95" break="no"/>tionem. et vtriusque scilicet emanationis et
+            sanctifi<lb ed="#S" n="96" break="no"/>cationis externam apparitionem. quae omnia haec
+            <lb ed="#S" n="97"/>descriptio exprimit. vt aparte patet intuenti.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e399">
+            <lb ed="#S" n="98"/>¶ Correlarie sequitur: quod sicut pater nequit
+            <lb ed="#S" n="99"/>mitti inuisibiliter: sic neque visibiliter: eo quod
+            <lb ed="#S" n="100"/>non emanat ab alio. Patet ex descripertione.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e408">
+            <lb ed="#S" n="101"/>¶ Non tamen est negandum quin prater
+            pos<lb ed="#S" n="102" break="no"/>sit apparere in signo visibili seu sensibili.
+            <lb ed="#S" n="103"/>Sed manifestatio sola etiam cum signo sanctif
+            <lb ed="#S" n="104"/>cationis non sufficit ad missionem: vt dictum est.
+            <pb ed="#S" n="81-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Secundum correlarium. filius et spiritussetuns possunt
+            visi<lb ed="#S" n="2" break="no"/>biliter mitti. patet: quia omnes diffinitionis particulae possunt
+            <lb ed="#S" n="3"/>eis competere. vt patet intuenti. Unde ab alio
+            ema<lb ed="#S" n="4" break="no"/>nant. et filius in carne apparuit visibilis: ad
+            Ga<lb ed="#S" n="5" break="no"/>la. iiii. Misit deus filium suum factum ex
+            mulie<lb ed="#S" n="6" break="no"/>re etc. Spiritus sanctus in signis: vt statim dicetur
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e437">
+            <lb ed="#S" n="7"/>¶ Uerum de <sic>missionae</sic> filii visibili pertinet ad
+            ter<lb ed="#S" n="8" break="no"/>cium librum. ideoque de ea no plus ad praesens.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e446">
+            ¶
+            Qui<lb ed="#S" n="9" break="no"/>bus praemissis sit conclusio responsalis. Spiritus
+            san<lb ed="#S" n="10" break="no"/>ctus fuit visibiliter missus. patet. quia missus
+            fu<lb ed="#S" n="11" break="no"/>it in specie columbae super christum: vt dicitur Mat. iii.
+            <lb ed="#S" n="12"/>Lu. iii. et Ionh. i. Item missus apostolis in linguis
+            <lb ed="#S" n="13"/>igneis Acter. ii. Honc de primo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3650w-Dd1e461">
+          <head xml:id="mdiqss-a3650w-Hd1e463">Articulus 2</head>
+          <head xml:id="mdiqss-a3650w-Hd1e465" type="question-title">In quibus speciebus Spiritus Sanctus missus sit</head>
+          <p xml:id="mdiqss-a3650w-d1e468">
+            <lb ed="#S" n="14"/>Quantum ad
+            secun<lb ed="#S" n="15" break="no"/>dum est sciendum. quod in sacra scriptura spiritus sanctus in
+            <lb ed="#S" n="16"/>quaedruplici specie legitur visibiliter missus.
+            Pri<lb ed="#S" n="17" break="no"/>mo in specie columbae super dominum baptizatum: vt
+            <lb ed="#S" n="18"/>habetur Mat. iii. Cuc. iii. et Ioh. i.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e481">
+            ¶ Secundo
+            <lb ed="#S" n="19"/>missus est in nube lucida obum brante
+            disci<lb ed="#S" n="20" break="no"/>pulos super dominum transfiguratum. de quo Mat.
+            <lb ed="#S" n="21"/>xvii. hae factae sunt ante passionem domini.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e490">
+            ¶
+            Ter<lb ed="#S" n="22" break="no"/>cio miisus est post resurrectionem in flatu: cum
+            <lb ed="#S" n="23"/>dixerat. Accipite spiritum sanctum: quorum
+            remi<lb ed="#S" n="24" break="no"/>seritis peccata etc. Ioh. xx. quia insufflauit
+            sen<lb ed="#S" n="25" break="no"/>sibiliter in eos.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e502">
+            ¶ Et quarto missus est apostolis
+            <lb ed="#S" n="26"/>in linguis igneis post domini ascensionem: vt
+            ha<lb ed="#S" n="27" break="no"/>betur Acte. ii.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e509">
+            ¶ Secundo notandum. quod doctores
+            no<lb ed="#S" n="28" break="no"/>stri harum sensibilium apparentiarum factarum in
+            <lb ed="#S" n="29"/>his creaturis congruentiam assignant ex caus
+            fi<lb ed="#S" n="30" break="no"/>nalibus.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e518">
+            ¶ Apparuit enim in specie columbae
+            su<lb ed="#S" n="31" break="no"/>per dominum baptizatum. ad designandum quod
+            bapti<lb ed="#S" n="32" break="no"/>zatus retinere debeat vitae innocentiam et
+            sim<lb ed="#S" n="33" break="no"/>plicitatem columbinam: quam dominus
+            baptizatiscon<lb ed="#S" n="34" break="no"/>fert in baptismo cum spiritusancto. ideoque in columbae
+            spe<lb ed="#S" n="35" break="no"/>cie super eum requieuit spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e531">
+            ¶ Secundo in ni
+            <lb ed="#S" n="36"/>be lucida super dominum tranffiguratum. vt gloriae
+            <lb ed="#S" n="37"/>dotes designentur scilicet claritas et subtilitas
+            speran<lb ed="#S" n="38" break="no"/>dae in futura vita a christo: qui eas meruit
+            <lb ed="#S" n="39"/>hummiliando semetipsum vsque ad mortem crucis
+            <lb ed="#S" n="40"/>non solum sibi. sed etiam fidelibus suis vniuersis
+            <lb ed="#S" n="41"/>illas daturo cum sancto spiritu. quo enim hic
+            gra<lb ed="#S" n="42" break="no"/>tiam dederit in futuro dabit gloriam. quia gratiam et
+            <lb ed="#S" n="43"/>gloriam dabit dominus: ait Dauid.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e551">
+            ¶ Tercio
+            ap<lb ed="#S" n="44" break="no"/>paruit in flatu diuinam exprimente virtutem
+            <lb ed="#S" n="45"/>datam a christo et spiritu sancto discipulis. qua
+            <lb ed="#S" n="46"/>demonis patates poterant in credentibus
+            extin<lb ed="#S" n="47" break="no"/>guere: peccata remittendo. et caelum apire
+            crede<lb ed="#S" n="48" break="no"/>re volentibus et paenitentiam agentibus. Unde
+            di<lb ed="#S" n="49" break="no"/>ctum est eis. Accipite spiritum sanctum: quorum
+            remise<lb ed="#S" n="50" break="no"/>ritis peccat remittuntur eis.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e569">
+            ¶ Et post ascensionem
+            <lb ed="#S" n="51"/>apparuit in linguis igneis. ad designandum
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>quod apostoli deberent esse in charitate feruidi. in vir
+            <lb ed="#S" n="53"/>bis proflui: totum mundum ad fidem domini
+            instruen<lb ed="#S" n="54" break="no"/>do. quia in omnem terram exiturus erat sermo eorum.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e583">
+            <lb ed="#S" n="55"/>¶ Quibus praemissis est haec conclusio responsalis.
+            Con<lb ed="#S" n="56" break="no"/>gruenter in his speciebus missus est spiritus sanctus.
+            <lb ed="#S" n="57"/>Patet. quia in singulis ipso signo quo apparuit:
+            <lb ed="#S" n="58"/>edocuit mentis eleuationem et praeparationem ad
+            <lb ed="#S" n="59"/>habitationem diuinitatis consequendam. igitur
+            con<lb ed="#S" n="60" break="no"/>gruenter. Consequentia nota est. et antecee patet ex dictis
+            <lb ed="#S" n="61"/>in praecedenti notabili. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3650w-Dd1e602">
+          <head xml:id="mdiqss-a3650w-Hd1e604">Articulus 3</head>
+          <head xml:id="mdiqss-a3650w-Hd1e606" type="question-title">Utrum illae species fuerint assumptae in unitatem suppositi</head>
+          <p xml:id="mdiqss-a3650w-d1e609">
+            <lb ed="#S" n="62"/>Quantum ad
+            terci<lb ed="#S" n="63" break="no"/>um articulum est conclusio responsalis. quod huiusmodi
+            spe<lb ed="#S" n="64" break="no"/>cies in quibus visibilis missio spiritus sancti apparuit
+            <lb ed="#S" n="65"/>non in vnitatem suppositi spiritus sancti assumptae sunt:
+            <lb ed="#S" n="66"/>nec fuerunt. Ptet ex ratione post oppositum. et ex
+            <lb ed="#S" n="67"/>auctoritate beati Augs. tacta in itera ca. iiii.
+            prae<lb ed="#S" n="68" break="no"/>sentis distinctionis. Dicit autem beatus Augusti. li.
+            <lb ed="#S" n="69"/>ii. de tri. ca. v. Non sic assumpta est creatura in
+            <lb ed="#S" n="70"/>qua apparuit spiritus sanctus sicut assumpta est
+            ca<lb ed="#S" n="71" break="no"/>ro illa et humana forma ex virgine Maria.
+            <lb ed="#S" n="72"/>Non enim columbam: vel illum flatum. vel illum ignem
+            <lb ed="#S" n="73"/>beatificauit. sibique in vnitatem personae
+            con<lb ed="#S" n="74" break="no"/>iunxit in aeternum. Secundo. quia ad nihilum fuisset
+            <lb ed="#S" n="75"/>vtile. cum iilae creaturae non sint capaces gratiae
+            <lb ed="#S" n="76"/>ergo frustra hepostatice vnirentur.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e644">
+            ¶ Tercio. quia
+            <lb ed="#S" n="77"/>nusquam hoc legitur factum vel dictum in scriptura sancta
+            <lb ed="#S" n="78"/>vel a doctoribus sanctis. Hoc ergo asserere: quod scilicet sic
+            <lb ed="#S" n="79"/>assumptae sint a spiritusancato species illae est
+            temerari<lb ed="#S" n="80" break="no"/>um: ergo non est asserendum. Consequentia nota. et
+            antecede<lb ed="#S" n="81" break="no"/>cedens quo ad omnes suas partes patet. nusquam enim
+            legi<lb ed="#S" n="82" break="no"/>mus quod spiritus sanctus sit vel fuerit columba vel
+            nu<lb ed="#S" n="83" break="no"/>bes. et ita in aliis. Hoc de tercio articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3650w-Dd1e663">
+          <head xml:id="mdiqss-a3650w-Hd1e665">Articulus 4</head>
+          <p xml:id="mdiqss-a3650w-d1e667">
+            <lb ed="#S" n="84"/>Quo ad quartum
+            <lb ed="#S" n="85"/>articulum dubia sunt haec. Primum. ad quid
+            vti<lb ed="#S" n="86" break="no"/>lis fuerit visibilis missio
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e676">
+            ¶
+            </p>
+          <p xml:id="mdiqss-a3650w-d1e678">
+            ¶ Secundum: quomodo per haec
+            <lb ed="#S" n="87"/>signa significauit: cum tamen huiusmodi sigo non videatur
+            <lb ed="#S" n="88"/>naturaliter significatiua neque ex impositione.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e685">
+            <lb ed="#S" n="89"/>¶ Tercium. vtrum personae quibus facta est intellexerit
+            <lb ed="#S" n="90"/>mysteria importata per visibilem creaturam.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e693">
+            <lb ed="#S" n="91"/>¶ Quartum. vtrum congruum fuerit quod fieret mulie
+            <lb ed="#S" n="92"/>ribus.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e700">
+            ¶ Quintum. vtrum visibilis missio in linguis semper
+            <lb ed="#S" n="93"/>officium praedicationis significauerit: et gratie
+            redum<lb ed="#S" n="94" break="no"/>dantiam in alios.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e707">
+            ¶ Sextum. quare non fiebat in aliis
+            <lb ed="#S" n="95"/>signis.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e712">
+            ¶ Septimum. vtrum fiebat in lege antiquae
+            <lb ed="#S" n="96"/>et quare non modo fiat.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e717">
+            ¶ Octauum. vtrum species illae in
+            <lb ed="#S" n="97"/>quibus fiebat visibilis manifestatio: facta
+            fue<lb ed="#S" n="98" break="no"/>rit immediate a deo vel ab angelis.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e724">
+            ¶ Nonum
+            <lb ed="#S" n="99"/>vtrum fuerint vere talia qualia apparuerant.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e730">
+            ¶ Ad
+            <lb ed="#S" n="100"/>primum istorum dicatur. Missio spiritus sancti
+            sensi<pb ed="#S" n="81-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>dilis dupliciter facta fuit in primo statu
+            ec<lb ed="#S" n="2" break="no"/>clesiae christianae. Uno modo specialiter. et
+            ta<lb ed="#S" n="3" break="no"/>les modos exprimit scriptura quattuor: in
+            se<lb ed="#S" n="4" break="no"/>cuudo articulo enumeratos. Et illi fuerunt
+            <lb ed="#S" n="5"/>vtiles ad illos fines significandos expressos
+            <lb ed="#S" n="6"/>in eodem articulo. et praesertim ad hoc: vt signo
+            <lb ed="#S" n="7"/>significaretur apostolis sensibili et
+            discipu<lb ed="#S" n="8" break="no"/>lis quid agere deberent. vt in columbae specie
+            <lb ed="#S" n="9"/>quibus dictum est vt essent simplices sicut
+            co<lb ed="#S" n="10" break="no"/>lumbae: Matth. x. Quid sperare deberent: vt
+            <lb ed="#S" n="11"/>in nube. et quomodo proximum reducere
+            debe<lb ed="#S" n="12" break="no"/>rent peccatorum remissione: vt in flatu
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e763">
+            ¶ Alo modo
+            <lb ed="#S" n="13"/>communiter dabatur spiritus sanctus. scilicet in dono
+            lingua<lb ed="#S" n="14" break="no"/>rum. Nam in primitiua ecclesia omnes fideles
+            <lb ed="#S" n="15"/>signo sensibili recipiebant spiritum sanctum.
+            iux<lb ed="#S" n="16" break="no"/>ta illud Act. x. Adhuc loquente Petro:
+            ceci<lb ed="#S" n="17" break="no"/>dit spiritus sanctus super omnes qui audiebant
+            ver<lb ed="#S" n="18" break="no"/>bum: et loquebantur linguis. Unde obstupeuerunt
+            <lb ed="#S" n="19"/>ex circuncisione fideles: qui venerant cum Petro
+            <lb ed="#S" n="20"/>quia et in nationes gratia spiritus sancti effusa est.
+            au<lb ed="#S" n="21" break="no"/>diebant enim illos loquentes linguis et
+            magni<lb ed="#S" n="22" break="no"/>ficantes deum.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e787">
+            ¶ Et samaritani per impositionem
+            <lb ed="#S" n="23"/>manuum apostolorum recipiebant spiritum sanctum
+            visi<lb ed="#S" n="24" break="no"/>biliter: vt dicit glo. super illud Acter. viii. nondum
+            <lb ed="#S" n="25"/>in quequam illorum venerat. sed baptizati tantum modo
+            <lb ed="#S" n="26"/>erat in nomine domini Iesu. dicit glo. visibili signo
+            <lb ed="#S" n="27"/>et hunc accipiebant impositione manuum apostolorum.
+            <lb ed="#S" n="28"/>vnde Simon magus hoc vidit. ideoque
+            pro<lb ed="#S" n="29" break="no"/>misit pecuniam etc. ibidem.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e805">
+            ¶ Haec vtilis fuit
+            <lb ed="#S" n="30"/>ad distinctionem fidelium ab infidelibus. et vt in
+            <lb ed="#S" n="31"/>primitiua ecclesia ex tanto dono quod
+            sensi<lb ed="#S" n="32" break="no"/>biliter videbant dari credentibus: prouoca
+            <lb ed="#S" n="33"/>rentur ad fidem. sicut apostolus dicit primae ad
+            <lb ed="#S" n="34"/>Corin. xii. Unicuique datur manifestatio spiritus
+            <lb ed="#S" n="35"/>ad salutem.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e821">
+            ¶ Ad secundum dubium. quod spiritus sanctus
+            <lb ed="#S" n="36"/>signauit his signis mentem interius
+            inspicien<lb ed="#S" n="37" break="no"/>do ad intelligentiam: quid eis significaretur. vt
+            <lb ed="#S" n="38"/>per columbam innocentiam vitae. et claritatem
+            illu<lb ed="#S" n="39" break="no"/>minationis fidei: ac simplicitatem bonam: quae in
+            <lb ed="#S" n="40"/>columbae proprietatibus exprimuntur. Primum: quia
+            mi<lb ed="#S" n="41" break="no"/>tia sunt animalia. Secundum qu. claros habent oclusios
+            <lb ed="#S" n="42"/>Tercium quia nulla est in eis duplicitas etc. in aliis
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e839">
+            <lb ed="#S" n="43"/>¶ Non autem luxuriam illo signo manifestauit
+            <lb ed="#S" n="44"/>amplectendam. quamuis columba luxuriosa sit. vnde
+            <lb ed="#S" n="45"/>a colendo coniugem suam dicta est columba. sicut in
+            vi<lb ed="#S" n="46" break="no"/>sionibus aliis spiritus sanctus exprimit: quid per ostem
+            <lb ed="#S" n="47"/>sam rem significauit.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e853">
+            ¶ Ad terciam
+            dubitatio<lb ed="#S" n="48" break="no"/>nem quod verisimile est esse. Ueruntamen aliquae
+            <lb ed="#S" n="49"/>perso nae quae scilicet plus fuerant illuminatae profundius.
+            <lb ed="#S" n="50"/>et aliae minus profunde. sicut eundem sextum sacrae
+            <lb ed="#S" n="51"/>scripturae aliqui profundius: aliqua vero minus profunde
+            <lb ed="#S" n="52"/>intelligunt. Et breuiter. sic recte: sicut spiritus sanctus
+            <lb ed="#S" n="53"/>voluit illas personas interius illuminare. vnde donum in
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>liguis credibile est apostolos perfundius quam alios inter
+            <lb ed="#S" n="55"/>lexisse. et etiam ipsos non omnes aequaliter. sed pro
+            <lb ed="#S" n="56"/>ut spiritus sanctus dabat eloqui iilis. distribuens
+            <lb ed="#S" n="57"/>singulis prout vult.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e879">
+            ¶ Ad quartum. quod signum
+            di<lb ed="#S" n="58" break="no"/>stinctiuum commune cognitum fuit ita
+            mulie<lb ed="#S" n="59" break="no"/>ribus elargiri sicut viris. quia fideles erant vt
+            <lb ed="#S" n="60"/>viri. Sed signa specialia ad docendum
+            pro<lb ed="#S" n="61" break="no"/>ximos ccum eis non sit permissum publice
+            do<lb ed="#S" n="62" break="no"/>cere)ad hunc finem non recipiebant: sed ad
+            <lb ed="#S" n="63"/>ostendendam plenitudinem dilectionis circa
+            <lb ed="#S" n="64"/>eas sicut circa viros: ad alios fines
+            recipie<lb ed="#S" n="65" break="no"/>bant. Unde virgo mater et caeterae mulieres:
+            <lb ed="#S" n="66"/>visibiliter recepisse spiritum sanctum creduntur cum
+            <lb ed="#S" n="67"/>apostolis in caenaculo in die penthecostes.
+            <lb ed="#S" n="68"/>Et Actuum. x. dicitur spiritus sanctus cecidisse super
+            <lb ed="#S" n="69"/>omnes qui audierunt verbum. Sed de virgine
+            <lb ed="#S" n="70"/>matre rationabilissimum fuit: licet publice
+            <lb ed="#S" n="71"/>non docebat: magistra tamen fuit
+            euangeli<lb ed="#S" n="72" break="no"/>starum: et magna magistra. licet non praedicaue
+            <lb ed="#S" n="73"/>rit publice. Ut tamen legitur in vita eius:
+            mul<lb ed="#S" n="74" break="no"/>tos ipsa conuertit.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e918">
+            ¶ Ad quintum dubium.
+            Spe<lb ed="#S" n="75" break="no"/>cialis missio facta in die penthecostes: etiam
+            <lb ed="#S" n="76"/>consequenter ad praeces apostolorum in doctores: si
+            <lb ed="#S" n="77"/>gnabat in viris gratiae redundantiam. et
+            offi<lb ed="#S" n="78" break="no"/>cium doctrinae in aliis. Generale autem donum
+            lin<lb ed="#S" n="79" break="no"/>guarum non. quia multi fideles spiritum sanctum
+            visi<lb ed="#S" n="80" break="no"/>biliter receperunt: etiam viri qui non erant
+            insti<lb ed="#S" n="81" break="no"/>tuti epsi: vel praesubri vel doctores ad
+            predican<lb ed="#S" n="82" break="no"/>dum: ex quo omnibus fidelibus dabatur tunc
+            spiritussan<lb ed="#S" n="83" break="no"/>ctus visibiliter scilicet in linguis igneis: quorum
+            multi<lb ed="#S" n="84" break="no"/>verisimiliter erant mechanici vel agricolae.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e942">
+            ¶ Ad sex
+            <lb ed="#S" n="85"/>tum dubium dicatur probabiliter: iuxta dicta in
+            se<lb ed="#S" n="86" break="no"/>cundo articulo: quod in his quattuor signis
+            da<lb ed="#S" n="87" break="no"/>tus est principaliter. quia statui ecclesiae
+            mili<lb ed="#S" n="88" break="no"/>tantis maxime conueniunt: vt in columbae
+            spe<lb ed="#S" n="89" break="no"/>cie: vt qualitatem vitae exprimat. In nubem vt
+            <lb ed="#S" n="90"/>speranda doceat. In fatu: vt creatoris opus in
+            <lb ed="#S" n="91"/>nuat. Et in linguis igneis: vt praelatorum
+            ardo<lb ed="#S" n="92" break="no"/>rem ad deum: et doctrinam ad proximum pandat
+            <lb ed="#S" n="93"/>Signum etiam distinctiuum congruum fuit donum
+            <lb ed="#S" n="94"/>linguarum. vt iuxta doctrinam apostoli
+            parati<lb ed="#S" n="95" break="no"/>essent vnicuique poscenti reddere rationem de ea quae in
+            <lb ed="#S" n="96"/>eis est fide.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e971">
+            ¶ In terribilibus signis non
+            de<lb ed="#S" n="97" break="no"/>buit mitti ne terreret: sed amabilibus vt
+            mul<lb ed="#S" n="98" break="no"/>ceret. aduocando fideles ad legem amoris.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e978">
+            <lb ed="#S" n="99"/>¶ Ad soptimum. quod missio inuisibilis facta est
+            <lb ed="#S" n="100"/>patribus veteris testamenti. patet. quia Moysi
+            <lb ed="#S" n="101"/>cui facie ad faciem loquebatur dominus: per angelum
+            <lb ed="#S" n="102"/>tamen vt communiter tenetur. et Abraae: in quibus fuit
+            <lb ed="#S" n="103"/>plenitudo gratiae: non minor quam in sancto Iohanne
+            <lb ed="#S" n="104"/>vt dicit beatus Aug. de Abraam: in li. de
+            bo<lb ed="#S" n="105" break="no"/>no communiugali. quod caelibatus baptistae non praefertur
+            <lb ed="#S" n="106"/>nuptiis Abraae. Illis facta estmssio iuuium
+            <pb ed="#S" n="82-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>bilis: et aliis huiusmodi patribus: vt Esaiae et aliias
+            <lb ed="#S" n="2"/>prophetis. Et Helyas legitur habuisse
+            dupli<lb ed="#S" n="3" break="no"/>cem spiritum. iiii. Re. ii.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1010">
+            ¶ Secundo dicitur: quod eis non
+            <lb ed="#S" n="4"/>fuit facta visibitur alicuius personae. Quod non filii:
+            <lb ed="#S" n="5"/>manifestum est quia illa facta est in carne cum lege
+            no<lb ed="#S" n="6" break="no"/>ua. Sed quod non spiritus sancti patet. quia licicet visibiles
+            <lb ed="#S" n="7"/>habuerit apperitiones: vt Abraam Gen. xviii.
+            <lb ed="#S" n="8"/>tres vidit et vnum adorauit. Et Moysi
+            ap<lb ed="#S" n="9" break="no"/>paruit angelus dans legem. non tamen diuinarum
+            perso<lb ed="#S" n="10" break="no"/>narum missiones habuerant: sed duntaxat
+            ange<lb ed="#S" n="11" break="no"/>lorum diuinas personas repraesentantium in
+            fu<lb ed="#S" n="12" break="no"/>turum mittendas. prout deducit beatus Aug. iiii.
+            <lb ed="#S" n="13"/>de tri. c. vl. Unde de apparitione in rubo dicit: quod
+            <lb ed="#S" n="14"/>fuerit angelus. sed quia per illum dominus loquebatur:
+            scriptu<lb ed="#S" n="15" break="no"/>ra eum deum nominaui:. Unde missiones diuinarum
+            perso<lb ed="#S" n="16" break="no"/>narum factae sunt: postquam venerat plenitudo
+            tem<lb ed="#S" n="17" break="no"/>poris: post quam scilicet filius missus fuit in carne. de quo
+            <lb ed="#S" n="18"/>san. Cho. in lectura praesentis di. q. vnica.
+            arti<lb ed="#S" n="19" break="no"/>culo. ii. dicit. quod ad missionem visibilem duae requae
+            <lb ed="#S" n="20"/>runtur conditiones. videlicet plenitudo gratiae in
+            perso<lb ed="#S" n="21" break="no"/>na cui fit missio. Secundo requiritur redundantia
+            <lb ed="#S" n="22"/>gratiae interioris in ostensione insensibili: quae
+            osten<lb ed="#S" n="23" break="no"/>ditur persona diuina. inhabitans exterius
+            fructu<lb ed="#S" n="24" break="no"/>ose aliis per plenitudinem gratiae. Hoc autem ante
+            <lb ed="#S" n="25"/>aduentum christi fieri non decuit: ideo quod
+            ple<lb ed="#S" n="26" break="no"/>nitudo temporis nondum aduenerit. ad huc
+            lege<lb ed="#S" n="27" break="no"/>rigoris cursum habente et remedio: gratiam
+            <lb ed="#S" n="28"/>ex se conferente: contra peccatum originale: et
+            re<lb ed="#S" n="29" break="no"/>gni ianuam aperiente nondum manifestato.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1069">
+            ¶ A
+            <lb ed="#S" n="30"/>Hoc quod quaeritur. quare nunc visibiliter non
+            mit<lb ed="#S" n="31" break="no"/>titur? Redus quia fides sufficienter praedicata est et
+            fi<lb ed="#S" n="32" break="no"/>delium mentibus infusa. Unde necessitas quae in
+            <lb ed="#S" n="33"/>primo statu ecclesiae fuit: cessat. Et ideo sicut
+            <lb ed="#S" n="34"/>nec fiunt mirabilia: sic etiam non fit missio
+            <lb ed="#S" n="35"/>personae visibilis.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1085">
+            ¶ Ad octauum. dicunt
+            commu<lb ed="#S" n="36" break="no"/>niter ooctores nostri. quod quia deus
+            ammini<lb ed="#S" n="37" break="no"/>strat corporalem creaturam mediante spirituali.
+            <lb ed="#S" n="38"/>Diuinitatis enim lex est secundum Dionysium in li.
+            <lb ed="#S" n="39"/>de ange. hierar. infima per media ad suprema
+            <lb ed="#S" n="40"/>reducere. quod quia illae species non fuerant
+            assum<lb ed="#S" n="41" break="no"/>ptae in vnitatem suppositi: fiebant ministerio
+            <lb ed="#S" n="42"/>angelorum subministrantium deo. Sed natura
+            <lb ed="#S" n="43"/>assumpta in verbo propter dignitatem
+            immedia<lb ed="#S" n="44" break="no"/>te fuit facta a deo sine media creatura.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1107">
+            ¶ Et
+            <lb ed="#S" n="45"/>si dicatur. quod quotiens angelus formauerit
+            cor<lb ed="#S" n="46" break="no"/>pus: ipse apparet in illo? Ren quod hoc non oportet
+            <lb ed="#S" n="47"/>quando effectus qui designatur non subest suae patanti.
+            <lb ed="#S" n="48"/>Cum itaque his speciebus signabatur plenitudo
+            <lb ed="#S" n="49"/>gratiae in his ad quos missio fuit: et illa
+            mis<lb ed="#S" n="50" break="no"/>sio angelis non subest: sed deo. debet dici
+            appa<lb ed="#S" n="51" break="no"/>ruisse in huiusmodi persona diuina cui gratia
+            sub<lb ed="#S" n="52" break="no"/>est: designata in persona ad quam fit missio.
+            <lb ed="#S" n="53"/>Et si illud donum se habeat per modum sapientiae
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>debent dici missus filius. Si per modum
+            chari<lb ed="#S" n="55" break="no"/>tatis dicatur missus spiritus sanctus. filio enim sapien
+            <lb ed="#S" n="56"/>tia: et spiritui sancto bonitas appropriatur
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1138">
+            ¶ Ad
+            <lb ed="#S" n="57"/>vltimum dubium notandum: quod beatus Aug.
+            mo<lb ed="#S" n="58" break="no"/>uens illam quaestionem de linguis igneis: an
+            fue<lb ed="#S" n="59" break="no"/>rint verae vel imaginariae. ii. li. de tri. ca. vi.
+            di<lb ed="#S" n="60" break="no"/>mittit eam insolutam. dicens quod melius sit hoc
+            <lb ed="#S" n="61"/>deo committere quam aliquid temere diffinire. et
+            <lb ed="#S" n="62"/>mouetur: vt apparet ibidem. eo quod vbi
+            tranfla<lb ed="#S" n="63" break="no"/>tio nostra habet: apparuerunt illis dispartitae
+            <lb ed="#S" n="64"/>lingue. tramflatio quam ipse allegat: habet visae
+            <lb ed="#S" n="65"/>sunt illis dtuisae linguae. Et sic illa littera son
+            <lb ed="#S" n="66"/>nat: ac si imaginaria visione visae fuissent.
+            <lb ed="#S" n="67"/>Nam de sic visis dicere consueuimus: non
+            <lb ed="#S" n="68"/>quod vidi: sed quod visum est mihi.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1167">
+            ¶
+            Se<lb ed="#S" n="69" break="no"/>cundo dicitur. quod flatus: nubes et columba
+            fu<lb ed="#S" n="70" break="no"/>erunt vere corporalia talia qualia apparebant
+            <lb ed="#S" n="71"/>Patet. quia euangelium dicit christum exuffiasse. et
+            <lb ed="#S" n="72"/>quod nubes lucida obumbrauit eos. et quod
+            colun<lb ed="#S" n="73" break="no"/>ba in qua apparuit spiritus sanctus descenderit
+            <lb ed="#S" n="74"/>corporali specie: videtur esse de mente beati Aug
+            <lb ed="#S" n="75"/>ii. de tri. ca. praedicto. vbi ita videtur velle. Hoc
+            <lb ed="#S" n="76"/>de quarto articulo.
+            <lb ed="#S" n="77"/>Ad rationes
+            prin<lb ed="#S" n="78" break="no"/>cipales. Ad primam: quod praeter illos tres modos
+            <lb ed="#S" n="79"/>generales essendi: spiritus sanctus cui mittitur
+            visi<lb ed="#S" n="80" break="no"/>biliter: est in creatura per modum signi
+            signan<lb ed="#S" n="81" break="no"/>tis plenitudinem gratiae in persona ad quam
+            mit<lb ed="#S" n="82" break="no"/>titur: et redundantiam in alios: sic missio est
+            specia<lb ed="#S" n="83" break="no"/>lis. Si vero generalis fuerit missio: per modum
+            <lb ed="#S" n="84"/>signi distinctiui fidelium ab infidelibus
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1205">
+            ¶ Ad
+            <lb ed="#S" n="85"/>secundam conceditur maior. Sed pro minore
+            scien<lb ed="#S" n="86" break="no"/>dum: quod deus per modum signi potest multipliciter
+            <lb ed="#S" n="87"/>apparere Uno modo per modum signi naturalis.
+            <lb ed="#S" n="88"/>et sic in omni creatura relucet tanquam in vestigio
+            <lb ed="#S" n="89"/>Secundo vt in signo reuelatio vel
+            mani<lb ed="#S" n="90" break="no"/>festatiuo siue illuminatio. et sic apparuit
+            <lb ed="#S" n="91"/>patribus in veteri testamento. Tercio
+            tan<lb ed="#S" n="92" break="no"/>quam in sisno gratuito. et hoc tripliciter. quia vel
+            <lb ed="#S" n="93"/>in signo: quod nullo modo est causa gratiae. licet
+            <lb ed="#S" n="94"/>ad ipsum sequatur. et talia fuerant: circuncision:
+            quae<lb ed="#S" n="95" break="no"/>dam quoque alia veteris testamenti.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1231">
+            ¶ Uetur
+            <lb ed="#S" n="96"/>quod ex institutione reuelata communiter fide
+            <lb ed="#S" n="97"/>libus est aliquo modo causa gratiae. et talia sunt sacta
+            <lb ed="#S" n="98"/>menta nouae legis. illa enim aliquo modo faciunt
+            <lb ed="#S" n="99"/>id quod figurant. vt dicit magister li. iiii. di.
+            <lb ed="#S" n="100"/>i.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1244">
+            ¶ Uel est signum praesupponens gratiam quam
+            de<lb ed="#S" n="101" break="no"/>monstrat. et tale est signum in quo
+            consue<lb ed="#S" n="102" break="no"/>uit fieri personae visi bilis missio.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1251">
+            ¶ Per hoc ad
+            <lb ed="#S" n="103"/>formam conceditur maior ad vltimum intellectum
+            <lb ed="#S" n="104"/>scilicet quando in signo visibili apperaret vel
+            manife<pb ed="#S" n="82-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>statur. prasupponens gratiam seu sanctitatem quam de
+            <lb ed="#S" n="2"/>mostrat. et negetur minor. Ad primam eius
+            probati<lb ed="#S" n="3" break="no"/>onem dicatur: licet sacramenta sint signa gratiae
+            <lb ed="#S" n="4"/>non tamen eam praesupponunt in creatura cui conferuntur
+            <lb ed="#S" n="5"/>et ideo in iper sis non dicitur visibilis missio.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1271">
+            ¶ Ad
+            <lb ed="#S" n="6"/>confirmationem. quamuis pater in creatura
+            appa<lb ed="#S" n="7" break="no"/>ruit: quia tamen sibi non conuenit esse ab alio: ideo
+            <lb ed="#S" n="8"/>ipsi non conuenit missio. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1280">
+            ¶ Ad
+            ter<lb ed="#S" n="9" break="no"/>ciam negetur minor. Et ad probationem: quamuis in
+            <lb ed="#S" n="10"/>uisibilis missio sufficeret pro persona quae
+            inte<lb ed="#S" n="11" break="no"/>rius facta est. non tamen sufficeret pro redundantia
+            <lb ed="#S" n="12"/>sanctitatis eius in alios nisi debitis mediis
+            <lb ed="#S" n="13"/>quibus deus disposuit alios vocare ad suam gratiam
+            <lb ed="#S" n="14"/>quorum medium vnum inter exteriora fuit euidens
+            <lb ed="#S" n="15"/>propalatio veritatis fidei per missionem
+            exterio<lb ed="#S" n="16" break="no"/>rem. Nam ex signis exterioribus diuinitus
+            exhi<lb ed="#S" n="17" break="no"/>bitis praeparantur videntium corda ad fidei rece
+            <lb ed="#S" n="18"/>petionem. Item vt dictum fuit)missio visibilis spiritus
+            <lb ed="#S" n="19"/>iancti communis in primitiua ecclesia: erat distinctiua
+            <lb ed="#S" n="20"/>fidelium ab infidelibus. non ergo fuit frustra.
+            <lb ed="#S" n="21"/>vt dictum est in primo dubio.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1312">
+            ¶ Ad rationes arguem
+            <lb ed="#S" n="22"/>tis contra secundum suppositum. negetur quod persona missa
+            <lb ed="#S" n="23"/>debeat apparere in specie magis nobili. sed cum
+            <lb ed="#S" n="24"/>inuisibilis sit: sufficit quod appareat in signo per
+            <lb ed="#S" n="25"/>eum aptato ad significandum illud quod
+            visibi<lb ed="#S" n="26" break="no"/>li missione vult signari: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1325">
+            ¶ Ad
+            pro<lb ed="#S" n="27" break="no"/>bationem illius dicatur. licet magis nobile eidem
+            <lb ed="#S" n="28"/>tius exprimat diuinam veritatem in donis gratis
+            <lb ed="#S" n="29"/>datis secundum suam naturam. non tamen oportet quod magis
+            <lb ed="#S" n="30"/>exprimat id quod deus missione visibili vult
+            <lb ed="#S" n="31"/>signari. et ideo non est ad propositum.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1338">
+            ¶ Ad
+            se<lb ed="#S" n="32" break="no"/>cundum. negetur antecedens. et ad probationem
+            dica<lb ed="#S" n="33" break="no"/>tur. licet illa creatura nec per impositionem
+            pro<lb ed="#S" n="34" break="no"/>prie: nec per naturam fuerit signum praesentiae
+            spiritus<lb ed="#S" n="35" break="no"/>sancti: vel etiam eorum quae spiritus sactus voluit per
+            <lb ed="#S" n="36"/>ipsam signari. mediantibus tamen suis
+            proprie<lb ed="#S" n="37" break="no"/>tatibus fuerat apta. vt spiritusancto interius sug
+            <lb ed="#S" n="38"/>gerente: fidelibus per eam significaretur eius
+            prae<lb ed="#S" n="39" break="no"/>sentia: et etiam caeterarum quae spiritus sanctus visibili
+            <lb ed="#S" n="40"/>missione voluit significari. vt dictum est in
+            so<lb ed="#S" n="41" break="no"/>lutione secundae dubitationis.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1362">
+            ¶ Ad rationes factas
+            <lb ed="#S" n="42"/>tra quaestum. Ad primam negetur maior seu
+            ip<lb ed="#S" n="43" break="no"/>sa similitudo. Ad probationem: licet vtraque
+            mis<lb ed="#S" n="44" break="no"/>sio visibilis fuerit: non tamen eodem modo. Nam filum
+            <lb ed="#S" n="45"/>in carnem fuit in creaturam habentem rationem: vt
+            <lb ed="#S" n="46"/>eam suppo staret: nec vnquam dimitteret. Sed
+            as<lb ed="#S" n="47" break="no"/>sumptione eius esset deus homo et homo deus. Non
+            <lb ed="#S" n="48"/>sic fuerat missio visibilis spiritus sancti vt supposi
+            <lb ed="#S" n="49"/>taret naturam columbae qae non est susceptiua gratiae.
+            <lb ed="#S" n="50"/>nec illa assumptio alicuius esset vtilitatis.
+            Fu<lb ed="#S" n="51" break="no"/>erat autem tantum vt eius praesentia significaretur:
+            <lb ed="#S" n="52"/>et gratia in ea persona ad quam fuerat missio et
+            <lb ed="#S" n="53"/>redundantia in alios in missione speciali
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1391">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>¶ Et si quaeratur. Quid ergo impleto ministerio
+            <lb ed="#S" n="55"/>factum fuerat de illa columba vel nube etc?
+            Re<lb ed="#S" n="56" break="no"/>spondent doctores nostri. quod reducta fuerint
+            <lb ed="#S" n="57"/>in pristinam materiam: de qua formata fuerant.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1404">
+            <lb ed="#S" n="58"/>¶ Ad secundum dicatur primo. Si fuissent linguae
+            <lb ed="#S" n="59"/>imaginariae et non verae: quod tamen beatus Augti.
+            <lb ed="#S" n="60"/>non determinat. nihilominus non fuissent ibi
+            fi<lb ed="#S" n="61" break="no"/>ctae tantum. quia tunc tantum fictio est cum falsum significatur
+            <lb ed="#S" n="62"/>Modo per ipsas linguas siue fuerint verae siue
+            <lb ed="#S" n="63"/>imaginariae: verum significatur scilicet feruor
+            aposto<lb ed="#S" n="64" break="no"/>lorum pro fide: et profluxus sermonis ad totius
+            mun<lb ed="#S" n="65" break="no"/>di instructionem. Ibi ergo non erat tantum fictio:
+            <lb ed="#S" n="66"/>quemadmodum nec erat in somnio Pharaonis.
+            <lb ed="#S" n="67"/>de quo Gen. xl Huiusmodi fictio tantum quamuis non
+            vi<lb ed="#S" n="68" break="no"/>derit veros boues: nec veras spicas. signa
+            <lb ed="#S" n="69"/>enim boum et spicarum signabant ei id quod deus
+            <lb ed="#S" n="70"/>voluit illis signari.
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1436">
+            ¶ Secundo dicatur. esto
+            quodco<lb ed="#S" n="71" break="no"/>lumba quae descenderat super dominum: fuerit vera
+            co<lb ed="#S" n="72" break="no"/>lumba. non tamen oportuit quod fuerit deificata. Et
+            ne<lb ed="#S" n="73" break="no"/>getur consequentia: quod non plus fuerit praesentiae signum
+            <lb ed="#S" n="74"/>spiritus sancti: quam quecumque alia creatura. Tota
+            <lb ed="#S" n="75"/>enim trinitas per eam spiritus sancti praesentiam significabat
+            <lb ed="#S" n="76"/>et plenitudinem sanctitatis in christo prius
+            rece<lb ed="#S" n="77" break="no"/>ptam scilicet in sue conceptionis initio. et redundantiam
+            <lb ed="#S" n="78"/>eiusdem spiritus sancti in alios virtute
+            baptismi<lb ed="#S" n="79" break="no"/>recipiendam: quod docuit interiori
+            suggestio<lb ed="#S" n="80" break="no"/>ne sanctum baptistam: vt habetur Ioh. i. Et ex hoc
+            <lb ed="#S" n="81"/>consequenter instructi sunt singuli fideles
+          </p>
+          <p xml:id="mdiqss-a3650w-d1e1462">
+            ¶
+            I<lb ed="#S" n="82" break="no"/>la quae pro oppositis partibus adducuntur: sunt pro
+            <lb ed="#S" n="83"/>dictis. Haec de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 32</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 32</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="131-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3ieft"><!-- l1q32 -->
+        <head xml:id="mdiqss-a3ieft-Hd1e101">Quaestio 32</head>
+        <head xml:id="mdiqss-a3ieft-Hd1e103" type="question-title">Utrum relatio Dei ad creaturam sit aliquid positivum distinctum contra res absolutas</head>
+        <p xml:id="mdiqss-a3ieft-d1e106">
+          <lb ed="#S" n="94"/>TRicesimose<lb ed="#S" n="95" break="no"/>cundo quaeritur circa distinctionem
+          <lb ed="#S" n="96"/>xxx. vtrum relatio dei ad creaturam
+          <lb ed="#S" n="97"/>sit aliquid positiuum distinctum contra res absolutas?
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e117">
+          <lb ed="#S" n="98"/>¶ Quae quaestio vnum supponit et aliud quaerit.
+          sup<lb ed="#S" n="99" break="no"/>ponit enim quod sit vel esse possit relatio dei ad
+          cre<lb ed="#S" n="100" break="no"/>aturam. Secundo quaerit an haec relatio sit aliquid
+          di<lb ed="#S" n="101" break="no"/>stinctum a rebus absolutis.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e128">
+          ¶ Contra suppositum
+          ar<lb ed="#S" n="102" break="no"/>guitur sic. Nulla est comparatio dei ad creaturam. ergo
+          <lb ed="#S" n="103"/>nulla relatio. consequentia tenet. quia omnis relatio est
+          <lb ed="#S" n="104"/>comparatio. Antecedens patet. quia deus est infinitum.
+          <pb ed="#S" n="131-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>modo nulla est comparatio infiniti ad finitum: quale
+          <lb ed="#S" n="2"/>est omnis creatura.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e147">
+          ¶ Secundo. quia vel relatio
+          dei<lb ed="#S" n="3" break="no"/>ad creaturam esset ex tempore. et hoc non. quia tunc
+          <lb ed="#S" n="4"/>huiusmodi relatio competeret deo per accidens. Modo
+          <lb ed="#S" n="5"/>beatus Augustin. v. de trini. ca. v. dicit. quod in deo
+          <lb ed="#S" n="6"/>nihil secundum accidens dicitur.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e158">
+          ¶ Et confirmatur. quia
+          <lb ed="#S" n="7"/>si ex tempore deus referretur ad creaturam: deus
+          videre<lb ed="#S" n="8" break="no"/>tur mutabilis. falsitas patet. Probatur
+          conse<lb ed="#S" n="9" break="no"/>quentia. quia non ex tempore posset dici deus: dominus vel
+          <lb ed="#S" n="10"/>creator creaturae: nisi quia cum tempore vel in tempore
+          volu<lb ed="#S" n="11" break="no"/>it eam producere: et ante non voluit. Modo velle
+          <lb ed="#S" n="12"/>nunc aliquid et ante non voluisse: mutationem
+          di<lb ed="#S" n="13" break="no"/>cit voluntatis.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e176">
+          ¶ Tercio confirmatur ergo. quia cum secundum
+          <lb ed="#S" n="14"/>te deus incepit esse dominus vel creator ex tempore: vel
+          omni<lb ed="#S" n="15" break="no"/>mode eodem modo se habuit: quo se habuit ante
+          <lb ed="#S" n="16"/>vel aliquo modo aliter. Si primum. ergo sicut ante
+          <lb ed="#S" n="17"/>numquam produxit creaturam: nec nunc producit. quia si
+          <lb ed="#S" n="18"/>nunc produceret et ante non: vtique aliqui modo
+          habendi<lb ed="#S" n="19" break="no"/>habet se nunc: quo se non habuit ante. Si secundum. ergo
+          <lb ed="#S" n="20"/>mutatur vel mutatus est. quia hoc vocatur mutari: habere
+          <lb ed="#S" n="21"/>se aliter et aliter: secundum prius et posterius.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e196">
+          ¶ Forte
+          di<lb ed="#S" n="22" break="no"/>ces. quod habeat se extrinsece aliter. quia respectu
+          cre<lb ed="#S" n="23" break="no"/>aturae. sed intrinsece eodem modo. Contra. quia sequitur
+          <lb ed="#S" n="24"/>habet se intrinsece eodem modo sicut ante. et internsece
+          <lb ed="#S" n="25"/>nunc vult producere creaturam. quia producit eam.
+          <lb ed="#S" n="26"/>ergo voluit semper etiam ante eam producere. et vltra
+          vo<lb ed="#S" n="27" break="no"/>luit anted eam producere. ergo ante eam produxit: cum non
+          <lb ed="#S" n="28"/>fuerit suae voluntatis impedimentum. ergo mundus
+          <lb ed="#S" n="29"/>fuisset productus auquam producebatur: quod
+          <lb ed="#S" n="30"/>falsum est
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e218">
+          ¶ Uel fortassis relatio dei ad
+          creatu<lb ed="#S" n="31" break="no"/>ram esset aeterna. et hoc non. quia creatura non est
+          <lb ed="#S" n="32"/>aeternam. Modo non videtur relatio esse nisi ad ens
+          <lb ed="#S" n="33"/>Unde beatus Aug. v. de trini. ca. xix. et. xxxvi.
+          di<lb ed="#S" n="34" break="no"/>cuist. deum esse dominum ex tempore. quia non ab aeterno
+          <lb ed="#S" n="35"/>habuit seruum.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e231">
+          ¶ Secundo loco arguitur. quod
+          rela<lb ed="#S" n="36" break="no"/>tio dei ad creaturam sumatur ab aliqua
+          realita<lb ed="#S" n="37" break="no"/>te: distincta contra essentiam absolutam
+          existen<lb ed="#S" n="38" break="no"/>tem in deo.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e241">
+          ¶ Primo. quia omnes formales denominati
+          <lb ed="#S" n="39"/>ones positiuae. supponunt formalitatem realem
+          <lb ed="#S" n="40"/>a qua dicuntur. vt nihil est album sine albedine
+          <lb ed="#S" n="41"/>MHodo huiusmodi relationes dicuntur formaliter et
+          po<lb ed="#S" n="42" break="no"/>sitiue de deo. vt esse dominum esse creatorem. ergo
+          <lb ed="#S" n="43"/>erit in deo aliqua formalitas a qua dicuntur.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e254">
+          <lb ed="#S" n="44"/>¶ Et confirmatur sic. quia non minorem formalitatem
+          <lb ed="#S" n="45"/>in deo videtur dicere: esse creatorem rerum: quam esse
+          <lb ed="#S" n="46"/>patrem filii. Modo esse patrem dicit in deo relatio
+          <lb ed="#S" n="47"/>nem realem: etiam aliquo modo diuersam contra
+          ab<lb ed="#S" n="48" break="no"/>solutam essentiam. ergo etc. Patet maior. quia esse
+          cre<lb ed="#S" n="49" break="no"/>atorem praesupponit esse patrem: cum pater omnia
+          pro<lb ed="#S" n="50" break="no"/>ducat verbo Ioh. i. Et minor patet per prius
+          di<lb ed="#S" n="51" break="no"/>cta circa dis. xxvi. et deinceps. quia paternitas
+          <lb ed="#S" n="52"/>quamuis transeat in essentiam quam dicit pater. est
+          <lb ed="#S" n="53"/>tamen relatio realis constitutiua suppositi
+          pa<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tris.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e282">
+          ¶ Secundo sic. quia omni actu rationis
+          circumscri<lb ed="#S" n="55" break="no"/>pto adhuc deus esset creator. Ul ergo hoc sibi
+          con<lb ed="#S" n="56" break="no"/>uenit essentialiter. et hoc non. quia tunc ab aeterno
+          <lb ed="#S" n="57"/>esset creator. Uel conuenit sibi relatiue: et si sic.
+          <lb ed="#S" n="58"/>vel ergo relatiue rationis. et hoc non. quia illa est circum
+          <lb ed="#S" n="59"/>scripta. Uel relatione reali. et si sic. vel ergo haec
+          <lb ed="#S" n="60"/>realis relatio est in deo: et cum non secundum essentiam.
+          <lb ed="#S" n="61"/>vt dictum est: sequitur quod est secundum rem. quae est in deo
+          di<lb ed="#S" n="62" break="no"/>stincta contra absolutum.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e302">
+          ¶ Uel est in creatura. et
+          <lb ed="#S" n="63"/>hoc non videtur. quia relatio creaturae videtur
+          deno<lb ed="#S" n="64" break="no"/>minare creaturam: non creatorem. quia quicquid
+          ali<lb ed="#S" n="65" break="no"/>ud denominat est in eo quod denominat. et praesertim
+          <lb ed="#S" n="66"/>actus qui aliquem denominat.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e313">
+          ¶ Tercio sic. relatio quae
+          <lb ed="#S" n="67"/>deus dicitur dominus creaturae: est relatio realis. ergo cum
+          <lb ed="#S" n="68"/>non sit secundum absolutum: oportet quod sit secundum rem
+          respe<lb ed="#S" n="69" break="no"/>ctiuam in deo existentem. Consequentia tenet. quia si non
+          <lb ed="#S" n="70"/>sit secundum huiusmodi rem: tunc non esset relatio realis. et antecedens
+          <lb ed="#S" n="71"/>patet. quia habet reale fundamentum in deo. scilicet dei
+          omnipo<lb ed="#S" n="72" break="no"/>tentiam. et realia extrema. scilicet deum et creaturam. nam
+          <lb ed="#S" n="73"/>secundum haec est deus dominus creaturae.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e331">
+          ¶ Quarto. quia
+          <lb ed="#S" n="74"/>aptitudinatur relatio productiui ad productibile
+          <lb ed="#S" n="75"/>est realis relatio in deo. ergo producentis ad productum.
+          consequen<lb ed="#S" n="76" break="no"/>tia tenet. quia minus videtur quod potentia fundetur super
+          <lb ed="#S" n="77"/>re quam actus. et antecedens patet. quia per subtractionem omnis
+          in<lb ed="#S" n="78" break="no"/>tellectus creati non subtraheretur productiuitas det
+          <lb ed="#S" n="79"/>respectu creaturae. ergo huiusmodi relatio non est relatio
+          <lb ed="#S" n="80"/>rationis. quia illa potest impediri. et impediretur si non esset
+          <lb ed="#S" n="81"/>intellectus creatus vel ratio. et quare producens
+          <lb ed="#S" n="82"/>creaturam in alia natura: non esset ita bene relatio
+          <lb ed="#S" n="83"/>sicut producens filium in eadem natura.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e356">
+          ¶ Quinto
+          <lb ed="#S" n="84"/>quia quod proprie secundum nomen suum dicit relationem:
+          vbi<lb ed="#S" n="85" break="no"/>cumque hoc inuenitur: ibi dicit relationem. Doo
+          <lb ed="#S" n="86"/>principium ex nomine suo importat relationem. patet
+          <lb ed="#S" n="87"/>i. physicorum. quia principium dicitur quorundam aut
+          <lb ed="#S" n="88"/>cuiusdam principium. vt. i. physicorum ca. ii. Modo
+          <lb ed="#S" n="89"/>in deo respectucreaturae est principium.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e372">
+          ¶ Sexto
+          <lb ed="#S" n="90"/>quia diuersum ab alio refertur ad ipsum reali
+          rela<lb ed="#S" n="91" break="no"/>tione. Modo deus realiter est diuersus a creatura.
+          <lb ed="#S" n="92"/>igitur. Patet maior. quia diuersitas est in se realis
+          rela<lb ed="#S" n="93" break="no"/>tio. Minor nota est.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e383">
+          ¶ Septio. quia vel dominus dicitur
+          <lb ed="#S" n="94"/>dedeo proprie: et tunc ponit rem suam in deo. vel
+          <lb ed="#S" n="95"/>metaphorice. et hoc non. quia deus realiter
+          di<lb ed="#S" n="96" break="no"/>citur dominus et vere. licet metaphorice dicatur leo vel
+          <lb ed="#S" n="97"/>lapis.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e394">
+          ¶ Octauo. quia scientia dicitur realiter ad
+          scibi<lb ed="#S" n="98" break="no"/>le. licet non econtra. v. metaph. Modo deus est
+          rea<lb ed="#S" n="99" break="no"/>liter scientia respectu creaturae. igitur deus refertur ad
+          <lb ed="#S" n="100"/>creaturam reali relatione.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e403">
+          ¶ Nono. deperdentia
+          <lb ed="#S" n="101"/>creaturae a creatore est quaedam res respectiua
+          <lb ed="#S" n="102"/>distinctura ab omnibus rebus absolutis. igitur.
+          Con<lb ed="#S" n="103" break="no"/>sequentia nota est. sed antecedens probatur sic. quia cum lumen
+          <lb ed="#S" n="104"/>solis dependeat a deo mediante sole: ponamus quod
+          <lb ed="#S" n="105"/>deus immediate conseruet ipsum lumen sole no
+          <lb ed="#S" n="106"/>cogente: vel ergo in sic faciendo deus producit
+          <pb ed="#S" n="132-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>no lumine aliquam dependentiam nouam: vel
+          cor<lb ed="#S" n="2" break="no"/>rumpit praeteritam respectu solis: vel omnino
+          ni<lb ed="#S" n="3" break="no"/>hil producit vel corrumpit. si primum vel secundum: tunc
+          <lb ed="#S" n="4"/>habetur propositum. quia si dependentiam producit: cum
+          <lb ed="#S" n="5"/>illa non sit res absoluta. quia in hoc nullam
+          <lb ed="#S" n="6"/>rem absolutam producit: vt notum est: sequitur quod
+          <lb ed="#S" n="7"/>dependentia sit res respectiua. Eodem modo est
+          <lb ed="#S" n="8"/>si dependentiam corrumpit.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e440">
+          ¶ Si dicis tercium
+          <lb ed="#S" n="9"/>quod omnino nihil. tunc hic non e mutatio aliqua
+          <lb ed="#S" n="10"/>quia nec acquisitiua nec deperditiua: quod videtur
+          im<lb ed="#S" n="11" break="no"/>possibile. quia lumen ante conseruabatur a sole. et
+          po<lb ed="#S" n="12" break="no"/>stea non conseruatur. gopaortet quod sit aliqua
+          muta<lb ed="#S" n="13" break="no"/>tio per articulum perisien. dicentem. dicere quod
+          contradicto<lb ed="#S" n="14" break="no"/>ria possint verificari de eodem sine mutatione
+          <lb ed="#S" n="15"/>media: error. Decino arguitur hoc auctoritibus. Primo
+          <lb ed="#S" n="16"/>beati Aug. v. de trini. ca. iiii. dicentis. quod
+          relati<lb ed="#S" n="17" break="no"/>ones in creaturis sint accidentia: non autem in deo.
+          <lb ed="#S" n="18"/>Et addit. quod omnia accidant creaturis: quae vel
+          au<lb ed="#S" n="19" break="no"/>geri possunt vel minui. vt magnitudines et
+          qua<lb ed="#S" n="20" break="no"/>litates. et quod dicitur ad aliquid: sicut
+          amici<lb ed="#S" n="21" break="no"/>ciae: seruitutes: similitudines vel aequalitates.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e472">
+          <lb ed="#S" n="22"/>¶ Secunda auctoritas est philosoph. v. metaph. dicentis
+          <lb ed="#S" n="23"/>relationes modo numeri et modo potentiae dictas
+          rela<lb ed="#S" n="24" break="no"/>tiones reales. et dicit eas aliquid realitatis
+          <lb ed="#S" n="25"/>ponere in vtroque extremorum. Relationes
+          vero<lb ed="#S" n="26" break="no"/>mensurae dicit realitatis aliquid ponere in
+          men<lb ed="#S" n="27" break="no"/>surato: licet non in mensura. Modo manifestum
+          <lb ed="#S" n="28"/>est: quod non plus in vno ponerent quam in alio: si non
+          <lb ed="#S" n="29"/>essent distinctae a rebus absolutis. quia certum
+          <lb ed="#S" n="30"/>est: quod aeque bene potonunt vtrumque absolutum.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e494">
+          ¶ Item
+          <lb ed="#S" n="31"/>tercia auctoritas habetur ex praedicamentis
+          Ari<lb ed="#S" n="32" break="no"/>stotelis et. v. metaph. vbi philosophus distinguens
+          <lb ed="#S" n="33"/>ens reale in decem praedicamenta. i huiusmodi reali
+          di<lb ed="#S" n="34" break="no"/>stinctione enumerat relationem: quod non esset
+          <lb ed="#S" n="35"/>nisi poneret ens reale sicut alia praedicamenta
+          <lb ed="#S" n="36"/>et hoc necessario erit distinctum a singulis
+          ab<lb ed="#S" n="37" break="no"/>sosutis
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e512">
+          ¶ Quarta auctoritas est Auicemne. iii.
+          mae<lb ed="#S" n="38" break="no"/>taph. suae dicentis. quod relatio habet propriam
+          certitu<lb ed="#S" n="39" break="no"/>dinem: secundum quam habet proprium esse in eodem. et propriam
+          a<lb ed="#S" n="40" break="no"/>ctualitatem.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e521">
+          ¶ Quinta auctoritas est Auerrois
+          <lb ed="#S" n="41"/>xii. meta phlosoph. commento. xix. relatio est debilio
+          <lb ed="#S" n="42"/>ris esse prae aliis praedicamentis: ita quod quidam
+          <lb ed="#S" n="43"/>intellexerunnt eam esse de secundis intellectis.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e530">
+          <lb ed="#S" n="44"/>¶ Sexta Commentatoris. iii. celi dicentis. quod
+          <lb ed="#S" n="45"/>comparatio est accidens seperabile. Modo quaelibet
+          <lb ed="#S" n="46"/>comperario proprie dicta est relatio.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e539">
+          ¶ Septima
+          <lb ed="#S" n="47"/>auctas Symplicii in praedicamentis. quae
+          distin<lb ed="#S" n="48" break="no"/>guit relationem in relationem realem: et relationem
+          <lb ed="#S" n="49"/>secundum rationem. quod non esset dicendum: nisi
+          re<lb ed="#S" n="50" break="no"/>latio esset saltem realis: simpliciter res
+          respe<lb ed="#S" n="51" break="no"/>ctiua.
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e553">
+          ¶ Sed pro supposito quaestionis: quod
+          re<lb ed="#S" n="52" break="no"/>latio sit dei ad creaturam: est magister in litera distin.
+          <lb ed="#S" n="53"/>praesente per totum. Sed quod non sit quid disiunctum
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>a rebus absolutis: probatur sic. quia similitudo non dit
+          <lb ed="#S" n="55"/>stinguitur a qualitate absoluta. ergo nec dominatio
+          <lb ed="#S" n="56"/>dei super creaturis distinguitur ab absoluto.
+          consequen<lb ed="#S" n="57" break="no"/>tia nota est. quia minor est distinctio in deo quam in
+          crea<lb ed="#S" n="58" break="no"/>turis. et antecedens patet. quia album non est aliquid
+          comp<lb ed="#S" n="59" break="no"/>sitius ex hoc quod est album et simile: quam si solum esset album
+        </p>
+        <p xml:id="mdiqss-a3ieft-d1e575">
+          <lb ed="#S" n="60"/>¶ In quae stione quia distinctio breuis est: et in
+          se<lb ed="#S" n="61" break="no"/>cundo circa di. xx. de eadem materia fortassis erit
+          <lb ed="#S" n="62"/>sermo: erunt in ea duo articuli. Primus erit vtrum
+          <lb ed="#S" n="63"/>sit relatio inter deum et creaturam. Secundus an
+          rela<lb ed="#S" n="64" break="no"/>tio haec aliquid ponat praeter res absolutas et
+          du<lb ed="#S" n="65" break="no"/>bia annectam si thmus patie ter.
+        </p>
+        <div xml:id="mdiqss-a3ieft-Dd1e591">
+          <head xml:id="mdiqss-a3ieft-Hd1e593">Articulus 1</head>
+          <head xml:id="mdiqss-a3ieft-Hd1e595" type="question-title">Utrum sit relatio inter Deum et creaturam</head>
+          <p xml:id="mdiqss-a3ieft-d1e598">
+            <lb ed="#S" n="66"/>Pro primo
+            notan<lb ed="#S" n="67" break="no"/>dum est primo. quod relatio si secundum nominis proprietatem
+            lo<lb ed="#S" n="68" break="no"/>qui vellemus: esset comparatio animae comparantis vnam rem
+            <lb ed="#S" n="69"/>alteri. et sic non est dubium quin relatio esset inter
+            de<lb ed="#S" n="70" break="no"/>um et creaturas vel esse potest. quia anima potest
+            compera<lb ed="#S" n="71" break="no"/>re deum creaturis: vt efficientem. conseruantem
+            <lb ed="#S" n="72"/>dominum: ordinantem et ad bonum dirigentem
+            <lb ed="#S" n="73"/>et sic de consimilibus.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e618">
+            ¶ Secundo modo potest intelligi
+            <lb ed="#S" n="74"/>vtrum extra animam sit relatio dei et creaturae. et hoc
+            <lb ed="#S" n="75"/>modo relatio potest capi dupliciter. Uno modo pro
+            <lb ed="#S" n="76"/>rebus quae inuicem in aliqua habitudine sub
+            ter<lb ed="#S" n="77" break="no"/>minis concretis praedicamenti ad aliquid importantur. vt
+            <lb ed="#S" n="78"/>album diceretur relatio ad album inquantum importatur
+            <lb ed="#S" n="79"/>per hunc terminum simile. quia album simile est albo
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e634">
+            ¶
+            Alio<lb ed="#S" n="80" break="no"/>modo relatio diceretur forma vel habitudo secundum
+            <lb ed="#S" n="81"/>quam res inuicem nominibus concretis praedicamenti ad
+            <lb ed="#S" n="82"/>aliquid referuntur. vt albedo diceretur relatio
+            du<lb ed="#S" n="83" break="no"/>orum alborum. quia sunt in ea similes siue secundum eam
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e646">
+            ¶
+            Se<lb ed="#S" n="84" break="no"/>cundo est notandum. quod esse realem relationem in deo
+            respe<lb ed="#S" n="85" break="no"/>ctu creaturae iuxta tradita doctorum potest
+            intelligi<lb ed="#S" n="86" break="no"/>duplciter. Uno modo quod quandocumque deus referretur nouo
+            <lb ed="#S" n="87"/>modo ad creaturam: esset in eo noua res aliquo modo
+            <lb ed="#S" n="88"/>ordinans deum secundum talem habitudinem ad
+            creatu<lb ed="#S" n="89" break="no"/>ra.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e662">
+            ¶ Alio modo quod secundum aliquam habitudinem deus
+            <lb ed="#S" n="90"/>realiter se haberet ad creaturam: secundum quam nomine
+            rela<lb ed="#S" n="91" break="no"/>tiuo exprimeretur: secundum quam se non habuit ante
+            ean<lb ed="#S" n="92" break="no"/>dem. et iste modus secundus necessario requerit
+            muta<lb ed="#S" n="93" break="no"/>tionem: eo quod contradictoria successiue verificantur de
+            <lb ed="#S" n="94"/>deo: etiam hoc modo: vt quod post est dominus socratis: et
+            <lb ed="#S" n="95"/>ante non erat dominus socratis. quia socrates non erat
+            <lb ed="#S" n="96"/>Haec autem mutatio fit in creatura: non in deo.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e680">
+            <lb ed="#S" n="97"/>¶ De quo beatus Augs. v. li. de tri. ca. xxxvi. et
+            <lb ed="#S" n="98"/>assumitur a magistro in litera praesentis di. ca. iii. ponit
+            <lb ed="#S" n="99"/>exemplum de nummo dicens. Nummus cum
+            di<lb ed="#S" n="100" break="no"/>catur precium relatiue dicitur: nec tamen mutatus
+            <lb ed="#S" n="101"/>est: cum esse caepit precium. sequitur. Si ergo num
+            <lb ed="#S" n="102"/>mus potest sine vlla sui mutatione totiens dici
+            <lb ed="#S" n="103"/>relatiue: vt neque cum incipit dici: neque cum dest
+            <lb ed="#S" n="104"/>nit: aliquid in eius natura vel fora quae nummus
+            <pb ed="#S" n="132-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>est: mutationis fiat: quanto facilius de illa
+            incon<lb ed="#S" n="2" break="no"/>mutabili substantia debemus accipere: quod ita
+            di<lb ed="#S" n="3" break="no"/>catur relatiue aliquid ad creaturam: vt quamuis
+            <lb ed="#S" n="4"/>temporaliter incipiat dici: non tamen ipsi subsania dei
+            <lb ed="#S" n="5"/>accidisse aliquid intelligatur: sed illi creaturae
+            <lb ed="#S" n="6"/>ad quam dicitur.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e717">
+            ¶ Unde magister ca. iiii. eiusdem dist.
+            <lb ed="#S" n="7"/>dicit. quod appellatio qua creatura ad
+            creato<lb ed="#S" n="8" break="no"/>rem relatiue dicitur: relatiua est et relationem notat
+            <lb ed="#S" n="9"/>quae est in ipsa creatura. intellige per positionem
+            <lb ed="#S" n="10"/>nouae rei et realem mutationem eiusdem
+            creatu<lb ed="#S" n="11" break="no"/>rae. sequitur. Appellatio vero illa: qua creator
+            re<lb ed="#S" n="12" break="no"/>latiue dicitur ad creaturam: relatiua quidem est
+            <lb ed="#S" n="13"/>sed nullam notat relationem quae sit in creatore
+            <lb ed="#S" n="14"/>intellige per positionem alicuius nouae entitatis
+            <lb ed="#S" n="15"/>vel mutationis in ipso.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e739">
+            ¶ Illis praemissis sit
+            pri<lb ed="#S" n="16" break="no"/>ma conclusio haec. Deus et creatura sub aliqua
+            <lb ed="#S" n="17"/>habitudine significabili per terminos
+            praedica<lb ed="#S" n="18" break="no"/>menti ad aliquid concretos: apud animam possunt
+            signi<lb ed="#S" n="19" break="no"/>ficari vere et intelligi. patet. quia deus est creator.
+            crea<lb ed="#S" n="20" break="no"/>tura res creata. deus est mensurans dignitatem
+            crea<lb ed="#S" n="21" break="no"/>turae. creaturae mensuratae: deus est dominus. creatura
+            <lb ed="#S" n="22"/>seruus. deus est iuperius et creatura inferius. deus est prior
+            <lb ed="#S" n="23"/>creatura posterior. et sic de multis aliis
+            mo<lb ed="#S" n="24" break="no"/>dis. igitur conclusio vera. consequentia nota est. quia oms
+            <lb ed="#S" n="25"/>vtique termini sunt de praedicamento ad aliquid. sic
+            <lb ed="#S" n="26"/>quod non possunt intelligi nisi per respectum ad inuicem.
+            <lb ed="#S" n="27"/>Antecedens notum est.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e768">
+            ¶ Correlarium. Deus et
+            creatu<lb ed="#S" n="28" break="no"/>ra sub aliqua habitudine respectu eorum per
+            termi<lb ed="#S" n="29" break="no"/>nos concretos praedicamenti ad aliquid importantur
+            <lb ed="#S" n="30"/>patet per conclusionem. quia sic animae significant.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e778">
+            ¶ Secundum
+            <lb ed="#S" n="31"/>correlarium. Uera relatio est dei ad creaturam:
+            pri<lb ed="#S" n="32" break="no"/>mo modo expresso in primo notabili. patet ex praecedenti
+            <lb ed="#S" n="33"/>quia hoc est esse relationem inter res: eas
+            importari<lb ed="#S" n="34" break="no"/>sub certa habitudine per terminos concretos
+            praedi<lb ed="#S" n="35" break="no"/>camenti ad aliquid.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e791">
+            ¶ Forte dicetur: quae res est haec
+            <lb ed="#S" n="36"/>habitudo dei ad creaturam? Rpn. quod sit ipse deus
+            <lb ed="#S" n="37"/>inquantum libere aliquod bonum facit creaturae vel in
+            <lb ed="#S" n="38"/>creatura: vel circa eam. Habitudo vero
+            creatu<lb ed="#S" n="39" break="no"/>rae ad deum est ipsa creatura: prout aliquo modo in
+            <lb ed="#S" n="40"/>ordine ad suum esse vel bene esse dependet ab
+            eo<lb ed="#S" n="41" break="no"/>dem.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e807">
+            ¶ Secunda conclusio ponitur vt probabilis: sine
+            <lb ed="#S" n="42"/>temeraria assertione. Deus in re est habitudo
+            <lb ed="#S" n="43"/>sua: qua se aliqualiter habet ad creaturam: modo
+            <lb ed="#S" n="44"/>signato per aliquem terminum abstractum
+            praedica<lb ed="#S" n="45" break="no"/>menti ad aliquid. Patet. quia certum est quod deus sit vere
+            <lb ed="#S" n="46"/>dominus creaturae. quaeritur ergo de dominatione dei qua
+            do<lb ed="#S" n="47" break="no"/>minatur creature. si est aliquid vel nihil.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e823">
+            ¶ Non
+            <lb ed="#S" n="48"/>potest dici quod nihil sit. quia tunc non diceretur dominus a
+            <lb ed="#S" n="49"/>dominatione positiua Si sit aliquid: vel hoc est
+            <lb ed="#S" n="50"/>creatura. et hoc non. quia creatura est magis
+            ser<lb ed="#S" n="51" break="no"/>uitus: cum seruiat creatori.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e834">
+            ¶ Item quia dominatio
+            dei<lb ed="#S" n="52" break="no"/>est a generatione in generationem. hoc est in
+            aeter<lb ed="#S" n="53" break="no"/>num. saltem a parte post. vt dicitur in psalmo. et in
+            glo<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>uper eodem. Hoc autem creaturae non videtur
+            conueni<lb ed="#S" n="55" break="no"/>re. quia etiam si nulla creatura a parte post semper
+            <lb ed="#S" n="56"/>remaneret. sed essent singulis annis nouae et
+            <lb ed="#S" n="57"/>noue creaturae: tunc nulla creatura esset a
+            gene<lb ed="#S" n="58" break="no"/>ratione in generationom: siue aeterna a parte post: et
+            <lb ed="#S" n="59"/>nihilominus dominatio dei adhuc maneret
+            eter<lb ed="#S" n="60" break="no"/>naliter vt notum est
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e857">
+            ¶ Uel est creator. et si sic. ergo
+            <lb ed="#S" n="61"/>haec dominatio est ipsemet deus. et ex consequenti iste
+            <lb ed="#S" n="62"/>terminus dominatio abstractum huius ter min dominus
+            <lb ed="#S" n="63"/>habitudinem exprimens dei ad creaturam siguat
+            <lb ed="#S" n="64"/>deum: quod est propositum.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e869">
+            ¶ Item causalitas actiua
+            <lb ed="#S" n="65"/>dei super creaturam: quid est nisi deus.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e874">
+            ¶ Item
+            poten<lb ed="#S" n="66" break="no"/>tia creatiua dei qua potuit ab aeterno
+            creatu<lb ed="#S" n="67" break="no"/>ram producere: quae vt sic dicitur ad creaturam
+            pos<lb ed="#S" n="68" break="no"/>sibilem: quid est nisi deus vel essentia diuina?
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e883">
+            ¶
+            Si<lb ed="#S" n="69" break="no"/>militer donabilitas qua essentia siue tres
+            per<lb ed="#S" n="70" break="no"/>sonae aeternaliter poterant se donare creaturae:
+            ni<lb ed="#S" n="71" break="no"/>hil aliud est nisi deus. et ergo conclusio vera videtur.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e892">
+            <lb ed="#S" n="72"/>¶ Correlarium. Deus etiam est secundo modo primi
+            no<lb ed="#S" n="73" break="no"/>tabilis in praedicamento ad aliquid: sic quod est
+            forma<lb ed="#S" n="74" break="no"/>lis habitudo in se: secundum quam nomine concreto
+            praedi<lb ed="#S" n="75" break="no"/>camenti ad aliquid potest signari. et pro qua
+            sup<lb ed="#S" n="76" break="no"/>ponunt termini abstracti eiusdem praedicamenti.
+            <lb ed="#S" n="77"/>Patet ex conclusione et ex probatione eius. Est enim
+            <lb ed="#S" n="78"/>dominatio aqua dicitur dominus. est donabilitas
+            es<lb ed="#S" n="79" break="no"/>sentialiter sumendo nomen: a qua dicitur donum
+            <lb ed="#S" n="80"/>et ita in aliis. vt patet ex conclusione.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e914">
+            ¶ Forte
+            di<lb ed="#S" n="81" break="no"/>cetur quod ad aliquid siue relatiua sint simul
+            natu<lb ed="#S" n="82" break="no"/>ra. Modo deus prior est natura quam creatura.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e921">
+            <lb ed="#S" n="83"/>¶ Secundo deus in nullo genere videtur esse: quodo
+            <lb ed="#S" n="84"/>ergo erit de praedicamento ad aliquid
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e929">
+            ¶ Haec parua sunt
+            <lb ed="#S" n="85"/>iuxta modernam philosophiam et logicam. quia relatiua
+            <lb ed="#S" n="86"/>esse simul natura: nihil aliud est quam quod
+            consequen<lb ed="#S" n="87" break="no"/>tia subsistendi valeat ab vno ad aliud et
+            eco<lb ed="#S" n="88" break="no"/>tra. Uel quod sint simul naturali intelligentia
+            <lb ed="#S" n="89"/>id est quod non possit vnum intelligi sine reliqui. et est
+            <lb ed="#S" n="90"/>dictum de terminis. Non enim oportet: si imperator
+            <lb ed="#S" n="91"/>hodie nouum suscipiat seruum: quod ille sit impara
+            <lb ed="#S" n="92"/>tori coeuus: sed sufficit quod valeat consequentia
+            <lb ed="#S" n="93"/>ab esse domini ad esse serui: et econtrario. et ita. quamuis
+            <lb ed="#S" n="94"/>immense deus omnem creaturam antecedat. tamen
+            pro<lb ed="#S" n="95" break="no"/>ut creator dicit actum: simul intelligitur esse
+            crea<lb ed="#S" n="96" break="no"/>tor et creatura quam creat. et sequitur. ereator est
+            <lb ed="#S" n="97"/>ergo creatura est: et econtrario.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e960">
+            ¶ Ad secundum. quod
+            si<lb ed="#S" n="98" break="no"/>ue essentia dei sit in genere siue non. nihilominus
+            <lb ed="#S" n="99"/>res quae est deus est ex tempore in praedicamento actionis:
+            <lb ed="#S" n="100"/>vel ad aliquid per comparationem ad effectum
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e969">
+            ¶ Q
+            <lb ed="#S" n="101"/>autem multi doctorum dicunt deum non esse in genere
+            <lb ed="#S" n="102"/>intelligitur quo ad eentialiadei: vel quo ad
+            il<lb ed="#S" n="103" break="no"/>la quae intrinsece sunt in deo. vel vt supra dictum
+            <lb ed="#S" n="104"/>est. q. xii.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e980">
+            ¶ Tercia conclusio. quod capiendo relationem
+            <lb ed="#S" n="105"/>realem primo modo: nunquam relatio dei ad
+            creatu<lb ed="#S" n="106" break="no"/>ram est relatio realis. Patet. quia sic esse relationem
+            <pb ed="#S" n="133-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>realem dicit nouam rem esse in deo: quod vtique deo non
+            <lb ed="#S" n="2"/>conuenit.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e996">
+            ¶ Unde sic: quod semper est: et nihil de
+            <lb ed="#S" n="3"/>nouo recipit: numquam relatione reali aliquo modo
+            <lb ed="#S" n="4"/>refertur ad aliud. sed sic creaturae relatione reali
+            <lb ed="#S" n="5"/>referuntur ad deum.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1005">
+            ¶ Quarta conclusio. quod deus
+            rela<lb ed="#S" n="6" break="no"/>tione reali refertur ad creaturam: ad istum
+            intelle<lb ed="#S" n="7" break="no"/>ctum: quod in eo est vera res: seu magis proprie. quod
+            <lb ed="#S" n="8"/>ipe est vera res per quae supponunt termini de
+            praedica<lb ed="#S" n="9" break="no"/>mento ad aliquid. patet ex primis duabus conclusionibus.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1017">
+            <lb ed="#S" n="10"/>¶ Quinta conclusio. quod haec relatio dei ad creaturam
+            <lb ed="#S" n="11"/>nec formaliter nec realiter distinguitur ab essentia
+            <lb ed="#S" n="12"/>diuina: quamuis in ordine ad intellectum nostrum alius sit
+            <lb ed="#S" n="13"/>conceptus: secundum quem deus concipitur vt relatio. et alius
+            <lb ed="#S" n="14"/>secundum quem concipitur vt essentia.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1030">
+            ¶ Prima pars quod non
+            re<lb ed="#S" n="15" break="no"/>aliter: patet. quia omne quod est in deo est essentia. Sed quod non
+            <lb ed="#S" n="16"/>formaliter. quia ibi non sunt formales relationes
+            <lb ed="#S" n="17"/>nisi quattuor. vt prius dictum est
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1039">
+            ¶ Secunda pars non est
+            <lb ed="#S" n="18"/>de se.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1044">
+            ¶ Si dicatur. quod magister dicit contrarium huius in litera
+            <lb ed="#S" n="19"/>et multi antiqui doctores: vtilie. Thomas:
+            tho<lb ed="#S" n="20" break="no"/>mas de argentina. Petrus de tharam. et
+            Bonauen<lb ed="#S" n="21" break="no"/>tura.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1053">
+            ¶ Dicatur breuiter. quod non velint aliud omnes
+            <lb ed="#S" n="22"/>nisi quod haec relatiua: siue abstracta siue
+            concre<lb ed="#S" n="23" break="no"/>ta: quae deo conueniunt respectu creaturae: non
+            di<lb ed="#S" n="24" break="no"/>cant in eo aliquam rem distinctam contra essentiam
+            <lb ed="#S" n="25"/>vel personam: vel mutationem: sicut dicunt in
+            <lb ed="#S" n="26"/>creatura. et ideo realem relationem vocant: quae
+            pro<lb ed="#S" n="27" break="no"/>prietatem personalem exprimit: vel mutationem: vel
+            <lb ed="#S" n="28"/>entitatem superadditam essentiae ponit. qualis non
+            <lb ed="#S" n="29"/>est dei ad creaturam: vt dixit conclusio tercia. sed
+            <lb ed="#S" n="30"/>bene creaturae ad creatorem. quia ex eius mutatione est.
+            <lb ed="#S" n="31"/>quod ipsa ad deum refertur: et deus ad eam. et hoc in
+            re<lb ed="#S" n="32" break="no"/>lationibus dicentibus actum.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1079">
+            ¶ Sed
+            dubita<lb ed="#S" n="33" break="no"/>bit aliquis. vtrum sit aliqua relatio aeterna
+            dei<lb ed="#S" n="34" break="no"/>ad creaturam? Re communiter per doctores nostros. quod
+            <lb ed="#S" n="35"/>duplicia sunt relatiua dei ad creaturam.
+            Quae<lb ed="#S" n="36" break="no"/>dam significantia actum. et haec dicuntur de deo exse
+            <lb ed="#S" n="37"/>tempore. scilicet quia ante tempus: vel initium temporis.
+            <lb ed="#S" n="38"/>nullum talium: etiam formatum ad intellectum deo
+            <lb ed="#S" n="39"/>competiuisset. vt ante temps non erat dominus: nec
+            cre<lb ed="#S" n="40" break="no"/>ans: nec creator secundum actum etc. Sed alia sunt
+            <lb ed="#S" n="41"/>quae dicunt habitum: id est possibilitatem vdl
+            apti<lb ed="#S" n="42" break="no"/>tudinem diuinae potentiae: qua potest vel potuit in
+            <lb ed="#S" n="43"/>creaturam. et hocmomodi competunt deo ab aeterno:
+            <lb ed="#S" n="44"/>non quod illa nomina ab aeterno fuerint. sed quod
+            ve<lb ed="#S" n="45" break="no"/>rificentur de deo cum hoc addito aetemum. vt deus
+            <lb ed="#S" n="46"/>ab aeterno fuit creatiuus: dominatiuus. dona
+            <lb ed="#S" n="47"/>bilis etc.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1115">
+            ¶ Sed dicetur. cum esse dommatiuum
+            di<lb ed="#S" n="48" break="no"/>cat respectum ad creaturam: quomodo deus erit
+            domi<lb ed="#S" n="49" break="no"/>natiuus ab aeterno ante creaturam productam?
+            <lb ed="#S" n="50"/>quia vel secundum essentiam et essentialiter. vel per respectum
+            <lb ed="#S" n="51"/>ad extra. et nihil ad extra fuit. Respondetur. quod ab
+            <lb ed="#S" n="52"/>aeterno fuerit dominatiuus per respectum ad creaturam
+            <lb ed="#S" n="53"/>possibilem. quia ab aeterno potuit esse creatura
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>cui potuit dominari.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1135">
+            ¶ Nec regrirr fertalibus relati
+            <lb ed="#S" n="55"/>uis potentiam importantibus: quod respectus quem
+            di<lb ed="#S" n="56" break="no"/>cunt ad extra: sit. sed sufficit quod esse possit. Haec
+            <lb ed="#S" n="57"/>videntur mihi catholica: si non offendant. sed
+            <lb ed="#S" n="58"/>humiliter ea subiicio aliorum correctioni. Hoc
+            <lb ed="#S" n="59"/>de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3ieft-Dd1e1149">
+          <head xml:id="mdiqss-a3ieft-Hd1e1151">Articulus 2</head>
+          <head xml:id="mdiqss-a3ieft-Hd1e1153" type="question-title">Utrum relatio aliquid ponat praeter res absolutas</head>
+          <p xml:id="mdiqss-a3ieft-d1e1156">
+            <lb ed="#S" n="60"/>Quo ad secundum
+            <lb ed="#S" n="61"/>sit prima conclusio haec. Licet in deo ad intra sint
+            <lb ed="#S" n="62"/>tres res relatiuae: et tres relationes immensae.
+            <lb ed="#S" n="63"/>quarum quaelibet formaliter distinguitur ab
+            essen<lb ed="#S" n="64" break="no"/>tia. tamen quaelibet earum est res absoluta.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1169">
+            ¶
+            Pri<lb ed="#S" n="65" break="no"/>ma pars conclusionis patet. quia in diuinis sunt tres
+            <lb ed="#S" n="66"/>personae. quae proprietatibus tribus relatiuis
+            di<lb ed="#S" n="67" break="no"/>stinguuntur. vt dictum est circa distinctiones
+            vi<lb ed="#S" n="68" break="no"/>gesimam septimam et vigesimam octauam.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1180">
+            ¶
+            Secun<lb ed="#S" n="69" break="no"/>da pars: quod quaelibet earum formaliter
+            distingua<lb ed="#S" n="70" break="no"/>tur ab essentia: posita est superius in quaestione
+            <lb ed="#S" n="71"/>sexta. in secundo articulo. conclusione quarta. quia
+            ali<lb ed="#S" n="72" break="no"/>quid verificatur de essentia quod de persona non
+            <lb ed="#S" n="73"/>verificatur. vnde essentia commumicatur: res relatiua
+            <lb ed="#S" n="74"/>non.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1197">
+            ¶ Sed tercia pars. quod quaelibet earum sit res
+            <lb ed="#S" n="75"/>absoluta. patet. quia quaelibet persona: immo et
+            <lb ed="#S" n="76"/>quaelibet proprietas ad intra est essentia: paratet ex
+            <lb ed="#S" n="77"/>dictis in eadem quaestione. articulo. ii. conclusione
+            <lb ed="#S" n="78"/>ium. in qua est dictum quod essentia diuina et proprietas
+            <lb ed="#S" n="79"/>personalis nullo modo sunt distinctae.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1210">
+            ¶
+            Corre<lb ed="#S" n="80" break="no"/>larium. Non est bene dictum quod nulla relatio sit ens
+            <lb ed="#S" n="81"/>reale citra animam existens. patet ex dictis. quia
+            nega<lb ed="#S" n="82" break="no"/>re non possumus quin paternitas in deo sit relatio sic
+            <lb ed="#S" n="83"/>sumendo relationem. et tamen ipsa est ens citra
+            ani<lb ed="#S" n="84" break="no"/>mam existens: cum sit creator. immo etiam est res
+            <lb ed="#S" n="85"/>distincta contra relationem oppositam. scilicet filiatio
+            <lb ed="#S" n="86"/>nem.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1228">
+            ¶ Secundum correlarium. In deo omnis relatio est
+            <lb ed="#S" n="87"/>scs aeaob soluta patet. quia omnis relatio diuina est
+            <lb ed="#S" n="88"/>essentia: vt dicit conclusio: quae est res absoluta.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1235">
+            <lb ed="#S" n="89"/>¶ Secunda conclusio est. In creaturis omnis
+            rela<lb ed="#S" n="90" break="no"/>tio est res absoluta. probatur sic. Similitudo
+            albe<lb ed="#S" n="91" break="no"/>dinis ad albedinem non est nisi albedo vel
+            albe<lb ed="#S" n="92" break="no"/>dines. igitur conclusio vera. consequentia tenet. quia si in
+            <lb ed="#S" n="93"/>creaturis relatio adderet super res absolutas
+            <lb ed="#S" n="94"/>ita esset in relatione qualitatis: sicut in aliis
+            re<lb ed="#S" n="95" break="no"/>lationibus. Antecedens probatur. quia destructis per omnipotentem
+            <lb ed="#S" n="96"/>tiam dei omnibus aliis quae sunt in albedinibus vel
+            ea<lb ed="#S" n="97" break="no"/>rum subiectis: praeter illas albedines vel partes ea
+            <lb ed="#S" n="98"/>rum subiectiuas et inhaerentes: adhuc essent
+            si<lb ed="#S" n="99" break="no"/>miles. quia intellectusmper videret earum conuenientiam
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1261">
+            <lb ed="#S" n="100"/>¶ Secundo. quia certum est: quod relatio est. quattuor
+            an<lb ed="#S" n="101" break="no"/>gelorum ad duos eorum duplicitatis. et quis
+            di<lb ed="#S" n="102" break="no"/>ceret quod haec duplicitas esset res distincta
+            con<lb ed="#S" n="103" break="no"/>tra ipsos angelos absolutos.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1272">
+            ¶ Et confirmatur
+            <lb ed="#S" n="104"/>quia cum totum sit duplum ad sui medium. et tmplum
+            <pb ed="#S" n="133-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ad sui terciam: videtur. quod si hae relationes sint res
+            <lb ed="#S" n="2"/>distinctae ab ipso toto: quod idei erit infinita
+            mul<lb ed="#S" n="3" break="no"/>titudo entium distinctorum specie. Falsitas
+            sup<lb ed="#S" n="4" break="no"/>ponitur. Consequentia probatur. quia duplicitas est
+            ibi<lb ed="#S" n="5" break="no"/>quae non est totum. Eodem modo est ibi triplicitas
+            <lb ed="#S" n="6"/>quae non est totum. et sic sine statu. ergo infinita
+            <lb ed="#S" n="7"/>multitudo etc. Sed quod hae differant specie
+            pa<lb ed="#S" n="8" break="no"/>tet. quia plus differunt duplictitas et triplicitas:
+            <lb ed="#S" n="9"/>exquo sunt entia positiua distincta contra ab
+            <lb ed="#S" n="10"/>soluta quam duae duplicitates. quae tamen differut
+            nu<lb ed="#S" n="11" break="no"/>mero.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1306">
+            ¶ Tercio. quia aequalitas non est nisi res
+            <lb ed="#S" n="12"/>aequalis alteri: vel saltem istae ambae res aequales. igitur
+            <lb ed="#S" n="13"/>Consequentia nota est. et ans patet. quia si aequalitas esset
+            <lb ed="#S" n="14"/>res superaddita quantitati aequali: runc deus non
+            <lb ed="#S" n="15"/>posset producere quantitatem bipedalem hic: quin in
+            <lb ed="#S" n="16"/>quolibet bipedali quod est Romae: produceret
+            no<lb ed="#S" n="17" break="no"/>uam rem. Et patet consequentia. quia producendo
+            bipeda<lb ed="#S" n="18" break="no"/>le facit quodlibet aliud bipedale illi esse aequa
+            <lb ed="#S" n="19"/>le. Si ergo illa aequalitas est superaddita in quolibet
+            <lb ed="#S" n="20"/>bipedali facitur nouam rem. Falsitas consequentis
+            <lb ed="#S" n="21"/>patet ex duobus.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1330">
+            ¶ Primo. quia de eo quod est in
+            hieru<lb ed="#S" n="22" break="no"/>salem: mirabile est quod deus non possit hic
+            produce<lb ed="#S" n="23" break="no"/>re rem quin aliquid produceret ibi in illa.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1337">
+            ¶ Secundo.
+            <lb ed="#S" n="24"/>quia cum in tripedali sint infinita bipedalia
+            di<lb ed="#S" n="25" break="no"/>stincta: licet communicantia: quorum quodlibet
+            <lb ed="#S" n="26"/>est aequale bipedali producto: deus infinita
+            en<lb ed="#S" n="27" break="no"/>tia relatiua in eis produceret distincta.
+            conuer<lb ed="#S" n="28" break="no"/>tendo respectum posset argui: quod deus non possit
+            <lb ed="#S" n="29"/>hic destruere rem quin destrueret infinitas res
+            <lb ed="#S" n="30"/>in corpore bipedali quod est Rome.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1355">
+            ¶
+            Quar<lb ed="#S" n="31" break="no"/>to. diuersitas non distinguitur a rebus diuersis
+            <lb ed="#S" n="32"/>igitur. Consequentia nota videtur. et antecedens apparet.
+            <lb ed="#S" n="33"/>quia sicut identitas nihil addit: ita diuersitas
+            <lb ed="#S" n="34"/>nihil apponit rebus diuersis. Et ex eodem
+            fun<lb ed="#S" n="35" break="no"/>damento. quia omnibus accidentibus seclusis ad
+            ima<lb ed="#S" n="36" break="no"/>ginationem de duobus angelis: adhuc essent dium
+            <lb ed="#S" n="37"/>si.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1373">
+            ¶ Et confirmatur fortiter. quia si duo angeli
+            di<lb ed="#S" n="38" break="no"/>uersi sunt inter se diuersitatibus distinctis super
+            <lb ed="#S" n="39"/>additis: illae etiam sunt diuersae. et si seipsis:
+            quaere<lb ed="#S" n="40" break="no"/>non ita primi duo angeli seipsis erant diuersi.
+            <lb ed="#S" n="41"/>Si superadditis iterum sunt diuersae: crit
+            proces<lb ed="#S" n="42" break="no"/>sus in infinitum. Et breuiter huiusmodi relationes
+            <lb ed="#S" n="43"/>vtique superfue poni viderentur. quia sine eis omnia
+            <lb ed="#S" n="44"/>equaliter poterunt saluari.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1391">
+            ¶ Correlarium sequitur: quod
+            <lb ed="#S" n="45"/>omnis relatio sit res absoluta: vel res absolutae.
+            <lb ed="#S" n="46"/>quia in diuinis ita est per conclusionem primam. et in creaturis
+            <lb ed="#S" n="47"/>ita est per secundam. igitur etc. Totus iste processus est
+            de<lb ed="#S" n="48" break="no"/>mente beati Aug. ca. vltis. prius allegato. quia esse
+            <lb ed="#S" n="49"/>praecium in nummo: nihil ponit supra substantiam
+            num<lb ed="#S" n="50" break="no"/>mi. et ita in aliis relatiuis.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1408">
+            ¶ Sed est dubium
+            <lb ed="#S" n="51"/>an relatio dei ad creaturam sit prior relatione
+            cre<lb ed="#S" n="52" break="no"/>aturae ad deum: Ad quod breuiter est dicendum
+            <lb ed="#S" n="53"/>quod cum relatio dei sit deus. et relatio creaturae
+            cre<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>atura. vt dictum est satis in isto articulo: et etiam
+            <lb ed="#S" n="55"/>in primo. quod simpliciter loquendo relatio dei est
+            pri<lb ed="#S" n="56" break="no"/>or ad creaturam: sicut deus est prior ad creaturam
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1425">
+            <lb ed="#S" n="57"/>¶ Secundo quod eundo ad terminos et propositiones:
+            praedi<lb ed="#S" n="58" break="no"/>ctas relationes importantes: siml inferunt se posse
+            <lb ed="#S" n="59"/>agere creatoris a posse fieri creaturae et
+            agere<lb ed="#S" n="60" break="no"/>creatoris: et fieri vel esse creaturae. patet. quia sequitur
+            <lb ed="#S" n="61"/>ab aeterno deus est creatiuus. ergo ab eter no creatura est
+            pro<lb ed="#S" n="62" break="no"/>ducibilis vel creabilis. et econtrario. et eodem
+            <lb ed="#S" n="63"/>modo in actu. deus creat. ergo creatura fit. et econtra
+            <lb ed="#S" n="64"/>creatura fit. ergo deus creat.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1445">
+            ¶ Tercio videtur
+            mihi<lb ed="#S" n="65" break="no"/>quod adhuc aliquo modo relatio haec prius sit
+            ascriben<lb ed="#S" n="66" break="no"/>da creatori siue deo quam creaturae. inquantum etiam
+            <lb ed="#S" n="67"/>sic per propositiones importatur Ratio. quia in talibus
+            <lb ed="#S" n="68"/>propositionibus agere aliquo modo habet rationem prioris
+            <lb ed="#S" n="69"/>quam pati. modo agere est ipsius dei.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1458">
+            ¶ Quarto videtur
+            <lb ed="#S" n="70"/>mihi. quod si quis vellet vocare relationem priorem: quae
+            <lb ed="#S" n="71"/>esset naturalis tendentiae: et innixus in aliud: tunc esset
+            <lb ed="#S" n="72"/>relatio creaturae ad deum. quia tendit et innititur
+            cre<lb ed="#S" n="73" break="no"/>atori tanquam illi sine quo esse non potest. nulla
+            <lb ed="#S" n="74"/>vero est sicut naturalis tendentia: vel innixus dei ad
+            <lb ed="#S" n="75"/>creaturam. vel etiam sic accepta relatio: cum deus
+            <lb ed="#S" n="76"/>mere libere omne bonum det creaturae: quod ei
+            pro<lb ed="#S" n="77" break="no"/>ducit vel in ea facit: et nihil naturali tendentia
+            <lb ed="#S" n="78"/>Non enim agit ad extra nisi libere.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1480">
+            ¶ Quinto quod
+            <lb ed="#S" n="79"/>si vellemus vocare in eo prius relationem: in quo esset
+            <lb ed="#S" n="80"/>realis mutatio: per quam fit relatio dei ad
+            crea<lb ed="#S" n="81" break="no"/>turam: et econtra. vel in quo nata est esse: prior
+            <lb ed="#S" n="82"/>esset relatio creature ad deum quam econtrario. qua
+            <lb ed="#S" n="83"/>mutatio realis ad quauam apud animam sequitur
+            <lb ed="#S" n="84"/>haec relatio: solum nata est esse in creatura. vt
+            di<lb ed="#S" n="85" break="no"/>ctum est. Haec de secundo notabili.
+            <lb ed="#S" n="86"/>Ad rationes
+            prin<lb ed="#S" n="87" break="no"/>cipales. Ad primam quod comparatio alicuius ad
+            alte<lb ed="#S" n="88" break="no"/>rum est duplex. Una qua vnum comparatur alteri in
+            eo<lb ed="#S" n="89" break="no"/>dem attributiue saltem: sicut duo alba in
+            albedi<lb ed="#S" n="90" break="no"/>ne. duae res in perfectione. et forte quod haec non est
+            pro<lb ed="#S" n="91" break="no"/>prie dei ad creaturam. vt dicebatur i quaestione
+            pri<lb ed="#S" n="92" break="no"/>ma
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1513">
+            ¶ Secunda est duorum ad diuersa secundum
+            habitu<lb ed="#S" n="93" break="no"/>dinem proportionis. vt sicut se habet victor ad
+            vin<lb ed="#S" n="94" break="no"/>cere: ita se habet victus ad vinci: et haec bene est
+            dei<lb ed="#S" n="95" break="no"/>ad creaturam. quia sicut se habet deuns ad facere
+            <lb ed="#S" n="96"/>ita creatura ad fieri. et haec sufficit ad relati.
+            <lb ed="#S" n="97"/>nem.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1527">
+            ¶ Ad secundam. quod relatio actualis dei ad
+            cre<lb ed="#S" n="98" break="no"/>aturam est ex tempore: sic quod incaepit cum incaeptione
+            tem<lb ed="#S" n="99" break="no"/>poris esse relatio.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1534">
+            ¶ Ad improbationem dicitur.
+            <lb ed="#S" n="100"/>quod relationem deo competere peraccidens potest
+            intel<lb ed="#S" n="101" break="no"/>ligi dupliciter Uno modo quod propositiones exprimentes
+            hu<lb ed="#S" n="102" break="no"/>iusmodi relationes sint per accuns verae. et hoc
+            conce<lb ed="#S" n="103" break="no"/>ditur de relationibus actualibus. Unde haec est per
+            acci<lb ed="#S" n="104" break="no"/>dens. deus creat. deus est dominus. et consimiles.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1547">
+            ¶ Alio
+            <pb ed="#S" n="134-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>modo. quod huiusmodi relationes competerent deo per accnmens
+            <lb ed="#S" n="2"/>id est formam sibi superuenientem. et sic negat
+            Au<lb ed="#S" n="3" break="no"/>gus. aliquid de deo dici secundum accidens. quia
+            immu<lb ed="#S" n="4" break="no"/>tabilis est
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1563">
+            ¶ Ad confirmationem. negetur
+            consequen<lb ed="#S" n="5" break="no"/>tia. Et ad probationem dicitur. quod haec propositio. deus nunc
+            <lb ed="#S" n="6"/>vult producere creaturam: et ante non voluit:
+            ha<lb ed="#S" n="7" break="no"/>bet duplicem sensum. Unum prout li ante et
+            li<lb ed="#S" n="8" break="no"/>nunc determinant hoc verbum voluit: et sic
+            conce<lb ed="#S" n="9" break="no"/>dendum est. quod velle nunc producere aliquam rem: et
+            <lb ed="#S" n="10"/>non voluisse ante eandem rem producere: arguit
+            mu<lb ed="#S" n="11" break="no"/>tationem voluntatis. quia est ponere volitionem
+            no<lb ed="#S" n="12" break="no"/>uam: quae ante non fuit in voluntate. Et ideo sic
+            di<lb ed="#S" n="13" break="no"/>cendum est. quod deus nihil ex tempore voluit.
+            im<lb ed="#S" n="14" break="no"/>mo quicquid voluit: ab aeterno voluit.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1587">
+            ¶ Alio
+            <lb ed="#S" n="15"/>modo li nunc et li ante possunt determinare hoc verbum
+            <lb ed="#S" n="16"/>producere. et sic negandum est: quod arguant
+            muta<lb ed="#S" n="17" break="no"/>tionem voluntatis. nam omnem creaturam
+            produ<lb ed="#S" n="18" break="no"/>cendam ab aeterno voluit deus producere suo
+            tem<lb ed="#S" n="19" break="no"/>pore. et ita eam suo tempore producit. et sic non
+            poni<lb ed="#S" n="20" break="no"/>tur volitio noua. nam si mundum ab aeterno
+            <lb ed="#S" n="21"/>voluit producere pro instanti a. et ita mundum
+            pro<lb ed="#S" n="22" break="no"/>duxit: non est mutatus. sed fecit sicut voluit:
+            im<lb ed="#S" n="23" break="no"/>mo si sic voluisset. et pro instanti a non
+            produce<lb ed="#S" n="24" break="no"/>ret: mutatus esset vel impeditus
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1611">
+            ¶ Ad terciam
+            <lb ed="#S" n="25"/>confirmationem dicitur. quod omnimode intrinsece similiter se
+            <lb ed="#S" n="26"/>habet deus ab aeterno: et ante productionem creaturae
+            <lb ed="#S" n="27"/>et in productione creaturae. sed extrinsece aliter
+            <lb ed="#S" n="28"/>post productionem creaturae. et hoc non est
+            mu<lb ed="#S" n="29" break="no"/>tari: sed mutari est intrinsece se habere aliter et aliter
+            <lb ed="#S" n="30"/>secundum prius et posterius. non enim mutatur columna si
+            <lb ed="#S" n="31"/>nunc sit tibi antem et postea retro. sed tu te vertis
+            <lb ed="#S" n="32"/>et aliter te habes ad eam. ita deus eternaliter
+            omni<lb ed="#S" n="33" break="no"/>no similiter se habens ad intra: aliter se habet
+            produ<lb ed="#S" n="34" break="no"/>cens creaturam ad extra quam ante. quia facit eam. et ante
+            <lb ed="#S" n="35"/>non fecit. dominus fit eius. et ante non fuit.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1638">
+            ¶ Ad
+            im<lb ed="#S" n="36" break="no"/>probationem illius respondetur per illud quod dictum
+            <lb ed="#S" n="37"/>est. quod semper ante voluit producere pro ista
+            men<lb ed="#S" n="38" break="no"/>sura creaturam: prout li ante determinat hoc verbum
+            <lb ed="#S" n="39"/>voluit. et negetur consequentia qua infers. Uoluit ante
+            <lb ed="#S" n="40"/>eam producere: prout li ante determinat voluntatem
+            <lb ed="#S" n="41"/>ergo ante eam produxit. quia licet ante voluerit. tamen non
+            <lb ed="#S" n="42"/>voluit producere eam pro tempore priori quam isto
+            pro<lb ed="#S" n="43" break="no"/>quo eam produxit. Illa autem consequentia valeret: si
+            <lb ed="#S" n="44"/>li ante determinaret hoc quod est producere.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1660">
+            ¶ Ad
+            se<lb ed="#S" n="45" break="no"/>cundam partem illius rationis: quod relatio dei
+            habitu<lb ed="#S" n="46" break="no"/>alis id est per nomina significantia potentiam est aeterna vt
+            <lb ed="#S" n="47"/>dictum est. Et quando dicitur. quod relatio non sit nisi ad ens
+            <lb ed="#S" n="48"/>dicatur quod verum sit actualis. sed potentialis est ad ens
+            <lb ed="#S" n="49"/>possibile. quia ab aeterno deus est creatiuus. quia ab
+            aeter<lb ed="#S" n="50" break="no"/>no potuit creare.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1676">
+            ¶ Ad rationes arguentes quod
+            re<lb ed="#S" n="51" break="no"/>latio in deo dicat aliquam realem entitatem:
+            con<lb ed="#S" n="52" break="no"/>tra entitates absolutas.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1683">
+            ¶ Ad primam
+            negan<lb ed="#S" n="53" break="no"/>do maiorem. quia diues dicitur quas non a forma
+            in<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>haerente. sed a diuitiis. ita dominus a seruo extnsece
+            <lb ed="#S" n="55"/>et creator a creaturis etc. de albo non est simile. quia hoc
+            <lb ed="#S" n="56"/>dicitur respectu qualitatis quae inexistit.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1695">
+            ¶ Ad
+            confir<lb ed="#S" n="57" break="no"/>mationem similiter negetur maior. quia esse patrem de deo
+            <lb ed="#S" n="58"/>diciturespectu actionis immanentis. et ideo dicit
+            perso<lb ed="#S" n="59" break="no"/>nalem proprietatem realem. Sed esse dominum vel
+            cre<lb ed="#S" n="60" break="no"/>atoremdicitur respectu effectus exterioris: nullam
+            <lb ed="#S" n="61"/>omnimode entitatem in deo ponentis. sed solam
+            se<lb ed="#S" n="62" break="no"/>quentem voluntatem diuinae essentiae. sicut etiam in
+            <lb ed="#S" n="63"/>naturalibus caliditas in producendo realem
+            ca<lb ed="#S" n="64" break="no"/>liditatem: non oportet quod in se habeat aliquam
+            aen<lb ed="#S" n="65" break="no"/>titatem magis quam si non producet. et lux
+            illumi<lb ed="#S" n="66" break="no"/>nans diaphanum non ex hoc in se aliquam realem
+            <lb ed="#S" n="67"/>entitatem recipit.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1721">
+            ¶ Ad probationem minoris
+            conce<lb ed="#S" n="68" break="no"/>ditur: quod esse creatorem praesupponat esse patrem in
+            di<lb ed="#S" n="69" break="no"/>uinis aliquo modo: non tamen ex hoc importabit
+            <lb ed="#S" n="70"/>aliquam relationem: sicut pater propriam in deo
+            di<lb ed="#S" n="71" break="no"/>stinctam ab essentia.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1733">
+            ¶ Ad secundam dicitur. quod
+            circum<lb ed="#S" n="72" break="no"/>scripto actu rationis: deus est dominus creaturae rea
+            <lb ed="#S" n="73"/>li relatione: quae est habitudo ipsius ad greatu
+            <lb ed="#S" n="74"/>ram qua eam fecit: regit et conseruat.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1742">
+            ¶ Secundo
+            di<lb ed="#S" n="75" break="no"/>citur. quod haec relatio sit deus. et potest dici in deo
+            in<lb ed="#S" n="76" break="no"/>transitiue. sicut sapientia dei in deo dicitur.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1749">
+            ¶ Et ter
+            <lb ed="#S" n="77"/>cio. quod haec est essentia diuina: quae ex tempore libere
+            <lb ed="#S" n="78"/>sic se habet ad creaturam.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1756">
+            ¶ Et quand dicis. si esset
+            <lb ed="#S" n="79"/>essentia: tunc aeternaliter esset dominus creaturae.
+            <lb ed="#S" n="80"/>negetur consequentia. quia sicut ex tempore facit creaturam:
+            <lb ed="#S" n="81"/>ita ex tempore talem habitudinem habet ad creaturam.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1765">
+            <lb ed="#S" n="82"/>¶ Quarto. quod noua res a qua fit haec denominia
+            <lb ed="#S" n="83"/>tio est creatura vel in creatura. Nec est
+            inconue<lb ed="#S" n="84" break="no"/>niens quod eadem res denominet creaturam intrinsece:
+            <lb ed="#S" n="85"/>et creatorem extrinsece: vel vtrumque extrinsece. vt
+            <lb ed="#S" n="86"/>creatura seipsam denominat creari: et creatorem
+            si<lb ed="#S" n="87" break="no"/>ue deum creare.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1781">
+            ¶ Et in naturalibus est simile. nam
+            <lb ed="#S" n="88"/>idem motus denominat passum moueri: et agens
+            <lb ed="#S" n="89"/>mouere: vt habetur. iii. philosophict. ca. iii.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1789">
+            ¶ Nec est
+            ve<lb ed="#S" n="90" break="no"/>rum quod assumitur: quod quicquid aliud denominat est in
+            <lb ed="#S" n="91"/>eo quod denominat: actio siquidem agentis est in passo
+            <lb ed="#S" n="92"/>vt dicit Aristo. in loco praallegato.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1798">
+            ¶ Ad
+            ter<lb ed="#S" n="93" break="no"/>ciam patet quad dicendum sit per secundum notabile primi
+            <lb ed="#S" n="94"/>articuli. quia vocando relationem realem primo modo
+            <lb ed="#S" n="95"/>falsum est antecedens. quia in deo non est aliqua huiusmodi
+            <lb ed="#S" n="96"/>entitas noua ordinans deum ad creaturas.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1809">
+            <lb ed="#S" n="97"/>¶ Uocando autem relationem realem secundo modo:
+            con<lb ed="#S" n="98" break="no"/>cedendum est. quod realis relatio est dei ad creaturam
+            <lb ed="#S" n="99"/>Et negetur quod non sit secundum rem absolutam. quia dictum est
+            <lb ed="#S" n="100"/>quod huiusmodi habitudo sit essentia diuina.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1820">
+            ¶ Ad
+            <lb ed="#S" n="101"/>quartam respondetur. quod tam actualis quam aptitudinalis
+            <lb ed="#S" n="102"/>est relatio realis secundo modo: sed non primo modo
+            <lb ed="#S" n="103"/>Ubique tamen haec relatio dei ad creaturam est
+            diui<lb ed="#S" n="104" break="no"/>na essentia: pratens se habere aliquo modo ad cres
+            <lb ed="#S" n="105"/>turam: vel habens se aliquo modo ad eandem
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1833">
+            ¶ Sed
+            <lb ed="#S" n="106"/>ca quare producens creaturam in alia natura
+            <pb ed="#S" n="134-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>non ponat ita bene proprietatem relatiuam ad intra.
+            <lb ed="#S" n="2"/>sicut producens filium est prius dicta. nam in actione
+            <lb ed="#S" n="3"/>ad intra oportet ponere proprietates constituti:
+            <lb ed="#S" n="4"/>uas et distinctiuas producentis a producto: hoc
+            <lb ed="#S" n="5"/>non oportet quando productio est in alia natura. quia
+            <lb ed="#S" n="6"/>ibi non oportet ponere aliquam rem nouam in
+            produ<lb ed="#S" n="7" break="no"/>cente.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1857">
+            ¶ Ad quintam conceditur quod principium dicat
+            re<lb ed="#S" n="8" break="no"/>lationem: cum supponit pro deo respectu creaturae.
+            <lb ed="#S" n="9"/>sed haec est habitudo dei ad creaturam
+            possibilen<lb ed="#S" n="10" break="no"/>vel actualem: que non est nisi deus: vt dictum est
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1867">
+            ¶ Ad
+            <lb ed="#S" n="11"/>sextam. quod diuersum ab aliquo: sua essentia est
+            <lb ed="#S" n="12"/>diuersum ab illo. et ergo non dicit in deo
+            diuersi<lb ed="#S" n="13" break="no"/>tas ad creaturam rem distinctam ab essentia
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1876">
+            ¶ Ad
+            <lb ed="#S" n="14"/>septimam. quod li dominus dicitur proprie de deo ex tempore. et
+            con<lb ed="#S" n="15" break="no"/>ceditur quod dominatio sit in deo. sicut sapientia est
+            eti<lb ed="#S" n="16" break="no"/>am in deo.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1885">
+            ¶ Uerum est quod dominatio
+            actu<lb ed="#S" n="17" break="no"/>alis dicitur de deo ex tempore. sapientia ab aeterno. sed
+            <lb ed="#S" n="18"/>haec dominatio est ipsemet deus: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1892">
+            ¶ Ad
+            <lb ed="#S" n="19"/>octauam dicitur. quod scientia dei respectu creaturae est
+            <lb ed="#S" n="20"/>aeterna: et non est nisi essentia dei.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1899">
+            ¶ Ad philosophum
+            <lb ed="#S" n="21"/>v. metaph. volentem: quod scientia dicatur ad
+            scibi<lb ed="#S" n="22" break="no"/>le: sed non econtrario. non est ad propositum. quia
+            <lb ed="#S" n="23"/>philosophus per hoc vult: quod nullius sit scientia nisi
+            sci<lb ed="#S" n="24" break="no"/>bilis: eo quod scibile est communius s quam scientia. sed non
+            <lb ed="#S" n="25"/>oportet econtra: si aliquid sit scibile: quod eius sit
+            <lb ed="#S" n="26"/>actualis scientia. Multa enim sunt scibilia quo
+            <lb ed="#S" n="27"/>rum non est scientia actualis. vt dicitur in praedicamentis.
+            <lb ed="#S" n="28"/>Hoc autem non arguit: quod in deo sit scientia vel
+            rela<lb ed="#S" n="29" break="no"/>tio realis ad creaturam: distincta contra absolutum.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1921">
+            <lb ed="#S" n="30"/>¶ Ad nonam: quae fortis est negetur antecedens. Et
+            <lb ed="#S" n="31"/>ad probationem admittitur casus: quod lumen solis
+            im<lb ed="#S" n="32" break="no"/>mediate conseruetur a deo: sic quod non mediante
+            so<lb ed="#S" n="33" break="no"/>le. Et conceditur quod in hoc casu mutatio fiat in lumine
+            <lb ed="#S" n="34"/>in ordine ad suam causam: aqua dependet
+            in<lb ed="#S" n="35" break="no"/>esse. et haec mutatio est ipsum lumen prius
+            inni<lb ed="#S" n="36" break="no"/>tens soli vt conseruanti: et post non.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1940">
+            ¶ Uerum
+            <lb ed="#S" n="37"/>est quod haec mutatio non potest poni generatio.
+            <lb ed="#S" n="38"/>nec corruptio: nec motus. sed oportet quod
+            pona<lb ed="#S" n="39" break="no"/>tur vna alia superna turalis distincta a praedictis
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1949">
+            <lb ed="#S" n="40"/>¶ Et esset mirum si oporteret deum ad talem luminis
+            con<lb ed="#S" n="41" break="no"/>seruationem producere nouam dependentiam. quia illam
+            <lb ed="#S" n="42"/>dependentiam vtique immediate conseruaret sine
+            a<lb ed="#S" n="43" break="no"/>lia: vel fieret processus in infinitum. et quare non
+            eo<lb ed="#S" n="44" break="no"/>dem modo lumen.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1962">
+            ¶ Ad auctoritates beati Aug. et aliorum
+            <lb ed="#S" n="45"/>dicitur. quod velit quod nomina comparatiua dicuntur
+            acci<lb ed="#S" n="46" break="no"/>dentaliter. hoc est denominatiue de creaturis: sic
+            <lb ed="#S" n="47"/>etiam quod accidit esse creaturis: non quod sint
+            acci<lb ed="#S" n="48" break="no"/>dens. sed quod possunt non esse. Quamuis autem
+            relati<lb ed="#S" n="49" break="no"/>ones dicantur denominatiue de deo. immo et
+            pos<lb ed="#S" n="50" break="no"/>sint abesse. tamen dicuntur non esse accidentia in deo
+            <lb ed="#S" n="51"/>eo quod rem pro qua supponunt est simpliciter
+            ne<lb ed="#S" n="52" break="no"/>cesse esse. Potest enim omnis creatura non esse.
+            de<lb ed="#S" n="53" break="no"/>us autem semper necessario est.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e1984">
+            ¶ Ad philosophum. v. meta
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>phy. quod velit. quod relationes dictae modo numeri.
+            <lb ed="#S" n="55"/>vt duplum. triplum: vel modo actionis inferunt
+            <lb ed="#S" n="56"/>se in consequentia subsistendi. Sequitur enim.
+            <lb ed="#S" n="57"/>duplum est. ergo dimidium est. et econtrario. secans est. ergo
+            <lb ed="#S" n="58"/>quod secatur est: et econtra. et sic dicuntur aliquid
+            po<lb ed="#S" n="59" break="no"/>nere in vtroque extremorum. quia posita se ponunt. et
+            <lb ed="#S" n="60"/>parempta se perimunt.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2004">
+            ¶ Sed relationes dictae tercio
+            <lb ed="#S" n="61"/>modo: mensura. scilicet modo et mensurabilis: non sic inferunt
+            <lb ed="#S" n="62"/>se. quia licet nullius sit mensura nisi mensurabilis
+            <lb ed="#S" n="63"/>tamen non oportet si sit aliquid mensurabile: quod eius sic
+            <lb ed="#S" n="64"/>mensura. vel si aliquid est scibile quod eius sit scientia etc.
+            <lb ed="#S" n="65"/>sicut oportet: si sit duplum: quod eius sit dimidium: et
+            <lb ed="#S" n="66"/>econtra. Hoc autem non arguit quod duplicitas sit
+            <lb ed="#S" n="67"/>aliud quam res dupla.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2022">
+            ¶ Tercia auctas. omnino est
+            <lb ed="#S" n="68"/>praeter mentem philsph. numquam enim cogitauit quod essent de
+            <lb ed="#S" n="69"/>cem lineae entium distinctorum absolutorum: sicut
+            <lb ed="#S" n="70"/>sunt decem genera praedicamentorum. Dicit enim et de
+            <lb ed="#S" n="71"/>terminauit in iii. philosophic. vt allegatum est. quod actio
+            <lb ed="#S" n="72"/>est passio. vbi ergo sunt ista duo praedicamenta
+            di<lb ed="#S" n="73" break="no"/>stincta in rebus absolutis.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2039">
+            ¶ Ad auctoritatem
+            Auicen<lb ed="#S" n="74" break="no"/>nae dicitur. quod non voluerit plus: nisi quod relatio haberet
+            <lb ed="#S" n="75"/>proprium modum praedicandi sibi correspondentem.
+            habi<lb ed="#S" n="76" break="no"/>tudo enim rei ad rem non est nisi ipsa res. Et si
+            ali<lb ed="#S" n="77" break="no"/>ud intellexit: potest dici quod in hoc contrarietur philosopho de
+            <lb ed="#S" n="78"/>terminanti quod actio est passio: quod non posset esse: si
+            <lb ed="#S" n="79"/>relatio haberent proprium esse. quia tunc actio secundum quam
+            <lb ed="#S" n="80"/>dicitur aliquid actiuum vel agens: deberet esse in
+            <lb ed="#S" n="81"/>agente: et passio in patiente.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2059">
+            ¶ Ad quintam:
+            commen<lb ed="#S" n="82" break="no"/>tator. iii. caeli vult. quod in corporalibus nomina
+            compara<lb ed="#S" n="83" break="no"/>tiui gradus vt calidius. frigidius. grauius vel
+            <lb ed="#S" n="84"/>leuius possint adesse et abesse: non autem loquitur
+            <lb ed="#S" n="85"/>ibi de relatione: vel de comparatione relationis
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2070">
+            ¶ Ad
+            <lb ed="#S" n="86"/>sextam quod Simplicius verum dicat. quia relatiua
+            sub<lb ed="#S" n="87" break="no"/>stantiae: quia non supponunt communiter aliam rem a rebus
+            pro<lb ed="#S" n="88" break="no"/>quibus supponunt concreta: vocantur relationes
+            ratio<lb ed="#S" n="89" break="no"/>nis. vt idem est sua identitas. diuersum est
+            di<lb ed="#S" n="90" break="no"/>uersitas. et ergo haec sunt relatiua rationis.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2083">
+            ¶
+            Quae<lb ed="#S" n="91" break="no"/>dam autem relatiua supponunt pro aliis rebus in
+            <lb ed="#S" n="92"/>concreto quam in abstracto: et haec magis dicuntur
+            <lb ed="#S" n="93"/>relatiua realia. sicut sunt similc: aequale etc. est enim
+            <lb ed="#S" n="94"/>substantia similis vel aequalis. similitudo autem eius est
+            qua<lb ed="#S" n="95" break="no"/>litas. aequale autem est substantia. aequalitas sua est
+            <lb ed="#S" n="96"/>quantitas.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2099">
+            ¶ Et quamuis hoc verum sit: in quibusdam
+            <lb ed="#S" n="97"/>relatiuis nihilominus nusquam est relatio: quae est
+            <lb ed="#S" n="98"/>res respectiua distincta contra res absolutas
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2106">
+            <lb ed="#S" n="99"/>¶ Ad auctoritatem septimam commentatoris ex. xii.
+            me<lb ed="#S" n="100" break="no"/>taphy. conceditur: quod relatio sit mimae entitatis:
+            <lb ed="#S" n="101"/>prae caeteris praedicamentis. hoc enim est verum. quia
+            <lb ed="#S" n="102"/>non dicit nisi respectum secundum se: qui transit in res
+            <lb ed="#S" n="103"/>absolutas. vt similitudo dicitur albedo:
+            inquan<lb ed="#S" n="104" break="no"/>tum consideratur conuenire cum alia albedine: quae
+            <lb ed="#S" n="105"/>conuenientia est ipsamet albedo.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2125">
+            ¶ Quod autem
+            <lb ed="#S" n="106"/>dicit. quidam eam dixisse de secundis intellectv
+            <pb ed="#S" n="135-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>et solum in ratione reprehendit. quia est in rebus: licet
+            <lb ed="#S" n="2"/>non sit superaddita rebus absolutis: vel ab
+            <lb ed="#S" n="3"/>eis distincta.
+          </p>
+          <p xml:id="mdiqss-a3ieft-d1e2141">
+            ¶ Argumenta et auctoritates
+            <lb ed="#S" n="4"/>post oppositum sunt pro dictis.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1789 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Quaestio 5</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Quaestio 5</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="505-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2rh8f"><!-- l4q5 -->
+        <head xml:id="mdiqss-b2rh8f-Hd1e101">Quaestio 5</head>
+        <head xml:id="mdiqss-b2rh8f-Hd1e103" type="question-title">Utrum sicut confirmationis sacramentum est a Christo institutum, sic necessitatis tempore ministrari valeat per quemlibet presbyterum</head>
+        <p xml:id="mdiqss-b2rh8f-d1e106">
+          <lb ed="#S" n="34"/>COnsequen<lb ed="#S" n="35" break="no"/>ter queritur quinto: circa
+          sa<lb ed="#S" n="36" break="no"/>cramentum
+          confirmatio<lb ed="#S" n="37" break="no"/>nis. Utrum sicut confirmationis
+          <lb ed="#S" n="38"/>sacramentum est a christo
+          institu<lb ed="#S" n="39" break="no"/>tum: sic necessitatis tempore ministrari
+          va<lb ed="#S" n="40" break="no"/>leat per quemlibet praesbyterum? Que
+          que<lb ed="#S" n="41" break="no"/>stio vnum supponit. scilicet quod sit sacramentum a
+          <lb ed="#S" n="42"/>christo institutum.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e128">
+          ¶ Contra quod arguitur
+          <lb ed="#S" n="43"/>sic. Confirmatio non dat gratiam. ergo non
+          <lb ed="#S" n="44"/>est sacramentum a christo institutum:
+          conse<lb ed="#S" n="45" break="no"/>quentia tenet. quia omnia sacramenta a christo
+          <lb ed="#S" n="46"/>instituta sunt sacramenta noue legis. et ex
+          <lb ed="#S" n="47"/>consequenti efficiunt quod figurant. et sic dant gratiam
+          <lb ed="#S" n="48"/>quod est oppositu antecedentis. Antecedens probatur.
+          <lb ed="#S" n="49"/>quia si daret gratiam. vel illa esset necessaria ad
+          <lb ed="#S" n="50"/>salutem: et hoc non. quia gratia baptismalis
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="51"/>sufficit Marci vltimo. Qui crediderit ex
+          <lb ed="#S" n="52"/>baptisatus fuerit: saluus erit. vel non esset
+          <lb ed="#S" n="53"/>necessaria pro salute? contra de conse. dis.
+          <lb ed="#S" n="54"/>v. dicitur. quod omnes fideles per manus
+          imposi<lb ed="#S" n="55" break="no"/>tiones episcoporum spiritum sanctum post
+          baptis<lb ed="#S" n="56" break="no"/>mum debent accipere: vt pleni christiani
+          in<lb ed="#S" n="57" break="no"/>ueniantur. cap. omnes fideles. ergo si sine
+          <lb ed="#S" n="58"/>ea non sit homo plene christianus:
+          tuncisgra<lb ed="#S" n="59" break="no"/>tia confirmationis erit necessaria pro salute.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e170">
+          <lb ed="#S" n="60"/>¶ Secundo probatur antecedens. quia si dat
+          gra<lb ed="#S" n="61" break="no"/>tiam: vel accedenti digne: et hoc non. quia
+          il<lb ed="#S" n="62" break="no"/>le iam habet gratiam. modo baptismus non dat
+          <lb ed="#S" n="63"/>gratiam ei qui eam ante ecepit: vt dicit
+          ma<lb ed="#S" n="64" break="no"/>gister distin. iiii. ergo nec confirmatio dat
+          <lb ed="#S" n="65"/>gratiam ei qui cam actu habet. probatur consequentia.
+          <lb ed="#S" n="66"/>quia efficacius sacramentum est baptismus:
+          de<lb ed="#S" n="67" break="no"/>lens penam et culpam quam confirmatio. vel daret
+          <lb ed="#S" n="68"/>eam indigne accedenti: et hoc non. quia ille
+          <lb ed="#S" n="69"/>peccat mortaliter: quia itreuerentiam exhibet
+          <lb ed="#S" n="70"/>sacramento.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e197">
+          ¶ Tertio quia vel esset eadem
+          gra<lb ed="#S" n="71" break="no"/>tia cum gratia baptismali: vel alia. non eadem. quia
+          <lb ed="#S" n="72"/>gratia baptismalis diu fuit habita ante
+          con<lb ed="#S" n="73" break="no"/>firmaiionem. modo quod habetur amplius non datur
+          <lb ed="#S" n="74"/>Et si esset eadem gratia: tunc superflueret
+          con<lb ed="#S" n="75" break="no"/>firmatio. quia eius effectus totus ante habere
+          <lb ed="#S" n="76"/>tur. Nec etiam est alia. quia in eadem anima
+          <lb ed="#S" n="77"/>deo grata non videtur esse nisi vnagratia
+          gra<lb ed="#S" n="78" break="no"/>tumfaciens. cum plures forme sotio. numero
+          <lb ed="#S" n="79"/>differentes non possint esse in eodem
+          subie<lb ed="#S" n="80" break="no"/>cto.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e221">
+          ¶ Secundo principaliter arguitur sic.
+          nus<lb ed="#S" n="81" break="no"/>quam ex euangelio legitur sacramentum
+          confirma<lb ed="#S" n="82" break="no"/>tionis a christo institutum. ergo. illa consequentia nota est.
+          <lb ed="#S" n="83"/>Antecedens probatur quia si alicubi haberetur ex
+          euange<lb ed="#S" n="84" break="no"/>lio: hoc maxime esset Mathei. xix. vbi
+          do<lb ed="#S" n="85" break="no"/>minus imposuit manus paruulis. modo in hoc non
+          <lb ed="#S" n="86"/>videtur eos confirmasse. igitur. patet maior. quia ex
+          <lb ed="#S" n="87"/>nullo alio clarius videtur haberi. et patet minor
+          <lb ed="#S" n="88"/>quia de illis non legitur: quod essent
+          baptisa<lb ed="#S" n="89" break="no"/>ti. modo confirmatio non datur nisi
+          ba<lb ed="#S" n="90" break="no"/>prtisatis. de conse. distin. v. cap. omnes fide
+          <lb ed="#S" n="91"/>les.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e247">
+          ¶ Item non legitur quod Cbristus
+          adhi<lb ed="#S" n="92" break="no"/>buerit chrisma. quod tamen est materia
+          <lb ed="#S" n="93"/>huius sacramenti.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e254">
+          ¶ Secundo querit
+          que<lb ed="#S" n="94" break="no"/>stio. Utrum hoc sacramentum tempore
+          ne<lb ed="#S" n="95" break="no"/>cessitatis ministrari valeat per quemlibet
+          <lb ed="#S" n="96"/>presbyterum:
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e263">
+          ¶ Pro cuius parte
+          affirma<lb ed="#S" n="97" break="no"/>tiua arguitur sic. quilibet potest baptisare.
+          <lb ed="#S" n="98"/>igitur quilibet potest confirmare. consequentia nota
+          vi<lb ed="#S" n="99" break="no"/>detur: ex eo quod baptismus est sacramentum maion
+          <lb ed="#S" n="100"/>efficacie quam confirmatio. cum deleat omnem
+          <lb ed="#S" n="101"/>culpam et omnem penam. quod non facit
+          <lb ed="#S" n="102"/>confirmatio. Antecedens est antedictum
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e279">
+          <pb ed="#S" n="505-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>¶ Secundo malus episcopus potest.
+          er<lb ed="#S" n="2" break="no"/>go et bonus presbyter. probatur consequentia.
+          <lb ed="#S" n="3"/>quia in naturalibus videmus: quod vbi res est ibi
+          <lb ed="#S" n="4"/>operatur. non vbi debet esse et non est. modo
+          <lb ed="#S" n="5"/>in presbytero bono est spiritus sanctus. ergo per
+          <lb ed="#S" n="6"/>eum magis operabitur gratiam si alicui
+          ma<lb ed="#S" n="7" break="no"/>num imponat: quam per episcopum malum vbi
+          <lb ed="#S" n="8"/>spiritus sanctus non est. quamuis in eo esse
+          de<lb ed="#S" n="9" break="no"/>beret. Antecedens supponitur.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e306">
+          ¶ Tertio sic.
+          <lb ed="#S" n="10"/>Simplex sacerdos potest inungere
+          chris<lb ed="#S" n="11" break="no"/>mate. et sic dare spiritum sanctum vt minister
+          <lb ed="#S" n="12"/>ergo potest confirmare. tenet consequentia.
+          <lb ed="#S" n="13"/>quia quando hoc fieret in fronte chrismate:
+          <lb ed="#S" n="14"/>et spiritus sancti receptione: hoc esset confirma
+          <lb ed="#S" n="15"/>tio. Antecedens patet. quia post baptismum:
+          <lb ed="#S" n="16"/>simplex sacerdos inungit baptisatum in
+          ver<lb ed="#S" n="17" break="no"/>tice. Et quod ibi det spiritum sanctum. patet. quia alis
+          <lb ed="#S" n="18"/>frustra inungeret: si corporalis inunctio
+          men<lb ed="#S" n="19" break="no"/>talem gratiam recipiendamnon
+          exprime<lb ed="#S" n="20" break="no"/>ret.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e332">
+          ¶ Quarto quia si solus episcopus
+          po<lb ed="#S" n="21" break="no"/>test. vel hoc est propter ordinem: vel
+          iurisdi<lb ed="#S" n="22" break="no"/>ctionem. Nullo modorum. ergo. patet maior:
+          <lb ed="#S" n="23"/>a sufficienti diuisione. probatur minor. quia si
+          pro<lb ed="#S" n="24" break="no"/>pter ordinem: cum presbyter habeat
+          eos<lb ed="#S" n="25" break="no"/>dem ordines: quilibet presbyter poterit.
+          <lb ed="#S" n="26"/>Si propter iurisdictionem. tunc electus non
+          <lb ed="#S" n="27"/>consecratus posset. quia iurisdictionem
+          ha<lb ed="#S" n="28" break="no"/>bet.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e352">
+          ¶ Sed pro supposito primo quod sit
+          sacra<lb ed="#S" n="29" break="no"/>mentum: patet per magistrum in littera dis. vii.
+          <lb ed="#S" n="30"/>in principio. et de conse. distin. v. ca. de his
+          <lb ed="#S" n="31"/>vero sunt. vbi nominatur sacramentum. et alis
+          <lb ed="#S" n="32"/>non essent septem.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e363">
+          ¶ Sed quod a christo
+          fue<lb ed="#S" n="33" break="no"/>rit institutum: patet. quia est sacramentum
+          <lb ed="#S" n="34"/>noue legis. et omnia huiusmodi videtur a
+          <lb ed="#S" n="35"/>christo instituta. Recte sicut omnia
+          sacra<lb ed="#S" n="36" break="no"/>menta veteris legis a moyse que ante non
+          <lb ed="#S" n="37"/>fuerant data: propter circumcisionem.
+        </p>
+        <p xml:id="mdiqss-b2rh8f-d1e376">
+          ¶ Sed
+          <lb ed="#S" n="38"/>pro parte negatiua quesiti: est auctoritas
+          <lb ed="#S" n="39"/>magistri dis. vii. cap. ii. dicentis. quod a solis
+          <lb ed="#S" n="40"/>summis sacerdotibus potest conferri. et de
+          <lb ed="#S" n="41"/>conse. distin. v. manus quoque impositionis
+          <lb ed="#S" n="42"/>dicitur. quod non possit perfici ab aliis quam a sum
+          <lb ed="#S" n="43"/>mis sacerdotibus.
+          <lb ed="#S" n="44"/>In hac questione
+          <lb ed="#S" n="45"/>aut quattuor articuli. Primus erit. vtrum
+          im<lb ed="#S" n="46" break="no"/>positio mannum sit sacramentum. et que
+          <lb ed="#S" n="47"/>sint eius materia et forma. Secundus.
+          an<lb ed="#S" n="48" break="no"/>sit a christo institutum. et vbi hoc elicitur
+          <lb ed="#S" n="49"/>ex scriptura. Tertius que sit pro eius
+          mini<lb ed="#S" n="50" break="no"/>stratione persona idonea. Et quarto que sint
+          <lb ed="#S" n="51"/>circa ipsum. aliqua mouebuntur dubia.
+        </p>
+        <div xml:id="mdiqss-b2rh8f-Dd1e409">
+          <head xml:id="mdiqss-b2rh8f-Hd1e411">Articulus 1</head>
+          <head xml:id="mdiqss-b2rh8f-Hd1e413" type="question-title">Utrum impositio manuum sit sacramentum et quae sint eius materia et forma</head>
+          <p xml:id="mdiqss-b2rh8f-d1e416">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>Quantum ad
+            pri<lb ed="#S" n="53" break="no"/>mum est notandum. quod sacramentum confirma
+            <lb ed="#S" n="54"/>tionis antiquitus vocabatur impositionis
+            <lb ed="#S" n="55"/>manuum. eo quod per manuum impositionem
+            <lb ed="#S" n="56"/>dabatur. et hoc dicit Hugo de sancto vict.
+            <lb ed="#S" n="57"/>libro. ii. de sacra. parte septima cap. ii.
+            Con<lb ed="#S" n="58" break="no"/>firmatio que visitato nomine manus
+            im<lb ed="#S" n="59" break="no"/>positio dicitur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e438">
+            ¶ Quo premisso est
+            conclu<lb ed="#S" n="60" break="no"/>sio responsalis hec. quod vnum est
+            sacramen<lb ed="#S" n="61" break="no"/>tum nouae legis: quod est sacramentum
+            con<lb ed="#S" n="62" break="no"/>firmationis: siue alio nomine
+            impositio<lb ed="#S" n="63" break="no"/>nis manuum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e449">
+            ¶ Hec conclusio patet
+            per<lb ed="#S" n="64" break="no"/>Eusebium papam: dicentem. de conse.
+            di<lb ed="#S" n="65" break="no"/>stin. xi. cap. manus quoque impositionis
+            sa<lb ed="#S" n="66" break="no"/>cramentum magna veneratione tenendum
+            <lb ed="#S" n="67"/>est. quod ab alio perfici non potest: nisi
+            a<lb ed="#S" n="68" break="no"/>summis pontificibus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e463">
+            ¶ Idem dicit Mei
+            <lb ed="#S" n="69"/>chiades papa in eadem distin. cap. de his
+            <lb ed="#S" n="70"/>vero. vbi dicit. Scitote quod vtrumque magnum
+            <lb ed="#S" n="71"/>est sacramentum. Ideo dicit magister in
+            <lb ed="#S" n="72"/>littera. et adducit ad hoc auctoritatem
+            Ra<lb ed="#S" n="73" break="no"/>bani libro primo de institutione clericorum
+            <lb ed="#S" n="74"/>et habetur de conse. distin. v. cap.
+            spiritus<lb ed="#S" n="75" break="no"/>sanctus. vbi dicit quod in hac confirmatione
+            <lb ed="#S" n="76"/>datur spiritus sanctus ad plenitudinem.
+            <lb ed="#S" n="77"/>quasi diceret. quod est spiritus sanctus collatiuum
+            <lb ed="#S" n="78"/>peramplius et perfectius quam in baptismate
+            <lb ed="#S" n="79"/>datus est.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e489">
+            ¶ Probatur etiam ratione sic
+            <lb ed="#S" n="80"/>Quandocunque aliquid seruatur circa personas
+            <lb ed="#S" n="81"/>ecclesie: generaliter ad finem proprium deputa
+            <lb ed="#S" n="82"/>tum: distinctum contra fines aliorum sacramen
+            <lb ed="#S" n="83"/>torum. hoc non solum est sacramentale: sed
+            <lb ed="#S" n="84"/>etiam sacramentum. Et confirmatio est huiusmodi
+            <lb ed="#S" n="85"/>igitur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e505">
+            ¶ Patet maior. quia si esset solum
+            sacramen<lb ed="#S" n="86" break="no"/>tale: tunc ad finem alicuius aliorum
+            sacramen<lb ed="#S" n="87" break="no"/>torum esset institutum. sicut cathecismus et
+            exor<lb ed="#S" n="88" break="no"/>cismus ad baptismum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e514">
+            ¶ Patet minor. quia vt
+            <lb ed="#S" n="89"/>allegatum est de con. dis. v. hoc sacramentum
+            <lb ed="#S" n="90"/>debet omnibus post baptismum exhiberi. et
+            <lb ed="#S" n="91"/>ergo sic ad omnes personas est institutum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e523">
+            ¶ Sed
+            <lb ed="#S" n="92"/>quod ad finem proprium patet. quia quid prodesset ad
+            <lb ed="#S" n="93"/>aliorum sacramentorum effectum. baptismi an
+            ef<lb ed="#S" n="94" break="no"/>fectus precessit. et ad aliorum sacramentorum
+            <lb ed="#S" n="95"/>exhibitionem non habet tantam
+            connexio<lb ed="#S" n="96" break="no"/>nem: sicut cum baptismo. vt patet de con.
+            dis<lb ed="#S" n="97" break="no"/>iiii. in dicto cap. de his vero. vbi dicitur. quod ita
+            <lb ed="#S" n="98"/>communiuncta sint ista duo sacramenta. scilicet bapu
+            smi<lb ed="#S" n="99" break="no"/>et confirmationis. vt abinuicem nisi
+            mor<lb ed="#S" n="100" break="no"/>te preueniente non possint segregari.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e545">
+            ¶ Et
+            <lb ed="#S" n="101"/>patet conclusio etiam ex definitione
+            sacra<lb ed="#S" n="102" break="no"/>menti. quia cum in confirmatione datum
+            <pb ed="#S" n="506-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>spiritus sanctus: ad plenitudinem gratie.
+            <lb ed="#S" n="2"/>vt dicit magister in littera auctoritate
+            Ra<lb ed="#S" n="3" break="no"/>bani. patet quod sit visibile signum
+            inuisibs<lb ed="#S" n="4" break="no"/>lis gratie. et ergo sacramentum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e566">
+            ¶ Item cum
+            <lb ed="#S" n="5"/>in baptismo quis ascribitur christi militie
+            <lb ed="#S" n="6"/>et in confirmatione constituitur dux fidei eius
+            <lb ed="#S" n="7"/>et pugil pugne. vt vult Rabanus libro
+            pri<lb ed="#S" n="8" break="no"/>mo de institutione clericorum. cap. iii. quem
+            <lb ed="#S" n="9"/>adducit magister in littera. lib. iiii. distin.
+            <lb ed="#S" n="10"/>vii. dicit enim Rabanus. a summo sacer
+            <lb ed="#S" n="11"/>dote per impositionem manus paracletus
+            <lb ed="#S" n="12"/>traditur baptisato: vt roboretur per
+            spiri<lb ed="#S" n="13" break="no"/>tum sanctum: ad predicandum aliis: illud
+            <lb ed="#S" n="14"/>quod ipse consecutus est in baptismo. Quod
+            <lb ed="#S" n="15"/>etiam habetur de consecra. distin. v. cap.
+            <lb ed="#S" n="16"/>nouissime. et sic patet. quod eius est diuersus
+            fi<lb ed="#S" n="17" break="no"/>nis: et penitus distinctus a finibus
+            alio<lb ed="#S" n="18" break="no"/>rum sacramentorum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e599">
+            ¶ Hoc de prima
+            par<lb ed="#S" n="19" break="no"/>te huius articuli.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e604">
+            ¶ Quo ad secundam
+            par<lb ed="#S" n="20" break="no"/>tem dicendum est. quod materia huius
+            sacra<lb ed="#S" n="21" break="no"/>menti qua vtitur ecclesia: est chrisma
+            con<lb ed="#S" n="22" break="no"/>secratum ab episcopo. ex oleo oliue et
+            bal<lb ed="#S" n="23" break="no"/>samo. sicut hoc habetur de consecra. disti.
+            <lb ed="#S" n="24"/>v. in dicto cap. nouissime. Ea autem
+            con<lb ed="#S" n="25" break="no"/>firmatio hac materia confertur. quia
+            ole<lb ed="#S" n="26" break="no"/>um gratiam exprimit: quam hoc
+            sacramen<lb ed="#S" n="27" break="no"/>tum ad copiam tribuit. vel quia materia
+            <lb ed="#S" n="28"/>ignis existit: et spiritus sanctus in igne datus
+            <lb ed="#S" n="29"/>est. Dalsa mus autem a putrefactione
+            pre<lb ed="#S" n="30" break="no"/>seruat. et hoc sacramentum ab infectione in
+            <lb ed="#S" n="31"/>fidelium securum esse prestat. quia spiritus
+            <lb ed="#S" n="32"/>sanctus ad robur datus ab ea preseruat.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e635">
+            <lb ed="#S" n="33"/>¶ Sed quo ad formam dicit episcopus.
+            <lb ed="#S" n="34"/>Consigno te signo crucis et confirmo te
+            chris<lb ed="#S" n="35" break="no"/>mate salutis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e644">
+            ¶ Dicit consi gno te. In quo
+            <lb ed="#S" n="36"/>ponit actum et personam. quia signum
+            ba<lb ed="#S" n="37" break="no"/>ptismatis iam recepit. quasi dicat. ad
+            pri<lb ed="#S" n="38" break="no"/>mum signum quod accepisti. aliud signum
+            <lb ed="#S" n="39"/>tibi adiungo. Et bene. quia prius
+            remissi<lb ed="#S" n="40" break="no"/>onem criminum primo signo recepit. sed
+            <lb ed="#S" n="41"/>hoc secundo signo instituitur: vt fidei
+            pro<lb ed="#S" n="42" break="no"/>pugnator sit. vnde de consecra. distinc. v.
+            <lb ed="#S" n="43"/>cap. spiritus sanctus. dicitur sic. Regeneratio
+            <lb ed="#S" n="44"/>per se soluat. mox in pace beati seculi
+            reci<lb ed="#S" n="45" break="no"/>piendos. Confirmatio armat et instruit ad
+            <lb ed="#S" n="46"/>agones mundi huius: et ad prelia
+            reseruan<lb ed="#S" n="47" break="no"/>dos.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e673">
+            ¶ Dicit signo crucis. quia ex morte
+            chri<lb ed="#S" n="48" break="no"/>sti in cruce omnia sacramenta suum
+            ha<lb ed="#S" n="49" break="no"/>bent vigorem. Unde et omnia signo
+            cru<lb ed="#S" n="50" break="no"/>cis perfici debent. de conse. distin. v. eapi.
+            <lb ed="#S" n="51"/>nunquid. vbi dicitur sic. nunquid non
+            om<lb ed="#S" n="52" break="no"/>nia chrismata sacerdotalis mysterii:
+            cru<lb ed="#S" n="53" break="no"/>qs figura perficiuntureetur
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e690">
+            ¶ Et sequitur
+            con<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>firmo. iterum actus. te chrismate salutis.
+            <lb ed="#S" n="55"/>in quo ponit materiam. quasi di. Ego
+            te<lb ed="#S" n="56" break="no"/>confirmo chrismate salutis: quo victor
+            po<lb ed="#S" n="57" break="no"/>teris esse: et saluus contra contrarias
+            pore<lb ed="#S" n="58" break="no"/>states.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e704">
+            ¶ Sed est dubium. an hec materia
+            <lb ed="#S" n="59"/>sit necessaria? Et videretur quod non. quia
+            chri<lb ed="#S" n="60" break="no"/>stus non videtur hac materia vsus. sed sola
+            <lb ed="#S" n="61"/>manus impositione. Immo nec alicubi
+            prae<lb ed="#S" n="62" break="no"/>cepisse: quod fieret in hac materia. igitur non
+            <lb ed="#S" n="63"/>videtur necessaria hec materia. consequentia
+            <lb ed="#S" n="64"/>tenet. quia omuia sacramenta videntur
+            ha<lb ed="#S" n="65" break="no"/>bere virtutem: ex dominica institutione.
+            <lb ed="#S" n="66"/>antecedens patet. Mathei. xix.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e724">
+            ¶
+            Secun<lb ed="#S" n="67" break="no"/>do. quia ad plenitudinem spiritus
+            conse<lb ed="#S" n="68" break="no"/>quendam non videtur requiri materia: igitur
+            <lb ed="#S" n="69"/>nec in confirmatione. consequentia tenet.
+            <lb ed="#S" n="70"/>quia est sacramentum plenitudinis spiritus.
+            <lb ed="#S" n="71"/>antecedens patet. quia Actuum. ii. scribitur.
+            <lb ed="#S" n="72"/>quod die penthecostes repleti: sunt apostoli
+            <lb ed="#S" n="73"/>spiritusancto: et non aderat materia.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e742">
+            ¶ Et
+            <lb ed="#S" n="74"/>confirmatur. quia actuum. viii. legitur quod
+            aposto<lb ed="#S" n="75" break="no"/>li imponebant manus. et non legitur de aliqua
+            ma<lb ed="#S" n="76" break="no"/>teria ergo videtur: quod materia non sit necessaria.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e751">
+            ¶
+            Ter<lb ed="#S" n="77" break="no"/>tio quare non eque bene est de oleo nucum
+            <lb ed="#S" n="78"/>vel papaueris: cum oleum non minus
+            fi<lb ed="#S" n="79" break="no"/>at ex illis: quam ex oliuis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e760">
+            ¶ Quarto de forma
+            <lb ed="#S" n="80"/>Non videtur: quod sit necessaria. quia christus non
+            <lb ed="#S" n="81"/>legitur ea vsus: vt ante argutum est de materia
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e768">
+            <lb ed="#S" n="82"/>¶ Secundo. quia dicit Hoihot. quod quidam
+            ha<lb ed="#S" n="83" break="no"/>bent aliam formam. scilicet vbi hec habet.
+            consi<lb ed="#S" n="84" break="no"/>gno. dicunt: signo. vbi hec habet:
+            chrisma<lb ed="#S" n="85" break="no"/>te salutis. dicunt alii: chrismate
+            sanctifica<lb ed="#S" n="86" break="no"/>tionis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e781">
+            ¶ De primo dicit petrus Aureoli.
+            <lb ed="#S" n="87"/>controuersiam esse inter theologos et
+            Iu<lb ed="#S" n="88" break="no"/>ristas. Dicunt enim canoniste. quod non sit de
+            <lb ed="#S" n="89"/>necessitate huius sacramenti chrisma.
+            pro<lb ed="#S" n="90" break="no"/>bant. quia papa posset dispensare: quod fieret in
+            <lb ed="#S" n="91"/>alia materia. quod non posset. si esset chris
+            <lb ed="#S" n="92"/>ma de necessitate huius sacramenti. igitur.
+            <lb ed="#S" n="93"/>Patet maior: quia materia huius sacramenti
+            <lb ed="#S" n="94"/>non fuit expressa a christo: sed ab ecclesia
+            po<lb ed="#S" n="95" break="no"/>stea instituta. et ideo sicut tunc ita et nunc
+            pa<lb ed="#S" n="96" break="no"/>pa super eam habet auctoritatem. Minor
+            pa<lb ed="#S" n="97" break="no"/>tet. quia ecclesia essentialia sacramentorum non
+            <lb ed="#S" n="98"/>potest immutare. cum non habeat
+            pote<lb ed="#S" n="99" break="no"/>statem super legistatorem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e812">
+            ¶ Theologi
+            di<lb ed="#S" n="100" break="no"/>cunt contrarium. quod hec materia sit necessaria
+            <lb ed="#S" n="101"/>Quas opiniones nititur quidam sic
+            con<lb ed="#S" n="102" break="no"/>cordare. quod chrisma non sit de necessitate
+            hu<lb ed="#S" n="103" break="no"/>ius sacramenti: sine quo non possit esse. sic
+            <lb ed="#S" n="104"/>scilicet. quod si dimitteretur torum esset
+            reite<lb ed="#S" n="105" break="no"/>randum sicut sibaptismus non conferretur
+            <lb ed="#S" n="106"/>in aqua elementari: totus esset
+            reiterand<pb ed="#S" n="506-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>Sit tamen de necessitate quo ad
+            comple<lb ed="#S" n="2" break="no"/>tum esse. quia si dicerentur primitus verba:
+            <lb ed="#S" n="3"/>sufficeret. quod post fieret signatio.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e838">
+            ¶
+            Breui<lb ed="#S" n="4" break="no"/>ter. videtur mihi cum theologis quod de
+            ne<lb ed="#S" n="5" break="no"/>cessitate huius sacramenti tempore
+            mo<lb ed="#S" n="6" break="no"/>derno sit materia chrismatis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e847">
+            ¶ Ratio est.
+            <lb ed="#S" n="7"/>quia ita videtur institutum ab apostolis. et
+            <lb ed="#S" n="8"/>ab eis ad nos deuenisse: spiritu sancto ita
+            do<lb ed="#S" n="9" break="no"/>cente.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e856">
+            ¶ Uel secundum aliam opinionem: quod christus
+            <lb ed="#S" n="10"/>hanc materiam et formam per seipsum institu
+            <lb ed="#S" n="11"/>erit. sicut aduentum spiritus sancti per se
+            promi<lb ed="#S" n="12" break="no"/>sit. Sed denunciandam apostolis dereliquit
+            <lb ed="#S" n="13"/>tunc: quando vsus sacramenti
+            compete<lb ed="#S" n="14" break="no"/>ret. scilicet post plenam spiritus sancti <sic>missionaem</sic>.
+            <lb ed="#S" n="15"/>vnde cum non liceat ecclesie mutare domi
+            <lb ed="#S" n="16"/>ni sacramenta: non licebit ei: in hoc
+            sacra<lb ed="#S" n="17" break="no"/>mento hac non vti materia.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e879">
+            ¶ Quod
+            con<lb ed="#S" n="18" break="no"/>firmatur auctoritate beati dyonisii. iiii. cap.
+            <lb ed="#S" n="19"/>ecclesiastice hierarchiae in principio. vbi
+            di<lb ed="#S" n="20" break="no"/>cit. quod est quedam perfectiua operatio: quam
+            <lb ed="#S" n="21"/>duces nostri quos apostolos nominant:
+            <lb ed="#S" n="22"/>chrismatis hostiam nominant. Et
+            intelli<lb ed="#S" n="23" break="no"/>git per hostiam communiter omnem ritum
+            sa<lb ed="#S" n="24" break="no"/>cramenti.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e897">
+            ¶ Secundo dicitur. quod hec forma
+            <lb ed="#S" n="25"/>sit necessaria vel ei similis in effectu. patet.
+            <lb ed="#S" n="26"/>quia sine verbo vocali non confertur
+            ali<lb ed="#S" n="27" break="no"/>quod sacramentum. et hoc verbum est
+            di<lb ed="#S" n="28" break="no"/>cta forma in confirmatione vel ei
+            equipol<lb ed="#S" n="29" break="no"/>lens.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e910">
+            ¶ Ad rationes in contrarium.
+            </p>
+          <p xml:id="mdiqss-b2rh8f-d1e912">
+            ¶ Ad
+            pri<lb ed="#S" n="30" break="no"/>mam quod plenitudo spiritus danda in
+            con<lb ed="#S" n="31" break="no"/>firmatione: non erat danda ante
+            Christi<lb ed="#S" n="32" break="no"/>ascensionem. Iuxta illud Johannis. vii.
+            <lb ed="#S" n="33"/>nondum erat spiritus datus. quia nondum
+            <lb ed="#S" n="34"/>erat christus glorificatus: et ideo christus
+            <lb ed="#S" n="35"/>licet spiritum sanctum dederit. tamen
+            plenitu<lb ed="#S" n="36" break="no"/>dinem vsque post glorificationem non
+            con<lb ed="#S" n="37" break="no"/>tulit. et ideo hac forma vsus non fuit.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e932">
+            ¶ Uel
+            <lb ed="#S" n="38"/>melius: quod etiam si paruulos quibus
+            ma<lb ed="#S" n="39" break="no"/>nus imposuit. veraciter confirmauit.
+            ta<lb ed="#S" n="40" break="no"/>men virtutem suam sacramentis ecclesie
+            <lb ed="#S" n="41"/>non alligauit. vnde non necesse fuit. vt hanc
+            <lb ed="#S" n="42"/>exprimeret formam. vbi superposuit
+            ma<lb ed="#S" n="43" break="no"/>num diuinitate plenam.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e948">
+            ¶ Uel tertio.
+            si<lb ed="#S" n="44" break="no"/>cut dictum est: quod christus per se illam
+            for<lb ed="#S" n="45" break="no"/>mam instituit. sed apostolis post
+            missio<lb ed="#S" n="46" break="no"/>nem spiritus ad plenitudinem
+            publican<lb ed="#S" n="47" break="no"/>dam dereliquit.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e960">
+            ¶ Et hec ponit etiam
+            san<lb ed="#S" n="48" break="no"/>ctus Thomas. distincu. septima. quaestione. ii.
+            <lb ed="#S" n="49"/>in solutione primi argumenti articuli
+            pri<lb ed="#S" n="50" break="no"/>mi.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e969">
+            ¶ Nec valet argumentum. hoc non
+            legi<lb ed="#S" n="51" break="no"/>tur. ergo christus hoc non fecit. quia vt
+            ha<lb ed="#S" n="52" break="no"/>betur Iohannis vltimo. multa alia fecit
+            <lb ed="#S" n="53"/>siana in conspectu discipulorum: que non
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>sunt scripta. vnde nec symbolum
+            aposto<lb ed="#S" n="55" break="no"/>lorum in canone reperitur scriptum. non
+            ta<lb ed="#S" n="56" break="no"/>men negandum est: quin magistro
+            spiritusan<lb ed="#S" n="57" break="no"/>cto fuerit institutum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e989">
+            ¶ Ad secundam. quod
+            <lb ed="#S" n="58"/>de lege dei absoluta verum est antecedens.
+            <lb ed="#S" n="59"/>sed de ordinata in sacramento dationis
+            <lb ed="#S" n="60"/>plenitudinis spiritus. requiritur materia
+            prae<lb ed="#S" n="61" break="no"/>dicta.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1000">
+            ¶ Ad probationem antecedentis
+            di<lb ed="#S" n="62" break="no"/>citur. quod sicut sacramentum baptismatis
+            in<lb ed="#S" n="63" break="no"/>cepit in christo baptisato: ita confirmatio
+            <lb ed="#S" n="64"/>nis spiritusancto veniente in apostolos de
+            <lb ed="#S" n="65"/>caelo. Et quia principia rerum debent esse
+            <lb ed="#S" n="66"/>notissima. ideo vtrobique apparuit spiritus
+            <lb ed="#S" n="67"/>sanctus in visibili signo: scilicet in baptismo in
+            <lb ed="#S" n="68"/>specie columbe et in confirmatione
+            aposto<lb ed="#S" n="69" break="no"/>lorum in linguis igneis. vnde frustra ibi
+            <lb ed="#S" n="70"/>alia affuisset materia: in qua. scilicet secretius agit
+            <lb ed="#S" n="71"/>salutem. vbi per expressum indicium: suum
+            <lb ed="#S" n="72"/>docuit aduentum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1026">
+            ¶ Ad confirmationem
+            <lb ed="#S" n="73"/>dicit sanctus Thomas loco predicto. quod
+            <lb ed="#S" n="74"/>apostoli vtebantur materia: nisi quando
+            spi<lb ed="#S" n="75" break="no"/>ritussanctus visibilibus signis in eos qibus
+            <lb ed="#S" n="76"/>imponebant manus: descendit. Et hoc
+            <lb ed="#S" n="77"/>patet ex auctoritate beati dyonisii
+            predi<lb ed="#S" n="78" break="no"/>cta.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1042">
+            ¶ Ad tertiam. quod oleum oliue magis
+            pro<lb ed="#S" n="79" break="no"/>prie signat et exprimit gratiam spiritus
+            san<lb ed="#S" n="80" break="no"/>cti. tum quia verius oleum. tum quia
+            splen<lb ed="#S" n="81" break="no"/>didius. tum etiam quia oliua perpetuum
+            <lb ed="#S" n="82"/>seruat virorem. et ex hoc euidentius
+            expri<lb ed="#S" n="83" break="no"/>mit sanctispiritus vigorem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1056">
+            ¶ Ad quartam.
+            <lb ed="#S" n="84"/>quod ille forme alie sunt eiusdem sensus fere
+            <lb ed="#S" n="85"/>cum forma predicta. et ergo eundem
+            exhi<lb ed="#S" n="86" break="no"/>bent effectum. quamuis forte tutius esset pro
+            <lb ed="#S" n="87"/>episcopo confirmante. quod haberet ante
+            di<lb ed="#S" n="88" break="no"/>ctam sormam. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2rh8f-Dd1e1071">
+          <head xml:id="mdiqss-b2rh8f-Hd1e1073">Articulus 2</head>
+          <head xml:id="mdiqss-b2rh8f-Hd1e1075" type="question-title">Utrum hoc sacramentum fuerit a Christo institutum</head>
+          <p xml:id="mdiqss-b2rh8f-d1e1078">
+            <lb ed="#S" n="89"/>Quantum ad
+            secun<lb ed="#S" n="90" break="no"/>dum. Utrum fuerit hoc sacramenta a
+            do<lb ed="#S" n="91" break="no"/>mino nostro institutum? Sciendum est: quod
+            de<lb ed="#S" n="92" break="no"/>Hoc vt dicit sanctus Thomas distin. vum
+            <lb ed="#S" n="93"/>quaestione prima in solutione primi argumenti:
+            <lb ed="#S" n="94"/>ad articulum primum fuit triplex opinio.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1094">
+            <lb ed="#S" n="95"/>¶ Prima fuit quorundam dicentium. hoc
+            <lb ed="#S" n="96"/>sacramentum nec a domino nec ab
+            aposto<lb ed="#S" n="97" break="no"/>lis esse institutum. sed a quodam concilio
+            <lb ed="#S" n="98"/>Et dicit Iohannes baccho. quod in concilio
+            <lb ed="#S" n="99"/>aureleanen. fuerit institutum ab ecclesia.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1107">
+            <lb ed="#S" n="100"/>¶ Secundi dicunt quod non fuerit a christo:
+            <lb ed="#S" n="101"/>sed ab apostolis institutum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1115">
+            ¶ Tertum dicunt
+            <lb ed="#S" n="102"/>quod institutum fuerit a christo.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1120">
+            ¶ Quibus
+            pre<lb ed="#S" n="103" break="no"/>missis est prima conclusio hec. Non videtur
+            <lb ed="#S" n="104"/>rationabilequd huius sacramenti institutio primeua
+            <pb ed="#S" n="507-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>fuerit ab ecclesia. Probatur sic. quia quod non
+            <lb ed="#S" n="2"/>habet instituere vel mutare sacramenta: sed
+            so<lb ed="#S" n="3" break="no"/>lum institutis vti: non instituit
+            sacramen<lb ed="#S" n="4" break="no"/>tum confirmationis. modo ecclesia est
+            hu<lb ed="#S" n="5" break="no"/>iusmodi. igitur. Patet maior de se. Et minor
+            <lb ed="#S" n="6"/>patet. quia cum sacramenta sint
+            fundamen<lb ed="#S" n="7" break="no"/>ta legis: quorum prelati ecclesie sunt
+            mini<lb ed="#S" n="8" break="no"/>stri: eorum non est ea instituere: neque
+            mu<lb ed="#S" n="9" break="no"/>tare. sed vt superedificati habent ea
+            presup<lb ed="#S" n="10" break="no"/>ponere.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1153">
+            ¶ Et confirmatur. quia si ecclesia
+            in<lb ed="#S" n="11" break="no"/>stituisset sacramentum confirmationis.
+            eo<lb ed="#S" n="12" break="no"/>dem modo posset instituere aliquod aliud
+            <lb ed="#S" n="13"/>et destituere aliquod ex his que sunt. et sic
+            <lb ed="#S" n="14"/>non esset fundamentum fidei solidum. quia
+            <lb ed="#S" n="15"/>esset variabile iuxta decreta ecclesie. quod
+            <lb ed="#S" n="16"/>non videtur verum. quia vt dicit apostolus ad
+            <lb ed="#S" n="17"/>Galis primo. Fundamentum aliud nemo
+            po<lb ed="#S" n="18" break="no"/>test ponere: praeter id quod positum est.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1173">
+            ¶
+            Se<lb ed="#S" n="19" break="no"/>cunda conclusio. quod nec huiusmodi
+            prime<lb ed="#S" n="20" break="no"/>ua institutio: debet attribui apostolis.
+            pro<lb ed="#S" n="21" break="no"/>batur sic ex dictis beati Thome. quia
+            apo<lb ed="#S" n="22" break="no"/>stoli habebant presupponere omnia
+            sacra<lb ed="#S" n="23" break="no"/>menta. ergo etc. consequentia nota est. quia
+            <lb ed="#S" n="24"/>quod habebant praesupponere non
+            institu<lb ed="#S" n="25" break="no"/>erunt. Antecedens patet. quia cum essent
+            le<lb ed="#S" n="26" break="no"/>gis euangelice bases et promulgatores:
+            ma<lb ed="#S" n="27" break="no"/>nifeste presupposuerunt fundamenta:
+            su<lb ed="#S" n="28" break="no"/>per que erant fundati. Illa autem
+            funda<lb ed="#S" n="29" break="no"/>menta post christum videntur fuisse
+            sacramen<lb ed="#S" n="30" break="no"/>ta noue legis: ad salutem hominum
+            institu<lb ed="#S" n="31" break="no"/>ta.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1204">
+            ¶ Tertia conclusio: quod hoc sacramentum
+            <lb ed="#S" n="32"/>est a christo institutum originaliter.
+            sequi<lb ed="#S" n="33" break="no"/>tur ex precedentibus duabus. quia cum in
+            <lb ed="#S" n="34"/>precedenti articulo dictum sit: quod sit
+            sacra<lb ed="#S" n="35" break="no"/>mentum noue legis: necesse est: quod vel a
+            chri<lb ed="#S" n="36" break="no"/>sto vel ab ecclesia vel apostolis fuerit
+            insti<lb ed="#S" n="37" break="no"/>tutum. et cum non sit institutum ab ecclesia
+            <lb ed="#S" n="38"/>orsginaliter: vt dicit prima. nec ab
+            aposto<lb ed="#S" n="39" break="no"/>lis: vt dicit secunda. habetur quod a christo.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1224">
+            <lb ed="#S" n="40"/>¶ Quarta conclusio. videor mihi cum
+            san<lb ed="#S" n="41" break="no"/>cto Thoma. distin. vii. quarti libri. quaestione
+            <lb ed="#S" n="42"/>prima. quod licet a christo fuerit ostensus
+            aposto<lb ed="#S" n="43" break="no"/>lis modus manuum impositione et forme
+            ex<lb ed="#S" n="44" break="no"/>pressione non tamen videtur eo christus in
+            <lb ed="#S" n="45"/>opere vsus. Probatur sic quo ad primam par
+            <lb ed="#S" n="46"/>tem: ex illo Mathei. xix. vbi dominus
+            par<lb ed="#S" n="47" break="no"/>uulis imposuit manum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1245">
+            ¶ Secundo. quia
+            <lb ed="#S" n="48"/>tum sit a chrisfo vt dicit conclusio precedens
+            <lb ed="#S" n="49"/>t non quo ad vsus exercitium. necesse est: quod
+            <lb ed="#S" n="50"/>sit ab eo: quo ad vsus modum: puta: quia
+            <lb ed="#S" n="51"/>modum eis expressit: et formam tradidit:
+            <lb ed="#S" n="52"/>qua traderent tempore suo.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1258">
+            ¶ Sed
+            secun<lb ed="#S" n="53" break="no"/>dapara probatur sic. quia si christus aliquos
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>confirmasset. hoc maxime fecisset
+            aposto<lb ed="#S" n="55" break="no"/>lis. modo hoc non videtur. igitur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1269">
+            ¶ Patet
+            <lb ed="#S" n="56"/>maior. quia cum ipsis erat commisiurus
+            <lb ed="#S" n="57"/>regimen ecclesie. immo cum ipsi: etiam
+            chri<lb ed="#S" n="58" break="no"/>sto predicante: cum christo erant
+            euange<lb ed="#S" n="59" break="no"/>lium predicaturi: maxime fuisset eis
+            neces<lb ed="#S" n="60" break="no"/>sarius spiritus ad robur. Et ideo sapientia
+            <lb ed="#S" n="61"/>diuina maxime eis hunc dedisset.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1285">
+            ¶
+            Pa<lb ed="#S" n="62" break="no"/>tet minor. ex illo quod habetur Actuum primo
+            <lb ed="#S" n="63"/>vbi dicens eis et aliis precepit ne
+            recede<lb ed="#S" n="64" break="no"/>rent deciuitate hac: donec induerentur
+            vir<lb ed="#S" n="65" break="no"/>tute ex alto. Et ergo tunc receperunt
+            spiri<lb ed="#S" n="66" break="no"/>tum ad robur: cum super singulos eorum
+            <lb ed="#S" n="67"/>sedit spiritus sanctus in linguis igneis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1301">
+            ¶ Item
+            <lb ed="#S" n="68"/>patet per illud Iohannis. vii. nondum enim
+            <lb ed="#S" n="69"/>erat spiritus datus scilicet ad robur. quia
+            Ie<lb ed="#S" n="70" break="no"/>sus christus nondum erat glorificatus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1310">
+            ¶
+            Se<lb ed="#S" n="71" break="no"/>cundo probatur conclusio. quia si alicubi
+            vi<lb ed="#S" n="72" break="no"/>deretur christus <sic>confirmationae</sic> vsus in
+            ope<lb ed="#S" n="73" break="no"/>re: hoc maxime esset Mathei. xix. vbi
+            par<lb ed="#S" n="74" break="no"/>uulis manum imposuit. modo in hoc non
+            vi<lb ed="#S" n="75" break="no"/>detur eis dedisse sacramentum confirma: io
+            <lb ed="#S" n="76"/>nis. igitur. consequentia tenet. Et antecedens
+            <lb ed="#S" n="77"/>pro prima parte patet per eos qui sunt de alia
+            <lb ed="#S" n="78"/>opinione. Minor declaratur. quia licet christus
+            <lb ed="#S" n="79"/>ibidem modum dederit: quo per apostolos
+            <lb ed="#S" n="80"/>hoc sacramentum post exhiberi voluit. scilicet
+            ma<lb ed="#S" n="81" break="no"/>nuum impositione. non tamen videtur eis
+            con<lb ed="#S" n="82" break="no"/>firmationis exhibuisse sacramenium. quod
+            <lb ed="#S" n="83"/>presupponit baptismum. modo de illis
+            par<lb ed="#S" n="84" break="no"/>uulis non legitur quod fuerint baptisati: qua
+            <lb ed="#S" n="85"/>re nec confirmati.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1348">
+            ¶ Respondet hic
+            Bac<lb ed="#S" n="86" break="no"/>cho. quod non sequitur. non leguntur
+            bapti<lb ed="#S" n="87" break="no"/>sati: ergo non fuerunt bapiisati. Sed hec
+            <lb ed="#S" n="88"/>solutio parum valet. quamuis verum dicat
+            <lb ed="#S" n="89"/>quia locus ab auctoritate negatiue non
+            te<lb ed="#S" n="90" break="no"/>net. tamen verisimile est: quod baptismus
+            chri<lb ed="#S" n="91" break="no"/>sti non erat eis datus. quia dabatur in
+            pri<lb ed="#S" n="92" break="no"/>mitiua ecclesia solum adultis: ex certa
+            sci<lb ed="#S" n="93" break="no"/>entia accedentibus. Paruulis autem
+            nus<lb ed="#S" n="94" break="no"/>quam legitur pro tunc datus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1370">
+            ¶ Ideo dicunt
+            <lb ed="#S" n="95"/>alii aliter. quod possit concludi quod erant
+            bapti<lb ed="#S" n="96" break="no"/>sati: ex illo quod precedit ibidem. quia
+            di<lb ed="#S" n="97" break="no"/>cit dominus de eis: quod talium est regnum
+            <lb ed="#S" n="98"/>celorum. Et Iohannis. iii. dicitur. quod nisi quis
+            <lb ed="#S" n="99"/>renatus fuerit etc. non potest videre regnum
+            <lb ed="#S" n="100"/>dei.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1386">
+            ¶ Sed adhuc istud non satisfacit. quia
+            <lb ed="#S" n="101"/>christus non dicit quod istorum sed similium
+            <lb ed="#S" n="102"/>quia dicittalium. scilicet humilium et
+            in<lb ed="#S" n="103" break="no"/>nocentum. Nam ipsi fuerant adhuc
+            si<lb ed="#S" n="104" break="no"/>ne dolo. Et si dixisset de eis: istorum: ad
+            <lb ed="#S" n="105"/>huc potuit hoc esse. quia erant
+            circum<lb ed="#S" n="106" break="no"/>cisi. et in charitate dei. Nondum enim dend
+            <pb ed="#S" n="507-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>cessitate fuit baptismus in his: quibus
+            non<lb ed="#S" n="2" break="no"/>dum erat predicatus. immo etiam
+            circunci<lb ed="#S" n="3" break="no"/>sio durabat: vt dictum est. vsque ad mortem
+            <lb ed="#S" n="4"/>christi in suo vigore.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1415">
+            ¶ Posset etiam dici.
+            <lb ed="#S" n="5"/>quod christus hoc dixit de eis: secundum eternam dei
+            <lb ed="#S" n="6"/>predestinationem: qua erant
+            predestina<lb ed="#S" n="7" break="no"/>ti ad vitam eternam. Ideo dominus abbas
+            <lb ed="#S" n="8"/>de erbaco aliam tenet opinionem: quod illi
+            par<lb ed="#S" n="9" break="no"/>uuli erant baptisati baptismo spiritus sancti.
+            <lb ed="#S" n="10"/>licet non baptismo fluminis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1431">
+            ¶ Sed
+            sal<lb ed="#S" n="11" break="no"/>ua reuerentia tanti doctoris illud non
+            vi<lb ed="#S" n="12" break="no"/>detur valere. quia ille baptismus solum
+            lo<lb ed="#S" n="13" break="no"/>cum habet in his qui libenter reciperent
+            ba<lb ed="#S" n="14" break="no"/>ptismum fluminis. et prepediti non possunt
+            <lb ed="#S" n="15"/>modo hoc non est verisimile de illis
+            par<lb ed="#S" n="16" break="no"/>uulis: qui adhuc forte nescierunt: quid esset
+            <lb ed="#S" n="17"/>baptismus fluminis. Nisi magister vellet
+            <lb ed="#S" n="18"/>dicere: omnes qui erant in gratia:
+            baptis<lb ed="#S" n="19" break="no"/>mo flamminis baptisatos: quod est nimis
+            ge<lb ed="#S" n="20" break="no"/>nerale. quia sic omnes iusti ante aduentum
+            <lb ed="#S" n="21"/>christi: illo baptismo fuissent baptisati. Item
+            <lb ed="#S" n="22"/>tempore christi omnes boni inter gentes:
+            <lb ed="#S" n="23"/>secundum legem nature viuentes: fuissent sic
+            ba<lb ed="#S" n="24" break="no"/>ptisati. et sic baptismus precessisset christum
+            <lb ed="#S" n="25"/>realiter. Et hoc fuisset in gentibus antequam
+            <lb ed="#S" n="26"/>eis lex christi fuisset predicata.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1468">
+            ¶
+            Secun<lb ed="#S" n="27" break="no"/>do nihil etiam videtur facere solutio ad
+            pro<lb ed="#S" n="28" break="no"/>positum. quia etiam si illo baptismo
+            fuis<lb ed="#S" n="29" break="no"/>sent baptisati: adhuc ordine nature
+            sacra<lb ed="#S" n="30" break="no"/>mentorum: debebat precedere baptismus
+            <lb ed="#S" n="31"/>confirmationem. quia Cornelius quamuis
+            <lb ed="#S" n="32"/>receperat spiritum sanctum: tamen baptisaba
+            <lb ed="#S" n="33"/>tur a Petro. Actuum. x.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1487">
+            ¶ Et videtur quod
+            pri<lb ed="#S" n="34" break="no"/>or fuit baptismus confirmatione. quia vt
+            <lb ed="#S" n="35"/>habetur extra de presbytero non
+            baptisa<lb ed="#S" n="36" break="no"/>to. sine baptismo qui est ianua
+            sacramen<lb ed="#S" n="37" break="no"/>torum. etiam facto in aqua: nullum
+            alio<lb ed="#S" n="38" break="no"/>rum sacramentorum recipi potuit. Ideo
+            pre<lb ed="#S" n="39" break="no"/>cipitur ibidem quod si constiterit
+            euiden<lb ed="#S" n="40" break="no"/>ter: quod ille presbyter non fuerit baptisatus:
+            <lb ed="#S" n="41"/>baptisandus est. et post ab initio
+            ordinan<lb ed="#S" n="42" break="no"/>dus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1509">
+            ¶ Sed contra istam conclusionem est
+            <lb ed="#S" n="43"/>dictus magister iacobus: et plures alii
+            pre<lb ed="#S" n="44" break="no"/>decessores eius: asserentes quod christus in hoc
+            <lb ed="#S" n="45"/>loco exercuerit hoc sacramentum quo ad
+            <lb ed="#S" n="46"/>vsum. Quod probat sic. quia certum est
+            <lb ed="#S" n="47"/>hoc sacramentum fieri manuum
+            impositio<lb ed="#S" n="48" break="no"/>ue. vt habetur de conse. distin. v. cap.
+            ma<lb ed="#S" n="49" break="no"/>nus: vt prius est allegatum. sicut et
+            supre<lb ed="#S" n="50" break="no"/>ma vnctio et ordo. vel igitur christus
+            par<lb ed="#S" n="51" break="no"/>uulis omnino nihil dedit. quod non est
+            di<lb ed="#S" n="52" break="no"/>cendum. vel ordinis sacramentum vel
+            su<lb ed="#S" n="53" break="no"/>preme inunctionis: quod nullus diceret.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>vel saeramentum confirmationis. et hoc est
+            <lb ed="#S" n="55"/>propositum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1542">
+            ¶ Respondetur quod christus illa
+            ma<lb ed="#S" n="56" break="no"/>nuum impositione significabat manuum
+            im<lb ed="#S" n="57" break="no"/>positionem. que fit in exorcismo. vt etiam
+            di<lb ed="#S" n="58" break="no"/>cit sanctus Thomas. dis. vii. quiosmoe. ii. vt
+            per<lb ed="#S" n="59" break="no"/>eam eos prepararet ad baptismum. et
+            cohi<lb ed="#S" n="60" break="no"/>beret abeis dyabolum: ne eis noceret. in
+            <lb ed="#S" n="61"/>baptismatis impedimentum postea
+            conse<lb ed="#S" n="62" break="no"/>quendi.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1560">
+            ¶ Potest etiam addi et dici. quod ibi
+            apo<lb ed="#S" n="63" break="no"/>stolos docuit modum exhibendi
+            sacramen<lb ed="#S" n="64" break="no"/>tum confirmationis. cuius vsus incipere
+            <lb ed="#S" n="65"/>debebat a spiritus sancti missione. scilicet post
+            aposto<lb ed="#S" n="66" break="no"/>lorum qui erant bases ecclesie confirmationem.
+            <lb ed="#S" n="67"/>sicut sacramentum baptismi: initium
+            ce<lb ed="#S" n="68" break="no"/>pit a domini baptisatione.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1576">
+            ¶ Sed dicetur
+            <lb ed="#S" n="69"/>christus omne sacramentum quod instituit
+            vi<lb ed="#S" n="70" break="no"/>detur accepisse. modo non videtur accepisse
+            con<lb ed="#S" n="71" break="no"/>firmationem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1585">
+            ¶ Secundo sacramenta no
+            <lb ed="#S" n="72"/>ue legis in veteri precesserunt in figura.
+            mo<lb ed="#S" n="73" break="no"/>do non videtur aliqua figura huius
+            confir<lb ed="#S" n="74" break="no"/>mationis precessisse in lege veteri.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1595">
+            ¶ Respone
+            <lb ed="#S" n="75"/>rur ad primam. quod christus recepit illud
+            sa<lb ed="#S" n="76" break="no"/>cramentum in signo. scilicet exprimendo quod sit a
+            <lb ed="#S" n="77"/>fidelibus recipiendum. quando ipse plenus
+            spi<lb ed="#S" n="78" break="no"/>ritusancto regressus est a Iordane. et
+            spiri<lb ed="#S" n="79" break="no"/>tus sanctus corporali specie super eum
+            de<lb ed="#S" n="80" break="no"/>scendit. vt habetur Ioh. primo
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1611">
+            ¶ Ad secundam
+            <lb ed="#S" n="81"/>dicit sanctus Thomas. quod quia lex nihil
+            du<lb ed="#S" n="82" break="no"/>xit ad perfectum. vt habetur ad Hebreos. vii.
+            <lb ed="#S" n="83"/>et sacramentum confirmationis sit
+            sacramen<lb ed="#S" n="84" break="no"/>tum plenitudinis: quod non habuit
+            figu<lb ed="#S" n="85" break="no"/>ram in veteri testamento.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1624">
+            ¶ Alii dicuntra
+            <lb ed="#S" n="86"/>tionabiliter quod fuit figuratum in inunctione
+            <lb ed="#S" n="87"/>regum. vt Dauidis et aliorum. de qua primo
+            <lb ed="#S" n="88"/>Regum. xvi. Et potest pro eis facere illud
+            <lb ed="#S" n="89"/>Esa. x. Nunquid non principes meisimul
+            <lb ed="#S" n="90"/>reges sunt? Et hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2rh8f-Dd1e1638">
+          <head xml:id="mdiqss-b2rh8f-Hd1e1640">Articulus 3</head>
+          <head xml:id="mdiqss-b2rh8f-Hd1e1642" type="question-title">Quae sit pro eius collatione persona idonea</head>
+          <p xml:id="mdiqss-b2rh8f-d1e1645">
+            <lb ed="#S" n="91"/>Quantum ad tertium
+            <lb ed="#S" n="92"/>articulum. videndum est. que sit pro eius
+            col<lb ed="#S" n="93" break="no"/>latione persona idonea?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1654">
+            ¶ Pro quo est
+            pa<lb ed="#S" n="94" break="no"/>ma conclusio: quod iuxta cursum communem solis
+            <lb ed="#S" n="95"/>episcopis licet confirmare. patet conclusio
+            de<lb ed="#S" n="96" break="no"/>conse. dis. v. ca. manus quoque
+            impositio<lb ed="#S" n="97" break="no"/>nis sacramentum. vbi dicitur. quod magna
+            vene<lb ed="#S" n="98" break="no"/>ratione tenendum est quia ab aliis perfici non
+            <lb ed="#S" n="99"/>potest: quam a summis sacerdotibus. Et est
+            canon<lb ed="#S" n="100" break="no"/>Eusebum pape. Idem dicit Rabanus lub l.
+            <lb ed="#S" n="101"/>de insti. cleri. ca. iii. et habetur de con. dis. v. c
+            <lb ed="#S" n="102"/>nouissime.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1676">
+            ¶ Secunda conclusio. episcopi dantes hoc
+            sacra<lb ed="#S" n="103" break="no"/>mentum et recipientes ipsum debeut esse
+            ie<lb ed="#S" n="104" break="no"/>iuni: seclusa necessitate recipient. Qui
+            epi<pb ed="#S" n="508-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>scopi debeant esse ieiuni: habetur in dicta
+            di<lb ed="#S" n="2" break="no"/>stin. ca. vt episcopi. vbi dicitur. quod non tradant per
+            im<lb ed="#S" n="3" break="no"/>positionem manuum spiritum sanctum. nisi ieiuni
+            ex<lb ed="#S" n="4" break="no"/>ceptis infiriis et morte periclitantibus
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1695">
+            ¶ Sed
+            <lb ed="#S" n="5"/>quod a ieiunis debeat sumi. habet ibidem ca.
+            <lb ed="#S" n="6"/>vt ieiuni. vbi ditur quod debent esse ieiuni.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1702">
+            ¶
+            Se<lb ed="#S" n="7" break="no"/>cundo perfecte etatis. scilicet in qua apti sint: si
+            su<lb ed="#S" n="8" break="no"/>peruixerint ad commemorandum illud se
+            susce<lb ed="#S" n="9" break="no"/>pisse. ne postea reiterent: quia est irreiterabile
+            <lb ed="#S" n="10"/>vbi dicit glo. quod perfectam forte vocat etatem
+            <lb ed="#S" n="11"/>duodecim annorum: quando promoueri potest
+            <lb ed="#S" n="12"/>quis ad minores ordines.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1718">
+            ¶ Tertio vt mone
+            <lb ed="#S" n="13"/>antur confessionem facere prius. vt mundi
+            <lb ed="#S" n="14"/>donum spiritus sancti valeant acceptare.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1725">
+            ¶
+            Ter<lb ed="#S" n="15" break="no"/>fia conclusio: quod papa potest committere
+            simpli<lb ed="#S" n="16" break="no"/>ci sacerdoti potestatem confirmandi. sed hoc
+            <lb ed="#S" n="17"/>priuilegio speciali. probatur. quia potest ex
+            priui<lb ed="#S" n="18" break="no"/>legio concedere: vt conferat ordines. ergo
+            <lb ed="#S" n="19"/>vt confirmet: concedere potest. consequentia tenet. quia
+            <lb ed="#S" n="20"/>cui potest committi maius: eidem potest
+            com<lb ed="#S" n="21" break="no"/>mitti et minus. modo ordinis sacramentum:
+            di<lb ed="#S" n="22" break="no"/>gnius videtur esse confirmatione. Antecedens patet.
+            <lb ed="#S" n="23"/>quia sepe auctoritate pape praesbyteri cardinales:
+            <lb ed="#S" n="24"/>etiam qui non fuerunt episcopi: celebrant ordines
+            <lb ed="#S" n="25"/>minores.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1751">
+            ¶ Secundo. quia papa Gregorius
+            <lb ed="#S" n="26"/>simplicibus sacerdotibus legitur dedisse
+            poten<lb ed="#S" n="27" break="no"/>tiam confirmandi. ergo hoc papa potest. consequentia
+            <lb ed="#S" n="28"/>tenet. Et antecedens patet per illud decreti dis.
+            xcv<lb ed="#S" n="29" break="no"/>ca. peruenit. vbi Bregorius Ianuario scribit
+            <lb ed="#S" n="30"/>peruenit ad nos: quosdam scandalisatos
+            fu<lb ed="#S" n="31" break="no"/>isse quia presbyteros chrismate tangere eos
+            <lb ed="#S" n="32"/>qui baptisati fuerunt: prohibuimus. et quidem
+            <lb ed="#S" n="33"/>secundum veterem vsum nostre ecclesie fecimus. Sed
+            <lb ed="#S" n="34"/>si omnino de hac re aliqui tristantur: vbi de
+            <lb ed="#S" n="35"/>sunt episcopi: vt praesubri etiam in fronte
+            ba<lb ed="#S" n="36" break="no"/>ptisatos chrismate tangere debeant:
+            conce<lb ed="#S" n="37" break="no"/>dimus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1780">
+            ¶ Respondetur a quibusdam. quod papa non
+            <lb ed="#S" n="38"/>concessit eis dare sacramentum
+            confirmati<lb ed="#S" n="39" break="no"/>onis. sed aliquod sacramentale. sicut
+            quan<lb ed="#S" n="40" break="no"/>doque quibusdam datur panis benedictus
+            <lb ed="#S" n="41"/>inecdesiis: qui non accipiunt eucharistiam
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1792">
+            <lb ed="#S" n="42"/>¶ Sed ista responsio secum damnationem
+            <lb ed="#S" n="43"/>suam publice portat. Nam absit quod
+            papa<lb ed="#S" n="44" break="no"/>admisisset dissimulationem que
+            induxis<lb ed="#S" n="45" break="no"/>set perfidiam. Credidissent enim homines
+            <lb ed="#S" n="46"/>se confirmatos. et tales non fuissent.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1805">
+            ¶ Ide
+            <lb ed="#S" n="47"/>dixerunt alui. quod tanta potestas est domini
+            <lb ed="#S" n="48"/>pape: quod vnicuique potest dare potestatem
+            con<lb ed="#S" n="49" break="no"/>ferendi illud quod habet. vt confirmato
+            <lb ed="#S" n="50"/>vt confirmet.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1816">
+            ¶ Ad quod videtur facere glo.
+            <lb ed="#S" n="51"/>de conse. dis. v. cap. manus. super verbo
+            ir<lb ed="#S" n="52" break="no"/>ritum. vbiglo. sic dicit. tamen ex
+            demandati<lb ed="#S" n="53" break="no"/>one pape: potest quis conferre quod habet
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>vnde ordinatus ordinem quem habet:
+            confer<lb ed="#S" n="55" break="no"/>re posset. et confirmatus confirmationem. alis
+            <lb ed="#S" n="56"/>non.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1834">
+            ¶ Sed quamuis istud sit pro conclusione
+            <lb ed="#S" n="57"/>et glosa que allegatur: loquatur ad mentem
+            con<lb ed="#S" n="58" break="no"/>clusionis. tamen videtur: quod sit nimis generale
+            <lb ed="#S" n="59"/>et valde difficile. quod praesubitr simplex possit
+            da<lb ed="#S" n="60" break="no"/>re maiores ordines vel ordinem presbvtera
+            <lb ed="#S" n="61"/>tus: vel etiam quod laicus confirmatus possit
+            <lb ed="#S" n="62"/>confirmare. Et ideo fortassis glosa inhoc
+            <lb ed="#S" n="63"/>non tenetur. quia vtique communiter hoc non
+            repu<lb ed="#S" n="64" break="no"/>tatur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1854">
+            ¶ Et si dicatur pro glosa. quod
+            vnunquod<lb ed="#S" n="65" break="no"/>que potest agere secundum formam quam habet.
+            er<lb ed="#S" n="66" break="no"/>go cum laicus confirmatus habeat
+            chara<lb ed="#S" n="67" break="no"/>cterem confirmationis. quare non potest secundum eum
+            <lb ed="#S" n="68"/>agere? Respondetur. quod in solo sacramento
+            baptis<lb ed="#S" n="69" break="no"/>mi: veliter concessa est potestas. non solum
+            haben<lb ed="#S" n="70" break="no"/>tibus characterem sed oibus in neccssatate. quia est
+            sa<lb ed="#S" n="71" break="no"/>cramentum ecclesie necessarium ad salutem
+            <lb ed="#S" n="72"/>In multis autem aliis sacramentis videtur
+            re<lb ed="#S" n="73" break="no"/>quiri: quod deputatus minister sit in dignitate
+            <lb ed="#S" n="74"/>ecclesiastica illa: cui competit huiusmodi
+            <lb ed="#S" n="75"/>sacramenta conferre. Non enim videtur. quod hoc
+            <lb ed="#S" n="76"/>laicus confirmatus possit conferre: etiam si
+            pa<lb ed="#S" n="77" break="no"/>pa illi committeret. nec presbyter non episeus
+            ali<lb ed="#S" n="78" break="no"/>um presbyterum instituere.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1887">
+            ¶ Si autem
+            ad<lb ed="#S" n="79" break="no"/>ducitur: quod simile possit agere in sibi simile Istud in
+            <lb ed="#S" n="80"/>multis naturalibus et artificialibus: falsum
+            <lb ed="#S" n="81"/>est. nam leuitas non generat leuitatem. nec
+            <lb ed="#S" n="82"/>caliditas virtualis piperis: generat se sola
+            <lb ed="#S" n="83"/>in aliquid aliud similem caliditatem. prout
+            <lb ed="#S" n="84"/>hec nota sunt. nec extensio extensionem. Eu
+            <lb ed="#S" n="85"/>in humanis officiis hostiarius ducis non
+            <lb ed="#S" n="86"/>facit hostiarium. multa enim sunt quorum
+            <lb ed="#S" n="87"/>institutio pertinet ad superiorem et non ad
+            <lb ed="#S" n="88"/>ipsos. Et ideo inn hoc nulla est efficax
+            proba<lb ed="#S" n="89" break="no"/>tio. Hoc de tertio articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2rh8f-Dd1e1914">
+          <head xml:id="mdiqss-b2rh8f-Hd1e1916">Articulus 4</head>
+          <p xml:id="mdiqss-b2rh8f-d1e1918">
+            <lb ed="#S" n="90"/>Quantum ad
+            quar<lb ed="#S" n="91" break="no"/>tum articulum: mouenda sunt dubia circa
+            <lb ed="#S" n="92"/>dicta: quorum primum est. Utrum in
+            chara<lb ed="#S" n="93" break="no"/>ctere detur gratia? quod tangitur in primo
+            <lb ed="#S" n="94"/>argumento ante oppositum. et si sic. vtrum
+            <lb ed="#S" n="95"/>eadem que in baptismate vel alia?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1934">
+            ¶ Ubi
+            <lb ed="#S" n="96"/>est prima propositio. quod gratia gratum
+            fa<lb ed="#S" n="97" break="no"/>ciens datur in confirmatione rite
+            acceden<lb ed="#S" n="98" break="no"/>ti. Patet. quia vbicunque datur
+            spiritussan<lb ed="#S" n="99" break="no"/>ctus: ibi datur gratia gratumfaciens. sed
+            ri<lb ed="#S" n="100" break="no"/>te accedenti datur spiritus sanctus. igitur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1947">
+            <lb ed="#S" n="101"/>¶ Patet maior. quia spiritus sanctus non dicitur
+            <lb ed="#S" n="102"/>dari: nisi quia gratia gratumfaciens datur:
+            <lb ed="#S" n="103"/>vt dictum est libro primo.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1956">
+            ¶ Et patet minor
+            <lb ed="#S" n="104"/>per magistrum in litera disti. vii. lib. iiii. ad quod
+            <lb ed="#S" n="105"/>adducit auctoritatem Rabaui li. de
+            insti<pb ed="#S" n="508-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tutione elericorum. ca. iii. dicentis sic. signatur
+            <lb ed="#S" n="2"/>enim baptisatus cum chrismate: in capitis
+            <lb ed="#S" n="3"/>summitate per sacerdotem. per potestificem vero in
+            <lb ed="#S" n="4"/>fronte: vt priore vnctione significetur super
+            ip<lb ed="#S" n="5" break="no"/>sum spiritussancti descensio ad habitatio
+            <lb ed="#S" n="6"/>nem deo consecrandam. In secunda quoque
+            <lb ed="#S" n="7"/>vt eiusdem spiritus sancti septriformis gratia: cum
+            <lb ed="#S" n="8"/>omni plenitudine sanctitatis virtutis et
+            sci<lb ed="#S" n="9" break="no"/>entie venire in homine declaretur. et habetur de
+            <lb ed="#S" n="10"/>con. dis. v. ca. nouissime.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1988">
+            ¶ Idem habetur
+            ibi<lb ed="#S" n="11" break="no"/>dem in effectu ca. spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e1993">
+            ¶ Potest etiam
+            <lb ed="#S" n="12"/>hoc confirmari ex dictis in primo articulo.
+            <lb ed="#S" n="13"/>vbi probatum est: quod sit sacramentum noue
+            le<lb ed="#S" n="14" break="no"/>gis. talia autem conferunt gratiam: iuxta
+            defi<lb ed="#S" n="15" break="no"/>nitionem. igitur etc.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2004">
+            ¶ Forte dicetur. quod rite accedit
+            <lb ed="#S" n="16"/>iam est deo gratus. ergonon datur gratia
+            gra<lb ed="#S" n="17" break="no"/>tum faciens: probatio consequentie. quia da oppositum
+            <lb ed="#S" n="18"/>scilicet datur gratia gratum faciens. ergo illa facit eum
+            <lb ed="#S" n="19"/>deo gratum. vt patet per quid nominis. Et vltra
+            <lb ed="#S" n="20"/>ergo ille antea non factus fuit <sic>daeo</sic> gratus.
+            ite<lb ed="#S" n="21" break="no"/>rum per quid nominis vel ab actiuo ad passiuum
+            <lb ed="#S" n="22"/>Et vltra. ergo ille non est deo gratus. vel saltem
+            <lb ed="#S" n="23"/>iimediate antea non fuit deo gratus.
+            pro<lb ed="#S" n="24" break="no"/>batio consequentie. quia quod fit non est. vel saltem
+            an<lb ed="#S" n="25" break="no"/>tea non fuit.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2030">
+            ¶ Item secundo. si datur gratia. illa
+            <lb ed="#S" n="26"/>maxime est constantis confirmationis fidei
+            <lb ed="#S" n="27"/>que in baptismo recepta est. modo ad illam
+            <lb ed="#S" n="28"/>non videtur necessaria alia gratia quam baptismatis
+            <lb ed="#S" n="29"/>igitur superfiue ponitur alia. Maior patet ex
+            di<lb ed="#S" n="30" break="no"/>ctis et auctoritate Rabani prius inducta. Sed
+            <lb ed="#S" n="31"/>minor patet quia sepe visum est quod hoc fecerint
+            <lb ed="#S" n="32"/>cathecumini. vt sancta Emerentiana. quare
+            <lb ed="#S" n="33"/>ergo non etiam baptisati habentes
+            adiuto<lb ed="#S" n="34" break="no"/>rium gratie baptismalis?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2052">
+            ¶ Item sepe exetentes
+            <lb ed="#S" n="35"/>in peccato mortali constanter profitentur fidem
+            <lb ed="#S" n="36"/>christi.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2059">
+            ¶ Tertio. heretici sunt sepe ita
+            parti<lb ed="#S" n="37" break="no"/>naces in falso et malo quod pro eius confessione
+            <lb ed="#S" n="38"/>mortem sustineant. quare ergo baptisati etiam
+            <lb ed="#S" n="39"/>hoc non possent pro constanti confessione
+            ve<lb ed="#S" n="40" break="no"/>ri et bon. scilicetconstanter suscipere mortem? Hea
+            <lb ed="#S" n="41"/>sunt tentatiua et puerilia.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2073">
+            ¶ Unde ad
+            pri<lb ed="#S" n="42" break="no"/>mam neget prima consequentia. Et ad probationem:
+            con<lb ed="#S" n="43" break="no"/>ceduntur prime consequentie vsque ad vltimam
+            <lb ed="#S" n="44"/>non enim sequitur. iste fit deo gratus. ergo
+            imme<lb ed="#S" n="45" break="no"/>diate antea non fuit deo gratus. Et ad
+            pro<lb ed="#S" n="46" break="no"/>bationem cum dicitur. quod fit non est. Respondetur. quod
+            il<lb ed="#S" n="47" break="no"/>la auctoritas philosophi loquatur de his que fiunt
+            sim<lb ed="#S" n="48" break="no"/>pliciter. scilicet secundum substantiam seu in essentia. illa
+            <lb ed="#S" n="49"/>enim vt sic fiunt factione non successiua que
+            <lb ed="#S" n="50"/>antea non fuerant. Secus autem est de his quae
+            <lb ed="#S" n="51"/>successiue fiunt. scilicet secundum aliquam dispositionem
+            <lb ed="#S" n="52"/>alicuius praedicamentorum accidentis. vt paratet
+            <lb ed="#S" n="53"/>Aqua enim iam calida sepe vlterius calefit
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>vel iamfit calida quae tamen ante non erat calida
+            <lb ed="#S" n="55"/>Ita non gratus deo fit gratus deo gratia
+            ba<lb ed="#S" n="56" break="no"/>ptismali. et sic gratus factus fit gratior: per
+            ap<lb ed="#S" n="57" break="no"/>positionem noue gratie in confirmatione.
+            Po<lb ed="#S" n="58" break="no"/>test enim aliquid fieri tale dupliciter. Ul quia
+            <lb ed="#S" n="59"/>antea non erat tale: et post est tale. Uel quia
+            <lb ed="#S" n="60"/>prius est minus tale. et post magis tale.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2119">
+            ¶ Ad
+            <lb ed="#S" n="61"/>secundam dicitur. quod verum est quod ex libero arbitrio:
+            <lb ed="#S" n="62"/>aliquis siue baptisatus sit siue non immo si
+            <lb ed="#S" n="63"/>in mortali peccato sit: eligere potest mortem
+            <lb ed="#S" n="64"/>pro fide catholica. sed non sequitur quod propter hoc
+            <lb ed="#S" n="65"/>frustra confirmetur. Quando dicitur. quod gratia baptis
+            <lb ed="#S" n="66"/>malis sufficiat. Respondetur. verum est. spiritusancto
+            <lb ed="#S" n="67"/>dirigente liberum arbitrium ad defensionem
+            <lb ed="#S" n="68"/>veritatis. Datur tamen gratia confirmationis: in am
+            <lb ed="#S" n="69"/>eidem hoc imprimitur vt audacter confsteatur
+            <lb ed="#S" n="70"/>quod non haberet ita vtiliter: saltem communiter si non
+            <lb ed="#S" n="71"/>esset confirmatus. vnde si infidelis vel fidelis
+            <lb ed="#S" n="72"/>in mortali confiteatur fidem veram: hoc non est
+            <lb ed="#S" n="73"/>vtiliter: nisi superueniente gratia.
+            Confirma<lb ed="#S" n="74" break="no"/>tus autem in gratia extenns vtiliter et meritorie
+            <lb ed="#S" n="75"/>confitetur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2154">
+            ¶ Item quamuis cathecuminus possit
+            <lb ed="#S" n="76"/>confiteri vtiliter. et similiter etiam baptisatus per
+            grati<lb ed="#S" n="77" break="no"/>am baptismalem. tamen hoc est speciali quadam
+            <lb ed="#S" n="78"/>praeuentione spiritus sancti: supplente illud quod
+            <lb ed="#S" n="79"/>per confirmationem deberet recipere. sicut sepe
+            <lb ed="#S" n="80"/>gratia ante baptisma infunditur. vt in
+            Cor<lb ed="#S" n="81" break="no"/>nelio. actu. x. que tamen communiter in baptismo
+            di<lb ed="#S" n="82" break="no"/>citur infundi. Unde sicut non instituto vexilife
+            <lb ed="#S" n="83"/>ro in bello pro republi. statim aliquis forris
+            <lb ed="#S" n="84"/>miles vel clyens exntenus sibi vsurpat offiaua
+            <lb ed="#S" n="85"/>quod alis non facile contingeret. si per ducem:
+            <lb ed="#S" n="86"/>aut per rempub. videret huiusmodi talem
+            depu<lb ed="#S" n="87" break="no"/>tatum: qui hoc vtiliter expedire valeret.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2183">
+            ¶ Sit
+            <lb ed="#S" n="88"/>per regem nostrum dominum christum sepe etiam cathe
+            <lb ed="#S" n="89"/>cumini sepe baptisati in gratia sepe etiam
+            <lb ed="#S" n="90"/>baptisati in mortali exestentes quamuis signum
+            <lb ed="#S" n="91"/>et characterem defensionis fidei nondum
+            fu<lb ed="#S" n="92" break="no"/>erint assecuti: diriguntur ad eiusdem fidei
+            pu<lb ed="#S" n="93" break="no"/>blicam confessionem et defensionem. quibua in
+            phprao<lb ed="#S" n="94" break="no"/>actu iufundere creditur gratiam. Sed in
+            confir<lb ed="#S" n="95" break="no"/>matione duces belli fidei et vexillarii
+            veri<lb ed="#S" n="96" break="no"/>tatis instituuntur et gratiam recipiunt. Nisi per
+            <lb ed="#S" n="97"/>eos stet hoc non constanter faciendi: per quamr
+            <lb ed="#S" n="98"/>gratiam generaliter afficiuntur omns: huiusmodi
+            sa<lb ed="#S" n="99" break="no"/>cramentum recipientes obicem non ponentes
+            <lb ed="#S" n="100"/>sicut baptismo gratia spiritus sancti ad
+            inha<lb ed="#S" n="101" break="no"/>bitationem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2216">
+            ¶ Secunda conclusio. gratia quae
+            da<lb ed="#S" n="102" break="no"/>tur in confirmatione est realiter alia: quoam illa
+            <lb ed="#S" n="103"/>que confertur in baptismate. probatur. quandocunq
+            <lb ed="#S" n="104"/>forma preexistens realiter augetur. illud quod
+            <lb ed="#S" n="105"/>ei additur: est vere res alia: ab eo quod deilla
+            <lb ed="#S" n="106"/>forma prefuit. Sed accedens cum aata
+            <pb ed="#S" n="509-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>baptismaliad confirmationem accipit augmen
+            <lb ed="#S" n="2"/>tationem gratie quam recepit in baptismate.
+            <lb ed="#S" n="3"/>igitur gratia que tunc datur. per quam gratia
+            ba<lb ed="#S" n="4" break="no"/>ptismalis fit maior. est res alia: a gratia quae
+            <lb ed="#S" n="5"/>prius erat. scilicet baptismali.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2245">
+            ¶ Maiorem ego
+            <lb ed="#S" n="6"/>suppono ad praesens. quia supposito quod in omni
+            <lb ed="#S" n="7"/>intensione forme fiat additio partis ad
+            par<lb ed="#S" n="8" break="no"/>tem. et quod pars que aduenit: sit alia quam illa
+            <lb ed="#S" n="9"/>que preexistit. licet diuersi sint alii modi
+            do<lb ed="#S" n="10" break="no"/>ctorum et philosophorum dicendi de hoc. huic tamen
+            no<lb ed="#S" n="11" break="no"/>stro dicto et supposito ad praesens videtur
+            con<lb ed="#S" n="12" break="no"/>sonare caplum: dum sanctam ecclesiam. de pe.
+            di<lb ed="#S" n="13" break="no"/>stin. ii. Ideo ibi libuit stare. Unde in simili.
+            <lb ed="#S" n="14"/>vt dum caliditas intenditur: realis
+            calidi<lb ed="#S" n="15" break="no"/>tas additur precedenti.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2270">
+            ¶ Et minor: quod
+            acce<lb ed="#S" n="16" break="no"/>dentis cum gratia baptismali gratia augeatur
+            <lb ed="#S" n="17"/>Patet. quia cum dicat beatus Augustinus ad
+            bo<lb ed="#S" n="18" break="no"/>nifacium in epsltola. quod gratia meretur augeri. patet.
+            <lb ed="#S" n="19"/>quod hoc fiat per bona opera: domino gratiam intendem
+            <lb ed="#S" n="20"/>te: et maxime in canonica et debita receptio
+            <lb ed="#S" n="21"/>ne sacramentorum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2286">
+            ¶ Tertia conclusto: ex
+            il<lb ed="#S" n="22" break="no"/>la gratia que datur in confirmatione: et
+            gra<lb ed="#S" n="23" break="no"/>tiaibaptismali fit vna gratia totalis. sicut
+            <lb ed="#S" n="24"/>in eo quod calefit: caliditas que sequitur: cum
+            <lb ed="#S" n="25"/>caliditate precedente: constituit vnam
+            cali<lb ed="#S" n="26" break="no"/>ditatem totalem. patet. quia accidentia realia. scilicet quae
+            <lb ed="#S" n="27"/>non sunt signa rerum ad extra: solo
+            nume<lb ed="#S" n="28" break="no"/>ro differentia in eodem subiecto recepta
+            con<lb ed="#S" n="29" break="no"/>stituunt vnam formam totalem. vt caliditas
+            <lb ed="#S" n="30"/>addita caliditati. modo ita est de gratia
+            <lb ed="#S" n="31"/>particulari adueniente in confirmatione
+            <lb ed="#S" n="32"/>et gratia que prefuit ex baptismate. igitur
+            <lb ed="#S" n="33"/>Patet maior. per philosophum. v. Metaph. quia que
+            <lb ed="#S" n="34"/>cumnque forme que non sunt signa aliarum
+            forma<lb ed="#S" n="35" break="no"/>rum repraesentatiua: in eodem subiecto
+            adequa<lb ed="#S" n="36" break="no"/>te non facientes vnum. ille difrnt specie. vt
+            di<lb ed="#S" n="37" break="no"/>citur ibidem scilicet v. Metaph. ca. de differentibus spe
+            <lb ed="#S" n="38"/>de. Et minor patet. quia quod ille gratie sint vnius
+            <lb ed="#S" n="39"/>speciei. notum est ex effectu. quia omnino eundem
+            <lb ed="#S" n="40"/>habent effectum. Et quod sint in eodem subiecto
+            <lb ed="#S" n="41"/>patet. quia in anima intellectiua.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2332">
+            ¶ Et
+            contradi<lb ed="#S" n="42" break="no"/>cunt aliqui dicentes: quia gratia baptismalis sit
+            <lb ed="#S" n="43"/>causa virtutum. et confirmationis sit causa
+            do<lb ed="#S" n="44" break="no"/>norum. modo dona et virtutes realiter
+            distinguan<lb ed="#S" n="45" break="no"/>tur. ergo et gratie debeant esse distincte: sic quod non
+            <lb ed="#S" n="46"/>vna.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2345">
+            ¶ Secundo quia gratia baptismalis
+            cu<lb ed="#S" n="47" break="no"/>rat peccatum ruortale. et gratia confirmationis
+            pusil<lb ed="#S" n="48" break="no"/>lanimitatem expellit. modo iste sunt diuerse
+            egri<lb ed="#S" n="49" break="no"/>tudines specie. ergo etiam erunt medicine
+            insti<lb ed="#S" n="50" break="no"/>tute contra eas: diuerse in specie.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2356">
+            ¶ Tertio
+            <lb ed="#S" n="51"/>quia gratia baptismalis praecedit gratiam
+            confir<lb ed="#S" n="52" break="no"/>mationis: tempore et natura. igitur differt ab ea
+            spe<lb ed="#S" n="53" break="no"/>cine. consequentia tenet. quia in rebus vnius speciei vna non
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>praecedit aliamnatura. Minor patet. primo quod
+            <lb ed="#S" n="55"/>tempore praecedat notum est. quia prius baptisatur quis:
+            <lb ed="#S" n="56"/>quam confirmetur. Sed quod natura patet. quia confirma
+            <lb ed="#S" n="57"/>tionis sacra mentum non potest dari nisi
+            praecede<lb ed="#S" n="58" break="no"/>ret baptismus. ergo nec gratia confirmationis.
+            ni<lb ed="#S" n="59" break="no"/>si praecederet gratia baptismi
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2380">
+            ¶ Quarto
+            cha<lb ed="#S" n="60" break="no"/>racteres differunt specie. ergo et gratie. consequentia tenet
+            <lb ed="#S" n="61"/>quia character est signum gratie: et dignitatis
+            ac<lb ed="#S" n="62" break="no"/>cepte. Antecedens patet. quia huiusmodi characteres
+            distin<lb ed="#S" n="63" break="no"/>cti sunt inter se. et non faciunt vnum. vt
+            mani<lb ed="#S" n="64" break="no"/>festum est. ex eo quod ipsorum cause sint diuersa
+            sa<lb ed="#S" n="65" break="no"/>menta et irreiterabilia.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2397">
+            ¶ Quinto.
+            sacramen<lb ed="#S" n="66" break="no"/>ta tam materia quam forma diuersa. debent
+            fa<lb ed="#S" n="67" break="no"/>cere diuersas gratias in specie. modo ita est quod
+            ba<lb ed="#S" n="68" break="no"/>ptismus et confirmatio sint diuersa sacramenta
+            <lb ed="#S" n="69"/>tam in materia quam in forma. vt patet ex
+            praedi<lb ed="#S" n="70" break="no"/>ctis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2410">
+            ¶ Respondetur hic. Ad primam quod falsum
+            sup<lb ed="#S" n="71" break="no"/>ponit: quod virtutes et dona sint realiter
+            diuer<lb ed="#S" n="72" break="no"/>sa. quia oppositum determinat magister lib. iii. dis.
+            <lb ed="#S" n="73"/>xxxiiii. quod virtutes sint dona. et probat hoc
+            ibi<lb ed="#S" n="74" break="no"/>dem auctoritatateb. Ambrosii. Et si essent
+            di<lb ed="#S" n="75" break="no"/>stincta: tamen vtraque infunditur in vtroque
+            sacra<lb ed="#S" n="76" break="no"/>mento. scilicet in baptismo: sicut virtutes in
+            ha<lb ed="#S" n="77" break="no"/>bitu: ita et dona: et econtrario. Et simili modo in
+            con<lb ed="#S" n="78" break="no"/>firmatione.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2430">
+            ¶ Nec est necesse quod diuersorum
+            ef<lb ed="#S" n="79" break="no"/>fectuum specie cause differant specie quia tunc
+            <lb ed="#S" n="80"/>impossibile esset esse vnum deum. omnis enim
+            diuer<lb ed="#S" n="81" break="no"/>sitas specifica in contrariis haberet vltima
+            <lb ed="#S" n="82"/>te reduci ad diuersa prima principia. quod
+            sup<lb ed="#S" n="83" break="no"/>ponitur esse falsum. Et consequentia tamen patet: debite in
+            <lb ed="#S" n="84"/>tuenti.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2446">
+            ¶ Ad secundam in tali etiam forma. si ea
+            <lb ed="#S" n="85"/>gratia que infunditur in confirmatione. etiam
+            infun<lb ed="#S" n="86" break="no"/>deretur in baptismo. ipsa etiam erpelleret
+            mor<lb ed="#S" n="87" break="no"/>talia sicut baptismalis Et eodem modo. si gratia
+            <lb ed="#S" n="88"/>baptismalis infunderetur in confirmatione. ipsa
+            <lb ed="#S" n="89"/>etiam pusillanimitatem expelleret.
+            Responde<lb ed="#S" n="90" break="no"/>tur negando consequentiam. quia non valet. Etenm
+            fun<lb ed="#S" n="91" break="no"/>damentum illius rationis est falsum: nec in
+            cor<lb ed="#S" n="92" break="no"/>poralibus enim oportet: quod cibus qui expellit
+            egri<lb ed="#S" n="93" break="no"/>tudinem: specie ditrat ab eo qui expellit
+            fatiga<lb ed="#S" n="94" break="no"/>tionem: post egritudinem remanentem. sed quandoque
+            <lb ed="#S" n="95"/>sufficit si idem cibus sit amplius continuatus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2472">
+            <lb ed="#S" n="96"/>¶ Sic etiam in proposito. non oportet quod sit alia in
+            <lb ed="#S" n="97"/>specie gratia: quae pusillanimitatem posterius de mit
+            <lb ed="#S" n="98"/>a baptismali quae prius fidem tribuebat. et peccata
+            <lb ed="#S" n="99"/>remittebat. sed sufficit: quod sit eadem. intensior
+            <lb ed="#S" n="100"/>tamen secundo quam primo.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2485">
+            ¶ Ad tertiam negetur. quod
+            praece<lb ed="#S" n="101" break="no"/>dat natura. ad probationem. quia hoc
+            sacramen<lb ed="#S" n="102" break="no"/>tum praecedit. hoc conceditur. quia baptismus est ianua
+            <lb ed="#S" n="103"/>sacramentorum. et ergo eo non accepto nullum alio
+            <lb ed="#S" n="104"/>rum accipitur.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2497">
+            ¶ Conceditur etiam quod de lege
+            ordi<lb ed="#S" n="105" break="no"/>nata non sit possibile: quod deus det gratiam
+            con<lb ed="#S" n="106" break="no"/>firmationis. quin prius ordine nature des
+            <pb ed="#S" n="509-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>gratiam baptismalem. sicut nec potest dare
+            <lb ed="#S" n="2"/>formam intensiorem: quin prius ordine nature det
+            <lb ed="#S" n="3"/>remissionem in eadem specie.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2515">
+            ¶ Sed ex hoc non
+            <lb ed="#S" n="4"/>sequitur quod gratia baptismalis sit prior natura
+            <lb ed="#S" n="5"/>quam confirmationis. habet enim se ad eam: sicut
+            for<lb ed="#S" n="6" break="no"/>ma imperfecta et perfectibilis ad formam
+            inten<lb ed="#S" n="7" break="no"/>siorem et perfectiorem eiusdem speciei. sicut calidi
+            <lb ed="#S" n="8"/>tas remissa se habet ad caliditatem intensam.
+            <lb ed="#S" n="9"/>quae quamuis ordine nature in generando sit
+            pri<lb ed="#S" n="10" break="no"/>or. tamen est imperfectior et alia intensior est
+            perfe<lb ed="#S" n="11" break="no"/>ctior et finalior. Nam posteriora via
+            gene<lb ed="#S" n="12" break="no"/>rationis sunt priora via perfectionis. vt habetur in
+            <lb ed="#S" n="13"/>quarto de celo et mundo. et. vii. metaphl.
+            mo<lb ed="#S" n="14" break="no"/>do nullus diceret: quod imperfectum sit prius
+            natu<lb ed="#S" n="15" break="no"/>ra: quam perfectum. cuis scilicet perfecti imperfectum est pars.
+            <lb ed="#S" n="16"/>sicut robur prueri non est prius natura: robore
+            <lb ed="#S" n="17"/>eiusdem facti viri. licet sit prius ordine
+            gencra<lb ed="#S" n="18" break="no"/>tionis. eo quod sicut natura procedit ab imperfecto
+            <lb ed="#S" n="19"/>ad perfectum. ita et deus: cum scriptum sit: nemo
+            <lb ed="#S" n="20"/>repente fit summus
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2554">
+            ¶ Ad quartam negetur consequentia
+            <lb ed="#S" n="21"/>Sed antecedens conceditur. quod characteres dfreminant
+            spe<lb ed="#S" n="22" break="no"/>cie: iuxta diuersas dignitates quaes exprimunt
+            <lb ed="#S" n="23"/>Character enim baptismi exprimit
+            sacramen<lb ed="#S" n="24" break="no"/>tum fidei suscepte. Sed character confirmation
+            <lb ed="#S" n="25"/>nis signum est eiusdem fidei defensionis promisse.
+            <lb ed="#S" n="26"/>Nam vt dictum est in baptismo character
+            im<lb ed="#S" n="27" break="no"/>primitur: exprimens quod quis ecclesie per
+            sacramen<lb ed="#S" n="28" break="no"/>tum est ascriptus. Sed character in
+            confirma<lb ed="#S" n="29" break="no"/>tione datur. quo exprimitur: quod quis pugil ecclesie est
+            <lb ed="#S" n="30"/>constitutus: ad fidei publicam confessionem. Unde
+            <lb ed="#S" n="31"/>dicit canon. in baptismo regeneramur ad
+            <lb ed="#S" n="32"/>vitam post baptismum confirmamur ad pugnam
+            <lb ed="#S" n="33"/>de conse. dis. iiii. cap. spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2585">
+            ¶ Ad quintam.
+            <lb ed="#S" n="34"/>negetur maior. quia effectus proprius alicus
+            sacramen<lb ed="#S" n="35" break="no"/>ti non est gratia. sed character in his quae talem
+            <lb ed="#S" n="36"/>imprimunt vel anime ornatus in his quae non
+            <lb ed="#S" n="37"/>imprimunt characterem Et tales effectus
+            sacra<lb ed="#S" n="38" break="no"/>mentorum diuersorum in specie diuersificantur
+            <lb ed="#S" n="39"/>specie. Sed gratia siue charitas omnibus
+            sacra<lb ed="#S" n="40" break="no"/>mentis est communis. sic quod singula eam tribuant:
+            ri<lb ed="#S" n="41" break="no"/>te suscipientibus ipsa. Est enim finis ad quem
+            <lb ed="#S" n="42"/>pro statu viatoris legis sacra sunt instituta.
+            <lb ed="#S" n="43"/>et ergo ipsa in omnibus datur specie tamen vna.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2609">
+            ¶
+            Se<lb ed="#S" n="44" break="no"/>cundum dubium est. Utrum sacramentum
+            confir<lb ed="#S" n="45" break="no"/>mationis sit necessarium homini pro consequenda
+            sa<lb ed="#S" n="46" break="no"/>lute?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2618">
+            ¶ Respondetur. quod vel homo est minorennis. scilicet
+            <lb ed="#S" n="47"/>infra duodecimum annum. vel est adultus: sic quod
+            <lb ed="#S" n="48"/>iam duodecimum annum transiit: et vsum
+            ratio<lb ed="#S" n="49" break="no"/>nis accepit. Si adultus. vel habet
+            oportunira<lb ed="#S" n="50" break="no"/>tem recipiendi omnimodam. vel non habet.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2630">
+            ¶ Quibus
+            <lb ed="#S" n="51"/>praemissis est prima condeintio hec. quod paruulis. scilicet ante
+            <lb ed="#S" n="52"/>vsum rationis exetentibus non est neecssaria confirmatio
+            <lb ed="#S" n="53"/>pro consequenda salute. patet per dictum canonem.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>spiritu s sanctus: dicentem. quod continue transitur
+            suf<lb ed="#S" n="55" break="no"/>ficit pro salute regenerationis baptisma hoc
+            <lb ed="#S" n="56"/>etiam dicit Canon. vt ieiuni: eudem dis.
+            di<lb ed="#S" n="57" break="no"/>cens. quod debent ieiuni venire: et perfecte etatis
+            <lb ed="#S" n="58"/>vbi glo. perfectam forte etatem vocat. xii.
+            an<lb ed="#S" n="59" break="no"/>norum. vbi promoueri possunt ad minores
+            or<lb ed="#S" n="60" break="no"/>dines.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2656">
+            ¶ Secunda conclusio. adultis rationabiliter
+            <lb ed="#S" n="61"/>excusatis per non habere oportunitatem non est
+            <lb ed="#S" n="62"/>necessarium ad salutem. dum tamen libenter reciperent
+            <lb ed="#S" n="63"/>si habere possent. patet. quia imporentia excusam
+            <lb ed="#S" n="64"/>tur. vt si essent extra suam diocesim: et non
+            pos<lb ed="#S" n="65" break="no"/>sent bono modo habere praesentiam epsi
+            conrcren<lb ed="#S" n="66" break="no"/>tis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2672">
+            ¶ Tertia conclusio. adultus habens oportuni
+            <lb ed="#S" n="67"/>tatem bona in et non accipiens ex contemptu vel
+            <lb ed="#S" n="68"/>etiam negligentia crassa: mortaliter peccat. paet
+            <lb ed="#S" n="69"/>primo quo ad contemnentem. quia ipse est contemptor
+            <lb ed="#S" n="70"/>sacramenti. huiusmodi autem contemptus non sine
+            mor<lb ed="#S" n="71" break="no"/>tali peccato videtur fieri.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2685">
+            ¶ Sed quod etiam neali
+            <lb ed="#S" n="72"/>gentes negligentia crassa: vtputa si tpe
+            con<lb ed="#S" n="73" break="no"/>firmationis aliis se voluntarie inuolucrent
+            <lb ed="#S" n="74"/>et debitam diligentiam non adhiberent. scientes
+            <lb ed="#S" n="75"/>et iustructi de sacramento et de tempoe quo
+            ex<lb ed="#S" n="76" break="no"/>hiberetur. Isti viderentur negligentes crasse. et
+            <lb ed="#S" n="77"/>statutum ecclesi e praeterire: quo dicitur. omnes
+            fide<lb ed="#S" n="78" break="no"/>les per manus impositiones epsorum spiritum sanctum
+            ps<lb ed="#S" n="79" break="no"/>baptismum dbnt accipere: vt pleni christiani
+            inue<lb ed="#S" n="80" break="no"/>niantur. vt habetur de conse. disi. v. cap. omnes
+            fide<lb ed="#S" n="81" break="no"/>les. quid preterire scienter non sine conremptu
+            <lb ed="#S" n="82"/>saltem aliquali matris ecclesie videtur possibile
+            <lb ed="#S" n="83"/>et ex consequenti nec sine mortali peccato.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2714">
+            ¶
+            Core<lb ed="#S" n="84" break="no"/>larium. parentes vel alii quorum cure pucnsut
+            <lb ed="#S" n="85"/>commissi: transacto. xii anno pueris debliam
+            <lb ed="#S" n="86"/>diligentiam debent adhibere: vt ipsi tunc
+            don<lb ed="#S" n="87" break="no"/>firmentur. et ipsos de hoc instruere: ne per
+            ne<lb ed="#S" n="88" break="no"/>gligentiam peccatum hincinde committatur patet ext
+            <lb ed="#S" n="89"/>conclusione. quia illi quorum regimini puen sunt
+            <lb ed="#S" n="90"/>commissi: ad hoc ex charitate constringuntur:. et
+            <lb ed="#S" n="91"/>pueri instructi ad sacramentum recipiendum:
+            <lb ed="#S" n="92"/>cessante rationabili excusatione: veracitur obligam
+            <lb ed="#S" n="93"/>tur. sicut dictum est in conclusione.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2738">
+            ¶ Sed dices
+            <lb ed="#S" n="94"/>Si quis adultus negligeret vel contemneret
+            <lb ed="#S" n="95"/>et post penitens de hoc: et morte preuentus
+            <lb ed="#S" n="96"/>sine confirmatione decederet. numquid
+            damna<lb ed="#S" n="97" break="no"/>retur?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2750">
+            ¶ Respondetur. quod adhuc sperarem de eius salute
+            <lb ed="#S" n="98"/>exquo de negligentia peniteret. quia non
+            vide<lb ed="#S" n="99" break="no"/>tur sacramentum confirmationis adeo
+            neces<lb ed="#S" n="100" break="no"/>sarium quin sine eo possit saluari: si de
+            contem<lb ed="#S" n="101" break="no"/>ptu peniteret. presertim cum in huiusmodi
+            <lb ed="#S" n="102"/>penitentia infundatur gratia: que operit
+            mul<lb ed="#S" n="103" break="no"/>titudinem peccatorum. Est tamen periculosum: sic ese
+            <lb ed="#S" n="104"/>vel fuisse negligentem. inhis que ecclesia
+            <lb ed="#S" n="105"/>statuit obseruanda: et christus instituit
+            ho<lb ed="#S" n="106" break="no"/>minibus ad salutem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2772">
+            ¶ Et confirmatur quia etiam nou
+            <pb ed="#S" n="510-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>baptisatus: immo ille qui contempsisset bapti
+            <lb ed="#S" n="2"/>sari: fieret saluus: si finaliter peniteret de
+            con<lb ed="#S" n="3" break="no"/>temptu et libenter vellet baptisari si posset
+            <lb ed="#S" n="4"/>Igitur. consequentia nota est. quia vtique baptismus est
+            sa<lb ed="#S" n="5" break="no"/>cramentum maioris necessitatis quam confirma
+            <lb ed="#S" n="6"/>tio. Et antecedens patet per magistrum in litera. quia talis
+            ba<lb ed="#S" n="7" break="no"/>ptisaretur baptismo spiritus sancti. dum tamen fides
+            <lb ed="#S" n="8"/>esset plena et voluntas perfecta cum vera
+            peni<lb ed="#S" n="9" break="no"/>tentia veteris vitae. Semper enim quandiu est
+            ho<lb ed="#S" n="10" break="no"/>mo infra hanc vitam: etiam baptismo non
+            <lb ed="#S" n="11"/>recepto: etiam de lege dei ordinata:
+            concur<lb ed="#S" n="12" break="no"/>rente dei gratia: dirigere potest gressus
+            su<lb ed="#S" n="13" break="no"/>os portui salutis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2807">
+            ¶ Quarta conclusio que
+            <lb ed="#S" n="14"/>sequitur ex dictis. Confirmatio est
+            sacramen<lb ed="#S" n="15" break="no"/>tum necessitatis in adultis: vel quo ad
+            acce<lb ed="#S" n="16" break="no"/>ptionem vel quo ad voluntatem implicitam
+            <lb ed="#S" n="17"/>vel explicitam: de ipso recipiendo si commodi
+            <lb ed="#S" n="18"/>tas adesset. patet per dicta in conclusione. iiii. quia
+            <lb ed="#S" n="19"/>alis homo contemneret sacramentum ecclesie. cum
+            <lb ed="#S" n="20"/>quo contemptu non stat salus.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2825">
+            ¶ Tertium
+            du<lb ed="#S" n="21" break="no"/>vium. Utrum fatui a natura vel fatui facti vel
+            <lb ed="#S" n="22"/>aliter impotentes vti ratione debeant confirma
+            <lb ed="#S" n="23"/>ri?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2834">
+            ¶ Respondetur. quod mihi videor: quod a natura
+            im<lb ed="#S" n="24" break="no"/>potentes vti ratione non sunt confirmandi.
+            <lb ed="#S" n="25"/>Ratio. quia tales comparantur infantibus qui vsu
+            ratio<lb ed="#S" n="26" break="no"/>nis carentes non sunt confirmandi. vt in
+            di<lb ed="#S" n="27" break="no"/>cto cap. vt ieiuni: manifeste est expressum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2845">
+            <lb ed="#S" n="28"/>¶ Item baptismus datur ad vitam et
+            confirma<lb ed="#S" n="29" break="no"/>tio ad victoriam contra hostes spirituales. Isti
+            <lb ed="#S" n="30"/>autem ad pugnam inepti sunt. cum ratione vti non
+            <lb ed="#S" n="31"/>possint. que est dux pugne spiritualis. vnde nec
+            <lb ed="#S" n="32"/>possunt peccare.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2859">
+            ¶ Et tertio. quia tales non
+            re<lb ed="#S" n="33" break="no"/>cordarentur: nec scirent quod esset irreiterabile. et
+            <lb ed="#S" n="34"/>sic non curarent reiterare in iniuriam
+            sacramen<lb ed="#S" n="35" break="no"/>ti
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2868">
+            ¶ De aliis autem qui post natiuitatem facti sunt
+            <lb ed="#S" n="36"/>impotentes: si ante duodecimum annum et etiam
+            <lb ed="#S" n="37"/>postea nunquam habeant lucida interualla non
+            <lb ed="#S" n="38"/>videntur confirmandi. nisi apparuisset antea
+            <lb ed="#S" n="39"/>in eis tanta discretio quod hoc sacramentum
+            <lb ed="#S" n="40"/>desiderassent: vel implicite vel explicite.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2881">
+            ¶
+            De<lb ed="#S" n="41" break="no"/>his autem qui post duodecimum annum facti
+            fue<lb ed="#S" n="42" break="no"/>rint impotentes. si speretur quod fuerint in
+            gra<lb ed="#S" n="43" break="no"/>tia tempore quo intrauerunt impotentiam: sic quod in
+            <lb ed="#S" n="44"/>genere desiderauerint viuere vt christiani:
+            vide<lb ed="#S" n="45" break="no"/>retur eis dandum in augmentum gratie. licet
+            ned<lb ed="#S" n="46" break="no"/>ant pugnare. nibiltamen assero in re mihi
+            val<lb ed="#S" n="47" break="no"/>de ignota.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2899">
+            ¶ Quartum dubium est. An sit
+            sa<lb ed="#S" n="48" break="no"/>cramentum dignius quam baptismus?
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2904">
+            ¶ Coniter
+            dici<lb ed="#S" n="49" break="no"/>tur quod baptismus sit maius sacramentum quo
+            <lb ed="#S" n="50"/>ad efficaciam. quia tollit penam et culpam. Sed
+            con<lb ed="#S" n="51" break="no"/>firmatio est sacramentum maius quo ad
+            mi<lb ed="#S" n="52" break="no"/>nistrum. vnde de con. dis. v. ca. de his vero. dicitur
+            <lb ed="#S" n="53"/>quod sicut vnum est maioribus accommodatum. scilicet
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>confirmatio. ita et maiori veneratione
+            vene<lb ed="#S" n="55" break="no"/>randum est et tenendum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2924">
+            ¶ Tertio quod
+            confirma<lb ed="#S" n="56" break="no"/>tio dignius sit quo ad gratie plenitudinem
+            <lb ed="#S" n="57"/>inquantum sua gratia computatur cum inclusione gratie
+            <lb ed="#S" n="58"/>baptismalis. quia sic includit illam et
+            amplio<lb ed="#S" n="59" break="no"/>rem. de hoc dictum est in. iiii. arti.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2936">
+            ¶
+            Quibusprae<lb ed="#S" n="60" break="no"/>missis Respondetur
+            <lb ed="#S" n="61"/>Ad rationes
+            princi<lb ed="#S" n="62" break="no"/>pales.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2945">
+            ¶ Ad primam: negetur antecedens. quod confirmatio
+            <lb ed="#S" n="63"/>non det gratiam: eo modo quo sacramenta noue
+            <lb ed="#S" n="64"/>legis habent donare gratiam. Ad probationem. vtrum
+            <lb ed="#S" n="65"/>illa gratia sit neccaria ad salutem? dictum est in
+            <lb ed="#S" n="66"/>dubio quia in paruulis non est necessaria. nec etiam in
+            <lb ed="#S" n="67"/>adultis: si adulti baptisarentur: et statim
+            pusbap<lb ed="#S" n="68" break="no"/>tismum morerentur. sufficeret enim gratia baptismalusr
+            <lb ed="#S" n="69"/>Quamuis bonum esset: adultos etiam nouiter
+            <lb ed="#S" n="70"/>baptisatos in fide christi iam morituros:
+            con<lb ed="#S" n="71" break="no"/>firmari. propter amplioris gratie collationem
+            <lb ed="#S" n="72"/>si episcphns esset praesens. Aliis autem adultis est
+            neces<lb ed="#S" n="73" break="no"/>sarium. sic quod habita plena oportunitate si
+            <lb ed="#S" n="74"/>non recipiant mortaliter peccant. vt dictum est
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e2974">
+            <lb ed="#S" n="75"/>¶ Ad secundam quod det gratiam digne
+            acceden<lb ed="#S" n="76" break="no"/>ti. Nec obstat quod habet iam gratiam
+            baptisma<lb ed="#S" n="77" break="no"/>lem: et aliorum bonorum operum quia nondum recepit
+            <lb ed="#S" n="78"/>gratiam quam spiritus sanctus dat digne accedenti
+            <lb ed="#S" n="79"/>bus ad hoc sacramentum. Quod obiicitur de
+            ba<lb ed="#S" n="80" break="no"/>ptismate. non est simile. quia sepe in adultis
+            da<lb ed="#S" n="81" break="no"/>tur gratia baptismalis ante susceptionem
+            sacra<lb ed="#S" n="82" break="no"/>menti. et tunc in baptismo non recipiunt
+            gra<lb ed="#S" n="83" break="no"/>tiam baptismalem. Sic etiam si quis ex feruore
+            de<lb ed="#S" n="84" break="no"/>uotionis habito ad sacramenta legis christi
+            <lb ed="#S" n="85"/>accedens siue eligens confirmari. ante
+            exhi<lb ed="#S" n="86" break="no"/>bitionem sacramenti acciperet gratiam. quam
+            spi<lb ed="#S" n="87" break="no"/>ritus sanctus communiter dat: ex reuerentia debita
+            <lb ed="#S" n="88"/>confirmatis. ille in confirmatione non acciperet
+            <lb ed="#S" n="89"/>gratiam confirmationis. sed characterem
+            sacramen<lb ed="#S" n="90" break="no"/>ti. qua quod iam habet ammodo non recipit.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3011">
+            ¶ Sed
+            <lb ed="#S" n="91"/>quia communiter electiones praecedentes actum confirma
+            <lb ed="#S" n="92"/>tionis sunt meritorie gratie amplioris:
+            al<lb ed="#S" n="93" break="no"/>terius ab ea quae datur in confirmatione. eo quod
+            prece<lb ed="#S" n="94" break="no"/>dunt ex gratia prius accepta. ideo in
+            confirma<lb ed="#S" n="95" break="no"/>tione spiritus sanctus imprimit gratiam. illi
+            sacra<lb ed="#S" n="96" break="no"/>mento correspendentem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3027">
+            ¶ Ad tertiam probationem
+            <lb ed="#S" n="97"/>antecedentis satis est dictum. quod sit alia gratia in
+            nu<lb ed="#S" n="98" break="no"/>mero: faciens tamen vnam gratiam totalem ipsius anime
+            <lb ed="#S" n="99"/>cum gratia baptismali quae prefuit.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3036">
+            ¶ Ad secundam
+            <lb ed="#S" n="100"/>rationem principalem cum dicitur. quod non legitur alicubi ex
+            <lb ed="#S" n="101"/>euangelio etc. potest primo dici: sicut tactum
+            <lb ed="#S" n="102"/>est in. ii. ar. quod non sit bonum argumentum. hoc
+            <lb ed="#S" n="103"/>in euangelio non est expressum. ergo christus hoc non
+            <lb ed="#S" n="104"/>fecit. quia multa alia signa fecit iesus: vt
+            di<lb ed="#S" n="105" break="no"/>cit euangelium Iohannis. am non sunt scripta
+            <pb ed="#S" n="510-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>immo mundus non sufficeret capere libris si
+            <lb ed="#S" n="2"/>omnia per singula deberent scribi.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3061">
+            ¶ Secundo dicitur.
+            <lb ed="#S" n="3"/>quod Math. xix. ostendit impositione manuum:
+            mo<lb ed="#S" n="4" break="no"/>dum collationis hus sacramenti. et discipulis tunc
+            <lb ed="#S" n="5"/>vel alis dixit formam: per quam esset conferendum:
+            <lb ed="#S" n="6"/>post missionem spiritus sancti ad plenitudinem.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3072">
+            <lb ed="#S" n="7"/>¶ Et quod hoc sit verum apparet. quia sicut super se
+            <lb ed="#S" n="8"/>fundandam dixit ecclesiam Math. xvi. ita
+            <lb ed="#S" n="9"/>etiam super ipsum omnia alia fundamenta
+            fun<lb ed="#S" n="10" break="no"/>danda erant. et ab ipso instituta. modo illa
+            fun<lb ed="#S" n="11" break="no"/>damenta sunt scrtem sacramenta.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3085">
+            ¶ Item si
+            <lb ed="#S" n="12"/>dixit quod iota vnum aut vnus apex non deberet
+            <lb ed="#S" n="13"/>transire de lege: donec omnia fierent. vt
+            ha<lb ed="#S" n="14" break="no"/>betur Math. v. quanto magis instituit et
+            sta<lb ed="#S" n="15" break="no"/>biliuit omnia sacramenta noue legis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3096">
+            ¶ Ad
+            ratio<lb ed="#S" n="16" break="no"/>nes que fiunt pro quesito. Ad primam respondelr
+            <lb ed="#S" n="17"/>negando consequentiam. non enim est simile: de
+            sacramen<lb ed="#S" n="18" break="no"/>to confirmationis et de sacramento baptismi
+            <lb ed="#S" n="19"/>Nam quia baptismus est necessitatis: eius
+            admi<lb ed="#S" n="20" break="no"/>nistratio est omnibus admissa. Sed quia
+            confirma<lb ed="#S" n="21" break="no"/>tionis est ascriptiuum ad maiorem dignitatem
+            <lb ed="#S" n="22"/>ideo tantum est successoribus apostolorum commissum scilicet
+            <lb ed="#S" n="23"/>epsis. et ideo si ab aliis fiat: irritum est et inane et
+            <lb ed="#S" n="24"/>nihil fit.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3118">
+            ¶ Ad secundam negetur consequentia. ad
+            probati<lb ed="#S" n="25" break="no"/>onem dicatur verum esse. quod vbi spiritus sanctus est. eo
+            <lb ed="#S" n="26"/>modo quo se disposuit aliquid operaturum. ibi
+            ope<lb ed="#S" n="27" break="no"/>ratur. scruatis debita materia et forma. modo licet
+            <lb ed="#S" n="28"/>in bono presbytero sit: per gratiam
+            gratunfacien<lb ed="#S" n="29" break="no"/>tem. non est tamen in eo per donum gratis datum: quo
+            <lb ed="#S" n="30"/>instituit aliquem ministrum dandi ordines vt
+            <lb ed="#S" n="31"/>confirmandi. quo dono est in episcopo. etiam extra
+            cha<lb ed="#S" n="32" break="no"/>ritatem existente. quia illo dono gratis sibi
+            da<lb ed="#S" n="33" break="no"/>to: manet in eo vsque ad finem vite. siue bonus
+            <lb ed="#S" n="34"/>sit siue malus ne salus ppli malicia ministri
+            <lb ed="#S" n="35"/>valeat impediri. tale autem donum consequitur episcpdens
+            <lb ed="#S" n="36"/>in consecratione.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3147">
+            ¶ Ad tertiam: negetur antecedens. quod
+            sim<lb ed="#S" n="37" break="no"/>plex sacerdos inungedo chusmate det
+            spi<lb ed="#S" n="38" break="no"/>ritumsanctum. Ad probationem dicitur quod illa inunctio
+            <lb ed="#S" n="39"/>chrismatis in vertice quam facit sacerdos non
+            <lb ed="#S" n="40"/>dat spiritum sanctum. sed est signum descensus spiritus
+            san<lb ed="#S" n="41" break="no"/>cti in baptisatum ad inhabitationem: quam
+            con<lb ed="#S" n="42" break="no"/>tulit baptismus. et ergo non fit frustra. Fit enim ad
+            <lb ed="#S" n="43"/>designandum: quod baptisatus factus sit habitaculum
+            <lb ed="#S" n="44"/>spiritus sancti. et quod vestem innocentie receptam:
+            de<lb ed="#S" n="45" break="no"/>beat ab immundicia praeseruare. prout videtur
+            <lb ed="#S" n="46"/>notare textus. de con. dis. v. ca. nouissime. 9.
+            <lb ed="#S" n="47"/>signatur dicens sic: signatur baptisatus cum
+            chris<lb ed="#S" n="48" break="no"/>mate: in capitis summitate per sacerdotem
+            <lb ed="#S" n="49"/>per pontificq vo in fronte. vt in priori vnctio
+            <lb ed="#S" n="50"/>ne significetur super ipsum spiritus sancti descensio: ad
+            <lb ed="#S" n="51"/>habitationem deo consecrandam. et ergo non est illa
+            vn<lb ed="#S" n="52" break="no"/>ctio nisi signum. cum nihil sit sacramenti. sed
+            si<lb ed="#S" n="53" break="no"/>anat illud quod per baptismum factum est.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3187">
+            ¶
+            Chris<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>matio autem illa quam facit epsdus: est materiale
+            <lb ed="#S" n="55"/>sacramenti confirmationis. qui ideo non est solum
+            si<lb ed="#S" n="56" break="no"/>gnum sed sacramentum partiale. quod cum forma eo
+            <lb ed="#S" n="57"/>modo quo sacramenta noue legis est
+            plenitu<lb ed="#S" n="58" break="no"/>dinis spiritus sancti collatiuum.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3201">
+            ¶ Ad quartam quod sit
+            <lb ed="#S" n="59"/>propter institutionem. quae papa et ecdia docte per
+            <lb ed="#S" n="60"/>apostolos ad hoc instructos a christo
+            institue<lb ed="#S" n="61" break="no"/>runt. vt soli summi sacerdotes id est epii hoc
+            sa<lb ed="#S" n="62" break="no"/>cramentum habeant ministrare. nisi papa de
+            <lb ed="#S" n="63"/>plenitudine potestatis <sic>vellaet</sic> hoc alteri
+            simpli<lb ed="#S" n="64" break="no"/>ci committere sacerdoti.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3219">
+            ¶ Alim dicunt quod epseus
+            <lb ed="#S" n="65"/>haeeat hoc non ratione solius iurisditionis nec ratione
+            <lb ed="#S" n="66"/>solius ordinis. sed ratione suscepte sue consecratio
+            <lb ed="#S" n="67"/>nis episalis. qua signatur ordinem habere cum
+            qua<lb ed="#S" n="68" break="no"/>dam eminentia: cui collatio ordinum et
+            confir<lb ed="#S" n="69" break="no"/>mationis sit commissa.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3232">
+            ¶ Ad rationes post
+            oppo<lb ed="#S" n="70" break="no"/>situm quae sunt pro supposito: ille conceduntur quia sunt
+            <lb ed="#S" n="71"/>pro dictis in primia duobus articulis.
+          </p>
+          <p xml:id="mdiqss-b2rh8f-d1e3239">
+            ¶ Ad
+            ratio<lb ed="#S" n="72" break="no"/>nes factas pro parte negatiua quaesiti dicitur. quod magister
+            <lb ed="#S" n="73"/>et canon loquantur de communi ordinatione prset
+            <lb ed="#S" n="74"/>apostolorum: et consequenter ecclesie. et sic sunt pro prima
+            con<lb ed="#S" n="75" break="no"/>clusione tertii articuli. non tamen sunt contra
+            con<lb ed="#S" n="76" break="no"/>clusionem tertiam eiusdem articuli. quia papa de ne
+            <lb ed="#S" n="77"/>nitudine potestatis sue simplici praesbyrer o potest
+            <lb ed="#S" n="78"/>committere. sicut etiam potest ei concedere
+            mi<lb ed="#S" n="79" break="no"/>nores ordines celebrare. Unde consequenter
+            conceden<lb ed="#S" n="80" break="no"/>dum est. quod dignitas episalis non ita sit de
+            ncas<lb ed="#S" n="81" break="no"/>tate confirmationis. sicut dignitas
+            sacerdo<lb ed="#S" n="82" break="no"/>talis est de necessitate consecrationis corporis et
+            <lb ed="#S" n="83"/>sanguinis iesu christi.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

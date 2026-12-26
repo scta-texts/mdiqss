@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 34</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 34</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="138-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3krwu"><!-- l1q34 -->
+        <head xml:id="mdiqss-a3krwu-Hd1e101">Quaestio 34</head>
+        <head xml:id="mdiqss-a3krwu-Hd1e103" type="question-title">Utrum sicut Pater non est sapiens sapientia genita, ita Filius non sit sapiens sapientia ingenita</head>
+        <p xml:id="mdiqss-a3krwu-d1e106">
+          <pb ed="#S" n="138-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>CIrca
+          distincti<lb ed="#S" n="2" break="no"/>onem. xxxii. quaeritur consequenter: et est
+          <lb ed="#S" n="3"/>quaestio. xxxiiii. Utrum sicut pater
+          <lb ed="#S" n="4"/>non est sapiens sapientia genita: ita filius non sit
+          <lb ed="#S" n="5"/>sapiens sapientia ingenita? Quae quaestio
+          pri<lb ed="#S" n="6" break="no"/>mo supponit: quod pater non sit sapiens sapientia
+          ge<lb ed="#S" n="7" break="no"/>nita.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e128">
+          ¶ Contra quod arguitur promo sic. Omnis
+          sapi<lb ed="#S" n="8" break="no"/>ens sua sapientia est sapiens. ergo cum pater sapiens sit
+          <lb ed="#S" n="9"/>sua sapientia est sapiens. sed filius est sapientia patris.
+          <lb ed="#S" n="10"/>ergo etc. Maior nota est. et minor est apostoli. i. ad
+          Co<lb ed="#S" n="11" break="no"/>rin. i. dicentis. Christum dicimus dei virtutem
+          <lb ed="#S" n="12"/>et dei sapientiam.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e141">
+          ¶ Secundo. quia omnis artifex est
+          sa<lb ed="#S" n="13" break="no"/>piens arte sua. Modo filius est ars patris. igitur.
+          ma<lb ed="#S" n="14" break="no"/>ior videtur nota. et minor est be. Aug. vi. de tri.
+          <lb ed="#S" n="15"/>ca. vl.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e151">
+          ¶ Confirmatur sic. quia in ca. primo
+          eius<lb ed="#S" n="16" break="no"/>dem sexti arguit Augsti. sic. Quia dicimus
+          <lb ed="#S" n="17"/>christum dei virtutem et dei sapientiam: cogimur vt
+          <lb ed="#S" n="18"/>dicamus deum patrem non esse sapientem: nisi
+          ha<lb ed="#S" n="19" break="no"/>bendo sapientiam quam genuit. Sed constat quod
+          sa<lb ed="#S" n="20" break="no"/>pientia quam genuit: est sapientia genita.
+          er<lb ed="#S" n="21" break="no"/>go est sapiens sapientia genita.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e167">
+          ¶ Tercio sic.
+          Il<lb ed="#S" n="22" break="no"/>lo est sapiens in quo omnia nouit. sed omnia
+          no<lb ed="#S" n="23" break="no"/>uit in filio. ergo etc. Patet consequentia. quia filius est sapientia
+          ge<lb ed="#S" n="24" break="no"/>nita. ergo si nouit omnia in filio: nouit omnia in
+          sapi<lb ed="#S" n="25" break="no"/>entia genita. et patet maior dese Minor est b.
+          <lb ed="#S" n="26"/>Aug. xv. de trini. ca. xiiii. vbi dicit beatus
+          Au<lb ed="#S" n="27" break="no"/>gus. quod pater nouit omnia in seipso. et quod nouit omnia
+          <lb ed="#S" n="28"/>in filio.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e185">
+          ¶ Quarto sic. Si pater diligit
+          dile<lb ed="#S" n="29" break="no"/>ctione ab eo procedente: tunc sapiens est
+          sapien<lb ed="#S" n="30" break="no"/>tia ab eo genita. Sed pater diligit dilectione
+          <lb ed="#S" n="31"/>ab eo procedente. igitur. Tenet consequentia. et maior patet
+          <lb ed="#S" n="32"/>quia similis est ratio: quare plus dilectione procedente
+          di<lb ed="#S" n="33" break="no"/>ligeret: quam sapientia ab eo procedente saperet. Et
+          <lb ed="#S" n="34"/>minor est b. Aug. vi. de trini. ca. xv. dicentis.
+          <lb ed="#S" n="35"/>quod spiritus sanctus est charitas patris et filii: quo
+          <lb ed="#S" n="36"/>vterque vtrique coniungitur: quo genitus a gignente
+          di<lb ed="#S" n="37" break="no"/>ligitur. Et est posita superius quaestione. xiiii. super
+          <lb ed="#S" n="38"/>decimam distinctionem: articulo quarto illius.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e209">
+          <lb ed="#S" n="39"/>¶ Quinto. eo sapiens est quo omnia dicit. sed omnia dicit
+          <lb ed="#S" n="40"/>verbos. ergo etc. Maior probatur. quia secundum Anselmum.
+          di<lb ed="#S" n="41" break="no"/>cere in deo est intelligere. ergo quo omnia dicit: omnia
+          intel<lb ed="#S" n="42" break="no"/>ligit. Et certum est quod eo fapiens est quo omnia
+          intelli<lb ed="#S" n="43" break="no"/>git. ergo eo sapiens est quo omnia dicit. Minor est
+          <lb ed="#S" n="44"/>beati Augtin. in. xi. confessionum dicentis. Uerbo
+          ti<lb ed="#S" n="45" break="no"/>bi coaeterno dicis quaecumque dicis
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e227">
+          ¶ Sexto. pater es
+          <lb ed="#S" n="46"/>sapiens sapientia filii. ergo sapientia genita. consequentia
+          vi<lb ed="#S" n="47" break="no"/>detur nota. quia filius est sapientia genita et sua sapientia.
+          <lb ed="#S" n="48"/>Antecedns patet. quia pater est sapiens sapientia communi tribus
+          perso<lb ed="#S" n="49" break="no"/>nis. ergo sapientia filii
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e238">
+          ¶ Secundo loco arguitur: quod filius
+          <lb ed="#S" n="50"/>sit sapiens sapientia ingenita: quod est contrarium quaesiti.
+          <lb ed="#S" n="51"/>orimo sic. Filius est sapiens sapientia uon genita
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>ergo sapientia ingenita. consequentia nota. quia antecedens videtur
+          <lb ed="#S" n="53"/>aequalere consequenti. Antecedens patet. quia est sapiens sapientia
+          <lb ed="#S" n="54"/>essentiali: et illa non est genita: sicut nec essentia
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e255">
+          <lb ed="#S" n="55"/>¶ Secundo sic. Illa sapientia filius est sapiens a qua
+          <lb ed="#S" n="56"/>habet quod est sapiens. Sed a patre qui est sapientia
+          <lb ed="#S" n="57"/>ingenita habet quod est sapiens. igitur etc. Maior
+          <lb ed="#S" n="58"/>nota videtur ex terminis. et minor patet. quia filius
+          quic<lb ed="#S" n="59" break="no"/>quid habet a patre nascendo accaepit.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e268">
+          ¶ Tercio.
+          il<lb ed="#S" n="60" break="no"/>lo est sapiens a quohabet esse sed a sapientia ingenita
+          <lb ed="#S" n="61"/>habet esse. igitur. Patet maior per beatum Aug. vii. de
+          tri<lb ed="#S" n="62" break="no"/>ni. ca. i. dicentem. quod si pater esset sapiens filio
+          <lb ed="#S" n="63"/>tunc filius patrem genuisset. quod sonare videtur
+          <lb ed="#S" n="64"/>in hunc sensum: quod eo genitum est sapiens: quod
+          <lb ed="#S" n="65"/>ipsum genuit. et ex consequenti a quo habet esse.
+          Mi<lb ed="#S" n="66" break="no"/>nor nota est.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e286">
+          ¶ Confirmatur: quia idem est esse
+          sapien<lb ed="#S" n="67" break="no"/>tem et esse. ergo quo habet esse etiam habet esse sapientem. sed
+          <lb ed="#S" n="68"/>sapientia ingenita est scilicet patre. ergo etiam ea
+          sapi<lb ed="#S" n="69" break="no"/>ens est.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e295">
+          ¶ Quarto. eodem sapiens est quo patr. sed pater
+          sa<lb ed="#S" n="70" break="no"/>piens est sapientia ingenita. ergo. Patet maior. quia
+          eo<lb ed="#S" n="71" break="no"/>dem est quo pater. ergo eodem sapiens est quo pater. quia
+          <lb ed="#S" n="72"/>in deo est idem esse et sapere. Minor nota est.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e304">
+          <lb ed="#S" n="73"/>¶ Pro primo supposito est magister di. praesente. ca. iii
+          <lb ed="#S" n="74"/>vbi hoc determinat. et per beatum Augst. probat. vii. de
+          <lb ed="#S" n="75"/>trini. ca. i. quam adducit in listera.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e313">
+          ¶ Sed
+          pro<lb ed="#S" n="76" break="no"/>secundo quaesito est. quia filius non est sapiens
+          <lb ed="#S" n="77"/>sapientia quae non informat ipsum: nec se pex
+          <lb ed="#S" n="78"/>modum informantis habet ad ipsum. Modo
+          sapi<lb ed="#S" n="79" break="no"/>entia ingenita cum sit pater: non habet se per modum
+          <lb ed="#S" n="80"/>formae vel informantis filium. igitur etc. consequentia
+          no<lb ed="#S" n="81" break="no"/>ta est. et maior rationis similiter. Minor etiam. quia
+          per<lb ed="#S" n="82" break="no"/>sona patris distinguitur a persona filii.
+        </p>
+        <p xml:id="mdiqss-a3krwu-d1e332">
+          ¶ In quae
+          <lb ed="#S" n="83"/>stlone erunt duo articuli. Primus erit de
+          sup<lb ed="#S" n="84" break="no"/>posito. Secundus de quaesito.
+        </p>
+        <div xml:id="mdiqss-a3krwu-Dd1e339">
+          <head xml:id="mdiqss-a3krwu-Hd1e341">Articulus 1</head>
+          <p xml:id="mdiqss-a3krwu-d1e343">
+            <lb ed="#S" n="85"/>Quantum ad
+            pri<lb ed="#S" n="86" break="no"/>mum primo est notandum: quod in omni constitu
+            <lb ed="#S" n="87"/>to per actum iuxta modum communem tria
+            concurre<lb ed="#S" n="88" break="no"/>re videntur: scilicet ratio secundum quam constituitur. actus
+            <lb ed="#S" n="89"/>quo constituitur. et ipsum inesse constitutum: vt
+            <lb ed="#S" n="90"/>in domo aedificanda concurrit ars: vel potius
+            <lb ed="#S" n="91"/>domus mentalis quae dirigit artificem in
+            agen<lb ed="#S" n="92" break="no"/>do. aedificatio qua facit rem: et domus
+            institu<lb ed="#S" n="93" break="no"/>ta siue quae instituitur. Et non solum in transe
+            <lb ed="#S" n="94"/>untibus est sic: sed etiam in immanentibus
+            <lb ed="#S" n="95"/>nam in generatione conceptus in anima: oportet primo
+            <lb ed="#S" n="96"/>concurrere speciem intellectualem. secundo intellectionem
+            <lb ed="#S" n="97"/>scilicet ipsum intelligere. et tercio conceptum productum.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e374">
+            <lb ed="#S" n="98"/>¶ Nec moueat aliquem. si forte ipsum
+            intelli<lb ed="#S" n="99" break="no"/>gere sit ipsum intelligens: et conceptus sit
+            ip<lb ed="#S" n="100" break="no"/>sa intellectio: quia etsi haec realiter non
+            dif<lb ed="#S" n="101" break="no"/>ferrent: tamen intellectus noster ipsam
+            in<lb ed="#S" n="102" break="no"/>tellectionem accipit vt motum ad terminum. est
+            <pb ed="#S" n="139-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>conceptum mentalem siue verbum intellectuale
+            <lb ed="#S" n="2"/>inquantum tale apprehendit vt terminum
+            ip<lb ed="#S" n="3" break="no"/>sa intellectione productum: eo quod intelligendo
+            <lb ed="#S" n="4"/>fit conceptus in anima.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e400">
+            ¶ Secundo est
+            notan<lb ed="#S" n="5" break="no"/>dum. quod ab his tribus iuxta modum
+            intelligen<lb ed="#S" n="6" break="no"/>di nostrum ad actionem concurrentibus:
+            diuersi<lb ed="#S" n="7" break="no"/>mode potest denominari agens. Quandoque enim
+            <lb ed="#S" n="8"/>denominatur a forma: quae est ratio
+            producen<lb ed="#S" n="9" break="no"/>di: vt sapiens a sapientia. vel artifex ab arte.
+            <lb ed="#S" n="10"/>Secundo quandoque fit denominatio ab actu. vt
+            <lb ed="#S" n="11"/>aedificans dicitur aedificare aedificatione.
+            Ter<lb ed="#S" n="12" break="no"/>cio quandoque ab eo quod per actum in esse
+            con<lb ed="#S" n="13" break="no"/>stituitur: sicut dicimus. Iste intelligit
+            ver<lb ed="#S" n="14" break="no"/>bo siue conceptu mentali. scilicet tanquam termino per
+            <lb ed="#S" n="15"/>intellectionem in esse constituto.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e426">
+            ¶ Tercio est
+            no<lb ed="#S" n="16" break="no"/>tandum. quod cum sapientia producta sit filius a
+            <lb ed="#S" n="17"/>patre genitus: quaerere vtrum pater sit sapiens
+            <lb ed="#S" n="18"/>sapientia producta: est quaerere quomodo
+            con<lb ed="#S" n="19" break="no"/>stitutum aliquo actu ad modum intelligendi
+            <lb ed="#S" n="20"/>nostrum ipsum agentem illo actu denominat.
+            Ge<lb ed="#S" n="21" break="no"/>neratur enim filius ex eo quod pater se intelligit. et
+            <lb ed="#S" n="22"/>iuxta modum intelligendi nostrum pater est
+            pro<lb ed="#S" n="23" break="no"/>ducens: filius terminus productionis. et ipsum
+            pro<lb ed="#S" n="24" break="no"/>ducere vel intelligere patris tanquam actio
+            me<lb ed="#S" n="25" break="no"/>dia: quamuis in re productio actiua vel inte
+            lle<lb ed="#S" n="26" break="no"/>ctio patris qua producit filium: sit ipse pater
+            <lb ed="#S" n="27"/>et nihil mediet realiter inter patrem et filium.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e456">
+            <lb ed="#S" n="28"/>¶ Quarto est notandum. quod verbum significans
+            <lb ed="#S" n="29"/>dictam actionem mediam: tripliciter potest ipsam
+            <lb ed="#S" n="30"/>exprimere. quia vel simpliciter per modum actus
+            <lb ed="#S" n="31"/>vt cum intellectus in se producit conceptum:
+            ip<lb ed="#S" n="32" break="no"/>sum intelligere exprimit actionem
+            simplici<lb ed="#S" n="33" break="no"/>ter. Uel prout terminatur ad productum: sicut
+            <lb ed="#S" n="34"/>si diceremus. generatio verbi mentalis. vel
+            for<lb ed="#S" n="35" break="no"/>matio verbi mentalis. Uel tercio modo. quia
+            <lb ed="#S" n="36"/>exprimit actum secundum habitudinem: quam conseque
+            <lb ed="#S" n="37"/>tur producens ex eo quod producit. vt si
+            di<lb ed="#S" n="38" break="no"/>ceretur intelligere nostrum: per hoc verbum dicere
+            <lb ed="#S" n="39"/>se. vel manifestare se. Intellectus enim
+            intel<lb ed="#S" n="40" break="no"/>ligendo oslendit se dicentem intellectualiter
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e487">
+            ¶ Quinm
+            <lb ed="#S" n="41"/>to notandum est: applicando haec magis ad
+            <lb ed="#S" n="42"/>propositum quod recte sic est ad intra: respectu
+            a<lb ed="#S" n="43" break="no"/>ctionis aeternae qua pater producit filium. quae
+            <lb ed="#S" n="44"/>licet sit intelligere patris: generare patris: et
+            <lb ed="#S" n="45"/>dicere patris. tamen haec alium et alium modum
+            <lb ed="#S" n="46"/>important respectu eiusdem actionis apud
+            in<lb ed="#S" n="47" break="no"/>tellectum nostrum. Nam intelligere importat
+            <lb ed="#S" n="48"/>actionem secundum se: quasi vtrumque terminum: scilicet
+            pro<lb ed="#S" n="49" break="no"/>ducentis et producti similiter respiciendo. Sed
+            <lb ed="#S" n="50"/>generare dicit eandem actionem patris: prout
+            <lb ed="#S" n="51"/>terminatur ad filium. dicere vero patris dicit eam
+            <lb ed="#S" n="52"/>prout pater consequitur quandam habitudinem
+            <lb ed="#S" n="53"/>ex filio producto.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e518">
+            ¶ Sexto est notandum: quod ea
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>verba quae exprimunt actum: prut terminatur ad
+            <lb ed="#S" n="55"/>productum: non sunt reciproca: eo quod nihil est
+            <lb ed="#S" n="56"/>producens seipsum. vnde non dicimus generans
+            <lb ed="#S" n="57"/>generare se. vel quod formans concepartum vel
+            ver<lb ed="#S" n="58" break="no"/>bum formet se. et in diuinis quod generans verbum
+            <lb ed="#S" n="59"/>generat se verbo non dicitur.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e536">
+            ¶ Sed verba
+            signi<lb ed="#S" n="60" break="no"/>ficantia actum secundum habitudinem quam prosequitur
+            <lb ed="#S" n="61"/>producens a producto: reciproca sunt
+            simpli<lb ed="#S" n="62" break="no"/>citer. vt intellectus dicens verbum dicit se
+            vir<lb ed="#S" n="63" break="no"/>bo. et pater dicens verbum dicit se verbo: hoc est
+            <lb ed="#S" n="64"/>manifestat se filio. quia dicere vel
+            manifesta<lb ed="#S" n="65" break="no"/>re important actum productionis in ordine ad
+            <lb ed="#S" n="66"/>habitudinem quam consequitur producens a
+            produ<lb ed="#S" n="67" break="no"/>cto.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e556">
+            ¶ Sed tercia verba quae exprimunt actum
+            <lb ed="#S" n="68"/>secundum se: non per respectum ad terminum a quo: vel
+            <lb ed="#S" n="69"/>ad terininum ad quem: dicuntur non simplici.
+            <lb ed="#S" n="70"/>ter reciproce talia: mediante producto. sicut
+            <lb ed="#S" n="71"/>pater non intelligit se filio. sed bene dicuntur
+            quan<lb ed="#S" n="72" break="no"/>doque reciproce: mediante praepositione addita
+            <lb ed="#S" n="73"/>producto. vt licet pater non intelligat se
+            fi<lb ed="#S" n="74" break="no"/>lio: tamen intelligit se in filio.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e574">
+            ¶ Ex quo patet
+            <lb ed="#S" n="75"/>causa. quare cum idem sit patris dicere quod
+            <lb ed="#S" n="76"/>generare. concedimus tamen patrem se dicere
+            vir<lb ed="#S" n="77" break="no"/>bo vel filio. quia scilicet dicere significat
+            habitudi<lb ed="#S" n="78" break="no"/>nem: quam pater consequitur a filio producto.
+            nega<lb ed="#S" n="79" break="no"/>mus tamen patrem generare se filio vel verbo. eo quod
+            <lb ed="#S" n="80"/>generare dicit agere patris in ordine ad
+            ter<lb ed="#S" n="81" break="no"/>minum productum. et pater nequit esse terminus
+            pro<lb ed="#S" n="82" break="no"/>ductus.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e595">
+            ¶ Septimo est notandum. quod differentia est
+            <lb ed="#S" n="83"/>inter verba actum interiorem significantia
+            sim<lb ed="#S" n="84" break="no"/>pliciter. scilicet sine respectu determinato ad alterum ter
+            <lb ed="#S" n="85"/>minorum. quia quidam sunt significantes actum
+            vo<lb ed="#S" n="86" break="no"/>luntatis. vt diligere. amare. quidam intellectus
+            <lb ed="#S" n="87"/>vt intelligere. sapere. recte enim sicut intelligere
+            <lb ed="#S" n="88"/>significat quasi modo medio inter intelligentem
+            <lb ed="#S" n="89"/>et verbum intellectum. ita diligere significat modo
+            <lb ed="#S" n="90"/>medio inter diligentem et dilectum. verba enim
+            vo<lb ed="#S" n="91" break="no"/>luntatis videntur importare actum per modum tram
+            <lb ed="#S" n="92"/>seuntis ad extra in amatum. amans enim per amorem
+            <lb ed="#S" n="93"/>transire videtur in amatum. Sed verba
+            significan<lb ed="#S" n="94" break="no"/>tia actus intellectus vt intellectus est: magis
+            vi<lb ed="#S" n="95" break="no"/>dentur significare per modum formae immanentis: et
+            <lb ed="#S" n="96"/>quasi per modum motus rei ad intellectum: eo quod res
+            <lb ed="#S" n="97"/>intelliguntur prout sunt apud intellectum. Et ex
+            <lb ed="#S" n="98"/>hoc contingit: quod verba actus voluntatis exprimentia
+            re<lb ed="#S" n="99" break="no"/>ciproce dicuntur cum nomine actus. vt aliquis
+            di<lb ed="#S" n="100" break="no"/>ligit se: suo amore vel sua dilectione: eo quod
+            di<lb ed="#S" n="101" break="no"/>lectio tendit in amatum.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e639">
+            ¶ Uerba autem actus
+            <lb ed="#S" n="102"/>exprimentia ipsius intellectus: non sic reciproce
+            <lb ed="#S" n="103"/>dicuntur de agente: nisi mediante praepositione. non
+            <lb ed="#S" n="104"/>enim dicimus. quod deus vel pater intelligat se
+            fi<lb ed="#S" n="105" break="no"/>lio Sed si addatur praepositio in. bene
+            concedi<lb ed="#S" n="106" break="no"/>tur. quod pater intelligat se in filio.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e652">
+            ¶ Octauo
+            e<pb ed="#S" n="139-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>notandum: quod eo pater est sapiens quo intelligit se
+            <lb ed="#S" n="2"/>et diuinam essentiam. nam diuinum
+            intelli<lb ed="#S" n="3" break="no"/>gere est diuinum sapere.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e663">
+            ¶ Nono quod
+            intellige<lb ed="#S" n="4" break="no"/>re dicit formam ipsius intelligentis: quae
+            de<lb ed="#S" n="5" break="no"/>bet esse formaliter in intelligente: vel ipsmimet
+            <lb ed="#S" n="6"/>intelligens. Nullus enim intelligit formaliter
+            <lb ed="#S" n="7"/>intellectione quae est extra eum.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e674">
+            ¶ Quibus
+            praemis<lb ed="#S" n="8" break="no"/>sis est conclusio prima haec. Ptur non intelligit filio
+            <lb ed="#S" n="9"/>producto. probatur sic. quia intellectio patris est
+            <lb ed="#S" n="10"/>formaliter in patre per nonum notabile. modo filius non
+            <lb ed="#S" n="11"/>est formaliter in patre. ergo etc. patet minor. quia filius est
+            suppo<lb ed="#S" n="12" break="no"/>situm distinctumcontr personam. modo suppositum inguantum
+            <lb ed="#S" n="13"/>suppositum est quaed incommunicabile: et ideo non potest esse
+            prin<lb ed="#S" n="14" break="no"/>cipium formale alterius suppositi.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e692">
+            ¶ Secunda
+            con<lb ed="#S" n="15" break="no"/>clusio. Patr non est sapiens sapientia genita. probatur
+            <lb ed="#S" n="16"/>sic. Omni eo quo sapiens est intelligit. sed non
+            intel<lb ed="#S" n="17" break="no"/>ligit sapientia genita. igitur. Maior nota. qua
+            <lb ed="#S" n="18"/>sape non est sine intelligere: vt dictum est in. viii.
+            no<lb ed="#S" n="19" break="no"/>tabili. Minor patet per conclusionem praecedentem. quia
+            <lb ed="#S" n="20"/>non intelligit filio. igitur neque sapientia producta
+            <lb ed="#S" n="21"/>cum idem sit sapientia producta et filius.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e711">
+            ¶ Secundo
+            pro<lb ed="#S" n="22" break="no"/>batur conclusio ratione beati Aug. vii. de tri. quia vel in
+            <lb ed="#S" n="23"/>diuinis est idem sapere quod esse. et si sic: tunc sicut
+            <lb ed="#S" n="24"/>pater non est sapientia genita: nec ab ea habet esse: ita
+            <lb ed="#S" n="25"/>nec sapit sapientia genita: nec ab ea habet
+            sapere<lb ed="#S" n="26" break="no"/>Uel fortassis in deo non est idem sapere quod esse
+            <lb ed="#S" n="27"/>et si tunc filius est sapientia paratris: sequitur
+            pri<lb ed="#S" n="28" break="no"/>mo secundum eum quod in deo non est summa simplicitas
+            <lb ed="#S" n="29"/>eo quod sapientia non est essentia: nec sapientia quae
+            <lb ed="#S" n="30"/>est filius transit in substantiam: est enim qualitas
+            <lb ed="#S" n="31"/>patris et non substantia.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e735">
+            ¶ Secundo. quia filius non esset filius:
+            <lb ed="#S" n="32"/>eo quod non est essentia: sed qualitas patris.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e740">
+            <lb ed="#S" n="33"/>¶ Tercia conclusio. pater est sapiens sapientia ingenita.
+            <lb ed="#S" n="34"/>patet. quia seipso sapiens est ergo sapientia ingenita.
+            Conse<lb ed="#S" n="35" break="no"/>quentia tenet. quia ipse est sapientia ingenita. habet enim
+            <lb ed="#S" n="36"/>in se formale principium suae sapientiae. scilicet diuinam
+            essen<lb ed="#S" n="37" break="no"/>tiam. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3krwu-Dd1e754">
+          <head xml:id="mdiqss-a3krwu-Hd1e756">Articulus 2</head>
+          <p xml:id="mdiqss-a3krwu-d1e758">
+            <lb ed="#S" n="38"/>Quo ad secundum
+            <lb ed="#S" n="39"/>sciendum est etiam pro pleniori intellectu praecedentis
+            <lb ed="#S" n="40"/>articuli: quod hic terminus sapientia est terminus
+            essenti<lb ed="#S" n="41" break="no"/>alis. nam sicut est vna essentia communis trium ita est vna
+            <lb ed="#S" n="42"/>diuina sapientia communis tribus personis. trahitur tamen ad
+            <lb ed="#S" n="43"/>supponendum pro personis. tamen sibi adduntur nomina
+            per<lb ed="#S" n="44" break="no"/>sonalia: vel propria personis. vt cum dicitur. sapientia est de
+            <lb ed="#S" n="45"/>sapientia. quia li de: designat originem quae non est
+            re<lb ed="#S" n="46" break="no"/>spectu essentiae: tantum est dicere sicut filius est de patre
+            <lb ed="#S" n="47"/>qui est sapientia. similiter cum dicitur: sapientia genita: idem est
+            di<lb ed="#S" n="48" break="no"/>cere quod filius. sapientia ingenita idem quod pater.
+            <lb ed="#S" n="49"/>et hoc prout ingenitum est proprietas patris.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e787">
+            ¶ Ex
+            <lb ed="#S" n="50"/>quo consequenter concedendum: quod omni sapientia quae
+            <lb ed="#S" n="51"/>pater est sapiens: etiam sapiens est filius et
+            spiritussan<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>ctus. patet per notabile. quia ibi non est nisi vna
+            sapi<lb ed="#S" n="53" break="no"/>entia.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e799">
+            ¶ Nec valet argumentum. ibi est vna
+            sa<lb ed="#S" n="54" break="no"/>pientia genita. et vna sapientia quae non est genita. ergo
+            <lb ed="#S" n="55"/>ibi sunt duae sapientiae. sicut non sequitur. ibi est
+            <lb ed="#S" n="56"/>vnus deus genitus. et vneus deus qui non est genitus
+            <lb ed="#S" n="57"/>ergo ibi sunt duo dii. nam est fallacia figurae
+            dicti<lb ed="#S" n="58" break="no"/>onis. Sicut si diceretur. ibi est deus filius. et est deus qui
+            <lb ed="#S" n="59"/>non est filius. ergo ibi sunt duo dii. quia deus in
+            anteceden<lb ed="#S" n="60" break="no"/>te tenetur personaliter. et in consequente tenetur essentialiter: ita
+            <lb ed="#S" n="61"/>recte de sapientia.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e819">
+            ¶ Secundo est notandum quod filium esse
+            <lb ed="#S" n="62"/>fapientem sapientia ingenita potest intelligi dupliciter
+            <lb ed="#S" n="63"/>Uno modo originaliter: sic scilicet quod ab ingenita
+            sa<lb ed="#S" n="64" break="no"/>pientia habeat quod sit sapientia Secundo modo
+            forma<lb ed="#S" n="65" break="no"/>liter: sic scilicet quod sapientia ingenita sit sibi forma
+            essen<lb ed="#S" n="66" break="no"/>di sapientem.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e833">
+            ¶ Prima conclusio. Filius est
+            forma<lb ed="#S" n="67" break="no"/>liter sapiens sapientia genita. patet. quia est sapiens seipso:
+            <lb ed="#S" n="68"/>quae est sapientia genita. habet enim generatione formale
+            <lb ed="#S" n="69"/>principium suae sapientiae scilicet diuinam essentiam.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e842">
+            ¶
+            Se<lb ed="#S" n="70" break="no"/>cunda conclusio. est etiam sapiens formaliter sapientia
+            <lb ed="#S" n="71"/>quae nec est genita nec ingenita: capiendo
+            inge<lb ed="#S" n="72" break="no"/>nitum prout est notio propria patri. patet. quia formaliter
+            <lb ed="#S" n="73"/>sapiens est diuina essentia: quae nec est
+            geni<lb ed="#S" n="74" break="no"/>ta: nec ingenita est. vt dictum est prius.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e855">
+            ¶ Tercia
+            <lb ed="#S" n="75"/>conclusio. Filius est originaliter sapiens sapientia
+            ingeni<lb ed="#S" n="76" break="no"/>ta. patet. quia habet originaliter a patre: qui est sapientia
+            inge<lb ed="#S" n="77" break="no"/>nita vt sit sapiens: sicut habet ab eo vt sit.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e864">
+            ¶
+            Quar<lb ed="#S" n="78" break="no"/>ta conclusio. Filius non est formaliter sapiens sapientia
+            <lb ed="#S" n="79"/>ingenita. patet. quia pater qui sapientia ingenita est: non
+            <lb ed="#S" n="80"/>est forma filii: dans ei esse sapientem formaliter
+            <lb ed="#S" n="81"/>quamuis bene det ei esse productiue. et etiam esse
+            sapi<lb ed="#S" n="82" break="no"/>entem. nam de ratione personae siue suppositi est: non
+            <lb ed="#S" n="83"/>dare formaliter alicui alteri personae esse vel
+            sa<lb ed="#S" n="84" break="no"/>pere: cum sit incommunicabilis. non est enim
+            vna<lb ed="#S" n="85" break="no"/>persona alteri forma intelligendi vel sapiendi
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e884">
+            <lb ed="#S" n="86"/>¶ Fforte dicetur Si filius est sapiens sapientia
+            <lb ed="#S" n="87"/>genita formaliter: et etiam sapientia quae non est
+            <lb ed="#S" n="88"/>genita formaliter: numquid ergo in filio sunt duae
+            <lb ed="#S" n="89"/>formae. scilicet vna genita et alia non genita: et
+            vtram<lb ed="#S" n="90" break="no"/>que est sapiens.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e897">
+            ¶ Respondetur quod in filio proprietas et
+            sa<lb ed="#S" n="91" break="no"/>pientia genita dat formale esse suppositi. et
+            <lb ed="#S" n="92"/>ergo dictum fuit quod sit formaliter sapiens sapientia
+            ge<lb ed="#S" n="93" break="no"/>nita. scilicet filiatione quae dat esse suppositi. Secundo
+            <lb ed="#S" n="94"/>essentia dat formale esse dei et agendi. et haec
+            <lb ed="#S" n="95"/>est sapientia quae non est genita nec ingenitura
+            <lb ed="#S" n="96"/>Et tercio quod non debet dici quod in filio sunt duae
+            <lb ed="#S" n="97"/>formae. quia relatio. scilicet filiatio vel generatio
+            pas<lb ed="#S" n="98" break="no"/>siua ipsius transit in essentiam. Sed quia in eo est
+            <lb ed="#S" n="99"/>proprietas genita. ideo dicitur formaliter
+            sapi<lb ed="#S" n="100" break="no"/>ens sapientia genita. scilicet sua filiatione quae est
+            sa<lb ed="#S" n="101" break="no"/>pientia genita. Item quia in eo est essentia
+            <lb ed="#S" n="102"/>quae non est genita. ideo etiam fapiens est
+            forma<lb ed="#S" n="103" break="no"/>liter sapientia quae non est genita. Hoc de
+            se<lb ed="#S" n="104" break="no"/>cundo articulo
+            <pb ed="#S" n="140-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Quibus
+            premis<lb ed="#S" n="2" break="no"/>sis respondetur ad rationes. Ad primam: quod
+            pa<lb ed="#S" n="3" break="no"/>ter est sapiens sua sapientia quae est ipse
+            for<lb ed="#S" n="4" break="no"/>maliter. sed non sapientia sua dicta sic: quia
+            <lb ed="#S" n="5"/>est ab eo originaliter: filius enim non dicitur
+            sa<lb ed="#S" n="6" break="no"/>pientia patris formaliter: sed quia originaliter
+            <lb ed="#S" n="7"/>est ab ipso.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e950">
+            ¶ Ad secundam eodem modo: quod
+            fili<lb ed="#S" n="8" break="no"/>us non est ars: qua ille supremus artifex scilicet
+            <lb ed="#S" n="9"/>pater cognoscit. sed in qua cognoscit
+            singu<lb ed="#S" n="10" break="no"/>la producibilia: sicut artifex dicitur
+            cognosce<lb ed="#S" n="11" break="no"/>re in artificio per eam producto. vnde quandoque
+            <lb ed="#S" n="12"/>productum dicitur ars artificis. sic pater suo
+            <lb ed="#S" n="13"/>modo non accipiendo cognitionem a filio: in eo
+            <lb ed="#S" n="14"/>tamen omnia cognoscit: eo quod in eo omnia
+            relu<lb ed="#S" n="15" break="no"/>cent. et per eum omnia producenda producere dis
+            <lb ed="#S" n="16"/>posuit. sicut artifex per dispositionem artis
+            in<lb ed="#S" n="17" break="no"/>terius omnia disponit exterius producenda
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e974">
+            ¶ Ad
+            <lb ed="#S" n="18"/>confirmationem primo dicitur. quod Augustinus
+            ibi<lb ed="#S" n="19" break="no"/>dem dicit illam rationem non sui esse: sed alio
+            <lb ed="#S" n="20"/>rum.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e983">
+            ¶ Secundo quod ratio loquitur de principio
+            <lb ed="#S" n="21"/>inferendi. et non de principio essendi. ac si
+            dice<lb ed="#S" n="22" break="no"/>retur: quod quia non possumus intelligere iuxta
+            <lb ed="#S" n="23"/>fidem catholicam quod pater sit sapiens: nisi
+            pro<lb ed="#S" n="24" break="no"/>ducendo filium. ideo ex hoc valet argumentum.
+            <lb ed="#S" n="25"/>Pater non producit filium. ergo non est
+            sapi<lb ed="#S" n="26" break="no"/>ens. et econtra. Pater est sapicnts. ergo genuit
+            <lb ed="#S" n="27"/>verbum vel filium. Sed ex hoc non voluit quod
+            fi<lb ed="#S" n="28" break="no"/>lius esset principium essendi patrem sapientem: quia
+            <lb ed="#S" n="29"/>etiam non essendi: cum tamen idem est esse et
+            sapi<lb ed="#S" n="30" break="no"/>entem esse deo patti.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1007">
+            ¶ Ad terciam: quod pater eo
+            <lb ed="#S" n="31"/>formaliter est sapiens: quo omnia nouit
+            for<lb ed="#S" n="32" break="no"/>maliter. In filio autem nouit omnia tanquam illo
+            <lb ed="#S" n="33"/>in quo omnia relucent. et cuius productione omnia
+            pro<lb ed="#S" n="34" break="no"/>ducenda alia debebant produci. sicut dictum erat
+            <lb ed="#S" n="35"/>in solutione rationis secundae. Staret etiam quod
+            ali<lb ed="#S" n="36" break="no"/>quis aliquid nosceret in seipso: et hoc idem
+            vi<lb ed="#S" n="37" break="no"/>deret in speculo vel libro: et non ex hoc esset
+            il<lb ed="#S" n="38" break="no"/>la cognoscens speculo: quia ante nouit.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1027">
+            ¶ AAd
+            <lb ed="#S" n="39"/>quartam: negetur maior. Et ad probationem: quod
+            <lb ed="#S" n="40"/>similis sit ratio: negetur. Nam vt dictum fuit in
+            <lb ed="#S" n="41"/>septimo notabili primi articuli: verba actum
+            <lb ed="#S" n="42"/>interiorem voluntatis exprimentia significant
+            per<lb ed="#S" n="43" break="no"/>modum motus transeuntis in alium. ideo huiusmodi
+            re<lb ed="#S" n="44" break="no"/>ciproce possunt dici. vt pater diligit se vet filium
+            <lb ed="#S" n="45"/>suo amore. Sed verba significantia per
+            mo<lb ed="#S" n="46" break="no"/>dum intellectus per actus: vt sunt intellectus:
+            ma<lb ed="#S" n="47" break="no"/>gis significant per modum formae immanentis: et
+            <lb ed="#S" n="48"/>quasi rei accidentis ad intellectum: et ideo non
+            <lb ed="#S" n="49"/>dicitur pater intelligere vel sape filio. non enim
+            <lb ed="#S" n="50"/>est similis modus significandi.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1056">
+            ¶ Ad quintam:
+            ne<lb ed="#S" n="51" break="no"/>getur maior. Et ad probationem dicitur: quod quamuis
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>intelligere et dicere patris sint idem inre.
+            tame<lb ed="#S" n="53" break="no"/>(vt dictum fuit in primo articulo. in quarto nota
+            <lb ed="#S" n="54"/>bili) dicere importat actum generationis per
+            re<lb ed="#S" n="55" break="no"/>spectum ad terminum a quo. scilicet exprimendo quo
+            <lb ed="#S" n="56"/>modo ratione actus producens se habeat.
+            <lb ed="#S" n="57"/>ideo reciproce dicitur. Catholice enim conceditur.
+            <lb ed="#S" n="58"/>quod pater dicat se verbo. Secus est de
+            intelli<lb ed="#S" n="59" break="no"/>gere: quod nude sine speciali habitudine ad
+            <lb ed="#S" n="60"/>aliquem terminorum magis exprimit actum
+            me<lb ed="#S" n="61" break="no"/>dium inter producens et productum. Unde non
+            <lb ed="#S" n="62"/>dicitur reciproce cum nomine producti sine
+            praepo<lb ed="#S" n="63" break="no"/>sitione. Pater enim non intelligit filio. Et ideo
+            <lb ed="#S" n="64"/>non valet consequentia. Omnia dicit verbo. ergo omnia
+            <lb ed="#S" n="65"/>intelligit vcrbo.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1094">
+            ¶ Ad sextam: quod haec propositio
+            <lb ed="#S" n="66"/>pater est sapiens sapientia filii: potest habere sensum:
+            ca<lb ed="#S" n="67" break="no"/>piendo hunc terminum sapientia essentialiter
+            <lb ed="#S" n="68"/>sicut ratio procedit. et hoc modo conceditur quod
+            pa<lb ed="#S" n="69" break="no"/>ter sit sapiens: sapientia quae est filii: quia est
+            sa<lb ed="#S" n="70" break="no"/>piens sua essentia. Conceditur etiam quod sapientia
+            <lb ed="#S" n="71"/>filii sit sapsentia genita: sicut essentia est
+            sapi<lb ed="#S" n="72" break="no"/>entia genita. Et negetur consequentia cum infertur
+            <lb ed="#S" n="73"/>ergo est sapiens sapientia genita. quia
+            argui<lb ed="#S" n="74" break="no"/>tur a suppositione essentiali huius nominis
+            sa<lb ed="#S" n="75" break="no"/>pientia. quia in antecedente supponit pro essentia
+            <lb ed="#S" n="76"/>ad suppositionem personalem. In
+            consequen<lb ed="#S" n="77" break="no"/>te enim trahitur ad supponendum pro persona filim
+            <lb ed="#S" n="78"/>sicut non sequitur. est deus sua deitate. et deitas
+            <lb ed="#S" n="79"/>patris est filius. ergo est deus filio.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1127">
+            ¶ Ad
+            ra<lb ed="#S" n="80" break="no"/>tiones arguentes pro quaesito. Ad primam.
+            di<lb ed="#S" n="81" break="no"/>stinguendo de ingenito et non genito. quial
+            <lb ed="#S" n="82"/>capiantur personaliter ambo. consequentia est
+            bo<lb ed="#S" n="83" break="no"/>na. sed antecedens est falsum. Et ad probationem
+            <lb ed="#S" n="84"/>conceditur quod filius sit sapiens sapientia
+            essen<lb ed="#S" n="85" break="no"/>tiali: quae non est genita. Sed non sequitur quod sit
+            <lb ed="#S" n="86"/>sapiens sapientia non genita vel ingenita:
+            tenen<lb ed="#S" n="87" break="no"/>do terminos illos prout sunt proprii patri
+            pro<lb ed="#S" n="88" break="no"/>ut notum est. quia licet essentia non sit genita
+            <lb ed="#S" n="89"/>tamen non dicitur hoc modo ingenita vel non
+            <lb ed="#S" n="90"/>genita.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1153">
+            ¶ Alio modo non genita posset capi:
+            pro<lb ed="#S" n="91" break="no"/>ut contradictorie opponitur genito: et sic
+            concedi<lb ed="#S" n="92" break="no"/>tur quod assumitur scilicet quod filius sit sapiens
+            sapien<lb ed="#S" n="93" break="no"/>tia non genita id est quae non est genita. Et si
+            ne<lb ed="#S" n="94" break="no"/>gatio inclusa in hoc quod est ingenitum
+            eo<lb ed="#S" n="95" break="no"/>dem modo caperetur. esset consequens verum de vi
+            ser<lb ed="#S" n="96" break="no"/>monis. scilicet quod filius sit sapiens sapientia
+            inge<lb ed="#S" n="97" break="no"/>nita: id est quae non est genita. Sed si
+            nega<lb ed="#S" n="98" break="no"/>tio inclusa in li ingenitum sit priuatiua: dicens
+            <lb ed="#S" n="99"/>proprietatem patris: tunc non valet
+            consequen<lb ed="#S" n="100" break="no"/>tia. non genita. ergo ingenita.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1177">
+            ¶ Ad secundam:
+            <lb ed="#S" n="101"/>quod arguat pro tercia conclusione secundi articuli.
+            <lb ed="#S" n="102"/>quia arguitur: originaliter sumendo sapientiam
+            <lb ed="#S" n="103"/>ingenitam.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1186">
+            ¶ Et eodem modo respondetur ad terciam.
+            <lb ed="#S" n="104"/>Sed si illarum duarum rationum maiores intellige
+            <pb ed="#S" n="140-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>rentur formaliter: ipse essent falsae. Non enim est
+            <lb ed="#S" n="2"/>filius formaliter sapiens illo: a quo habet esse
+            <lb ed="#S" n="3"/>sapientem vel esse. Et ad probationem dicitur. quod
+            <lb ed="#S" n="4"/>quamuis sit in deo idem esse et sapere. tamen non oper
+            <lb ed="#S" n="5"/>tet quod vnde est esse originaliter: sit in filio
+            sa<lb ed="#S" n="6" break="no"/>pere formaliter. sed sic est ab eo sapere sicut
+            <lb ed="#S" n="7"/>ab eo est esse.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1210">
+            ¶ Per hoc etiam patet quid
+            di<lb ed="#S" n="8" break="no"/>cendum sit ad confirmationem. quia filius
+            origi<lb ed="#S" n="9" break="no"/>naliter a patre est. et etiam originaliter a
+            pa<lb ed="#S" n="10" break="no"/>tre est sapiens: formaliter non est a patre. quia
+            <lb ed="#S" n="11"/>pater vel paternitas non est forma filii vel
+            <lb ed="#S" n="12"/>proprietas: sed filiatio.
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1224">
+            ¶ Ad quartam. quod filius
+            <lb ed="#S" n="13"/>eodem essentialiter est sapiens quo pater. scilicet
+            di<lb ed="#S" n="14" break="no"/>uina essentia: quae est sapientia communis. sed non
+            <lb ed="#S" n="15"/>eodem formaliter quo pater est formaliter
+            sapi<lb ed="#S" n="16" break="no"/>ens in esse personali: vel in esse suppositi. quia pater
+            <lb ed="#S" n="17"/>sic est formaliter sapiens sapientia ingenita
+          </p>
+          <p xml:id="mdiqss-a3krwu-d1e1237">
+            ¶
+            Ra<lb ed="#S" n="18" break="no"/>tiones post oppositum procedunt similiter
+            di<lb ed="#S" n="19" break="no"/>ctis. Hoc de quaestione
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

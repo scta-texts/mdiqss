@@ -1,0 +1,796 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 17</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 17</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="75-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a33ahc"><!-- l1q17 -->
+        <head xml:id="mdiqss-a33ahc-Hd1e101">Quaestio 17</head>
+        <head xml:id="mdiqss-a33ahc-Hd1e103" type="question-title">Utrum processio temporalis Spiritus Sancti ponat in numerum cum processione aeterna</head>
+        <p xml:id="mdiqss-a33ahc-d1e106">
+          <lb ed="#S" n="48"/>DEcimoseptimo
+          <lb ed="#S" n="49"/>queritur circa dist. xiiii. Utrum
+          pro<lb ed="#S" n="50" break="no"/>cessio temporalis spiritus sancti
+          po<lb ed="#S" n="51" break="no"/>nat in numerum cum processione aeterna? Quaestio
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>supponit: quod spiritui sancto conueniat temporaliter
+          pro<lb ed="#S" n="53" break="no"/>cedere seu mitti. Et quaerit: an haec processio
+          <lb ed="#S" n="54"/>ponat in numerum cum aeterna.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e126">
+          ¶ Contra
+          suppo<lb ed="#S" n="55" break="no"/>situm arguitur sic. Idem est spiritus sancti processioet
+          <lb ed="#S" n="56"/>spiratio. Sed nulla eius spiratio est
+          tempora<lb ed="#S" n="57" break="no"/>lis. igitur nec processio. Maior nota. quia non aliter
+          <lb ed="#S" n="58"/>procedit quam spiretur. et minor videtur de se nota.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e137">
+          <lb ed="#S" n="59"/>¶ Secundo sic. Sicut se habet haec processio
+          spiritus<lb ed="#S" n="60" break="no"/>sancti ad mentem: ita missio flii in carnem. Sed
+          <lb ed="#S" n="61"/>generatio filii propter hoc quia in tempe missus
+          <lb ed="#S" n="62"/>est in carnem: non dicitur temporalis. ergo nec processio
+          <lb ed="#S" n="63"/>spiritus sancti propter temporaliter mitti ad
+          men<lb ed="#S" n="64" break="no"/>tem debet dici temporalis. Maior patet
+          conuenien<lb ed="#S" n="65" break="no"/>ti similitudine: et minor similiter. quia generatio filii est
+          <lb ed="#S" n="66"/>aeterna.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e158">
+          ¶ Confirmatur. Seneratio filii non
+          di<lb ed="#S" n="67" break="no"/>citur temporalis nisi secundum carnem. ergo cum persona spiritus
+          san<lb ed="#S" n="68" break="no"/>cti non assumpsit aliquam humanitatem:
+          proceden<lb ed="#S" n="69" break="no"/>do in mentem. videtur quod sua processio non possit
+          <lb ed="#S" n="70"/>dici temporalis.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e169">
+          ¶ Tercio. spiritus sanctus non caepit
+          <lb ed="#S" n="71"/>esse in tempore. ergo eius processio non erit temporalis.
+          <lb ed="#S" n="72"/>Probatur consequentia. quia spiritus sanctus processione
+          <lb ed="#S" n="73"/>non caepit esse. Antecedens patet. qundim spiritus sanctus est
+          <lb ed="#S" n="74"/>aetemus: ex symbolo. Modo nullum aeternum
+          cae<lb ed="#S" n="75" break="no"/>pit esse in tempore.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e182">
+          ¶ Quarto. Quod est idem cum
+          oen<lb ed="#S" n="76" break="no"/>tia diuina non est temporale. Sed processio
+          <lb ed="#S" n="77"/>spiritus sancti est idencum essentia diuina. ergo non
+          <lb ed="#S" n="78"/>est temporalis. Maior patet. quia essentia est
+          aeter<lb ed="#S" n="79" break="no"/>na. implicat autem eternum esse temporale. Minor
+          <lb ed="#S" n="80"/>patet. quia inter essentiam et processionem
+          spiritus<lb ed="#S" n="81" break="no"/>sancti non est relationis oppositio. ergo est idem
+          <lb ed="#S" n="82"/>cum essentia: per Dama. dicentem. quod in diuinis omnia
+          <lb ed="#S" n="83"/>sunt idem: vbi non interuenit relationis
+          opposi<lb ed="#S" n="84" break="no"/>tio.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e204">
+          ¶ Quinto. per virtutem spiritus sancti procedentem
+          <lb ed="#S" n="85"/>in nos eleuamur super nos. ergo haec processio non
+          <lb ed="#S" n="86"/>debet dici temporalis. Consequentia tenent. quia per nullum
+          <lb ed="#S" n="87"/>temporale videmur eleuari super tempus. Antecedens
+          <lb ed="#S" n="88"/>patet per illud August. in. v. li. de trini. ca. iiii.
+          dicen<lb ed="#S" n="89" break="no"/>tis. Cum aliquod aeternum mente capimus: iam non in
+          <lb ed="#S" n="90"/>hoc mundo sumus.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e220">
+          ¶ Sexto. quia omne tempale
+          <lb ed="#S" n="91"/>videtur esse mutabile. Sed spiritus sanctus seu
+          pro<lb ed="#S" n="92" break="no"/>cessio eius non est mutabilis. ergo nulla processio
+          <lb ed="#S" n="93"/>spiritus sancti est temporalis. Patet maior. quia quod temporale est
+          <lb ed="#S" n="94"/>videtur habere principium et finem. Modo omne tale est
+          <lb ed="#S" n="95"/>mutabile Item mensuratur tempore. et tempus non nisi
+          mu<lb ed="#S" n="96" break="no"/>tabilia mensurat.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e236">
+          ¶ Septio. In quocumque
+          concur<lb ed="#S" n="97" break="no"/>runt duo: in eodem denominatio est a nobiliori
+          acci<lb ed="#S" n="98" break="no"/>pienda. Sed impcessione spiritus sancti in creaturam duo
+          <lb ed="#S" n="99"/>concurrunt scilicet aeternum et temporale. ergo a nobiliori deno
+          <lb ed="#S" n="100"/>minando processio est simpliciter dicenda aeterna
+          <lb ed="#S" n="101"/>Maior est manifesta per philosophum. ii. de anima.
+          volen<lb ed="#S" n="102" break="no"/>tem quod propterea generatio debeat describi per finem.
+          <lb ed="#S" n="103"/>quia finis est inter canas nobilior. Minor patet. quia in
+          <lb ed="#S" n="104"/>processione spiritus scienti in creaturam: est processio
+          doni<pb ed="#S" n="75-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>increati: quod est spiritus sanctus: est quoque aeternum et
+          do<lb ed="#S" n="2" break="no"/>ni creati. scilicet gratiae: quod est temporale
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e263">
+          ¶ Confirmatur
+          <lb ed="#S" n="3"/>Quia sicut se habet simpliciter temporale ad
+          aeter<lb ed="#S" n="4" break="no"/>num. ita se habet simpliciter aeternum ad temporale
+          <lb ed="#S" n="5"/>Sed impossibile est simpliciter temporale aeternaliter
+          <lb ed="#S" n="6"/>procedere. igitur impossibile erit simpliciter
+          aeter<lb ed="#S" n="7" break="no"/>num temporaliter procedere. Cum igitur processio
+          spiritus<lb ed="#S" n="8" break="no"/>sanctu sit simpliciter aeterna impossibile erit eam esse
+          <lb ed="#S" n="9"/>temporalem.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e281">
+          ¶ Secundo loco arguitur pro parte
+          affirmati<lb ed="#S" n="10" break="no"/>ua quaesiti. Omne geminum ponit in numerum Sed
+          <lb ed="#S" n="11"/>secundum magistrum processio spiritus sancti est gemina. ergo.
+          Ma<lb ed="#S" n="12" break="no"/>ior nota est de se. et minor est magistri in listera.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e290">
+          ¶
+          Se<lb ed="#S" n="13" break="no"/>cundo. Quaecumque ordinem habentia habent
+          nu<lb ed="#S" n="14" break="no"/>merum et distinctionem. Sed processio temporalis et
+          aeter<lb ed="#S" n="15" break="no"/>na habent ordinem: ergo habent numerum et distinctio
+          <lb ed="#S" n="16"/>nem. Patet maior. quia ordo non est eiusdem ad se
+          <lb ed="#S" n="17"/>ipsum. Patet minor. nam temporalis processio
+          praesup<lb ed="#S" n="18" break="no"/>ponit aeternam.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e306">
+          ¶ Tercio. plus distant temporale et
+          <lb ed="#S" n="19"/>aeternum quam aeternum et aeternum. Sed certum est quod
+          pro<lb ed="#S" n="20" break="no"/>cessio filii et spiritus sati quae aeternae sunt: faciunt
+          <lb ed="#S" n="21"/>numerum. eo quod sint due processiones. ergo etiam aeterna
+          <lb ed="#S" n="22"/>processio et temporalis eiusdem spiritus sancti facient nu
+          <lb ed="#S" n="23"/>merum.
+        </p>
+        <p xml:id="mdiqss-a33ahc-d1e319">
+          ¶ Sed pro supposito est magister in litera.
+          </p>
+        <p xml:id="mdiqss-a33ahc-d1e321">
+          ¶ Et
+          <lb ed="#S" n="24"/>pro parte negatiua quaesiti arguitur sic. Idem non
+          <lb ed="#S" n="25"/>ponit in numerum proprie cum seipso. Sed temporalis
+          <lb ed="#S" n="26"/>processio spiritus sancti est eadem cum aeterna: vel
+          <lb ed="#S" n="27"/>saltem est idem cum ea: vt solum ratione ab ipsa
+          dif<lb ed="#S" n="28" break="no"/>ferat. igitur etc. Maior patet de se. Minor probatur
+          <lb ed="#S" n="29"/>quia eadem processio spiritus sancti secundum quod terminatur ad
+          ob<lb ed="#S" n="30" break="no"/>iectum aeternum dicitur aeterna. et secundum quod terminatur
+          <lb ed="#S" n="31"/>ad temporale dicitur temporalis.
+          <lb ed="#S" n="32"/>In hac questione
+          <lb ed="#S" n="33"/>iuxta diuisionem in arguendo tactam: erunt duo
+          <lb ed="#S" n="34"/>articuli. In primo videbitur de supposito. In
+          <lb ed="#S" n="35"/>secundo de quaesito.
+        </p>
+        <div xml:id="mdiqss-a33ahc-Dd1e351">
+          <head xml:id="mdiqss-a33ahc-Hd1e353">Articulus 1</head>
+          <p xml:id="mdiqss-a33ahc-d1e355">
+            ¶ Quantum ad primum sciendum est: quod
+            <lb ed="#S" n="36"/>processio in diuinis proprie dicit exitum a principio
+            a<lb ed="#S" n="37" break="no"/>lio a procedente persona. et non oportet quod in quaelibet
+            <lb ed="#S" n="38"/>processione tendatur in aliud a persona procedente. Non
+            <lb ed="#S" n="39"/>enim est necesse quod processio filii in aliquem alium
+            ter<lb ed="#S" n="40" break="no"/>minum tendat a filio producto
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e368">
+            ¶
+            </p>
+          <p xml:id="mdiqss-a33ahc-d1e370">
+            ¶ Secundo notandum
+            <lb ed="#S" n="41"/>quod processio spiritus sancti ex modo suae processionis
+            habe<lb ed="#S" n="42" break="no"/>at: quod in alium terminum tendat. quia vt dictum est
+            pro<lb ed="#S" n="43" break="no"/>cedit per modum amoris. qui de natura sua
+            ten<lb ed="#S" n="44" break="no"/>dit in amatum.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e381">
+            ¶ Tercio notandum. quod quia aeternae
+            pro<lb ed="#S" n="45" break="no"/>cessiones personarum sunt causa et ratio productionis
+            <lb ed="#S" n="46"/>creaturarum. ideo concedendum est: quod sicut generatio filii
+            <lb ed="#S" n="47"/>est ratio productionis creaturae: secundum quodcitur pater in filio omnia
+            <lb ed="#S" n="48"/>fecisse. ita etiam amor patris tendens in filium tanquam in
+            <lb ed="#S" n="49"/>obiectum sit ratio: in qua deus omnem amoris
+            effe<lb ed="#S" n="50" break="no"/>ctum largiatur creaturis. Unde consequenter conceditur
+            <lb ed="#S" n="51"/>quod spiritus sanctus qui est amor quo pater amat filium: etiam
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>est amor quo amat creaturam seu creaturas: eisdem
+            <lb ed="#S" n="53"/>amatis suam elargiendo perfectionem.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e406">
+            ¶ Quarto
+            <lb ed="#S" n="54"/>est notandum ex hoc: quod processio huius amors
+            <lb ed="#S" n="55"/>qui est spiritus sanctus: potest dupliciter considerari.
+            <lb ed="#S" n="56"/>Uno modo tanquam obiectum in quod protenditur. Alio
+            <lb ed="#S" n="57"/>modo vt in subiectum in quo aliquo modo suscipitur: non
+            <lb ed="#S" n="58"/>intelligendo vt forma informans. cum hoc
+            spirituiscon<lb ed="#S" n="59" break="no"/>conuenire non possit. sed quasi ihabitaculum cui
+            ali<lb ed="#S" n="60" break="no"/>quo spaili modo noui doni collatione nouo modo
+            co<lb ed="#S" n="61" break="no"/>existat. ex quo nouo dono noua surgit relatio
+            <lb ed="#S" n="62"/>creaturae ad deum Prima processio termino
+            obie<lb ed="#S" n="63" break="no"/>cto aeternon vocatur aeterna. quia obiectum cuius amor est
+            <lb ed="#S" n="64"/>spiritus sanctus prout procedit a patre in filium et
+            econ<lb ed="#S" n="65" break="no"/>tra est aeternum. et ita consueuit vocari temporalis a
+            sub<lb ed="#S" n="66" break="no"/>iecto tempali cui aduenit.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e437">
+            ¶ Illis praemissis est
+            <lb ed="#S" n="67"/>conclusio responsalis haec. Spirituisancto
+            conue<lb ed="#S" n="68" break="no"/>nit processio temporalis: probatur ex dictis Illa enim
+            <lb ed="#S" n="69"/>processio quae est ad terminum: qui ex tempore esse
+            cae<lb ed="#S" n="70" break="no"/>pit: de bet tempalis dici. Sed spirituisancto
+            conue<lb ed="#S" n="71" break="no"/>nit processio ad terminum: qui ex tempore caepit esse
+            <lb ed="#S" n="72"/>igitur. Maior patet. quia processio a termino a quo ad
+            <lb ed="#S" n="73"/>terminum ad quem: consueuit denominari termino
+            <lb ed="#S" n="74"/>ad quem. quare termino ad quem temporali rationabiliter
+            <lb ed="#S" n="75"/>dicitur essetemporalis. sicut etiam motus et mutationes
+            atermi<lb ed="#S" n="76" break="no"/>no ad quem denominantur: vt tractatur in. iii. et. v.
+            phy<lb ed="#S" n="77" break="no"/>sicorum. Sed minor patet ex tercio et quarto nonbilibus.
+            <lb ed="#S" n="78"/>quia spiritus sanctus procedit a principio spirante: et non
+            <lb ed="#S" n="79"/>solum terminatur in obiectum: sed etiam in obiectum. scilicet in
+            <lb ed="#S" n="80"/>rationalem creaturam: impartiendo illi donum amoris
+            <lb ed="#S" n="81"/>bonitatis dei.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e472">
+            ¶ Sed rationabiliter dubitatur quid
+            <lb ed="#S" n="82"/>sit haec processio temporalis? Ad quod magister dicit in
+            <lb ed="#S" n="83"/>litra: qrgo sit processio a patre et filio: ad sanctificandam
+            <lb ed="#S" n="84"/>creaturam. dist. i. ca. i.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e481">
+            ¶ Ex quibus verbis
+            docto<lb ed="#S" n="85" break="no"/>res nostri magis explicite describendo dicunt sic.
+            <lb ed="#S" n="86"/>Processio temporalis spiritus sancti est progressus
+            amoris<lb ed="#S" n="87" break="no"/>a patre et filio ad creaturam pro sanctificatione
+            crea<lb ed="#S" n="88" break="no"/>turae.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e492">
+            ¶ Ubi progressio ponitur vt genus: caeterae
+            <lb ed="#S" n="89"/>vero particulae loco doeintiarum. Unde quia considerandum
+            <lb ed="#S" n="90"/>est in processione: quis sit terminus a quo fit: et quas
+            <lb ed="#S" n="91"/>terminus ad quem vadit: et quis effectus quem efficit
+            <lb ed="#S" n="92"/>procedendo ideo illa tria tanguntur. Tangitur enim
+            termi<lb ed="#S" n="93" break="no"/>nus a qui: cum dicitur: a patre et filio. terminus vero ad
+            <lb ed="#S" n="94"/>quem subdendo: ad creaturam. Effectus propter quem
+            <lb ed="#S" n="95"/>facit: cum sequitur: pro sanctificatione creaturae
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e510">
+            ¶
+            Di<lb ed="#S" n="96" break="no"/>ces tu: numquid in donoprophetiae progreditur spiritus
+            <lb ed="#S" n="97"/>sanctus. quod in Caipha erat: sine sanctificatione. de
+            <lb ed="#S" n="98"/>quo Joh. xi.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e520">
+            ¶ Secundo. numqua progressio spirituss cint
+            fu<lb ed="#S" n="99" break="no"/>it in creaturam irrationalem scilicet in columbam: quae apparuit
+            <lb ed="#S" n="100"/>super christum baptizatum. de quae Mat. iii. Et in
+            <lb ed="#S" n="101"/>nube obumbrante in domini tranffiguratione: de quae
+            <lb ed="#S" n="102"/>Mat. xvii. Et quomodo haec fuerunt
+            sanctisi<lb ed="#S" n="103" break="no"/>cata?
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e533">
+            ¶ Tercio: nonne super christum progressio
+            <lb ed="#S" n="104"/>spiritus sancti fuit: quem protunc non sanctificauit
+            <pb ed="#S" n="76-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>eum ab initio plenus fuerit sanctitate. Ioh. i:
+            <lb ed="#S" n="2"/>Plenum gratia etc.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e546">
+            ¶ Quarto in nube in
+            lin<lb ed="#S" n="3" break="no"/>guis igneis etc. Quinto. Nonne
+            sanctifica<lb ed="#S" n="4" break="no"/>tio creaturae est effectus totius trinitatis.
+            quo<lb ed="#S" n="5" break="no"/>modo ergo ex ascriptione appropriatur
+            spi<lb ed="#S" n="6" break="no"/>ritui sancto
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e557">
+            ¶ Ad has respon. Primo ad
+            pri<lb ed="#S" n="7" break="no"/>mam. Licet dona gratis data non facientia
+            ani<lb ed="#S" n="8" break="no"/>mam gratam deo: dentur per spiritum sanctum. tamen in eorum
+            col<lb ed="#S" n="9" break="no"/>latione spiritus sanctus dicitur procedere proprie ad
+            cre<lb ed="#S" n="10" break="no"/>aturam. eo quod amorem gratum facientem in eis non
+            <lb ed="#S" n="11"/>operetur. Unde beatus Aug. xv. de tri. dicit. Cum spiritus
+            <lb ed="#S" n="12"/>sanctus temporaliter datur: accendit mentem in
+            dilecti<lb ed="#S" n="13" break="no"/>onem dei et proximi. Et Sap. i. Spiritus
+            disci<lb ed="#S" n="14" break="no"/>plinae effugiet fictum.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e577">
+            ¶ Et ideo dicatur.
+            Cai<lb ed="#S" n="15" break="no"/>phas per spiritum sanctum prophetauit suo modo
+            <lb ed="#S" n="16"/>Spiritus tamen sanctus ei missus non erat: eo quod
+            do<lb ed="#S" n="17" break="no"/>num prophetiae potest dari: et stare absque gratia
+            gra<lb ed="#S" n="18" break="no"/>tum faciente.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e588">
+            ¶ Ad secundum et quartum. quod in illis. scilicet
+            <lb ed="#S" n="19"/>columba: nube et linguis igneis: non fuit spiritus
+            <lb ed="#S" n="20"/>sanctus nisi vt in signo. ideoque non fuit
+            proces<lb ed="#S" n="21" break="no"/>sio temporalis spiritus sancti. Illae enim substantiae erant non
+            <lb ed="#S" n="22"/>susceptiuae sanctificationis: sed significabant
+            <lb ed="#S" n="23"/>sanctificationem super christum: quae datur in
+            ba<lb ed="#S" n="24" break="no"/>ptismate: super apostolos in monte: quae erit
+            <lb ed="#S" n="25"/>in aeterna quiete. Et in linguis igneis: quae
+            <lb ed="#S" n="26"/>erat in apostolis pro infidelium conuersione.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e609">
+            <lb ed="#S" n="27"/>¶ Unde quemadmodum vocalis doctrina est in
+            <lb ed="#S" n="28"/>verbis doctoris vt in signis. et in mente
+            disci<lb ed="#S" n="29" break="no"/>puli vt in eo quod vere docetur. ita spiritus sanctus
+            <lb ed="#S" n="30"/>erat in his vt in signis: et non tanquam in subie
+            <lb ed="#S" n="31"/>ctis ad quae processit per inhabitationem
+            san<lb ed="#S" n="32" break="no"/>ctificationis. sed sic est in animabus quas deo
+            <lb ed="#S" n="33"/>facit gratas.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e627">
+            ¶ Ad tercium. quod a principio cres.
+            <lb ed="#S" n="34"/>tionis animae christi fuit progressio temporalis
+            <lb ed="#S" n="35"/>spiritus sancti: non ad mensuram in ipsam: per quam
+            <lb ed="#S" n="36"/>plene sanctificata: et aeternaliter in
+            sanctifi<lb ed="#S" n="37" break="no"/>catione conseruata
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e638">
+            ¶ Columba autem quae in
+            baptis<lb ed="#S" n="38" break="no"/>mo super eum apparuit: signum fuit sanctitatis
+            <lb ed="#S" n="39"/>christifidelibus in baptismo conferendae. Et
+            requi<lb ed="#S" n="40" break="no"/>euit super christum: eo quod ab ipso est omnis
+            sancti<lb ed="#S" n="41" break="no"/>ficatio
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e649">
+            ¶ Ad quartum patuit cum ad secundum
+            respion<lb ed="#S" n="42" break="no"/>debatur paulo antea.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e654">
+            ¶ Ad quintum. quamuis samn
+            <lb ed="#S" n="43"/>ctificatio creaturae sit opus totius trinitatis: quaa
+            <lb ed="#S" n="44"/>tamen est opus totius clementiae summae et bonitatis
+            <lb ed="#S" n="45"/>ideo spiritui sancto cui bonitas appropriatur:
+            <lb ed="#S" n="46"/>attribuitur. eo quod amor sit patris et filii.
+            ideo<lb ed="#S" n="47" break="no"/>que eidem amori appropriatur.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e667">
+            ¶ Uel potest
+            di<lb ed="#S" n="48" break="no"/>ci. quod in diffinitione sanctificatio non solum
+            spi<lb ed="#S" n="49" break="no"/>rituisancto ascribitur: cum praemittatur in
+            princi<lb ed="#S" n="50" break="no"/>pio: quod sit progressio a patre et filio. et ex
+            consequen<lb ed="#S" n="51" break="no"/>ti cum ab eis incipiat haec progressio
+            amoro<lb ed="#S" n="52" break="no"/>sa: includitur quod ab eis sanctificara sit creatu
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e681">
+            <lb ed="#S" n="53"/>¶ Et haec de primo articulo
+          </p>
+        </div>
+        <div xml:id="mdiqss-a33ahc-Dd1e687">
+          <head xml:id="mdiqss-a33ahc-Hd1e689">Articulus 2</head>
+          <head xml:id="mdiqss-a33ahc-Hd1e691" type="question-title">Utrum processio temporalis Spiritus Sancti et aeterna numerum ponant</head>
+          <p xml:id="mdiqss-a33ahc-d1e694">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>Quantum ad
+            secun<lb ed="#S" n="55" break="no"/>dum articulum notandum. quod quaerere vtrum processio
+            <lb ed="#S" n="56"/>tempalis spiritus sancti et aeterna numerum ponant. est
+            tan<lb ed="#S" n="57" break="no"/>tum quaerere: vtrum sint duae distindae processiones
+            <lb ed="#S" n="58"/>vetr solum vna. Si enim no nisi vna fuerit:
+            nu<lb ed="#S" n="59" break="no"/>merum non faciunt. cum vnum et vnum non sit
+            nu<lb ed="#S" n="60" break="no"/>merus proprie dictus.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e714">
+            ¶ Secundo est
+            notan<lb ed="#S" n="61" break="no"/>dum. quod processio spiritus sancti. scilicet amoris: quo
+            <lb ed="#S" n="62"/>pater amat filium: et econtra. est etiam genera
+            <lb ed="#S" n="63"/>lis ratio amoris: in quo amore pater omnem
+            <lb ed="#S" n="64"/>amorem gratuitum creaturae largitur. vt dictum
+            <lb ed="#S" n="65"/>fuit in tercio notabili.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e727">
+            ¶ Et ideo processio
+            <lb ed="#S" n="66"/>spiritus sancti ad creaturam quae vocatur temporalis:
+            praesup<lb ed="#S" n="67" break="no"/>ponit processionem amoris aeternam: qua
+            spiritus<lb ed="#S" n="68" break="no"/>sanctus procedit a patre vt amor filii. et a
+            <lb ed="#S" n="69"/>filio vt amor patris. Et addit: super ipsam
+            con<lb ed="#S" n="70" break="no"/>notationem missionis: a patre et filio ad
+            sancti<lb ed="#S" n="71" break="no"/>ficationem creaturae. vt patet ex processionis temporalis dit
+            <lb ed="#S" n="72"/>finitione.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e746">
+            ¶ Ex quo sequitur. quod in re est non nisi
+            <lb ed="#S" n="73"/>vna processio. quae aeterna est respectu obiecti. et
+            <lb ed="#S" n="74"/>temporalis respectu subiecti: in quo recipitur per
+            mo<lb ed="#S" n="75" break="no"/>dum habitaculi. vel quod sanctificat per
+            collati<lb ed="#S" n="76" break="no"/>one gratiae.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e757">
+            ¶ Quibus praemissis erit conclusio
+            <lb ed="#S" n="77"/>responsalis haec. Quiad processio temporalis spiritus sancti
+            <lb ed="#S" n="78"/>proprie non ponit in numerum: cum sua processione
+            <lb ed="#S" n="79"/>aeterna. Probatur ex dictis. Idem enim cum seipso
+            <lb ed="#S" n="80"/>non proprie in numerum ponit. Sed praecessio temporalis amo
+            <lb ed="#S" n="81"/>ris <sic>saeu</sic> spiritus sancti est eadem cum eius aeterna
+            proces<lb ed="#S" n="82" break="no"/>sione. Maior de se nota est. Minor probatur ex
+            <lb ed="#S" n="83"/>secundo notabili. quia eadem processio amoris
+            in<lb ed="#S" n="84" break="no"/>quantum est in obiectum aeternum: nominatur aeterna. Inquam
+            <lb ed="#S" n="85"/>tum vero est in subiectum sanctificandum dicitur
+            tempa<lb ed="#S" n="86" break="no"/>lis. Eodem namnque amore procedente pater diligit
+            <lb ed="#S" n="87"/>filium. et sanctificat creaturam.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e786">
+            ¶ Forte arguetur
+            <lb ed="#S" n="88"/>ex probatione conclusionis eius oppositum. Omne
+            <lb ed="#S" n="89"/>illud facit numerum quod est per modum processionis
+            <lb ed="#S" n="90"/>vel mutationis ad diuersos terminos: etiam
+            <lb ed="#S" n="91"/>genere: aut plus quam genere differentes. Sed
+            <lb ed="#S" n="92"/>ita est de processione temporali et aeter na. igitur etc.
+            Ma<lb ed="#S" n="93" break="no"/>ior patet. quia motus et processiones distinguuntur
+            <lb ed="#S" n="94"/>suis terminis. v. physicorum. Identitas enim
+            ter<lb ed="#S" n="95" break="no"/>mini requiritur ad identitatem motus. Minor patet.
+            <lb ed="#S" n="96"/>quia creatura ad quam terminatur processio temporalis:
+            <lb ed="#S" n="97"/>et filius ad quem aeterna: differunt plus quam
+            gene<lb ed="#S" n="98" break="no"/>re. cum sinnt sicut corruptibile et
+            incorruptibi<lb ed="#S" n="99" break="no"/>le: quae differunt plus quam genere. vt dicit
+            commen<lb ed="#S" n="100" break="no"/>tator. x. metaphy.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e817">
+            ¶ Ad istud facile respondetur:
+            <lb ed="#S" n="101"/>praemisso euidentiori intellectu veritatis
+            conclusi<lb ed="#S" n="102" break="no"/>onis. Nam processio aeterna spiritus sancti dicitur inquantum
+            <lb ed="#S" n="103"/>est amor communis patris in filium: et econtra. vt
+            <lb ed="#S" n="104"/>supra dictum est. Et temporalis dicitur inquantum pater
+            <pb ed="#S" n="76-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>et filius ulo amore procedente grtificant creaturam
+            <lb ed="#S" n="2"/>Modo certum est quod hoc amor vel haec processio non
+            <lb ed="#S" n="3"/>ex hoc est alia et alia: quod per eam pater amcat filium: et
+            cre<lb ed="#S" n="4" break="no"/>aturam facit gratam. sicut etiam in creaturis eadem
+            <lb ed="#S" n="5"/>dilectione diligit quis amicum: et facit conuenientia
+            <lb ed="#S" n="6"/>eidem. puta quae eidem amico conueniunt. Sic pater
+            <lb ed="#S" n="7"/>immensa processione spiritus sancti diligit filium
+            ob<lb ed="#S" n="8" break="no"/>iectum amabile infinite. et facit quae conueniunt
+            fi<lb ed="#S" n="9" break="no"/>lio ei dilecto. scilicet creaturas santas: libere et
+            gratui<lb ed="#S" n="10" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e854">
+            ¶ Per hoc ad formam rationis. negetur maior: nisi
+            <lb ed="#S" n="11"/>diceres inordinatos. non enim est alius motus qui
+            va<lb ed="#S" n="12" break="no"/>dit ad medium: per quod est motus. et qui vadit ad
+            vl<lb ed="#S" n="13" break="no"/>timum terminum motus. Nec est alia pauperis
+            sub<lb ed="#S" n="14" break="no"/>uentio: cum quis elemosynam dederit propter deum et
+            <lb ed="#S" n="15"/>propter pauperem. sed vna est atque eadem.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e867">
+            ¶ Ita quo
+            <lb ed="#S" n="16"/>que est idem amor: quo pater diligit filium et quo
+            cre<lb ed="#S" n="17" break="no"/>aturam gratificat. est enim processio spiritu s
+            sancti<lb ed="#S" n="18" break="no"/>immutabiliter a patre in filium: et econtra. Et
+            <lb ed="#S" n="19"/>eadem est gratuite vel libere in creaturam: et ita
+            <lb ed="#S" n="20"/>etiam temporalis dicta est a termino qui per caua
+            pro<lb ed="#S" n="21" break="no"/>ducitur in creatura. scilicet gratia gratificans.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e884">
+            ¶ Sed
+            di<lb ed="#S" n="22" break="no"/>ces. quis ordo est inter hos terminos. non enim pro
+            <lb ed="#S" n="23"/>pater temporalem est processio aeterna. neque propter
+            <lb ed="#S" n="24"/>aeternam ipsa temporalis. cum ipsa praesupponat aeternam
+            <lb ed="#S" n="25"/>vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e895">
+            ¶ Ad hoc respondetur. quod hic non sit
+            <lb ed="#S" n="26"/>ordo causarum subordinatarum. cum diuinorum
+            <lb ed="#S" n="27"/>non sint causae. Est tamen talis ordo. quod pater
+            <lb ed="#S" n="28"/>immutabiliter amat filium amore procedente
+            <lb ed="#S" n="29"/>sed gratuite ac libere pater et filius ex innata
+            sibibo<lb ed="#S" n="30" break="no"/>nitate: eodem amore gratificant creaturam.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e908">
+            <lb ed="#S" n="31"/>¶ Et primo modo processio illius amoris est aetna:
+            <lb ed="#S" n="32"/>et in personas a quibus procedit vt in obiectum.
+            <lb ed="#S" n="33"/>Secundo modo est temporalis. quia amorem causat in
+            crea<lb ed="#S" n="34" break="no"/>turis quas gratificat. et primum praecedens secundum
+            na<lb ed="#S" n="35" break="no"/>turali ordine cognoscendi: et ordine essendi
+            ter<lb ed="#S" n="36" break="no"/>minum productum. quia amorem productum in creatura
+            <lb ed="#S" n="37"/>praecedit producens aeternus atque procedens
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e926">
+            ¶ Ad
+            <lb ed="#S" n="38"/>hoc autem quod dices: de temporali et aeterna
+            processi<lb ed="#S" n="39" break="no"/>one quod differant genere. R. quod temporale intrinsece
+            <lb ed="#S" n="40"/>nequit esse idem cum aeterno. Modo sic processio
+            spi<lb ed="#S" n="41" break="no"/>ritussccti non est tmpalis: sed aeterna. quia est spiritus
+            san<lb ed="#S" n="42" break="no"/>ctus: sed temporale denominatione extrinseca. scilicet quod
+            pro<lb ed="#S" n="43" break="no"/>cedit ad rem temporalem: vel facit gratiam gratum
+            facien<lb ed="#S" n="44" break="no"/>tem in creatura quae est in tempore. hoc non differt a
+            pro<lb ed="#S" n="45" break="no"/>cessione aeterna. quia huiusmodi processio sic faciens
+            <lb ed="#S" n="46"/>est idem spiritus sanctus. Hoc de secundo articulo.
+            <lb ed="#S" n="47"/>His praemissis respondetur ad rationes.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e950">
+            ¶ Ad primam
+            fa<lb ed="#S" n="48" break="no"/>ctam contra suppositum: negando consequentiam. quia licet
+            spi<lb ed="#S" n="49" break="no"/>ratio in re sit processio: spiratio tamen magis
+            con<lb ed="#S" n="50" break="no"/>notat terminum a quo. et ideo omnis spiratio dicitur
+            aec<lb ed="#S" n="51" break="no"/>na. eo quod personae spirantes sintaeterne: et
+            spirentaetur<lb ed="#S" n="52" break="no"/>naliter.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e963">
+            ¶ Alioe modo connotat processio. quia magiusr
+            <lb ed="#S" n="53"/>dicitur a termino ad quem. qui si fuerit aeternus:
+            pro<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>cessio dicetur aeterna. vt processio in obiectum. scilicet
+            <lb ed="#S" n="55"/>patris in filium: et ecounnua filii in patrem.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e974">
+            ¶ Si vero
+            tempora<lb ed="#S" n="56" break="no"/>lis: processio temporalis dicetur. vt in sanctificatione
+            crea<lb ed="#S" n="57" break="no"/>turae quam facit spiritus sanctus: procedendo a patre et
+            fi<lb ed="#S" n="58" break="no"/>lio.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e983">
+            ¶ Sed replicatur contra solutionem.
+            demonstran<lb ed="#S" n="59" break="no"/>do ad intellectum spirationem: sic dicendo. hoc
+            <lb ed="#S" n="60"/>non est temporale. quia hoc est spiratio. et hoc est omnis
+            proces<lb ed="#S" n="61" break="no"/>sio spiritus sancti. ergo nulla processio spiritus sancti
+            <lb ed="#S" n="62"/>temporalis.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e994">
+            ¶ Respondetur. distinguendo maiorem. quia
+            li<lb ed="#S" n="63" break="no"/>hoc potest demonstrare processionem in ordine ad
+            termi<lb ed="#S" n="64" break="no"/>num a quo. et sic conceditur maior. et in eodem sensu
+            <lb ed="#S" n="65"/>conclusio: quod nulla processio spiritus sancti est temporalis
+            <lb ed="#S" n="66"/>in ordine ad terminum a quo.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1005">
+            ¶ Alio modo li hoc
+            <lb ed="#S" n="67"/>potest demonstrare rem quae est processio in
+            or<lb ed="#S" n="68" break="no"/>dine ad terminum ad quem. Et hoc iterum
+            du<lb ed="#S" n="69" break="no"/>pliciter: vt dictum est. Quia vel respectu
+            ter<lb ed="#S" n="70" break="no"/>mini aeterni: in quem est vtin obiectum. et sic adhuc
+            <lb ed="#S" n="71"/>conclusio in eodem sensu est vera: quod nulla
+            proces<lb ed="#S" n="72" break="no"/>sio spiritus setin sit temporalis in ordine ad terminum
+            <lb ed="#S" n="73"/>ad quem est vt in obiectum principale amoris.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1023">
+            <lb ed="#S" n="74"/>¶ Uel respectu terminitporalis ad quem est. et sic
+            <lb ed="#S" n="75"/>negetur maior. immo hoc est temporale respectu
+            il<lb ed="#S" n="76" break="no"/>lius termini.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1032">
+            ¶ Et si queratur: an in eodem sensu
+            <lb ed="#S" n="77"/>possit concedi quod spiratio sit temporalis in
+            ordi<lb ed="#S" n="78" break="no"/>ne scilicet ad terminum ad quem temporalem?
+            Respon<lb ed="#S" n="79" break="no"/>detur. quod modus communis loquendi
+            docto<lb ed="#S" n="80" break="no"/>rum: non admittit illum loquendi modum. eo quod
+            spi<lb ed="#S" n="81" break="no"/>ratio dicat principium (vt dictum est)a quo
+            spi<lb ed="#S" n="82" break="no"/>ratur spiritus sanctus. ne credatur fortassis quod
+            spiri<lb ed="#S" n="83" break="no"/>tussanctus sit creatura. et habuisse initium.
+            <lb ed="#S" n="84"/>vt quidam infideles voluerunt.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1053">
+            ¶ Unde
+            vlti<lb ed="#S" n="85" break="no"/>mate dicatur. quod intrinsece et quo ad id quod er
+            <lb ed="#S" n="86"/>nulla processio spiritus sancti est temporalis: si.
+            <lb ed="#S" n="87"/>cut argumentum concludit. nominatur tamen
+            extrin<lb ed="#S" n="88" break="no"/>sece temporalis respectu termini ad quem est: qua
+            <lb ed="#S" n="89"/>temporalis est. et quem spiritus sanctus ex tempore producit.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1066">
+            <lb ed="#S" n="90"/>¶ Ad secundum. quod filius natus est in tempore secundum
+            car<lb ed="#S" n="91" break="no"/>nem. et quod duplex sit natiuitas filii: scilicet
+            tem<lb ed="#S" n="92" break="no"/>poralis ex matre: et aeterna ex patre. et ideo
+            <lb ed="#S" n="93"/>minor est falsa. Quod autem generatio eius dicatur
+            <lb ed="#S" n="94"/>aeterna quae est ex patre: hoc non repugnat ei quod
+            ge<lb ed="#S" n="95" break="no"/>nitus est in tempore ex matre. Scriptum est enim. Cum
+            <lb ed="#S" n="96"/>venit plenitudo temporis: misit deus filium suum
+            <lb ed="#S" n="97"/>natum ex muliere etc. ad Gala. iiii.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1086">
+            ¶ Ad
+            con<lb ed="#S" n="98" break="no"/>firmationem: negando assumptum. quia etiam
+            conci<lb ed="#S" n="99" break="no"/>pitur filius mente. et generatur ex tempore in anima.
+            <lb ed="#S" n="100"/>Unde beatus Bern. dicit. quod beata virgo
+            pri<lb ed="#S" n="101" break="no"/>us concepit dei filium mente quam ventre.
+            Im<lb ed="#S" n="102" break="no"/>mo et secundum hoc ipse filius dicitur tempaliter genirus
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1099">
+            <lb ed="#S" n="103"/>¶ Hoc idem dicit quaedam glo. superillud Mat.
+            <lb ed="#S" n="104"/>thei. xii. Quicumque fecerit voluntatem patris
+            <lb ed="#S" n="105"/>mei etc. ipse meus frater: soror et mater est.
+            ma<lb ed="#S" n="106" break="no"/>ter inquam generando eum sancta doctrinam
+            <pb ed="#S" n="77-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>vel boruis exemplis in mentibus aliorum.
+            <lb ed="#S" n="2"/>Immio filius sicut temporaliter genitus dicitur spiritus
+            <lb ed="#S" n="3"/>salutis.. Iuxta illud Esa. xxvi. Atimore tuo
+            <lb ed="#S" n="4"/>concepirmus: et parturiuimus spiritum salutis.
+            <lb ed="#S" n="5"/>Et apostolus ad Galis. iiii. Filioli mei quos iterum
+            <lb ed="#S" n="6"/>parturio: donec formetur christus in vobis: et
+            <lb ed="#S" n="7"/>genereetur in mentibus vestris.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1130">
+            ¶ Ad tercium
+            <lb ed="#S" n="8"/>negando consequentiam. Et ad probationem quod spiritus
+            <lb ed="#S" n="9"/>sanctus resua processione caepit id est accepit esse:
+            pro<lb ed="#S" n="10" break="no"/>ut est aeterna: et non prout temporalis.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1139">
+            ¶ Uel potest
+            <lb ed="#S" n="11"/>dici: quod licet spiritus sanctus sit simpliciter aeternus:
+            <lb ed="#S" n="12"/>sua tamen temporali processione aliquo modo
+            <lb ed="#S" n="13"/>denominabilis: est capiens vel incipiens esse in
+            <lb ed="#S" n="14"/>tempore: per nouum modum essendi in creatura quam
+            <lb ed="#S" n="15"/>sanctifficat. qui modus est omnimode absque
+            <lb ed="#S" n="16"/>mutatcione sui. sed fit per gratiam quam in
+            crea<lb ed="#S" n="17" break="no"/>tura facit: ratione cuius noua relatione
+            refer<lb ed="#S" n="18" break="no"/>tur ad i spiritum sanctum. quia filius est adoptious
+            <lb ed="#S" n="19"/>dei vel spiritus sancti. et antea non erat nisi filius
+            <lb ed="#S" n="20"/>irae: vt ddicit apostolus. Quicunque spiritu dei aguntur
+            <lb ed="#S" n="21"/>hi filii et dei sunt. non tamen quod aliqua noua
+            rela<lb ed="#S" n="22" break="no"/>tio intrinsece fiat in spiritu sancto: neque
+            muta<lb ed="#S" n="23" break="no"/>tio. Sed in creatura est mutatio: et noua res
+            <lb ed="#S" n="24"/>in proposito. In spiritu autem sancto ex hoc
+            no<lb ed="#S" n="25" break="no"/>ua fit denominatio ab illa. quia fit pater
+            ado<lb ed="#S" n="26" break="no"/>ptiuusm ipsius creaturae.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1177">
+            ¶ Ad quartum
+            nege<lb ed="#S" n="27" break="no"/>tur maiior. licet enim essentia idem sit quod
+            proces<lb ed="#S" n="28" break="no"/>sio. propter diuersam tamen connotationem aliquid
+            <lb ed="#S" n="29"/>potest dicci de processione: quod non potest de essentia
+            <lb ed="#S" n="30"/>dici. vtt quod essentia non procedit: neque mittitur. sed
+            <lb ed="#S" n="31"/>spiritus sanctus procedit et mittitur. sicet spiritus sanctus
+            di<lb ed="#S" n="32" break="no"/>citur proccedere temporaliter in creaturam. quam in tempore
+            <lb ed="#S" n="33"/>sanctifiicat. licet essentia non dicatur sic temporalis.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1195">
+            <lb ed="#S" n="34"/>¶ Et si i instetur expositorie. soluatur sicut in prima
+            <lb ed="#S" n="35"/>ratione solluebatur per distinctionem.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1202">
+            ¶ Ad quintum
+            <lb ed="#S" n="36"/>dicit Bonauem. quod temporale dicitur vno modo quod
+            <lb ed="#S" n="37"/>babet initium: variationem et actum in tempore. Alio
+            <lb ed="#S" n="38"/>modo quod quamuis initium habet in tempore: non tamen esse
+            <lb ed="#S" n="39"/>tialem vaariationem: vt caelum vel anima hominis.
+            Ter<lb ed="#S" n="40" break="no"/>cio modo et quod initium habet in tempoe: sed actum
+            <lb ed="#S" n="41"/>extra teempus. Et nullo istorum modorum
+            pro<lb ed="#S" n="42" break="no"/>cessio spiriritus sancti in se dicitur temporalis. eo quod sit sine
+            <lb ed="#S" n="43"/>initio: et et in se aeterna. Sed in ordine ad
+            ter<lb ed="#S" n="44" break="no"/>minn: sccilicet sanctificationis actum quem facit
+            <lb ed="#S" n="45"/>in creatura: primo modo non est in tempe: scilicet quia
+            <lb ed="#S" n="46"/>ille actus non proprie variatur in tempe. cum
+            <lb ed="#S" n="47"/>sit immediate a deo gratia siue charitas. Sed
+            <lb ed="#S" n="48"/>tercio modo gratia habet initium in tempe: et
+            <lb ed="#S" n="49"/>actum exxtra tempus. eo quod actus charitatis
+            <lb ed="#S" n="50"/>saltem obs iectiue quo ad deum est super illud quod
+            <lb ed="#S" n="51"/>est extrar tempus.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1239">
+            ¶ Aliter dicitur et facilius.
+            <lb ed="#S" n="52"/>quod proceessus temporalis spiritus sancti non eleuar nos
+            <lb ed="#S" n="53"/>extra tempus proprie: quandiunos sinit in
+            sta<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tu viatorum. Et ad auctoritatem beati
+            Augu<lb ed="#S" n="55" break="no"/>stini dicatur. quod vult: quod cum spiritus sanctus ad nos
+            <lb ed="#S" n="56"/>mittitur per gratiam suam: non sumus in hoc mundo
+            <lb ed="#S" n="57"/>per conformitatem vite.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1256">
+            ¶ Ad sextum: negetur maior
+            <lb ed="#S" n="58"/>capiendo temporale respectn termini quem facit. quam
+            <lb ed="#S" n="59"/>uis enim omne temporale sit mutabile: et
+            termi<lb ed="#S" n="60" break="no"/>nus quem facit in creaturam sit temporalis
+            proces<lb ed="#S" n="61" break="no"/>sio spiritus sancti. non tamen ipsa processio est
+            <lb ed="#S" n="62"/>mutabilis. quia intrinsece non est temporalis: sed
+            so<lb ed="#S" n="63" break="no"/>lum in ordine ad terminum.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1272">
+            ¶ Et ad
+            proba<lb ed="#S" n="64" break="no"/>tionem quando dicis. temporale videtur habere principium
+            <lb ed="#S" n="65"/>et finem. Respondetur quod hoc de eo sit verum: quod
+            intrin<lb ed="#S" n="66" break="no"/>sece fuerit temporale. modo huiusmodi non est processio
+            <lb ed="#S" n="67"/>spiritus sancti.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1284">
+            ¶ Ad septimum respondetur. quod non semper a
+            <lb ed="#S" n="68"/>digniori fiat denominatio. Dicitur enim
+            hypothe<lb ed="#S" n="69" break="no"/>tica copulatiua contingens: dum altera ipsius pars
+            <lb ed="#S" n="70"/>principalis contingens fuerit: similiter et falsa
+            <lb ed="#S" n="71"/>si altera ipsius pars principalis sit falsa.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1295">
+            ¶ Et ad
+            <lb ed="#S" n="72"/>philosophum volentem: quod a fine quia dignior est: debeat
+            <lb ed="#S" n="73"/>fieri denominatio siue descriptio gener ationis.
+            <lb ed="#S" n="74"/>Et in aliis dicatur. quod loquatur de his: que
+            habi<lb ed="#S" n="75" break="no"/>tudinem habent et ordinem de per se ordinantum in
+            <lb ed="#S" n="76"/>finem. Huiusmodi enim omnia ab illo fine denomi
+            <lb ed="#S" n="77"/>nantur. non autem ita est in omnibus. Et in
+            proposi<lb ed="#S" n="78" break="no"/>to processio spiritus sancti aeterna non de per se
+            or<lb ed="#S" n="79" break="no"/>dinatur ad temporalem. sed lidere et ex gratia. ergo
+            <lb ed="#S" n="80"/>non denominatur a temporali secundum se Nec tempalis
+            <lb ed="#S" n="81"/>ordinatur ad eam inquantum aeterna est talis.
+            Im<lb ed="#S" n="82" break="no"/>mo est ea posterior. ergo nequit dici aeterna.
+            <lb ed="#S" n="83"/>Sed quia terminus eius est imperfectus. scilicet temporalis.
+            <lb ed="#S" n="84"/>ideo vt ab imperfectiori denominatio fit.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1326">
+            ¶ Uel
+            <lb ed="#S" n="85"/>breuius dicatur. quod dicatur temporalis processio
+            spiritus<lb ed="#S" n="86" break="no"/>sancti: vt cognoscamus processionem eius esse ad
+            <lb ed="#S" n="87"/>duo. scilicet in obiectum cuius est amor et in subiectum
+            <lb ed="#S" n="88"/>quod facit amore. Ergo ratione maioris expressio
+            <lb ed="#S" n="89"/>nis sententiae et clarioris a temporali ad quod
+            mit<lb ed="#S" n="90" break="no"/>titur: dicitur eius processio temporalis.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1342">
+            ¶ Ad
+            confirmati<lb ed="#S" n="91" break="no"/>onem: licet comparatio vera sit: comparatione rerum inter
+            <lb ed="#S" n="92"/>sepenes id quod sunt intrinsece. denominatione
+            <lb ed="#S" n="93"/>tamen extrinseca non oportet quod sic se habeat
+            tempora<lb ed="#S" n="94" break="no"/>le ad aeternum: vt aeternum se habet ad temporale. Nam
+            <lb ed="#S" n="95"/>temporale nullo modo potest coaptari et coexistere
+            aeter<lb ed="#S" n="96" break="no"/>no: quamuis aetnum bene coexistit temporali. et ergo ab
+            effe<lb ed="#S" n="97" break="no"/>ctu quem temporaliter facit in re ad quam venit: tempale
+            <lb ed="#S" n="98"/>potest dici.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1362">
+            ¶ Ad rationes factas contra quaesitum. Ad primam
+            <lb ed="#S" n="99"/>magister non vult quod sit gemina processio. sed quod duobus
+            <lb ed="#S" n="100"/>nominibus nominetur a duplici termino suo vt dictum est
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1369">
+            <lb ed="#S" n="101"/>¶ Ad. ii. quod in re processio temporalis et aeterna nullum habet
+            <lb ed="#S" n="102"/>ordinem: cum sint simpliciter idem. Et ad probationem
+            il<lb ed="#S" n="103" break="no"/>lius dicatur. quod processio tempalis in re non praesupponit
+            <lb ed="#S" n="104"/>aeternam. sed in conceptu: puta secundum nostrum modum
+            conci<lb ed="#S" n="105" break="no"/>piendi: posterior estconceptus processionis temporalis. quia
+            <lb ed="#S" n="106"/>magis compositus quam conceptus processionis aeternae
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1386">
+            ¶ Ii
+            <pb ed="#S" n="77-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>nii. vt in rae non est prior homo: quam homo risibilis sed
+            <lb ed="#S" n="2"/>conceptus hominis prior est quam conceptus hominis
+            <lb ed="#S" n="3"/>risibilis.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1399">
+            ¶ Ad tercium. conceditur de his: quorum
+            al<lb ed="#S" n="4" break="no"/>terum internsece aeternum fuerit: et reliquum temporale. quod
+            <lb ed="#S" n="5"/>plus distent: quam duae processiones. Sed si aliquod
+            intrn<lb ed="#S" n="6" break="no"/>sece sit aeternum: et vocetur temporale externseca
+            denomina<lb ed="#S" n="7" break="no"/>tione. vt i proposito est processio spiritus sancti. non
+            <lb ed="#S" n="8"/>oportet quod illud propter talem habitudinem externse
+            <lb ed="#S" n="9"/>ca dicatur magis differre a seipso quam duae
+            proces<lb ed="#S" n="10" break="no"/>siones aeternae.
+          </p>
+          <p xml:id="mdiqss-a33ahc-d1e1417">
+            ¶ Illa quae ad oppositum fiunt seu
+            ar<lb ed="#S" n="11" break="no"/>guta sunt pro dictis sunt. Haec de questione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Quaestio 14</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Quaestio 14</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="592-v"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b31kvi"><!-- l4q14 -->
+        <head xml:id="mdiqss-b31kvi-Hd1e101">Quaestio 14</head>
+        <head xml:id="mdiqss-b31kvi-Hd1e103" type="question-title">Utrum damnati videant gloriam beatorum</head>
+        <p xml:id="mdiqss-b31kvi-d1e106">
+          <lb ed="#S" n="58"/>DUbium breue
+          <lb ed="#S" n="59"/>pro fine faciendo est tale. Utrum
+          <lb ed="#S" n="60"/>damnati videant gloriam beatorum?
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e115">
+          <lb ed="#S" n="61"/>¶ Arguitur quod non. quia in inferno
+          <lb ed="#S" n="62"/>non est lumen. ergo nec visio. tenet consequentia. quia nequit
+          <lb ed="#S" n="63"/>esse visio nisi cum lumine. Antecedens patet. quia in inferno
+          <lb ed="#S" n="64"/>sunt tenebrae exteriores. quas vocat magistrin litera
+          <lb ed="#S" n="65"/>dis. vltima omnimodam exclusionem a lumine
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e128">
+          <lb ed="#S" n="66"/>¶ Secundo dannati non vident beatos videre
+          di<lb ed="#S" n="67" break="no"/>uinam essentiam. ergo non videnteorum gliam. patet
+          con<lb ed="#S" n="68" break="no"/>sequentia. quia glrnia beatorum principaliter stat in visione
+          <lb ed="#S" n="69"/>essentiae diuinae Ioh. xvii. Haec est vita eterna etc
+          <lb ed="#S" n="70"/>Anedens patet. quia si vident eos videre diuinam
+          essen<lb ed="#S" n="71" break="no"/>tiam: ipsi essent beati. nam tunc etiam ipsi viderent eam
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e145">
+          <lb ed="#S" n="72"/>¶ Tertio. quod non conceditur in hac vita sanctis
+          <lb ed="#S" n="73"/>nist rarissime: non conceditur damnatis. sed videre
+          <lb ed="#S" n="74"/>gloriam beatorum non conceditur in hac vita viris
+          <lb ed="#S" n="75"/>sanctis nisi rarissime: vt beato Paulo quae raprus
+          <lb ed="#S" n="76"/>fuit ad tertium celum et audiuit arcana verba: vt
+          <lb ed="#S" n="77"/>habetur. i. ad Cho. xii. Igitur hoc non conceditur
+          da<lb ed="#S" n="78" break="no"/>natis.
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e163">
+          ¶ Quarto. quia damnatorum animae non vident
+          <lb ed="#S" n="79"/>ea quae fiunt in hoc mundo. ergo nec gloriam beatorum
+          <lb ed="#S" n="80"/>tenet consequentia. quia minus distant a praesenti seculo quam
+          <lb ed="#S" n="81"/>a futuro. Et antecedens est Augustini in libro de
+          <lb ed="#S" n="82"/>cura pro mortuis agenda: dicentis sic. Ibi sunt
+          <lb ed="#S" n="83"/>defunctorum animae vbi ea quae hic aguntur scire non
+          <lb ed="#S" n="84"/>possunt.
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e179">
+          ¶ Quinto. homines praesentis seculi non possent
+          <lb ed="#S" n="85"/>videre gloriam sanctorum. ergo minus dannati. probatur
+          <lb ed="#S" n="86"/>consequentia. Tum quia maior est conformitas ecclesie
+          <lb ed="#S" n="87"/>militantis cum triumphante quam status infernatur
+          <lb ed="#S" n="88"/>cum eadem Tum etiam quia minor distantia. Lum
+          <lb ed="#S" n="89"/>etiam quia in hoc statu ad minus est medium
+          <lb ed="#S" n="90"/>illuminatum: quod plus confert ad videndum quam
+          <lb ed="#S" n="91"/>faciunt tenebrae infemales.
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e197">
+          ¶ Sexto.
+          aliqui<lb ed="#S" n="92" break="no"/>dannati non vident gloriam beatorum. ergo nulli. probar
+          <lb ed="#S" n="93"/>consequentia. quia non est potior ratio vt videtur de alidbus
+          <lb ed="#S" n="94"/>quam de omnibus. Antecedens patet de pueris in infantia
+          <lb ed="#S" n="95"/>siue baptismate defunctis. quia si tales viderent
+          <lb ed="#S" n="96"/>gloriam sanctorum: velad gloriam eorum viderent
+          <lb ed="#S" n="97"/>eam: et hoc non. quia non merentur gloriam. vel ad per
+          <lb ed="#S" n="98"/>nam: contra. eis non debetur pena sensus: vt prius
+          <lb ed="#S" n="99"/>dictum est. Sed in oppositum est magistri hac
+          di<lb ed="#S" n="100" break="no"/>stinctione vltima. capstuis. v. et. vne.
+        </p>
+        <p xml:id="mdiqss-b31kvi-d1e219">
+          <lb ed="#S" n="101"/>Pro hoc dubio
+          <lb ed="#S" n="102"/>breuiter expediendo Primo praemittendae sunt
+          <lb ed="#S" n="103"/>distinctiones. Secundo conclusiones.
+        </p>
+        <div xml:id="mdiqss-b31kvi-Dd1e228">
+          <head xml:id="mdiqss-b31kvi-Hd1e230">Articulus 1</head>
+          <p xml:id="mdiqss-b31kvi-d1e232">
+            <pb ed="#S" n="593-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Quantum ad
+            pri<lb ed="#S" n="2" break="no"/>mum est aduertendum quod post hanc vitam triplex
+            <lb ed="#S" n="3"/>visio reperietur. quae etiam modo est in beatis.
+            Pri<lb ed="#S" n="4" break="no"/>ma vocatur meridiana. quae est cognitio essentiae
+            <lb ed="#S" n="5"/>diuinae. in quae anima quasi in meridie lucis aeternae
+            <lb ed="#S" n="6"/>toro desiderio suo satiatur.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e252">
+            ¶ Secunda vocatur
+            ma<lb ed="#S" n="7" break="no"/>tutina: quae est cognitio rerum in verbo. de quae in
+            <lb ed="#S" n="8"/>tertio dictum est. quod eadem noticia anima
+            cogno<lb ed="#S" n="9" break="no"/>scit verbum et res in virto.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e261">
+            ¶ Tertia est vespertina
+            <lb ed="#S" n="10"/>et vocatur cognitio rerum in proprio genere: quae
+            du<lb ed="#S" n="11" break="no"/>plex est Quaedam enim est infusa vel a deo
+            me<lb ed="#S" n="12" break="no"/>diante cognitione matutina. sicut est in
+            be<lb ed="#S" n="13" break="no"/>atis. Uel immediate sine cognitione
+            matu<lb ed="#S" n="14" break="no"/>tina media. qualis fuit in prophetis quibuos
+            de<lb ed="#S" n="15" break="no"/>us claras futurorum noticias infudit. Posset
+            <lb ed="#S" n="16"/>etiam infusa haberi per angelum intellectum illi
+            <lb ed="#S" n="17"/>minantem. quo modo superiores angeli
+            illumi<lb ed="#S" n="18" break="no"/>nant inferiores: vel homines vel de: nones. sicut
+            <lb ed="#S" n="19"/>vult beatus Dionysius in de angelica
+            hierar<lb ed="#S" n="20" break="no"/>Mia. et in lib. de di. no. Alia est acquisita a
+            re<lb ed="#S" n="21" break="no"/>bus per earum species: vel ab eis receptas. vel sicut
+            <lb ed="#S" n="22"/>aliqui dicunt inditas ab origine productionis
+            <lb ed="#S" n="23"/>praesertim in angelis: de quo magis dictum fuit
+            li<lb ed="#S" n="24" break="no"/>bro. ii.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e296">
+            ¶ Secundo est notandum. quod angelorum vt
+            <lb ed="#S" n="25"/>saluatorum gaudia videri a danatis potest
+            intel<lb ed="#S" n="26" break="no"/>ligi dupliciter. Uno modo in genere. quia vident eos
+            <lb ed="#S" n="27"/>letari in quiete et in grtarumactione etc. Alio
+            mo<lb ed="#S" n="28" break="no"/>do in specie. scilicet quia vident modum cognitionis et
+            <lb ed="#S" n="29"/>fruitionis: vel obiectum in quo delectantur.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e310">
+            <lb ed="#S" n="30"/>¶ Tertio est notandum. quod cum rcordinationes
+            <lb ed="#S" n="31"/>peccatorum debeant fieri per contrarium: iuxta
+            exigen<lb ed="#S" n="32" break="no"/>tiam iusticiae distributiuae. rationis est et
+            congru<lb ed="#S" n="33" break="no"/>um: vt mali qui hic opera meritoria deriserunt
+            <lb ed="#S" n="34"/>visa gloria praemiatoria: pro illis debite torque
+            <lb ed="#S" n="35"/>antur. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b31kvi-Dd1e328">
+          <head xml:id="mdiqss-b31kvi-Hd1e330">Articulus 2</head>
+          <p xml:id="mdiqss-b31kvi-d1e332">
+            <lb ed="#S" n="36"/>Quantum ad
+            se<lb ed="#S" n="37" break="no"/>cundum articulum est prima conclusio. Licet damna
+            <lb ed="#S" n="38"/>ti gloriam videant beatorum in genere: non tamen
+            <lb ed="#S" n="39"/>vident eam in specie.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e343">
+            ¶ Prima pars patet
+            per<lb ed="#S" n="40" break="no"/>illud Sapr. v. Uideutes autem turbabuntur
+            <lb ed="#S" n="41"/>timore horribili etc. Et beatus Gregorius
+            ho<lb ed="#S" n="42" break="no"/>melia. xl. super Lucam dicit. quod infideles in
+            <lb ed="#S" n="43"/>inferno positi fideles supra se in requie attem
+            <lb ed="#S" n="44"/>dunt. Et patet quod sit congruum. quia congrue
+            pu<lb ed="#S" n="45" break="no"/>niuntur penis contrariis delictorum. vt dictum est in
+            <lb ed="#S" n="46"/>tertio notabili. modo cum viuebant hic: seuos
+            <lb ed="#S" n="47"/>dei deriserunt. opera meritoria vilipenderunt
+            <lb ed="#S" n="48"/>et pro nihilo reputauerunt. Ut reformetur ergo eorum
+            <lb ed="#S" n="49"/>derisio vident beatorum exaltationem. Ut
+            refor<lb ed="#S" n="50" break="no"/>metur eorum contemptus: vident sliam contra eor
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="51"/>ignominiam. et vt quia suam vitam extuleruntet
+            <lb ed="#S" n="52"/>et vitam bonorum uihilipendaerunt: reformentur
+            <lb ed="#S" n="53"/>per penam quam habent videndo illos exaltari:
+            <lb ed="#S" n="54"/>et se apud inferos cruciari. Unde sequitur
+            <lb ed="#S" n="55"/>Sap. v. eos dicturos. Hi sunt quos aliquando
+            <lb ed="#S" n="56"/>habuimus in derisum et in similitudinem
+            impro<lb ed="#S" n="57" break="no"/>perii. nos insensati vitam illorum aestimabamus
+            <lb ed="#S" n="58"/>insaniam. et finem illorum sine honore. quomodo
+            <lb ed="#S" n="59"/>ergo computati. sunt inter filios dei? et inter sanctos
+            <lb ed="#S" n="60"/>sors illorum est.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e393">
+            ¶ Secunda pars conclusionis patet. quia in
+            <lb ed="#S" n="61"/>specie cogno: cere dulcedinem contemplationis et
+            per<lb ed="#S" n="62" break="no"/>fectionem visionis: nulli conuenit nisi sit beatus
+            <lb ed="#S" n="63"/>et ergo hoc non habet locum in dannatis.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e402">
+            ¶ Secunda
+            con<lb ed="#S" n="64" break="no"/>clusio est. quamuis sic danati vsque ad die
+            iudi<lb ed="#S" n="65" break="no"/>cii videant bonorum gloriam: non tamen videbunt eam
+            <lb ed="#S" n="66"/>post finalem sententiam. Prima pars patet ex aucoriae
+            <lb ed="#S" n="67"/>Gregorii prius allegata. Et beatus Augustinus. lite.
+            <lb ed="#S" n="68"/>meditationum. c. xiii inquit. quod supplicium erit
+            <lb ed="#S" n="69"/>malorum videre gloriam bonorum. Et intelligit
+            vs<lb ed="#S" n="70" break="no"/>que ad iudicium inclusiue. Secunda pars patet
+            per<lb ed="#S" n="71" break="no"/>Bregorium ibidem. quia dicit quod post iudicium non
+            <lb ed="#S" n="72"/>videbunt electos. quamuis electi videant eos.
+            <lb ed="#S" n="73"/>Conuertentur enim tunc penitus ad suas miserias
+            <lb ed="#S" n="74"/>cogitandas: sic quod vix vel nunquam alias diuerterent
+            <lb ed="#S" n="75"/>mentem.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e432">
+            ¶ Sed dicetur. ergo alleuiabitur eis pena.
+            pro<lb ed="#S" n="76" break="no"/>datio consequentiae. quia penosum est eis videre gloriam
+            <lb ed="#S" n="77"/>et hoc post iudicium non habebunt. Falsitas consequentis
+            <lb ed="#S" n="78"/>patet per Augustin. xxxviii. c.li. meditationum
+            dicen<lb ed="#S" n="79" break="no"/>tem quod post die iudicii grauius punientur.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e443">
+            ¶
+            Responde<lb ed="#S" n="80" break="no"/>tur. negando consequentiam. et ad probationem eius dicar
+            <lb ed="#S" n="81"/>quod sicut antea torquaebantur de visione. ita post
+            <lb ed="#S" n="82"/>iudicium de memorsa quo recordantur se eam vidif
+            <lb ed="#S" n="83"/>se et amisisse. Item si in hoc alleuiarentur. tamen in
+            <lb ed="#S" n="84"/>aliis multo grauius tunc punientur. scilicet
+            terro<lb ed="#S" n="85" break="no"/>re faciei iudicis et ardore corporis.
+            compressi<lb ed="#S" n="86" break="no"/>on: multitudinis corporum damnatorum etc.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e461">
+            <lb ed="#S" n="87"/>¶ Tertia conclusio. Hanc sanctorum glam non
+            co<lb ed="#S" n="88" break="no"/>gnoscunt cognitione matutina. quia non videbunt
+            <lb ed="#S" n="89"/>essentiam dei.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e470">
+            ¶ Correlarium. quod eam cognoscunt
+            co<lb ed="#S" n="90" break="no"/>gnitione vespertina. sequitur. exquo enim cognoscunt
+            <lb ed="#S" n="91"/>eam: vt dicunt conclusiones praecedentes. et non
+            co<lb ed="#S" n="92" break="no"/>gnitione matutina. sequitur quod velpertina.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e479">
+            <lb ed="#S" n="93"/>¶ Quarta conclusio. verisimiliter eam cognoscunt
+            cog<lb ed="#S" n="94" break="no"/>nitione infusa et non cognitione per species receptas
+            <lb ed="#S" n="95"/>a beatis. Prima pars habetur si secunda probata
+            fue<lb ed="#S" n="96" break="no"/>rit. probatur itaque secunda. quia attenti ad suas
+            grauissi<lb ed="#S" n="97" break="no"/>mas penas: etiam si species a rebus vela beatorum
+            gulra<lb ed="#S" n="98" break="no"/>visa possent multiplicati. tamen motus maior
+            pe<lb ed="#S" n="99" break="no"/>nae verisimiliter impediret omnem motum earundem specierum. et
+            <lb ed="#S" n="100"/>tunc ex hoc sequitur prima pars. scilicet quod exquo cognoscunt. et non
+            <lb ed="#S" n="101"/>cognitione matutina. vt dicit conclusio tertia. nec
+            <lb ed="#S" n="102"/>vespertina causata per species sumptas a rebus.
+            <lb ed="#S" n="103"/>sequitur quod cognoscunt eam cognitione infusa
+            iu<pb ed="#S" n="593-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ipsorum iustam punitionem. non enim sunt alii
+            mo<lb ed="#S" n="2" break="no"/>di. Hoc de secundo articulo.
+            <lb ed="#S" n="3"/>His premissis
+            re<lb ed="#S" n="4" break="no"/>spondetur ad rationes principales
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e516">
+            ¶ Ad primam
+            <lb ed="#S" n="5"/>posset negari antecedens. quia Gregorius in moralibus
+            <lb ed="#S" n="6"/>dicit. quod in inferno sit lumen: non ad consolationem
+            <lb ed="#S" n="7"/>sed vt magis torquaat ad aliquid lucet. nam sequaeces
+            <lb ed="#S" n="8"/>suos quos secum reprobi de mundo traxerunt:
+            flan<lb ed="#S" n="9" break="no"/>ma illustrante visuri sunt. Melius tamen dicitur:
+            negan<lb ed="#S" n="10" break="no"/>do consequentiam. Ad probationem cum dicitur. quod nequeat esse
+            <lb ed="#S" n="11"/>visio sine lumine. Respondetur. quod si de visione temporali
+            <lb ed="#S" n="12"/>et corporali sit sermo: et de lumine corporali. verum
+            as<lb ed="#S" n="13" break="no"/>sumitur. sed non est ad propositum. quia talis visio non
+            <lb ed="#S" n="14"/>est in damnatis respectu gloriae beatorum. Si autem de
+            <lb ed="#S" n="15"/>visione spirituali et lumine spirituali. sic ipsa visio
+            <lb ed="#S" n="16"/>potest dici lumen. quia facit spiritum cognoscere vel
+            vi<lb ed="#S" n="17" break="no"/>dere quae alis non videret: vnde eum illuminat. Et
+            <lb ed="#S" n="18"/>sic vsque ad diem iudicii est in inferno lumen.
+            <lb ed="#S" n="19"/>quia illuminatio et visio generalis gloriae: quam
+            perdi<lb ed="#S" n="20" break="no"/>derunt. Nec ad hanc requiritur lumen corporeum.
+            <lb ed="#S" n="21"/>cum non fiat per specierum receptionem vt creditur: et
+            di<lb ed="#S" n="22" break="no"/>ctum est: sed per infusionem cognitionis in reproborum
+            <lb ed="#S" n="23"/>debitam penam
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e561">
+            ¶ Ad secundam: negetur consequentia. non enim
+            <lb ed="#S" n="24"/>ex eo dicuntur videre eorum gloriam. quia vident eos
+            <lb ed="#S" n="25"/>videre diuinam essentiam. sed quia exterioribus
+            si<lb ed="#S" n="26" break="no"/>gnis sibi ontensis cognoscunt eis bene esse. Ad
+            pro<lb ed="#S" n="27" break="no"/>bationem conceditur quod assumitur: quod gloria beatorum
+            <lb ed="#S" n="28"/>principaliter stet in visione diuinae essentiae. tamen ad
+            <lb ed="#S" n="29"/>hoc quod aliquis videat beato bene esse sicnis
+            exterio<lb ed="#S" n="30" break="no"/>ribus. non oportet quod ipse sciat vnde bene sit ei
+            for<lb ed="#S" n="31" break="no"/>maliter.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e581">
+            ¶ Ad tertiam. quod numquam sanctis in hac vita
+            <lb ed="#S" n="32"/>concedatur videre gloriam beatorum eo modo quo eam
+            vi<lb ed="#S" n="33" break="no"/>dent damnati. quia illi vident eam in penam et confusio
+            <lb ed="#S" n="34"/>nem. hoc non datur sanctis in hac vita: sed Paulo
+            <lb ed="#S" n="35"/>et Moysi forte concessum est eam videre quasi
+            prae<lb ed="#S" n="36" break="no"/>gustando dulcedinem et supra modum
+            delectan<lb ed="#S" n="37" break="no"/>do. hoc modo danati non vident: sed in debitam ipsis
+            pe<lb ed="#S" n="38" break="no"/>nam.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e599">
+            ¶ Ad quartam: negetur consequentia. quia ea quae fiunt in
+            <lb ed="#S" n="39"/>hoc mundo non sic essent eis in penam sicut est gloria
+            <lb ed="#S" n="40"/>beatorum quorum vitam vituperauerunt in hoc seculo
+            <lb ed="#S" n="41"/>Et ideo in recompensam peccat ostenditur eis gloria eorum
+            <lb ed="#S" n="42"/>in futuro.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e610">
+            ¶ Item quia finis quem perdiderunt non
+            <lb ed="#S" n="43"/>est vita hus seclesi sed gloria regni. et ideo non sic tur
+            <lb ed="#S" n="44"/>barentur videndo ea quae sunt viae: sicut ea quae sunt
+            <lb ed="#S" n="45"/>patriae inspiciendo.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e619">
+            ¶ Ad probationem dicitur quod
+            mi<lb ed="#S" n="46" break="no"/>nor distantia hic nihil faciat. quia non vident per
+            <lb ed="#S" n="47"/>species proprias sumptas a rebus. sed per infusionem
+            <lb ed="#S" n="48"/>dei tales noticias in eis producentis: sicut fecit
+            <lb ed="#S" n="49"/>in prophilosophis. vnde nihil facit propinquitas
+            distan<lb ed="#S" n="50" break="no"/>tia ve localis.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e632">
+            ¶ Ad quantam. negando consequentiam
+            <lb ed="#S" n="51"/>non enim aliquo modo debetur visio talium hominibus huius
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>seculi communiter. quia nec in penam: cum adhuc sint in
+            <lb ed="#S" n="53"/>via. nec in gloriam cum nondum venerint ad
+            pa<lb ed="#S" n="54" break="no"/>tnam.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e646">
+            ¶ Ad probationem consequentiae conceditur quod
+            ma<lb ed="#S" n="55" break="no"/>ior sit coniunctio ecclesiae militantis cum
+            triumphan<lb ed="#S" n="56" break="no"/>te quam ciuitatis reproborum vel damnatorum. sed non
+            pro<lb ed="#S" n="57" break="no"/>pter hoc oportet quod omnia quae ciues illius vident: isti
+            <lb ed="#S" n="58"/>videant. quia eis multa debentur in penam: quae non
+            de<lb ed="#S" n="59" break="no"/>bentur istis.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e659">
+            ¶ Ad sextam: de paruulis quae nullum
+            ac<lb ed="#S" n="60" break="no"/>tuale commiserunt potest dici vno modo quod non
+            vi<lb ed="#S" n="61" break="no"/>deant gloriam sanctorum. quia illa visio non ostenditur
+            <lb ed="#S" n="62"/>dannatis nisi in aliquam penam sensus: quae
+            paruu<lb ed="#S" n="63" break="no"/>lis non debetur. Et secundum hoc negaretur consequentia prima
+            <lb ed="#S" n="64"/>Et ad probationem diceretur. quod deus iustus iudex
+            <lb ed="#S" n="65"/>peccata per contraria reformans gloriam beatorum condem
+            <lb ed="#S" n="66"/>natis pro crimine actuali notificat in debitam
+            <lb ed="#S" n="67"/>eis penam. Secus de his quae pro solo originali
+            con<lb ed="#S" n="68" break="no"/>demnati sunnt. quibus huiusmodi pena sensus non
+            de<lb ed="#S" n="69" break="no"/>bet infligi. sicut nec inuidia vel alio crimine
+            <lb ed="#S" n="70"/>in supplicium puniendi sunt. quia nullum crimen
+            <lb ed="#S" n="71"/>in corpore commiserunt. et sic neganda effet prima
+            <lb ed="#S" n="72"/>consequentia. et patet ratio diuersitats.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e690">
+            ¶ Aliter posset
+            di<lb ed="#S" n="73" break="no"/>ci. quia non est bene notum quomodo de eis sit quod videant
+            <lb ed="#S" n="74"/>gloriam beatorum: sicut etiam vident penas damna
+            <lb ed="#S" n="75"/>torum. et videbunt iudicem vniuersorum: non autem eis
+            <lb ed="#S" n="76"/>in penam sed ad quoddam lumen intellectus ipsus
+            <lb ed="#S" n="77"/>informatiuum. Et sic negaretur antecedens. Et ad
+            pro<lb ed="#S" n="78" break="no"/>bationem negetur diuisio. quia nec ad penam nec
+            <lb ed="#S" n="79"/>ad gloriam: sed ad diuinam iusticiam et
+            misericor<lb ed="#S" n="80" break="no"/>diam omni creaturae rationali insinuandam.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e710">
+            ¶ Et
+            <lb ed="#S" n="81"/>quod de gloria visa beatorum non inuidebunt. sicut nec
+            <lb ed="#S" n="82"/>in vita alicuius boni habuerunt inuidiam.
+            <lb ed="#S" n="83"/>Unde igitur ad eos veniret post mortem: non ex
+            <lb ed="#S" n="84"/>ipsis. quia absit vt acquirere possint vermem
+            <lb ed="#S" n="85"/>conscientiae qui non possunt acquirere virtutem
+            iu<lb ed="#S" n="86" break="no"/>sticiae. Nec a deo. quia deus non est auctor
+            cul<lb ed="#S" n="87" break="no"/>pae siue mali penae quod non demeruit culpa.
+            <lb ed="#S" n="88"/>Nec etiam dolebunt vt multi dicunt de
+            glo<lb ed="#S" n="89" break="no"/>riae carentia: scientes eam sibi non deberi. Et quolier
+            <lb ed="#S" n="90"/>bet modo dicatur. patet quod ratio non concludat
+            <lb ed="#S" n="91"/>nullum tamen illorum assero. quia nescio quomodo res
+            <lb ed="#S" n="92"/>ipsa se habeat.
+          </p>
+          <p xml:id="mdiqss-b31kvi-d1e739">
+            ¶ Ad auctoritatem magistri post
+            <lb ed="#S" n="93"/>oppositum patet quod sit pro primis duabus
+            conclusio<lb ed="#S" n="94" break="no"/>nibus. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 24</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 24</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="99-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3a3e1"><!-- l1q24 -->
+        <head xml:id="mdiqss-a3a3e1-Hd1e101">Quaestio 24</head>
+        <head xml:id="mdiqss-a3a3e1-Hd1e103" type="question-title">Utrum solus Pater sit Deus</head>
+        <p xml:id="mdiqss-a3a3e1-d1e106">
+          <lb ed="#S" n="33"/>CIrca
+          distin<lb ed="#S" n="34" break="no"/>ctionem vicesimamprimam. quaeritur
+          <lb ed="#S" n="35"/>xxiiii. vtrum solus pater sit
+          de<lb ed="#S" n="36" break="no"/>us? Arguitur quod sic. quia solus filius est
+          altis<lb ed="#S" n="37" break="no"/>simus. ergo solus pater est deus. Consequentia
+          te<lb ed="#S" n="38" break="no"/>net. quia non minus tribus personis conuenit esse
+          <lb ed="#S" n="39"/>altissimum quam esse deum. Antecedens cantat ecclesia
+          <lb ed="#S" n="40"/>Lu solus sanctus etc.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e126">
+          ¶ Secundo. pater est
+          de<lb ed="#S" n="41" break="no"/>us. et nihil aliud a patre est deus. ergo solus
+          <lb ed="#S" n="42"/>pater est deus. per exponentes. Maior nota est
+          <lb ed="#S" n="43"/>Minor probatur. quia si aliud a patre est deus.
+          quari<lb ed="#S" n="44" break="no"/>tur: quid sit illud. non enim essentia vel
+          perso<lb ed="#S" n="45" break="no"/>na. Magister enim dicit in litera: quod filius non
+          <lb ed="#S" n="46"/>sit aliud a patre. et eodem modo de spiritu sancto
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e142">
+          <lb ed="#S" n="47"/>¶ Lercio. Quia demonstrando patrem ad
+          intel<lb ed="#S" n="48" break="no"/>lectum et nullum alium. arguitur sic. Hoc est deus. et
+          <lb ed="#S" n="49"/>hoc est solus pater. igitur solus pater est deus.
+          exposi<lb ed="#S" n="50" break="no"/>torie.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e154">
+          ¶ Quarto arguitur sic. Omnis deus est pater
+          <lb ed="#S" n="51"/>ergo tantum pater est deus. ab vnel ad exclusiuam: de
+          ter<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>minis transpositis. sicut sequitur. Omnis homo est animal.
+          <lb ed="#S" n="53"/>ergo tantum animal est homo. a noncedens patet. quia
+          <lb ed="#S" n="54"/>non nisi vnus est deus. et ille est pater.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e166">
+          ¶ Quin
+          <lb ed="#S" n="55"/>to. pater est deus. et nullus alius a patre est
+          de<lb ed="#S" n="56" break="no"/>us. ergo solus pater est deus. Iterum per
+          exponen<lb ed="#S" n="57" break="no"/>tes. patet prima de se. Secundo probatur:
+          demon<lb ed="#S" n="58" break="no"/>strando generans in diuinis arguitur sic. Hoc est
+          <lb ed="#S" n="59"/>deus. et hoc est nullus alius a patre. igitur
+          nul<lb ed="#S" n="60" break="no"/>lus alius a patre est deus. expositorie. et
+          praemis<lb ed="#S" n="61" break="no"/>sae sunt ambae notae.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e184">
+          ¶ Sexto. Si non esset
+          ve<lb ed="#S" n="62" break="no"/>ra: hoc esset ideo: quod li pater excluderet filium
+          <lb ed="#S" n="63"/>et spiritum sanctum. Sed ita non est. igitur non est
+          fal<lb ed="#S" n="64" break="no"/>sa. Consequentia nota. et maior patet de se.
+          Mi<lb ed="#S" n="65" break="no"/>nor probatur per beatum Aug. li. iii. contra
+          Maxi<lb ed="#S" n="66" break="no"/>mi. ca. xiiii. et assumitur in glo. ad Roma. vlter.
+          <lb ed="#S" n="67"/>super illo verbo. soli sapienti deo: dicentem. Si
+          <lb ed="#S" n="68"/>deus de solo patre diceretur: non tamen
+          exclude<lb ed="#S" n="69" break="no"/>retur filius vel spiritus sanctus. quia hi tres vnum
+          <lb ed="#S" n="70"/>sunt. Et allegat magister ca. vltimo huius disti.
+          <lb ed="#S" n="71"/>et beatus Augs. primo de tri. ca. viii. dicit: quod
+          so<lb ed="#S" n="72" break="no"/>lus additum patri: non excludit filium.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e210">
+          ¶
+          Se<lb ed="#S" n="73" break="no"/>ptimo. Dictio exclusiua non remouet a
+          con<lb ed="#S" n="74" break="no"/>sortio: nisi extraneum et separatum ab eo cui
+          ad<lb ed="#S" n="75" break="no"/>ditur. Modo aliae personae non sunt separatae a
+          pa<lb ed="#S" n="76" break="no"/>tre: nec ei extraneae. igitur. Patet maior de se.
+          <lb ed="#S" n="77"/>Minor probatur. quia filius est in patre Ioh. xiiii.
+          <lb ed="#S" n="78"/>et est supra dictum: quod quaelibet personarum est in alia
+          <lb ed="#S" n="79"/>per viam circuminsessionis.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e228">
+          ¶ Confirmatur. quia
+          <lb ed="#S" n="80"/>dictio exclusiua addita antecedenti non
+          exclu<lb ed="#S" n="81" break="no"/>dit consequens. sicut cum dicitur: solus homo currit
+          <lb ed="#S" n="82"/>non excluditur animal. immo magis includitur. quia bene
+          <lb ed="#S" n="83"/>sequitur: homo currit. ergo animal currit. Modo ad patrem
+          <lb ed="#S" n="84"/>sequitur filius. Relatiua enim posita se ponunt: et
+          <lb ed="#S" n="85"/>pempta se perimunt. vt dicitur in praedicamentis. esnt
+          <lb ed="#S" n="86"/>pater non excludit filium.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e246">
+          ¶ Secundo. quia in multis
+          au<lb ed="#S" n="87" break="no"/>ctoritatibus hoc videtur: quas magistertangit in litera.
+          <lb ed="#S" n="88"/>vt Mat. xi. Nemo nouit filium nisi pater.
+          cer<lb ed="#S" n="89" break="no"/>tum est quod non excluditur spiritus sanctus.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e256">
+          ¶ In
+          opposi<lb ed="#S" n="90" break="no"/>tum est magister in litera. et allegat beatum Augustin. vi. de tri.
+          <lb ed="#S" n="91"/>ca. ix. dicentem. patrem esse deum: sed non ipsum solum
+          <lb ed="#S" n="92"/>deum.
+        </p>
+        <p xml:id="mdiqss-a3a3e1-d1e265">
+          ¶ Secundo. Quia huius propositionis vna
+          ex<lb ed="#S" n="93" break="no"/>ponens est falsa. igitur. Consequentia nota. et
+          antece<lb ed="#S" n="94" break="no"/>dens apparet. quia ipsa exponitur sic. tantum pater est
+          <lb ed="#S" n="95"/>deus. et nullus alius a patre est deus. cuius
+          co<lb ed="#S" n="96" break="no"/>pulatiuae secunda pars est falsa: cum etiam filius sit
+          de<lb ed="#S" n="97" break="no"/>us et spiritus sanctus. vt notum est.
+          <lb ed="#S" n="98"/>In hac questione
+          <lb ed="#S" n="99"/>erunt duo articuli. In prmo respondebitur ad quae
+          <lb ed="#S" n="100"/>situm. Secundo mouebuntur dubia: et aliqua
+          po<lb ed="#S" n="101" break="no"/>sitioni contraria cum illorum solutione.
+        </p>
+        <div xml:id="mdiqss-a3a3e1-Dd1e287">
+          <head xml:id="mdiqss-a3a3e1-Hd1e289">Articulus 1</head>
+          <p xml:id="mdiqss-a3a3e1-d1e291">
+            Quantum ad
+            <lb ed="#S" n="102"/>primum noto primo. quod relatiuum licet importet
+            <pb ed="#S" n="99-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>conceptum correlatiui: hoc tamen est aequiualenter in
+            <lb ed="#S" n="2"/>obliquo. vt quamuis dominus importet seruum: hoc
+            <lb ed="#S" n="3"/>tamen est in obliquo. Unde concepartus
+            incomple<lb ed="#S" n="4" break="no"/>xus domini explicatur: cum dicitur serui dominus. sic quod idem
+            <lb ed="#S" n="5"/>sit dicere implicite: dominus et serui dominus
+            explici<lb ed="#S" n="6" break="no"/>te. Istud est philosophi in praedicamentis dicentis.
+            <lb ed="#S" n="7"/>quod relatiua sint simul natura. Quod quidam
+            <lb ed="#S" n="8"/>exponunt. id est naturali intelligentia. id est
+            conce<lb ed="#S" n="9" break="no"/>ptus vnius importat conceptum alterius. Et de
+            <lb ed="#S" n="10"/>scribendo dicit. Relatiua seu ad aliquid
+            di<lb ed="#S" n="11" break="no"/>cuntur aliorum: vel quomoolibet aliter ad aliud
+            <lb ed="#S" n="12"/>hoc est: referuntur ad sua correlatiua sub
+            habi<lb ed="#S" n="13" break="no"/>tudine gti: aut alterius obliqui casus. et ergo
+            im<lb ed="#S" n="14" break="no"/>portant correlatiuum in obliquo. Idem habetur
+            pri<lb ed="#S" n="15" break="no"/>mo elenchorum. Idem est pater et filii pater
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e333">
+            ¶ Ex
+            <lb ed="#S" n="16"/>quo sequitur. quod non sit de rat ione relatiui
+            di<lb ed="#S" n="17" break="no"/>uersitatis: supponere pro re sui correlatiui.
+            <lb ed="#S" n="18"/>cum non nisi pro his supponat quae importat
+            <lb ed="#S" n="19"/>in recto. rem autem sui correlatiui non nisi in
+            ob<lb ed="#S" n="20" break="no"/>liquo importare habet. vt dicit notabile.
+            <lb ed="#S" n="21"/>Non enim oportet quod filius sit pater: sed patris.
+            <lb ed="#S" n="22"/>quod dominus sit seruus sed serui.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e351">
+            ¶ Uerum quod huius
+            <lb ed="#S" n="23"/>opinionis quidam doctorum nostrorum dicunt
+            con<lb ed="#S" n="24" break="no"/>trarium. quod scilicet vnum correlatiuorum principaliter
+            di<lb ed="#S" n="25" break="no"/>cat suum correlatiuum: aeque bene sicut se et rem suam
+            <lb ed="#S" n="26"/>sed hoc non est nisi imaginabile. immo et philosopho
+            <lb ed="#S" n="27"/>contrarium simpliciter: vbicunque loquitur de
+            rela<lb ed="#S" n="28" break="no"/>tiuis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e367">
+            ¶ Secundo est notandum. quod li solus
+            quan<lb ed="#S" n="29" break="no"/>doque tenetur cathegorematice. et sic non
+            exclu<lb ed="#S" n="30" break="no"/>dit proprie: sed solitudinem ponit. vt ego sum
+            <lb ed="#S" n="31"/>solus. id est careo socio. vel solus Iohanes
+            <lb ed="#S" n="32"/>id est Iohannes sine alio sibi adiuncto.
+            Quan<lb ed="#S" n="33" break="no"/>doque tenetur syncathegorematice. et hoc vel
+            ex<lb ed="#S" n="34" break="no"/>clusiue: sic cadit super totam propositionem: cum prae
+            <lb ed="#S" n="35"/>ponitur ad subiectum. vt solus homo est
+            risibi<lb ed="#S" n="36" break="no"/>lis. vel exclusim: sic quandoque facit propositionem de
+            <lb ed="#S" n="37"/>excluso subiecto. vt si li solus in hac: solus homo est
+            <lb ed="#S" n="38"/>risibilis: caderet super solum subiectum: sensus esset
+            <lb ed="#S" n="39"/>solus homo id est aliquis qui est homo: et non
+            ali<lb ed="#S" n="40" break="no"/>ud quam homo est risibilis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e397">
+            ¶ Tercio est
+            notan<lb ed="#S" n="41" break="no"/>dum. quod dictio exclusiua excludit omne illud
+            pro<lb ed="#S" n="42" break="no"/>quo non supponit terminus cui additur.
+            exclu<lb ed="#S" n="43" break="no"/>sio enim attenditur respectu suppositorum: et nonre
+            <lb ed="#S" n="44"/>spectu consnotatorum. Si ergo solus dominus esset:
+            ne<lb ed="#S" n="45" break="no"/>cessario seruus non esset. eo quod non sit de ratione domini
+            <lb ed="#S" n="46"/>stare pro seruo. Sic in primo physicorum ca. ii
+            <lb ed="#S" n="47"/>habetur. quod non erit amplius principium: si sit tam
+            <lb ed="#S" n="48"/>tum vnum ens: et illud sit principium. Ratio
+            <lb ed="#S" n="49"/>est. quia principium est non nisi principiati
+            prin<lb ed="#S" n="50" break="no"/>cipium. Si ergo tantum vnum sit ens: et illud
+            es<lb ed="#S" n="51" break="no"/>set principium: nullum esset principiatum: eo quod
+            <lb ed="#S" n="52"/>si principium sit et principiatum: multa sint. si
+            <lb ed="#S" n="53"/><sic>aergo</sic> solum sit vnum ens: et illud sit
+            principi<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>um. nullum erit ens principiatum. et per
+            conse<lb ed="#S" n="55" break="no"/>quens etiam nullum erit principium.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e434">
+            ¶
+            Quar<lb ed="#S" n="56" break="no"/>to est notandum. quod licet in creaturis idem sit
+            <lb ed="#S" n="57"/>alius et aliud. in diuinis tamen pater est
+            ali<lb ed="#S" n="58" break="no"/>us a filio: et non aliud. vt dicit magister in
+            lit<lb ed="#S" n="59" break="no"/>tera.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e445">
+            ¶ Ex his notabilibus sequuntur
+            mul<lb ed="#S" n="60" break="no"/>tiplices sensus huius propositionis. Solus
+            <lb ed="#S" n="61"/>pater est deus. Quia si li solus teneatur
+            ca<lb ed="#S" n="62" break="no"/>thegorematice: sensus erit. Solus pater:
+            <lb ed="#S" n="63"/>id est pater qui est sine consortio est deus.
+            si<lb ed="#S" n="64" break="no"/>cut dicebatur in secundo notabili. Si vero
+            te<lb ed="#S" n="65" break="no"/>neatur syncathegorematice. prout scilicet
+            exclu<lb ed="#S" n="66" break="no"/>dit. sic aut exclusio cadit super solum subiectum.
+            <lb ed="#S" n="67"/>et erit sensus. Solus pater est deus. id est
+            ali<lb ed="#S" n="68" break="no"/>quis quae est solus pater est deus. vel aliquis qua
+            <lb ed="#S" n="69"/>est pater: et non alia res quam pater est deus
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e469">
+            ¶ Uel
+            <lb ed="#S" n="70"/>exclusio cadit super totam propositionem: et erit
+            <lb ed="#S" n="71"/>propositio exclusiua.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e476">
+            ¶ Uel ergo exponitur per
+            <lb ed="#S" n="72"/>li aliud: et erit sensus. Pater est deus: et
+            ni<lb ed="#S" n="73" break="no"/>hil aliud a patre est deus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e483">
+            ¶ Uel solus
+            expo<lb ed="#S" n="74" break="no"/>nitur per li alius: sic erit quartus sensus. scilicet
+            <lb ed="#S" n="75"/>pater est deus: et nullus alius a patre est
+            de<lb ed="#S" n="76" break="no"/>us.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e493">
+            ¶ Sunt modo propositiones faciles.
+            Pri<lb ed="#S" n="77" break="no"/>ma propositio quaesita in primo sensu dicto est
+            <lb ed="#S" n="78"/>falsa. Patet. quia ponit in deo solitudinem
+            <lb ed="#S" n="79"/>quae non est ibi: vt dicit Hilarius: quem
+            alle<lb ed="#S" n="80" break="no"/>gatur magister distin ii.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e504">
+            ¶ Secunda propositio.
+            <lb ed="#S" n="81"/>Propositio quaesita in secundo sensu est vera.
+            <lb ed="#S" n="82"/>Patet. quia aliquis qui est pater: et non alius
+            <lb ed="#S" n="83"/>quam pater est deus generans in diuinis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e513">
+            ¶ Tercia
+            <lb ed="#S" n="84"/>propositio. Quaesitum in tercio sensu intellectum
+            <lb ed="#S" n="85"/>est verum affirmatiue. quia haec copulatiua est
+            <lb ed="#S" n="86"/>vera per quam exponitur. scilicet pater est deus.
+            <lb ed="#S" n="87"/>et nihil aliud a patre est deus. nulla enim alia
+            <lb ed="#S" n="88"/>rum personarum est aliud a patre. vt dictum
+            <lb ed="#S" n="89"/>est in quarto notabili.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e529">
+            ¶ Et sic est generalis
+            <lb ed="#S" n="90"/>regula. quod dictiones exclusiuae addirae
+            perso<lb ed="#S" n="91" break="no"/>nis expositae per aliud: non excludunt. sed
+            ma<lb ed="#S" n="92" break="no"/>gis includunt alias personas. eo quod sic essentiam
+            <lb ed="#S" n="93"/>ponunt quae est tres personae. Sic cantat
+            eccle<lb ed="#S" n="94" break="no"/>sia de christo. Tu solus sanctus. tu solus dominus
+            <lb ed="#S" n="95"/>Exponitur enim sic. Tu es dominus: et nihil aliud a
+            <lb ed="#S" n="96"/>te est dominus. quae est copulatiua vera.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e547">
+            ¶ Sic
+            <lb ed="#S" n="97"/>loquitur Aug. contra Maximinum in
+            aucto<lb ed="#S" n="98" break="no"/>ritate allegata ante oppositum. quod etiam si de
+            <lb ed="#S" n="99"/>solo patre diceretur deus: adhuc non
+            exclude<lb ed="#S" n="100" break="no"/>retur filius vel spiritus sanctus: quia vnum sunt.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e558">
+            ¶
+            Quar<lb ed="#S" n="101" break="no"/>ta conclusio Quaesitum acceptum in quarto sensu
+            su<lb ed="#S" n="102" break="no"/>pradicto est falsum pro parte affirmatiua. Nam
+            se<lb ed="#S" n="103" break="no"/>cunda eius exponens est falsa: vt argutum fuit ad
+            <lb ed="#S" n="104"/>oppositum. Excludit enim li alius filium et spiritum
+            san<lb ed="#S" n="105" break="no"/>ctum. pro quibus li pater non supponit.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e572">
+            ¶ Sic ergo habet
+            <lb ed="#S" n="106"/>duos sensus veros et duos fallos. Et ita
+            di<pb ed="#S" n="100-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>eatur que similihus. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3a3e1-Dd1e582">
+          <head xml:id="mdiqss-a3a3e1-Hd1e584">Articulus 2</head>
+          <p xml:id="mdiqss-a3a3e1-d1e586">
+            <lb ed="#S" n="2"/>Quantum ad
+            se<lb ed="#S" n="3" break="no"/>cundum articulum sit dubium illud primum.
+            Nun<lb ed="#S" n="4" break="no"/>quid probabiliter potest dici: quod relatiuum sumptum
+            <lb ed="#S" n="5"/>cum dictione exclusiua non excludat suum
+            corre<lb ed="#S" n="6" break="no"/>latiuum? Quod sic videtur. quia suum corrolatiuum
+            <lb ed="#S" n="7"/>includit. ergo non excludit. Tenet
+            consequen<lb ed="#S" n="8" break="no"/>tia. quia non potest simul includere et excludere
+            <lb ed="#S" n="9"/>ipsum. Et antecedens patet. quia ipsin esse eorum sit
+            <lb ed="#S" n="10"/>ad aliquid quodammodo se hre. ideo de ratio
+            <lb ed="#S" n="11"/>ne et conceptu relatiui implicite est ratio et
+            con<lb ed="#S" n="12" break="no"/>ceptus sui correlatiui.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e612">
+            ¶ Secundo. quia videtur
+            <lb ed="#S" n="13"/>quod dictio exclusiua solum illa excludat: quae a
+            <lb ed="#S" n="14"/>seinuicem separari possunt in essendo. Modo
+            <lb ed="#S" n="15"/>diuinae personae nequeunt a seinuicem separari.
+            im<lb ed="#S" n="16" break="no"/>mo etiam a conceptu relatiui nequit separari
+            <lb ed="#S" n="17"/>suum correlatiuum: nec in essendo vt relatiuum
+            <lb ed="#S" n="18"/>est. nec in intelligendo.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e628">
+            ¶ Tercio. non minor
+            <lb ed="#S" n="19"/>est connexio inter relatiuum et suum
+            correlati<lb ed="#S" n="20" break="no"/>uum. quam inter totum integrale et suas
+            par<lb ed="#S" n="21" break="no"/>tes. Sed dictio exclusiua addita
+            nomini<lb ed="#S" n="22" break="no"/>totius integralis non excludit partem. Non
+            se<lb ed="#S" n="23" break="no"/>quitur enim. Sola domus est: ergo paries non est
+            <lb ed="#S" n="24"/>ergo etiam non sequitur. tantum pater est: ergo
+            fili<lb ed="#S" n="25" break="no"/>us non est.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e646">
+            ¶ Quarto. Semper ad positionem
+            re<lb ed="#S" n="26" break="no"/>latiui: etiam sumpti cum dictione exclusiua:
+            se<lb ed="#S" n="27" break="no"/>quitur esse sui correlatiui. ergo non excluditur.
+            <lb ed="#S" n="28"/>Tenet consequentia de se. Sed antecedens patet.
+            <lb ed="#S" n="29"/>quia ab exclustua ad praeiacentem: est
+            conse<lb ed="#S" n="30" break="no"/>quentia formalis. vt tantum pater est. ergo
+            <lb ed="#S" n="31"/>pater est. Modo ab esse relatiui sequitur in
+            bo<lb ed="#S" n="32" break="no"/>na consequentia esse sui correlatiui. eo quod sint
+            <lb ed="#S" n="33"/>simul natura. vt patet in praedicamentis. Sic
+            <lb ed="#S" n="34"/>sequitur: pater est. ergo filius est. ergo de primo ad
+            vl<lb ed="#S" n="35" break="no"/>timum sequitur. Non tantum pater est: ergo filius est
+            <lb ed="#S" n="36"/>quomodo ergo excluditur quod ex antecedente
+            <lb ed="#S" n="37"/>lemper infertur
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e676">
+            ¶ Pro isto dubio est notandum. quod qua
+            <lb ed="#S" n="38"/>dam his rationibus acquiescunt. Sed mihi videtur quod
+            <lb ed="#S" n="39"/>minus bene. Cui tamen placuerit: videat vt
+            de<lb ed="#S" n="40" break="no"/>fendat. Mihi autem non est imaginabile sic esse:
+            <lb ed="#S" n="41"/>vt dicam.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e687">
+            ¶ Secundo est notandum. quod de natura
+            di<lb ed="#S" n="42" break="no"/>ctionis exclusiuae est excludere omnia supposita:
+            <lb ed="#S" n="43"/>pro quibus nullo modo supponit suum subiectum: quando
+            <lb ed="#S" n="44"/>exponitur per aliud. sed si sit exclusiuum masculi
+            <lb ed="#S" n="45"/>num aut faemimum: vt per alius vel alia: excludit
+            <lb ed="#S" n="46"/>omnia supposita: pro quibus terminus cui additur
+            for<lb ed="#S" n="47" break="no"/>maliter non supponit.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e703">
+            ¶ Quod ideo dico. quia iuxta
+            <lb ed="#S" n="48"/>dicta in primo articulo in creaturis non est differentia
+            <lb ed="#S" n="49"/>si sola mulier fuerit: vtrum exponatur per nihil
+            ali<lb ed="#S" n="50" break="no"/>ud a muliere. vel si dicatur: et nulla alia res
+            a<lb ed="#S" n="51" break="no"/>muliere. quia ibi iuxta pluralitatem
+            supposito<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>rum multiplicantur naturae. Sed in diuinis
+            mul<lb ed="#S" n="53" break="no"/>tum refert. quia (vt dictum est ibi non est aliud sed alii
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e720">
+            <lb ed="#S" n="54"/>¶ Si ergo dicatur. Solus pater scit diem
+            iudi<lb ed="#S" n="55" break="no"/>cii. et exponatur per aliud: vera est. quia pater scit
+            di<lb ed="#S" n="56" break="no"/>em iudicii. et nihil aliud a patre scit diem
+            iu<lb ed="#S" n="57" break="no"/>dicii. Filius enim aut spiritus sanctus qui etiam scit
+            <lb ed="#S" n="58"/>non est aliud a patre. Et ideo illa sic est vera.
+            <lb ed="#S" n="59"/>et dictio exclusiua adhuc excludit omnia:
+            pro<lb ed="#S" n="60" break="no"/>quibus nullo modo supponit terminus cui
+            ad<lb ed="#S" n="61" break="no"/>ditur. Nam licet filium et spiritum sanctum non excludat
+            <lb ed="#S" n="62"/>hoc tamen est: quia identice eos includit:
+            suppo<lb ed="#S" n="63" break="no"/>nendo pro patre. eo quod li pater identice supponit
+            <lb ed="#S" n="64"/>pro natura Et exponendo per li aliud: in
+            natu<lb ed="#S" n="65" break="no"/>ra implicantur filius et spiritus sanctus. ideoque
+            iux<lb ed="#S" n="66" break="no"/>ta hunc modum exclusiua dictio addita
+            diui<lb ed="#S" n="67" break="no"/>nis personis: prout per li aliud exponatur: non
+            ex<lb ed="#S" n="68" break="no"/>cludit alias personas diuinas. sed solum alias
+            <lb ed="#S" n="69"/>res in natura: puta eas res quae non sunt
+            diui<lb ed="#S" n="70" break="no"/>na natura. Secus si per alius vel alia
+            expo<lb ed="#S" n="71" break="no"/>natur: sic etenim excludit illa pro quibus subiectum
+            ex<lb ed="#S" n="72" break="no"/>clusiue non supponit formaliter. et ideo sic
+            exclu<lb ed="#S" n="73" break="no"/>dit alias personas. vt si praedictam propositionem
+            ex<lb ed="#S" n="74" break="no"/>poneremus. Pater scit diem iudicii: et nullus alius a
+            <lb ed="#S" n="75"/>patre scit diem iudicii. falsa esset secunda exponens
+            <lb ed="#S" n="76"/>vt notum est. quia aliquis alius a patere scit die
+            iu<lb ed="#S" n="77" break="no"/>dicii: puta filius vel spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e775">
+            ¶ Et forte quod sic
+            <lb ed="#S" n="78"/>possint concordari istae opiniones quando dicunt: quod
+            <lb ed="#S" n="79"/>relatiuum sumptum cum dictione exclusiua
+            inclu<lb ed="#S" n="80" break="no"/>dat suum correlatiuum etc. Dicendo verum est in
+            di<lb ed="#S" n="81" break="no"/>uinis: quando excludit alietatem nature: et
+            exponi<lb ed="#S" n="82" break="no"/>tur per aliud. Secus si excluderet omne illud
+            <lb ed="#S" n="83"/>pro quo subiectum exclusiue non supponit formaliter
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e791">
+            <lb ed="#S" n="84"/>¶ Et ideo pro regula mihi videtur dicendum: quod cum
+            <lb ed="#S" n="85"/>huiusmodi propositiones occurrunt in sacro canone:
+            te<lb ed="#S" n="86" break="no"/>neantur ibi. prout dictio exclusiua excludit
+            ali<lb ed="#S" n="87" break="no"/>etatem naturae: ideoque exponendae sint per li
+            ali<lb ed="#S" n="88" break="no"/>ud. vt nemo nisi pater scit diem iudicii.
+            ne<lb ed="#S" n="89" break="no"/>mo nouit patrem nisi filius. nemo nouit
+            fili<lb ed="#S" n="90" break="no"/>um nisi pater etc. prout li nemo dicat omnia
+            cog<lb ed="#S" n="91" break="no"/>noscitiua rationabilia. Nam et in pluribus sacrae
+            <lb ed="#S" n="92"/>scripturae locis huiusmodi propositiones occurrunt.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e814">
+            <lb ed="#S" n="93"/>¶ Et sic dicunt aliqui doctores: quod ponatur dictio
+            <lb ed="#S" n="94"/>exclusiua inclusiue. scilicet includendo alias personas
+            <lb ed="#S" n="95"/>et est bene dictum. quia non nisi alietatem naturae
+            ex<lb ed="#S" n="96" break="no"/>cludit. scilicet ea quae non sunt eadem cum re: pro quae
+            sub<lb ed="#S" n="97" break="no"/>iectum in natura supponit.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e827">
+            ¶ In aliis autem que
+            <lb ed="#S" n="98"/>sacra scriptura non ponit: sicut de propositione
+            prae<lb ed="#S" n="99" break="no"/>sentis quaestionis. scilicet solus pater est deus. aut de
+            <lb ed="#S" n="100"/>hac. sola presona patris est in deo. et de consimilibus
+            <lb ed="#S" n="101"/>reputarem tutius esse quod distingueretur. eo quod
+            li<lb ed="#S" n="102" break="no"/>solus tentum exclusiue in prima: vel accipitur vt
+            ex<lb ed="#S" n="103" break="no"/>ponatur per li aliud. et sic excludat alietatem
+            na<lb ed="#S" n="104" break="no"/>turae: sic prima est vera: vt dictum est. vel
+            exclu<pb ed="#S" n="100-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>deret formaliter: vt dum exponatur per li alius
+            <lb ed="#S" n="2"/>vel alia. et sic excluderet alias personas vt
+            di<lb ed="#S" n="3" break="no"/>ctum est: sic ipsa esset falsa.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e853">
+            ¶ Eodem modo de
+            <lb ed="#S" n="4"/>secunda propositione. scilicet sola persona patris est in
+            <lb ed="#S" n="5"/>deo. quae habet primo hunc sensum falsum.
+            pro<lb ed="#S" n="6" break="no"/>ut li sola tenetur cathegorematice. persona
+            pa<lb ed="#S" n="7" break="no"/>tris solitaria est in deo.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e864">
+            ¶ Secundo habet hunc
+            <lb ed="#S" n="8"/>sensum verum: prout est de excluso subiecto. res
+            <lb ed="#S" n="9"/>quae est persona patris: non alia quam patris est in
+            <lb ed="#S" n="10"/>deo.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e873">
+            ¶ Tercio habet hunc senlum falsum:
+            pro<lb ed="#S" n="11" break="no"/>ut est exclusiua exponibilis gratia pluralitatis.
+            <lb ed="#S" n="12"/>persona patris est in deo: et non sunt plures
+            perso<lb ed="#S" n="13" break="no"/>nae quam persona patris in deo vel in diuis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e882">
+            ¶ Sed
+            <lb ed="#S" n="14"/>praeter dictos tres sensus prout li sola facit
+            propo<lb ed="#S" n="15" break="no"/>sitionem exclusiuam: exponendam gratia alietatis vel
+            <lb ed="#S" n="16"/>per alietatem: distinguenda est iuxta dicta. vel enim
+            <lb ed="#S" n="17"/>excludit alietatem naturae vt exponatur per aliud
+            <lb ed="#S" n="18"/>sicut in ista. solus pater nouit filium. vel in ista.
+            <lb ed="#S" n="19"/>solus pater est in deo. sic est vera. quia exponitur sic.
+            <lb ed="#S" n="20"/>persona patris est in deo. et nihil aliud a persona
+            <lb ed="#S" n="21"/>patris est in deo.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e903">
+            ¶ Alio modo potest excludere
+            <lb ed="#S" n="22"/>formaliter: vt exponatur per li alia. vt sic.
+            perso<lb ed="#S" n="23" break="no"/>na patris est in deo. et nulla alia persona est in deo
+            <lb ed="#S" n="24"/>a persona patris. quare sic est falsa: quia
+            exclu<lb ed="#S" n="25" break="no"/>dit filium et spiritum sanctum.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e914">
+            ¶ Et ita crederem in
+            con<lb ed="#S" n="26" break="no"/>similibus esse dicendum: quae magis sunt
+            curi<lb ed="#S" n="27" break="no"/>osa quam fructuosa. nisi in disputatione
+            occurre<lb ed="#S" n="28" break="no"/>rent: vbi vim sermondis oporteret retinere.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e923">
+            ¶
+            Ter<lb ed="#S" n="29" break="no"/>cio est notandum. quod non solum in praedicamento ad
+            <lb ed="#S" n="30"/>aliquid: sed etiam in aliis plures sunt termini:
+            <lb ed="#S" n="31"/>qui ad sui suppositionem pro aliquo requirunt:
+            <lb ed="#S" n="32"/>quod ipsa non sola sint. Uerbi gratia. In ad aliquid
+            <lb ed="#S" n="33"/>esse dominum requirit seruum. vnde et dominus omnium quam
+            <lb ed="#S" n="34"/>uis ab aeterno sit deus: ex tempore tamen et post
+            <lb ed="#S" n="35"/>productam creaturam: seu simul cum ea caepit esse
+            <lb ed="#S" n="36"/>dominus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e943">
+            ¶ Eodem modo creans stat pro deo cum creat
+            <lb ed="#S" n="37"/>tamen impossibile esset quod deus sit creans: nisi
+            <lb ed="#S" n="38"/>aliud sit seu fiat quod creatur. Et sic fere est in
+            <lb ed="#S" n="39"/>omnibus terminis praedicamenti actionis et
+            passio<lb ed="#S" n="40" break="no"/>nis. et in pluribus etiam qualitatis
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e954">
+            ¶ De
+            qui<lb ed="#S" n="41" break="no"/>bus pro regula notetur. quod dictio exclusiua
+            pro<lb ed="#S" n="42" break="no"/>ut facit propositionem exclusiuam. addita alicui
+            <lb ed="#S" n="43"/>talium facit propositionem implicantem
+            contradi<lb ed="#S" n="44" break="no"/>ctionem respectu verbi est: secundi adiacentis
+            <lb ed="#S" n="45"/>Ratio. quia terminus ratione vel ex modo suae
+            si<lb ed="#S" n="46" break="no"/>gnificationis aliquid ponit esse. et dictio
+            exclu<lb ed="#S" n="47" break="no"/>siua hoc tollit esse. Uerbi gratia. Anm secans est.
+            <lb ed="#S" n="48"/>secans ponit esse scilicet rest quae secatur. et sic aliud. sed
+            <lb ed="#S" n="49"/>tantum omne aliud negat. et ergo contradictoria ad
+            <lb ed="#S" n="50"/>omns tales sequuntur. Sequitur enim bene: tantum
+            <lb ed="#S" n="51"/>secans est: ergo secans est. et consequenter secans
+            <lb ed="#S" n="52"/>est: ergo quod secatur est. et tercio sequitur: quod
+            <lb ed="#S" n="53"/>secatur est: ergo aliud a secante est. Non enim est
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>possibile: quod quodlibet ens quod secatur
+            econ<lb ed="#S" n="55" break="no"/>tra secet. vel quod idem secetur et secet. ergo de primo
+            <lb ed="#S" n="56"/>ad vltimum: tantum secans est: ergo aliud a se
+            <lb ed="#S" n="57"/>cante est: et per exponentes sequitur. ergo nihil a
+            <lb ed="#S" n="58"/>secante est.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e998">
+            ¶ Scias tamen quod non est sic de
+            omni<lb ed="#S" n="59" break="no"/>bus terminis praedicamenti ad aliquid. quia non est
+            <lb ed="#S" n="60"/>sic de genere generalissimo. hec enim est vera:
+            <lb ed="#S" n="61"/>tantum ad aliquid est.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1008">
+            ¶ Nec forte in relatiuis
+            <lb ed="#S" n="62"/>ampliatiuis. quia credo hanc esse veram: tam
+            <lb ed="#S" n="63"/>tum prius est. Omne namque quod est: est aliquo
+            <lb ed="#S" n="64"/>modo prius.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1017">
+            ¶ Et in relatiuis aequiparantiae non
+            <lb ed="#S" n="65"/>oportet eam semper esse veram. vt tantum idem est. est
+            <lb ed="#S" n="66"/>vera. Et haec est possibilis: scilicet tantum aequale
+            <lb ed="#S" n="67"/>est. prout aequalitas attribuitur diuinis
+            perso<lb ed="#S" n="68" break="no"/>nis. Uel tantum simile est.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1028">
+            ¶ Sed in speciebus
+            <lb ed="#S" n="69"/>ad aliquid non ampliatiuis: et quae sunt
+            rela<lb ed="#S" n="70" break="no"/>tiua diuersitatis: communiter vel saepe tales
+            im<lb ed="#S" n="71" break="no"/>plicant. vt tantum dominus est. tantum pateresm.
+            ex<lb ed="#S" n="72" break="no"/>ponend ipsas formaliter: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1039">
+            ¶ Ex
+            <lb ed="#S" n="73"/>quib con patet conclusio responsalis ad
+            dubi<lb ed="#S" n="74" break="no"/>um. relatiuum sumptum cum dictione exclusiua
+            <lb ed="#S" n="75"/>excli. siue tenta: excludente formaliter habens
+            <lb ed="#S" n="76"/>cor. latiuum: non supponens secum pro eodem
+            sup<lb ed="#S" n="77" break="no"/>posito: excludit ratione dictionis exclusiuae
+            super<lb ed="#S" n="78" break="no"/>posita correlatiui. Patet ex dictis in notabili. ii.
+            <lb ed="#S" n="79"/>vt tantum dominus est. ergo nullus seruus est. Tnum pater est:
+            <lb ed="#S" n="80"/>si li tantum excludat formaliter. ergo nullus
+            ali<lb ed="#S" n="81" break="no"/>us a patre est. et ita in aliis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1061">
+            ¶ Rones adductae
+            <lb ed="#S" n="82"/>pro alia opinione secundum veritatem parum valent.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1066">
+            <lb ed="#S" n="83"/>¶ Rpen. itaque ad primam. concedendo quod relatiuum suum
+            <lb ed="#S" n="84"/>correlatiuum includat: inferendo ipsum esse eo quod
+            <lb ed="#S" n="85"/>ad conuertentiam dicantur. Et negetur consequentia:
+            <lb ed="#S" n="86"/>ergo ipsum non excludit. Nam ratione dictionis
+            ex<lb ed="#S" n="87" break="no"/>clusiuae ipsum excludit dum sic sumitur. et ratione
+            mo<lb ed="#S" n="88" break="no"/>di significandi relatiuorum ipsum excludit.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1083">
+            ¶ Et
+            <lb ed="#S" n="89"/>ex hoc est: quod tales propositiones saepe contradictionem
+            <lb ed="#S" n="90"/>implicant: vt dictum est. Nec est mirum. saepe enim
+            <lb ed="#S" n="91"/>possunt termini sic combinari in propositione: quod se in
+            <lb ed="#S" n="92"/>consequentia includant et excludant. vt si diceretur:
+            <lb ed="#S" n="93"/>natura humana rudibilis sequitur enim. hoc est
+            natu<lb ed="#S" n="94" break="no"/>ra humana rudibilis: ergo non est homo vel
+            natu<lb ed="#S" n="95" break="no"/>ra humana. et sequitur etiam. ergo est natura humana
+            <lb ed="#S" n="96"/>Uel si diceretur homo qui non est rationalis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1103">
+            ¶ Ad
+            <lb ed="#S" n="97"/>secundam. quod nihil est terminis exclusiuis: an res
+            se<lb ed="#S" n="98" break="no"/>parari possint an non. vel an termini supponant
+            <lb ed="#S" n="99"/>vel non. Semper enim suo modo et eodem signant:
+            ex<lb ed="#S" n="100" break="no"/>cludendo a subiecto cui adduntur: ea pro quibus non
+            <lb ed="#S" n="101"/>supponit. vt aequalite est haec exclusiua. tamen
+            chy<lb ed="#S" n="102" break="no"/>mera est homo. sicut illa: tantum animal est homo. sed vna
+            <lb ed="#S" n="103"/>falsa est et alia vera
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1121">
+            ¶ Ad terciam. Si dictio
+            ex<lb ed="#S" n="104" break="no"/>clusiua additur nomin totius integralis: et
+            tene<lb ed="#S" n="105" break="no"/>atur exclusiue: exponendo per alietatem: seper talis
+            <lb ed="#S" n="106"/>est falsa et impossibilis. vt haec: solus homo est
+            <pb ed="#S" n="101-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>sola domus est. immo vt sic bona est consequentia: sola
+            <lb ed="#S" n="2"/>domus est. ergo paries non est. quia da oppositum:
+            pari<lb ed="#S" n="3" break="no"/>es est: ergo aliud vel alia res a domo est. quod est
+            op<lb ed="#S" n="4" break="no"/>positum antecedentis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1143">
+            ¶ Et si dicatur. quod saepius
+            ta<lb ed="#S" n="5" break="no"/>les conceduntur. Re. quod concedantur: prout excludunt
+            <lb ed="#S" n="6"/>pluralitatem. vt quod sola domus sit: quia non sint
+            <lb ed="#S" n="7"/>plures domus. vel sine exclusione cat
+            hego<lb ed="#S" n="8" break="no"/>rematice id est vna domus est etc.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1154">
+            ¶ Ad quartam
+            <lb ed="#S" n="9"/>conceditur antecedens. quia ad relatiuum sic sumptum
+            <lb ed="#S" n="10"/>sequuntur contradictoria: vt dictum est. Nam
+            <lb ed="#S" n="11"/>propter modos significandi repugnantes
+            inclu<lb ed="#S" n="12" break="no"/>dit vno modo. et alio modo excludit. et propter hoc
+            <lb ed="#S" n="13"/>propositiones tales sunt impossibiles.
+            <lb ed="#S" n="14"/>Secundo
+            dubita<lb ed="#S" n="15" break="no"/>tur de ista. Sola trinitas est deus. De qua
+            vi<lb ed="#S" n="16" break="no"/>detur mihi omnino dicendum: de vi sermoodis sicut
+            <lb ed="#S" n="17"/>de ista. Solus pater est deus: prout fuerit
+            exclu<lb ed="#S" n="18" break="no"/>siua: exponenda per alietatem. Nam si per aliud
+            ve<lb ed="#S" n="19" break="no"/>ra est. quia nihil aliud a trinitate est deus. Sed si
+            <lb ed="#S" n="20"/>per alia falsa est. Haec enim est falsa: nulla alia res
+            <lb ed="#S" n="21"/>a trinitate est deus. Iam pater est deus. et ipse
+            pa<lb ed="#S" n="22" break="no"/>ter est alia res a trinitate cum pater sit: et non sit
+            <lb ed="#S" n="23"/>trinitas: nec tres personae.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1189">
+            ¶ Uerum prout li
+            so<lb ed="#S" n="24" break="no"/>la diceret: quod trinitas situr deus et nulla alia
+            na<lb ed="#S" n="25" break="no"/>tura sit deus. ipsa erit vera. hoc autem est idem
+            <lb ed="#S" n="26"/>ac si diceretur: nihil aliud est deus. li aliud enim
+            <lb ed="#S" n="27"/>signat naturam
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1201">
+            ¶ Eodem modo dicerem delista.
+            So<lb ed="#S" n="28" break="no"/>lum tres personae sunt deus. Uerum omns tales:
+            pro<lb ed="#S" n="29" break="no"/>ut li solum poneretur cathegorematice: essent
+            <lb ed="#S" n="30"/>falsae. quia ponerent in deo solitudinem: quae non
+            <lb ed="#S" n="31"/>est ibi. Item haec: solum tres personae sunt deus:
+            <lb ed="#S" n="32"/>prout est exclusiua pluralitatis: est
+            simplici<lb ed="#S" n="33" break="no"/>ter vera. quia non plures personae quam tres sunt
+            <lb ed="#S" n="34"/>deus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1219">
+            ¶ Tercio dubitatur de ista. Trinitas est
+            <lb ed="#S" n="35"/>solus deus. quam aliqui dicebant esse
+            impro<lb ed="#S" n="36" break="no"/>priam: quia li solus superflue addatur
+            praedica<lb ed="#S" n="37" break="no"/>to substantiali vel essentiali. Et ad Aug.
+            con<lb ed="#S" n="38" break="no"/>cedentem eum dicunt. quod non voluerit: nisi quod quando in
+            <lb ed="#S" n="39"/>scriptura ponitur: solus deus. intelligitur trinitas: non
+            <lb ed="#S" n="40"/>vna persona singularis.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1235">
+            ¶ Gtuns Tho.
+            tamen<lb ed="#S" n="41" break="no"/>in sua lectura. q. ii. ar. i. praesentis dist. dicit. quod sit
+            <lb ed="#S" n="42"/>vera. quod que sensus eius sit. Trinitas est deus:
+            prae<lb ed="#S" n="43" break="no"/>ter quem non est alius deus. nisi li solus teneretur
+            <lb ed="#S" n="44"/>cathegorematice: ponens solitudinem. tunc a per
+            <lb ed="#S" n="45"/>te praedicati faceret propositionem falsam sicut a
+            <lb ed="#S" n="46"/>parte subiecti.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1251">
+            ¶ Moderni philosophi et logici
+            conce<lb ed="#S" n="47" break="no"/>dunt omnem terminum pro aliquo supponentem
+            ve<lb ed="#S" n="48" break="no"/>re praedicari de seipso: cum additione dictionis
+            exclu<lb ed="#S" n="49" break="no"/>siuae. vt socrates est tantum Socrates. et quod
+            socra<lb ed="#S" n="50" break="no"/>tes sit tantum homo. quia exponitur sic. est homo
+            <lb ed="#S" n="51"/>et nihil aliud quam homo. Et quod bona sit consequentia
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>ab affirmatiua sic variando praedicatum. Bene
+            <lb ed="#S" n="53"/>enim sequitur. Socrates est album. ergo est album
+            <lb ed="#S" n="54"/>et non aliud quam album. quia si praedicatum affirmatur
+            <lb ed="#S" n="55"/>de subiecto: et sit ita: impossibile est quod simul
+            <lb ed="#S" n="56"/>res subiecti sit eadem cum re praedicati. et cum hoc
+            <lb ed="#S" n="57"/>alia a re praedicati.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1280">
+            ¶ Et videtur mihi: quod bene. quia
+            <lb ed="#S" n="58"/>illas de excluso subiecto concedimus: vt tantum
+            <lb ed="#S" n="59"/>homo est socrates id est aliquid quod est tantum homo
+            <lb ed="#S" n="60"/>est socrates. quare ergo non sequitur per conuersionem
+            <lb ed="#S" n="61"/>quod socrates sit tantum homo: cum in prima li tantum
+            fu<lb ed="#S" n="62" break="no"/>erit pars subiecti: et ergo iuxta modum loquendi
+            <lb ed="#S" n="63"/>philosophorum omnes tales concederemus. Trinitas est
+            <lb ed="#S" n="64"/>tantum deus pater est tantum deus id est est deus: et
+            nihil<lb ed="#S" n="65" break="no"/>aliud quam deus. pater est solus deus: prout li
+            so<lb ed="#S" n="66" break="no"/>lus facit propositionem de excluso praedicato id est est
+            <lb ed="#S" n="67"/>deus: et nullus alius quam deus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1304">
+            ¶ Uerum quod haec quando
+            <lb ed="#S" n="68"/>que sumitur. prout li solus positum a parte praedicati
+            re<lb ed="#S" n="69" break="no"/>fertur ad subiectum. et est improprius vsus. quia
+            <lb ed="#S" n="70"/>propositio de excluso praedicato sumitur loco
+            propo<lb ed="#S" n="71" break="no"/>sitionis exclusiuae: et in eo sensu est de ea dicendum.
+            <lb ed="#S" n="72"/>sic dictum est de ista: solus pater est deus. et in eo
+            <lb ed="#S" n="73"/>sensu negat eam Aug. in littera. prout scilicet
+            li<lb ed="#S" n="74" break="no"/>solus excluderet esse deum a persona filii vel
+            spi<lb ed="#S" n="75" break="no"/>ritus sancti
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1325">
+            ¶ Quarto dubitatur: quid sit
+            dicen<lb ed="#S" n="76" break="no"/>dum de ista. Pater est deus: praeter quem non est
+            ali<lb ed="#S" n="77" break="no"/>us deus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1332">
+            ¶ Respondetur. quod sit distinguenda. Si enim
+            <lb ed="#S" n="78"/>li quem referatur ad hunc terminum deus: sic erit
+            <lb ed="#S" n="79"/>vera. quia pater est deus: praeter quem deum non est alius
+            <lb ed="#S" n="80"/>deus. cum non sint plures dii.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1341">
+            ¶ Alio modo potest
+            <lb ed="#S" n="81"/>li quem referre hunc terminum pater. et erit
+            sen<lb ed="#S" n="82" break="no"/>sus. Pater est deus: praeter quem patrem non est
+            ali<lb ed="#S" n="83" break="no"/>us deus. sic erit falsa. quia praeter patrem filius est
+            <lb ed="#S" n="84"/>deus: qui est alius a patre.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1352">
+            ¶ Quinto
+            dubita<lb ed="#S" n="85" break="no"/>tur de ista. filius est tantum deus. an sit vera:
+            <lb ed="#S" n="86"/>Uidetur quod sic. Filius enim est deus: et non alius quam deus. nec
+            <lb ed="#S" n="87"/>aliud quam deus. et si sit homo. iste tantum homo est deus.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1361">
+            <lb ed="#S" n="88"/>¶ Ad istam respondetur. quod quidam haeretici voluerunt
+            <lb ed="#S" n="89"/>christum non habuisse veram humanitatem.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1368">
+            ¶ Alii
+            <lb ed="#S" n="90"/>quod eius humanitas mutata esset in diuinitatem. et sic
+            <lb ed="#S" n="91"/>voluerunt quod modo in filio non sit humanitas
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1376">
+            ¶ Iu
+            <lb ed="#S" n="92"/><sic>daei</sic> autem dicunt: quod deus non sit homo.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1382">
+            ¶ Quamuis
+            <lb ed="#S" n="93"/>ergo de vi strictae locutionis talis sit vera: quia
+            ta<lb ed="#S" n="94" break="no"/>men ea vsi sunt haeretia: vt li tantum excluderex
+            <lb ed="#S" n="95"/>humanitatem. et sic faciat sensum falsum quem
+            gene<lb ed="#S" n="96" break="no"/>rare posset in simplicibus. ideo tutius est eam non
+            concede<lb ed="#S" n="97" break="no"/>re: ne erroris occasio simus. Id oque etiam
+            docto<lb ed="#S" n="98" break="no"/>res nostri eam non admittunt. ne intelligatur male.
+            <lb ed="#S" n="99"/>quasi non sit homo. si diceretur: filius est solum deus:
+            <lb ed="#S" n="100"/>vel filius est tantum deus. capiendo li tantum. vt
+            ex<lb ed="#S" n="101" break="no"/>cluderet aliam naturam a diuinitate.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1404">
+            ¶ Ad
+            ra<lb ed="#S" n="102" break="no"/>tionem in contrarium conceditur: quod filius sit deus
+            <lb ed="#S" n="103"/>sed cum additur: et non alius quam deus. hoc potest
+            intel<lb ed="#S" n="104" break="no"/>ligi dupliciter. Uno modo quod non sit alius quam per
+            <pb ed="#S" n="101-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>sona quae sit deus. sic erit verum. Et in eodem
+            <lb ed="#S" n="2"/>sensu de vi sermonis est verum: quod non sit tantum
+            <lb ed="#S" n="3"/>deus. ecclesia tamen non admittit: quod vtamur
+            <lb ed="#S" n="4"/>ea in illo sensu. propter vitare haereticorum
+            sen<lb ed="#S" n="5" break="no"/>sus alios multiplicatos in eodem. Alio
+            mo<lb ed="#S" n="6" break="no"/>do li alius quam deus posset sumi: quod
+            intelliga<lb ed="#S" n="7" break="no"/>tur non esse alius in natura: quam naturae
+            diui<lb ed="#S" n="8" break="no"/>nae. et hoc modo consequentia est bona: et antecedens
+            <lb ed="#S" n="9"/>eit falsum. quia etiam est naturae humanae.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1437">
+            ¶
+            Ue<lb ed="#S" n="10" break="no"/>rum secundum hunc modum loquendi conceditur. quod pater vel
+            <lb ed="#S" n="11"/>spiritus sanctus sit tantum deus. quia vterque eorum est non
+            al<lb ed="#S" n="12" break="no"/>terius naturae quam diuinae. cum non assumpserit
+            <lb ed="#S" n="13"/>aliam.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1448">
+            ¶ Hoc de secundo articulo. quia iuxta hoc
+            <lb ed="#S" n="14"/>studiosus scholaris poterit se de talibus qomiodibus
+            <lb ed="#S" n="15"/>plus scrupuloser quam fructuoser aliqualiter expedire.
+            <lb ed="#S" n="16"/>Ad rationes. Ad
+            <lb ed="#S" n="17"/>primam. quod ista scilicet. Lu solus altissimus:
+            dire<lb ed="#S" n="18" break="no"/>cta filio: recte est distinguenda sicut ista scilicet.
+            <lb ed="#S" n="19"/>Solus pater est deus. quia si exponatur per li
+            ali<lb ed="#S" n="20" break="no"/>us exclusiue: non erit vera. nec sic accipit eam
+            <lb ed="#S" n="21"/>ecclesia. Sed si exponatur per li aliud: dictio
+            ex<lb ed="#S" n="22" break="no"/>clusiua. prout scilicet excludit alias naturas. sic
+            <lb ed="#S" n="23"/>erit vera. nihil enim aliud a filio est altissimus
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1472">
+            <lb ed="#S" n="24"/>¶ Iuxta quod quaeritur an haec sit concedenda.
+            <lb ed="#S" n="25"/>Cantum deus est fisius dei.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1480">
+            ¶ Respondetur: quod
+            <lb ed="#S" n="26"/>sit distinguenda. vel enim secundum vim sermonis
+            <lb ed="#S" n="27"/>capitur proprie et exclusiue. sic erit vera. nam
+            sen<lb ed="#S" n="28" break="no"/>sus ipsius erit: quod deus sit filius dei: et nullus
+            <lb ed="#S" n="29"/>alius quam deus: vel nihil aliud a deo sit filius
+            <lb ed="#S" n="30"/>dei.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1493">
+            ¶ Uel capitur cum seclusione alterius
+            <lb ed="#S" n="31"/>naturae: vt sit sensus. Deus est filius dei: et
+            <lb ed="#S" n="32"/>nullius alterius naturae quam diuinae est filius
+            <lb ed="#S" n="33"/>dei. et sic esset falsa: eo quod filius dei etiam sit
+            na<lb ed="#S" n="34" break="no"/>turae humanae.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1504">
+            ¶ Alios etiam sensus habet:
+            pro<lb ed="#S" n="35" break="no"/>ut scilicet solus diceret solitudinem
+            cathegore<lb ed="#S" n="36" break="no"/>matice. sic esset falsa. vt paratet ex distinctioni
+            <lb ed="#S" n="37"/>bus dictis primi quaesiti.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1513">
+            ¶ Si autem teneretur pro vna
+            <lb ed="#S" n="38"/>de excluso subiecto. sic diceretur de ea sicut
+            di<lb ed="#S" n="39" break="no"/>ctum fuit de ista scilicet: tantum deus est filius.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1520">
+            ¶
+            Cre<lb ed="#S" n="40" break="no"/>do quod in huiusmodi propositionibus semper
+            ca<lb ed="#S" n="41" break="no"/>uendum sit: ne videatur quis velle humanam
+            <lb ed="#S" n="42"/>naturam secludere a christo. ideoque semper cum
+            <lb ed="#S" n="43"/>distinctione.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1531">
+            ¶ Ad secundam. quod probat illam
+            <lb ed="#S" n="44"/>esse veram prout exponitur per aliud. Non enim vt
+            <lb ed="#S" n="45"/>sic excludit alias personas. et hoc est pro dictis
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1539">
+            <lb ed="#S" n="46"/>¶ Ad terciam. Si quis concludit: hoc est
+            pro<lb ed="#S" n="47" break="no"/>bando propositionem: prout fuerit de excluso
+            sub<lb ed="#S" n="48" break="no"/>iecto. et ita fuit concessa in primo articulo.
+            pro<lb ed="#S" n="49" break="no"/>ut nanque exclusiua fuerit: ille discursus non
+            <lb ed="#S" n="50"/>valebit. quia minus esset subiectum
+            conclu<lb ed="#S" n="51" break="no"/>sionis quam praedicatum minoris.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1555">
+            ¶ Ad quartam
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>distinguendo antecedens. Omnis deus est
+            pa<lb ed="#S" n="53" break="no"/>ter. Si enim li deus teneatur personaliter:
+            antece<lb ed="#S" n="54" break="no"/>dens erit falsum: vt notum est. quia filius non
+            <lb ed="#S" n="55"/>est pater.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1568">
+            ¶ Si autem teneatur essentialiter:
+            <lb ed="#S" n="56"/>vt sit sensus idem cum sensu huius. Omnis
+            <lb ed="#S" n="57"/>essentia diuina est pater: sic antecedens est
+            ve<lb ed="#S" n="58" break="no"/>rum: et consequentia non valet: exponendo li
+            so<lb ed="#S" n="59" break="no"/>lus vel tantum per li alius in masculino. Sed
+            <lb ed="#S" n="60"/>per li aliud neutri generis bene sequeretur.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1581">
+            ¶ Ad
+            <lb ed="#S" n="61"/>regulam dicatur: quod ab exclusiua ad vniuer
+            sa<lb ed="#S" n="62" break="no"/>lem: seu ab vniuersali ad exclusiuam de terminis
+            <lb ed="#S" n="63"/>transpositis bene valet consequentia: nisi ab vna
+            <lb ed="#S" n="64"/>essentia est plura supposita. Uel dic. quod
+            re<lb ed="#S" n="65" break="no"/>gula sit vera in meris vniuersalibus. Et ad
+            <lb ed="#S" n="66"/>de quod haec. Omnis deus est pater. tenendo
+            li<lb ed="#S" n="67" break="no"/>deus essentialiter: non sit mere vniuersalis.
+            <lb ed="#S" n="68"/>quia non est vere de omni. vt supra dictum est. Unde
+            <lb ed="#S" n="69"/>sequeretur bene. Omne quod est deus est pater.
+            er<lb ed="#S" n="70" break="no"/>go tantum pater est deus. Sed antecedens esset falsum.
+            <lb ed="#S" n="71"/>quia filius est deus: non tamen est pater.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1607">
+            ¶ Ad quin
+            <lb ed="#S" n="72"/>tam quae sophistica est distinguatur ista: nullus alius a
+            <lb ed="#S" n="73"/>patre est deus. vel enim intelligitur negatiue sic
+            <lb ed="#S" n="74"/>et omnis alius a patre non est deus. sic erit bona
+            <lb ed="#S" n="75"/>consequentia: et illa propositio falsa.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1618">
+            ¶ Uel
+            nega<lb ed="#S" n="76" break="no"/>tio est infinitas: et est sensus. Aliquis
+            qui<lb ed="#S" n="77" break="no"/>est nullus alius a patre est deus. et ita
+            antece<lb ed="#S" n="78" break="no"/>dens erit verum: sed non loaletsconsequentia. quia
+            <lb ed="#S" n="79"/>secunda exponens ipsius exclusiuae
+            affirmati<lb ed="#S" n="80" break="no"/>uae debet esse negatiua. sic quod non sint ambe
+            af<lb ed="#S" n="81" break="no"/>firmatiuae.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1635">
+            ¶ Ad sextam. conceditur quod prout fuerit
+            <lb ed="#S" n="82"/>exclusiua: sit falsa. quando exponitur per li alius
+            <lb ed="#S" n="83"/>excludit enim filium et spiritum sanctum.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1642">
+            ¶ Ad
+            Au<lb ed="#S" n="84" break="no"/>gust. dicatur. quod voluerit dictionem exclusiuam:
+            <lb ed="#S" n="85"/>non alias personas excludere: dum addatur
+            vni<lb ed="#S" n="86" break="no"/>personae. sed quod exponatur per aliud. quod patet. quia
+            di<lb ed="#S" n="87" break="no"/>cit quod hi tres vnum sunt: non dicit vnus vel
+            vna<lb ed="#S" n="88" break="no"/>persona. et hoc est pro dictis in tercia conclusio
+            <lb ed="#S" n="89"/>ne primi articuli. quod tamen non esset si
+            ex<lb ed="#S" n="90" break="no"/>poneretur per li alius.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1660">
+            ¶ Ad septimam. negetur
+            <lb ed="#S" n="91"/>maior. Dictio namque exclusiua ( vt dictum est
+            <lb ed="#S" n="92"/>in secundo notabili)remouet a termino cui
+            <lb ed="#S" n="93"/>additur omne illud pro quo nullo modo
+            sup<lb ed="#S" n="94" break="no"/>ponit. siue sit coniunctum siue extraneum.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1671">
+            <lb ed="#S" n="95"/>¶ Ad confirmationem dicatur. quod sit verum:
+            <lb ed="#S" n="96"/>quod non remoueat consequens quod ad ipsum
+            <lb ed="#S" n="97"/>antecedens sequitur in recto. et supponat pro eodem:
+            <lb ed="#S" n="98"/>saltem de necessario. sed saepe remouet consequens
+            <lb ed="#S" n="99"/>quod infert in obliquo. Uel etiam quod
+            in<lb ed="#S" n="100" break="no"/>fert recto supponente pro alio. vt bene sequitur.
+            <lb ed="#S" n="101"/>Secans est. ergo quod secatur est. sequitur tamen
+            <lb ed="#S" n="102"/>tantum secans est: ergo nihil secatur Item homo
+            <lb ed="#S" n="103"/>est: ergo corpus est. et tamen sequitur: tantum homo
+            <lb ed="#S" n="104"/>est. ergo corpus hominis est.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1695">
+            ¶ Ad
+            auctori<pb ed="#S" n="102-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tates sacrae scripturae quas allegat magister in
+            <lb ed="#S" n="2"/>littera: dicitatur. quod sint intelligendae: prout
+            exclu<lb ed="#S" n="3" break="no"/>siue exponuntur per aliud. sic enim excludunt
+            <lb ed="#S" n="4"/>alias naturas: non personas.
+          </p>
+          <p xml:id="mdiqss-a3a3e1-d1e1708">
+            ¶ Ad rationes
+            <lb ed="#S" n="5"/>ante oppositum dicatur. quod magister et beatus
+            Au<lb ed="#S" n="6" break="no"/>gus. et etiam ratio facta: non plus velint nisi
+            <lb ed="#S" n="7"/>quod illa sit falsa: prout exponitur exclusiue per
+            <lb ed="#S" n="8"/>alius. puta prout excludit alias personas. hoc
+            <lb ed="#S" n="9"/>de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

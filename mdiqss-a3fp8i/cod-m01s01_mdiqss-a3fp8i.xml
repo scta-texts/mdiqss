@@ -1,0 +1,1675 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 29</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 29</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="115-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3fp8i"><!-- l1q29 -->
+        <head xml:id="mdiqss-a3fp8i-Hd1e101">Quaestio 29</head>
+        <head xml:id="mdiqss-a3fp8i-Hd1e103" type="question-title">Utrum tribus proprietatibus, quae sunt paternitas, filiatio et processio, tres hypostases in Deo distinguantur</head>
+        <p xml:id="mdiqss-a3fp8i-d1e106">
+          <lb ed="#S" n="3"/>UIcesimono<lb ed="#S" n="4" break="no"/>no quaeritur circa di. xxvi. vtrum
+          <lb ed="#S" n="5"/>tribus proprietatibus: quae sunt
+          pater<lb ed="#S" n="6" break="no"/>nitas: filiatio et processio tres hypostases in deo
+          <lb ed="#S" n="7"/>distinguantur? Quae quaestio duo supponit et vnum
+          <lb ed="#S" n="8"/>quaerit. Supponit enim primo quod tres sint
+          proprie<lb ed="#S" n="9" break="no"/>tates. Secundo quod in deo sint tres hypostases. et
+          <lb ed="#S" n="10"/>quaerit vtrum hypostases tres per illas tres
+          proprie<lb ed="#S" n="11" break="no"/>tates ab inuicem distinguantur.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e128">
+          ¶ Contra primum
+          <lb ed="#S" n="12"/>suppositum arguitur. Plures sunt proprietates in
+          <lb ed="#S" n="13"/>deo quam tres. ergo primum suppositum falsum. consequentia
+          no<lb ed="#S" n="14" break="no"/>ta. Antecedens patet. quia esse ingenitum competit sibi
+          <lb ed="#S" n="15"/>patri. teste Aug. in quaestionibus ad Orosium
+          <lb ed="#S" n="16"/>dicentem. Si spiritum sanctum dixerimus ingenitum
+          du<lb ed="#S" n="17" break="no"/>os patres affirmare videbimur. Quod autem
+          <lb ed="#S" n="18"/>vni soli conuenit: hoc est illi proprium.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e146">
+          ¶ Secundo
+          eo<lb ed="#S" n="19" break="no"/>dem modo argui potest de innascibilitate.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e152">
+          ¶ Secum
+          <lb ed="#S" n="20"/>do principaliter. Quia esse imaginem patris est
+          <lb ed="#S" n="21"/>proprium filii. ergo etc. Consequentia tenet. quia illa
+          ad<lb ed="#S" n="22" break="no"/>dita iltis faciet nobis quartam. Antecedens patet
+          <lb ed="#S" n="23"/>per Aug. vi. de tri. ca. ii. dicentem. Solus filius
+          <lb ed="#S" n="24"/>est imago patris. igitur esse imaginem est proprium
+          <lb ed="#S" n="25"/>filio.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e168">
+          ¶ Tercio sic. Tot sunt proprietates in deo
+          <lb ed="#S" n="26"/>quot relationes. Sed relationes sunt
+          quattu<lb ed="#S" n="27" break="no"/>or. igitur etc. Maior patet. quia nihil quod per
+          re<lb ed="#S" n="28" break="no"/>lationem dicitur est commune in deo. quia essentiae
+          <lb ed="#S" n="29"/>non conuenit. Minor patet. quia sunt
+          paterni<lb ed="#S" n="30" break="no"/>tas: filiatio: processio et communis spiratio. vel
+          <lb ed="#S" n="31"/>secundum Egidium communis notio.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e184">
+          ¶ Quarto. quia
+          <lb ed="#S" n="32"/>videtur quod tot sint proprietates quot fuerint
+          no<lb ed="#S" n="33" break="no"/>tiones. Modo quinque sunt notiones. igitur.
+          Pa<lb ed="#S" n="34" break="no"/>tet maior. quia notio dicitur: eo quod notificet
+          perso<lb ed="#S" n="35" break="no"/>nam. Modo non videtur quod aliquid proprie possit
+          <lb ed="#S" n="36"/>notificare personam nisi proprium. Quod enim
+          <lb ed="#S" n="37"/>commune est: non est natum notificare personam sed
+          <lb ed="#S" n="38"/>essentiam. Minor patet. quia notiones
+          commu<lb ed="#S" n="39" break="no"/>niter ponuntur: paternitas: filiatio:
+          proces<lb ed="#S" n="40" break="no"/>sio: communis spiratio: et innascibilitas.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e206">
+          ¶
+          Quin<lb ed="#S" n="41" break="no"/>to arguitur sic. Nulli personae conuenit aliqua
+          pro<lb ed="#S" n="42" break="no"/>prietas. igitur. Consequentia nota. Antecedens
+          pro<lb ed="#S" n="43" break="no"/>batur. quia proprium debet sumi per comparationem ad
+          <lb ed="#S" n="44"/>naturam. et non ad hypostasim. vt patet per
+          phi<lb ed="#S" n="45" break="no"/>losophum. v. topicorum. dicentem. quod proprium prius
+          <lb ed="#S" n="46"/>competit speciei. deinde indiuiduo. ergo
+          in<lb ed="#S" n="47" break="no"/>diuiduorum et suppositorum non sunt
+          proprieta<lb ed="#S" n="48" break="no"/>tes: sed generis et speciei. Cum ergo in diuinis
+          <lb ed="#S" n="49"/>natura quae se habet ad modum speciei sit
+          con<lb ed="#S" n="50" break="no"/>munis. videtur quod nulli personae sit aliquod
+          pro<lb ed="#S" n="51" break="no"/>prium.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e232">
+          ¶ Deinde arguitur contra secundum
+          sup<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>positum. quod scilicet in deo non sinttres hypostases. quia
+          <lb ed="#S" n="53"/>hypostasis dicit materiam quae non reperitur in diuinis
+          <lb ed="#S" n="54"/>igitur nulla est in deo hypostasis. Patet maior
+          <lb ed="#S" n="55"/>da videtur quod sicut vsia dicit compositum ex
+          ma<lb ed="#S" n="56" break="no"/>teria et forma. et sicut vsiasis dicit formam
+          si<lb ed="#S" n="57" break="no"/>ne materia. quod sic hypostasis dicat materiam
+          si<lb ed="#S" n="58" break="no"/>ne forma. Minor nota.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e251">
+          ¶ Confirmatur
+          aucto<lb ed="#S" n="59" break="no"/>ritate Hieronymi in epistola ad
+          Damasip<lb ed="#S" n="60" break="no"/>pum dicentem. quod in hoc nomine latet venenum
+          sub<lb ed="#S" n="61" break="no"/>melle. Talia autem deo ascribere non debemus.
+          <lb ed="#S" n="62"/>quia errorem inducere possent. ergo neque
+          conce<lb ed="#S" n="63" break="no"/>dere debemus: quod in deo sit aliqua hypostase
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e265">
+          <lb ed="#S" n="64"/>¶ Secundo probatur antecedens. quia hypostasis se
+          <lb ed="#S" n="65"/>habet ad naturam sicut compositum ad simplex
+          <lb ed="#S" n="66"/>Sed hoc in deo non habet locum. ergo Maior patet
+          <lb ed="#S" n="67"/>per Boe. in libro de na. et per. dicentem. quod
+          hyposta<lb ed="#S" n="68" break="no"/>sis dicat substantiam subiectam accidentibus. hoc
+          au<lb ed="#S" n="69" break="no"/>tem est se habere per modum compositi.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e281">
+          ¶ Item. quia
+          tan<lb ed="#S" n="70" break="no"/>tum est dici hypostasis sicut res naturae: quaeali
+          <lb ed="#S" n="71"/>cui naturae supponitur. Talis autem suppositio
+          <lb ed="#S" n="72"/>est in composito respectu naturae suae quae est
+          for<lb ed="#S" n="73" break="no"/>ma. Minor nota est. eo quod deus sit summe
+          sim<lb ed="#S" n="74" break="no"/>plex.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e294">
+          ¶ Tercio probatur antecedens. Quia si in deo
+          <lb ed="#S" n="75"/>sint hypostases tres. hoc est prout li hypostas
+          <lb ed="#S" n="76"/>dicit quid absolutum. Sed hoc non. quia in deo non
+          <lb ed="#S" n="77"/>sunt plura absoluta.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e303">
+          ¶ Uel prout dicit
+          relati<lb ed="#S" n="78" break="no"/>onem. et hoc iterum non. quia relatio distinguit.
+          hy<lb ed="#S" n="79" break="no"/>postasis autem si sit in deo: deberet poni quid
+          distin<lb ed="#S" n="80" break="no"/>ctum. ergo non videtur quod sit relatio.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e312">
+          ¶ Secundo
+          princi<lb ed="#S" n="81" break="no"/>paliter. Si in deo esset hypostasis: sequeretur
+          <lb ed="#S" n="82"/>quod in ipso esset compositio. Falsitas consequentis
+          <lb ed="#S" n="83"/>patet. Probatur consequentia. quia hypostasis
+          di<lb ed="#S" n="84" break="no"/>citur persona proprietate distincta: ad dignitatem
+          <lb ed="#S" n="85"/>partiuente. Sed vbi primo ponitur persona: secundo
+          <lb ed="#S" n="86"/>superadditur proprietas. patet quod sit aliqualis compositio
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e328">
+          <lb ed="#S" n="87"/>¶ Tercio principaliter. Si in deo essent tres
+          hy<lb ed="#S" n="88" break="no"/>postases: in ipso essent tres substantiae. Ffalsitas
+          conse<lb ed="#S" n="89" break="no"/>quentis patet. Probatur consequentia. quia hypostase
+          <lb ed="#S" n="90"/>iuxta nominis lderiuationem est subsistentia vel
+          <sic>aessen<lb ed="#S" n="91" break="no"/>tia</sic>. Quod enim subsistit aut est subsistentia aut estesn
+          <lb ed="#S" n="92"/>tia.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e348">
+          ¶ Tercio arguitur. quod hypostases non
+          distin<lb ed="#S" n="93" break="no"/>guantur proprietatibus. quia non distinguuntur
+          rela<lb ed="#S" n="94" break="no"/>tionibus. nec ergo proprietatibus. Consequentia
+          te<lb ed="#S" n="95" break="no"/>net. quia proprietates in diuinis sunt relationes.
+          <lb ed="#S" n="96"/>Antecedens probatur. quia ablatis relationibus adhuc
+          <lb ed="#S" n="97"/>manerent distinctae hypostases. igitur.
+          Consequen<lb ed="#S" n="98" break="no"/>tia tenet. quia si per relationes distinguantur. ergo
+          il<lb ed="#S" n="99" break="no"/>lis ablatis non manerent distinctae. Antecedens
+          <lb ed="#S" n="100"/>probatur. quia omne quod relatiue dicitur: est aliquid praeter
+          <lb ed="#S" n="101"/>relationem. Si ergo hypostases dicantur
+          rela<lb ed="#S" n="102" break="no"/>tiue: opartebit quod sint aliquid praeter relationem.
+          <lb ed="#S" n="103"/>quia relatio sine absoluto nequit esse.
+          Tor<lb ed="#S" n="104" break="no"/>le igitur relationem: et manebunt res absolute.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e377">
+          <pb ed="#S" n="115-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>¶ Secundo paratet hoc ex descriptione
+          hyposta<lb ed="#S" n="2" break="no"/>sis. persona enim distincta est proprietate ad
+          di<lb ed="#S" n="3" break="no"/>gnitatem pertinente. Tolle igitur proprietatem: et
+          <lb ed="#S" n="4"/>manebit persona. Potest enim prima pars
+          diffiniti<lb ed="#S" n="5" break="no"/>onis remanere: ablata secunda. similiter et
+          in<lb ed="#S" n="6" break="no"/>telligi: non intellecta secunda.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e397">
+          ¶ Tercio
+          pro<lb ed="#S" n="7" break="no"/>batur idem. Quia hypostasis in creatura non
+          <lb ed="#S" n="8"/>tollitur: ablata proprietate relatiua: vt
+          paternita<lb ed="#S" n="9" break="no"/>te. vel similitudine. ergo nec in diuinis.
+          Consequen<lb ed="#S" n="10" break="no"/>tia tenet. quia hypostas in diuinis multo
+          perfecti<lb ed="#S" n="11" break="no"/>or est quam in creaturis. si ergo illic manere possit
+          <lb ed="#S" n="12"/>videtur quod magiibi.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e413">
+          ¶ Quarto hoc idem. Quia
+          <lb ed="#S" n="13"/>vel pater est quis: eodem quo paater. vel alio
+          <lb ed="#S" n="14"/>puta paternitate quae est relatio. Tolle ita
+          <lb ed="#S" n="15"/>que ipsam: adhuc manebit quis. ergo persona
+          <lb ed="#S" n="16"/>cum quis in diuinis personam dixerit: et quid
+          <lb ed="#S" n="17"/>substantiam dixit. Si dicatur quod eodem. ergo sicut
+          <lb ed="#S" n="18"/>pater paternitate est pater. ita erit paternitate quis.
+          <lb ed="#S" n="19"/>Sed falsitas consequentis patet. quia filius
+          <lb ed="#S" n="20"/>est quis: in quo non est paternitas.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e433">
+          ¶ Secundo
+          princi<lb ed="#S" n="21" break="no"/>paliter. quia pater potest intelligi persona: non
+          <lb ed="#S" n="22"/>intellecta sua proprietate. igitur non
+          distingui<lb ed="#S" n="23" break="no"/>tur ea. Consequentia nota. quia si solum ea
+          di<lb ed="#S" n="24" break="no"/>stingueretur ab aliis personis: non posset
+          intelli<lb ed="#S" n="25" break="no"/>gi esse persona: nisi intellecta proprietate. ergo
+          <lb ed="#S" n="26"/>non ea distinguitur. Antecedens patet. quia pater potest
+          <lb ed="#S" n="27"/>intelligi ingenitus non intellecta proprietate
+          <lb ed="#S" n="28"/>paternitatis. vt patet ex. v. de trinitis. ca. vi.
+          <lb ed="#S" n="29"/>Sed per se esse ingenitum personaliter ab aliis
+          <lb ed="#S" n="30"/>distinguitur. ergo potest intelligi persona non
+          in<lb ed="#S" n="31" break="no"/>tellecta proprietate.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e459">
+          ¶ Confirmnatur. quia
+          gen<lb ed="#S" n="32" break="no"/>tiles intelligunt deum hypostasim: eo quod aliquid
+          <lb ed="#S" n="33"/>per se subsistens. et tamen nihil de proprietatibus
+          <lb ed="#S" n="34"/>ipsis constat.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e469">
+          ¶ Tercio. proprietates sunt
+          poste<lb ed="#S" n="35" break="no"/>riores quam hypostases. igitur non distinguunt eas
+          <lb ed="#S" n="36"/>Consequentia tenet. quia quod prius est in se:
+          <lb ed="#S" n="37"/>non distinguitur per id quod est posterius.
+          Ante<lb ed="#S" n="38" break="no"/>cedens probatur. quia proprietates sunt
+          respecti<lb ed="#S" n="39" break="no"/>uae: et hypostases absolutae. vt notum est. DMo
+          <lb ed="#S" n="40"/>absolutum prius est respectiuo. et reducitur
+          respecti<lb ed="#S" n="41" break="no"/>uum apud animam ad absolutum. quia in abso
+          <lb ed="#S" n="42"/>luto vt in fundamento subsistit.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e489">
+          ¶ Quarto.
+          <lb ed="#S" n="43"/>Quia sic hypostases non haberent nisi esse
+          re<lb ed="#S" n="44" break="no"/>spectiuum. Falsitas patet. quia sunt
+          supposi<lb ed="#S" n="45" break="no"/>ta diuina et substantiae. Et patet consequentia.
+          <lb ed="#S" n="46"/>quia distinguens dat distincto tale esse quale
+          <lb ed="#S" n="47"/>ipsum habet. modo proprietates sunt respectiuae.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e502">
+          ¶ Sed
+          <lb ed="#S" n="48"/>pro primo supposito est magisterca. iii. praesentis di.
+          vo<lb ed="#S" n="49" break="no"/>lens et ostendens ex verbis Aug. quod tres
+          sintlp<lb ed="#S" n="50" break="no"/>prietates illae in titulo quaestionis enumera
+          <lb ed="#S" n="51"/>taein diuinis.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e513">
+          ¶ Sed pro secundo supposito est
+          <lb ed="#S" n="52"/>Dama. li. i. ca. ii. dicens. Cognoscimus et
+          con<lb ed="#S" n="53" break="no"/>fitemur: quod vnus est deus et vna substantia in tribus
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>hypostasibus. Et patet. quia graeci vocant
+          hypo<lb ed="#S" n="55" break="no"/>stasim quod nos personam. ergo cum tres
+          pona<lb ed="#S" n="56" break="no"/>mus esse personas: consequens erit quod sint tres
+          hy<lb ed="#S" n="57" break="no"/>postases.
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e531">
+          ¶ Sed pro quaesito est Boe. dicens.
+          <lb ed="#S" n="58"/>Substantia continet vnitatem. sed relatio multiplicat
+          <lb ed="#S" n="59"/>trinitatem. modo idem est relatio quod proprietas. vt
+          di<lb ed="#S" n="60" break="no"/>cit magistrca. ii. Huiusmodi ergo proprietas trinitatem in.
+          <lb ed="#S" n="61"/>stituit. et per consequens per proprietates debent distingui
+          <lb ed="#S" n="62"/>personae: sicut distinctis proprietatibus constituuntur
+          <lb ed="#S" n="63"/>inesse. vltimae consequentiae tenent quia per idem habet
+          per<lb ed="#S" n="64" break="no"/>sona distinctionem per quod habet institutionem.
+          <lb ed="#S" n="65"/>In hac questionem
+          <lb ed="#S" n="66"/>erunt tres articuli iuxta materias tactas
+          in<lb ed="#S" n="67" break="no"/>argumentando. Ind primo videbitur quid
+          <lb ed="#S" n="68"/>intelligendum sit nomine proprietatis
+          relati<lb ed="#S" n="69" break="no"/>onis vel notionis: et quot huiusmodi talium
+          po<lb ed="#S" n="70" break="no"/>nuntur a doctoribus communiter in diuinis
+        </p>
+        <p xml:id="mdiqss-a3fp8i-d1e562">
+          ¶
+          Se<lb ed="#S" n="71" break="no"/>cundo videbitur de secundo supposito: quid scilicet
+          no<lb ed="#S" n="72" break="no"/>mine hypostase intelligendum sit. et an
+          admit<lb ed="#S" n="73" break="no"/>tendum sit in diuinis. Et tercio de quaesito.
+        </p>
+        <div xml:id="mdiqss-a3fp8i-Dd1e572">
+          <head xml:id="mdiqss-a3fp8i-Hd1e574">Articulus 1</head>
+          <head xml:id="mdiqss-a3fp8i-Hd1e576" type="question-title">Quid intelligendum sit nomine proprietatis relationis vel notionis et quot huiusmodi ponantur in divinis</head>
+          <p xml:id="mdiqss-a3fp8i-d1e579">
+            ¶ Quam
+            <lb ed="#S" n="74"/>tum ad primum est primo notandum. non est credendum: quod
+            <lb ed="#S" n="75"/>relatio proprietas et notio in diuinis sint res
+            di<lb ed="#S" n="76" break="no"/>stinctae. puta quod non sint idem in re notio et
+            re<lb ed="#S" n="77" break="no"/>latio. hoc enim esset verum. quia paternitas est
+            <lb ed="#S" n="78"/>relatio et proprietas patris.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e592">
+            ¶ Sed relatio in
+            <lb ed="#S" n="79"/>diuinis dicitur res: per quam personae diuinae ad i
+            <lb ed="#S" n="80"/>uicem referuntur. vt quia paternitate pater
+            re<lb ed="#S" n="81" break="no"/>fertur ad filium. ideo paternitas relatio
+            di<lb ed="#S" n="82" break="no"/>citur.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e603">
+            ¶ Proprietas dicitur in diuinis res quae
+            so<lb ed="#S" n="83" break="no"/>li personae conuenit. vt eadem paternitas est
+            prop<lb ed="#S" n="84" break="no"/>etas patris: quia soli patri conuenit. no em
+            <lb ed="#S" n="85"/>conuenit alicui alteri personae. cum illarum nulla
+            <lb ed="#S" n="86"/>sit pater.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e615">
+            ¶ Sed notio in diuinis dicitur res quae
+            <lb ed="#S" n="87"/>certo modo expressa ducit in noticiam personae
+            <lb ed="#S" n="88"/>vt etiam paternitas est notio: inquantum ducit in
+            <lb ed="#S" n="89"/>noticiam personae patris.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e624">
+            ¶ Secundo est
+            notan<lb ed="#S" n="90" break="no"/>dum. quod secundum beatum Tho. quod quo ad ordinem
+            in<lb ed="#S" n="91" break="no"/>telligendi: prius est cognosci aliquid esse
+            propri<lb ed="#S" n="92" break="no"/>um quam notionem. quia quod debet esse principium
+            <lb ed="#S" n="93"/>cognoscendi determinatam personam: hoc aliquo
+            <lb ed="#S" n="94"/>modo debet esse proprium. eo quod illud quod
+            con<lb ed="#S" n="95" break="no"/>mune est inquantum tale non ducit in noticiam de
+            <lb ed="#S" n="96"/>terminati.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e642">
+            ¶ Item eodem modo prior est intellectus
+            <lb ed="#S" n="97"/>relationis apud nos: quam intellectus
+            proprieta<lb ed="#S" n="98" break="no"/>tis. quia nos non intelligimus aliquid alicui
+            <lb ed="#S" n="99"/>personae esse proprium: nisi prius intelligamus
+            per<lb ed="#S" n="100" break="no"/>sonam: in suo formali esse constitutam. quod
+            in<lb ed="#S" n="101" break="no"/>telligimus aliquo modo fieri per relationem. quaa
+            <lb ed="#S" n="102"/>vt dicetur: personas distinguimus relationi
+            <lb ed="#S" n="103"/>bus apud animam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e660">
+            ¶ Sic ergo iuxta mentem
+            <lb ed="#S" n="104"/>nostram prior est conceptus relationis in diuinis
+            <pb ed="#S" n="116-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>constituens ad bonum intellectum personam. Deinde
+            <lb ed="#S" n="2"/>conceptus proprietatis personae constitutae. Et
+            ter<lb ed="#S" n="3" break="no"/>cio notionis conceptus. scilicet prout proprietate
+            de<lb ed="#S" n="4" break="no"/>duci potest aliquis in noticiam personae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e678">
+            ¶ Forte
+            <lb ed="#S" n="5"/>dices. Illud notabile est contrarium praecedenti
+            <lb ed="#S" n="6"/>quia ibi dictum est. quod eadem res in diuinis sit
+            rela<lb ed="#S" n="7" break="no"/>tio. proprietas et notio. Hic autem dicitur. quod
+            pri<lb ed="#S" n="8" break="no"/>or sit conceptus relationis etc. Quomodo enim
+            con<lb ed="#S" n="9" break="no"/>ceptus eiusdem rei esset prior seipso. Si ergo
+            re<lb ed="#S" n="10" break="no"/>latio sit proprietas: non poterit illius
+            relati<lb ed="#S" n="11" break="no"/>onis conceptus esse prior quam conceptus proprie
+            <lb ed="#S" n="12"/>tatis. cum ipsa sit proprietas. Re. negando quod sit
+            <lb ed="#S" n="13"/>repugnantia. Praecedens enim notabile loquitur
+            <lb ed="#S" n="14"/>de rebus signatis: per hos terminos relatio: proprie
+            <lb ed="#S" n="15"/>tas et notio. Et quia eandem rem in diuinis
+            importa<lb ed="#S" n="16" break="no"/>re possunt: ideo dicit: quod non oporteat credi ipsa
+            <lb ed="#S" n="17"/>differre in re. Sed secundum notabile
+            loqui<lb ed="#S" n="18" break="no"/>tur de his terminis relatio: proprietas: notio.
+            <lb ed="#S" n="19"/>quod scilicet conceptus relationis est simplicior apud
+            <lb ed="#S" n="20"/>animam. et post hoc proprietates. et tercio
+            conce<lb ed="#S" n="21" break="no"/>ptus notionalis. Ac si diceretur. Oportet primitus
+            <lb ed="#S" n="22"/>cognosci de re quod sit relatio. quam cognoscatur esse
+            <lb ed="#S" n="23"/>propria. et prius cognosci de ea quod sit propria
+            <lb ed="#S" n="24"/>quam cognosci quod sit apta notificare: vel
+            duce<lb ed="#S" n="25" break="no"/>re in noticiam personae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e726">
+            ¶ Haec est etiam mens
+            <lb ed="#S" n="26"/>beati Thomae in scripto. dis. xxvi. q. ii.
+            arti<lb ed="#S" n="27" break="no"/>culo. iii.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e734">
+            ¶ Contra quam arguit doctor
+            Egi<lb ed="#S" n="28" break="no"/>dius. Si hoc esset proprium quod soli
+            conue<lb ed="#S" n="29" break="no"/>nit. sequeretur quod innascibilitas esset proprietas
+            <lb ed="#S" n="30"/>patris. Consequens dicit ipse falsum.
+            Consequen<lb ed="#S" n="31" break="no"/>tia patet. quia soli patri conuenit innascibilitas vel
+            <lb ed="#S" n="32"/>ingenitum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e747">
+            ¶ Secundo. quia si prior esset proprie
+            <lb ed="#S" n="33"/>tas quam notio. sequeretur quod omnis proprietas esset
+            <lb ed="#S" n="34"/>notio. Falsitas consequentis patet. quia quinque
+            ponun<lb ed="#S" n="35" break="no"/>tur notiones: et tamen non ponuntur tot
+            proprieta<lb ed="#S" n="36" break="no"/>tes. Patet consequentia. quia iuxta ordinem
+            intelligen<lb ed="#S" n="37" break="no"/>di prius est a quo non conuertitur consequentia
+            existen<lb ed="#S" n="38" break="no"/>di. Hoc autem est quod communius est. vt prius apud
+            <lb ed="#S" n="39"/>intellectum cognoscibile est esse animal quam esse
+            <lb ed="#S" n="40"/>hominem. ergo proprietas erit communius quam
+            no<lb ed="#S" n="41" break="no"/>tio. et prior relatio quam proprietas. quod non est verum.
+            <lb ed="#S" n="42"/>quia sic essent quinque relationes sicut quinque sunt
+            <lb ed="#S" n="43"/>notiones.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e773">
+            ¶ Credo quod haec contra beatum
+            Tho<lb ed="#S" n="44" break="no"/>mam non multum concludunt. quia ad primum
+            di<lb ed="#S" n="45" break="no"/>ceret. quod innascibilitas esset patris proprium.
+            <lb ed="#S" n="46"/>quamuis non sit proprietas constitutiua personae. eo
+            <lb ed="#S" n="47"/>quod sit negatiua. vnde reducitur ad paternitatem quae
+            <lb ed="#S" n="48"/>ideo innascibilitas dicitur: quia pater cuius ipsa est
+            <lb ed="#S" n="49"/>non est ab alio in diuinis: et est principium alterius.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e789">
+            <lb ed="#S" n="50"/>¶ Ad secundum dicetur. quod non fuerit mens
+            beati<lb ed="#S" n="51" break="no"/>Chomae: quod scilicet relatio sit superius ad
+            proprie<lb ed="#S" n="52" break="no"/>tatem. aut proprietas ad notionem. immo hi
+            ter<lb ed="#S" n="53" break="no"/>mini non sunt subordinati. nam aliqua est
+            re<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>latio quae proprie non est proprietas. sicut communis
+            no<lb ed="#S" n="55" break="no"/>tio siue communis spiratio quae nulli personae est
+            pro<lb ed="#S" n="56" break="no"/>pria. quia communis est patri et filio. ita etiam illa
+            <lb ed="#S" n="57"/>est notio: cum apta sit notificare principium
+            <lb ed="#S" n="58"/>emanationis spiritus sancti. et non est proprietas
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e812">
+            <lb ed="#S" n="59"/>¶ Sed mens beati Thomae videtur fuisse: quod
+            <lb ed="#S" n="60"/>apud animam oporteat prius cognoscere
+            rela<lb ed="#S" n="61" break="no"/>tiones constitutiuas ad modum nostrum
+            intelli<lb ed="#S" n="62" break="no"/>gendi diuinarum personarum. quam scilicet cognoscere:
+            <lb ed="#S" n="63"/>quod earum aliqua sit diuinae personae propria. Nam
+            <lb ed="#S" n="64"/>cognoscerc paternitatem esse patri propriam
+            prae<lb ed="#S" n="65" break="no"/>supponit cognoscere: quod solus pater habeat
+            <lb ed="#S" n="66"/>paternitatem formaliter. et ita in aliis. Eodem
+            <lb ed="#S" n="67"/>modo voluit: quod prius apud intellectum est de illis
+            <lb ed="#S" n="68"/>cognoscere quod sint propriae quam quod sint proprietates
+            <lb ed="#S" n="69"/>notificatiuae diuinarum personarum. quod vtique verum
+            <lb ed="#S" n="70"/>est. quia esse proprietatem notificati non personae
+            pa<lb ed="#S" n="71" break="no"/>tris praesupponit quod sit propria patri. cum hoc tamen bene
+            <lb ed="#S" n="72"/>stat: quod etiam aliquae sint notiones: quae non sunt
+            <lb ed="#S" n="73"/>proprietates. vt dictum est de communi spiratione.
+            <lb ed="#S" n="74"/>Et etiam aliquae quae non sunt relationes. vt
+            in<lb ed="#S" n="75" break="no"/>nascibilitas: et huiusmodi.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e851">
+            ¶ Tercio notandum
+            <lb ed="#S" n="76"/>quod secundum hoc dicit beatus Thomas: notiones
+            <lb ed="#S" n="77"/>esse quinque. scilicet paraternitas: filiatio: processio
+            <lb ed="#S" n="78"/>communis spiratio et innascibilitas. quarum
+            quat<lb ed="#S" n="79" break="no"/>tuor sunt proprietates. scilicet paternitas. filiatio
+            <lb ed="#S" n="80"/>processio et innascibilitas. Causa est. quia
+            commu<lb ed="#S" n="81" break="no"/>nis spiratio nulli personae est propria. cum
+            conueni<lb ed="#S" n="82" break="no"/>at tam patri quam filio. quamuis sic sit propria: vt non
+            <lb ed="#S" n="83"/>tribus sit communis. sicut supra dixi: capiendo
+            <lb ed="#S" n="84"/>proprium largius Item etiam quattuor dictarum
+            no<lb ed="#S" n="85" break="no"/>tionum sunt relationes. scilicet paternitas: filiatio.
+            pro<lb ed="#S" n="86" break="no"/>cessio: communis notio. innascibilitas enim non est
+            re<lb ed="#S" n="87" break="no"/>latio nisi quantum reducitur ad paternitatem. haec est
+            <lb ed="#S" n="88"/>mens beati Thomae: quam etiam multi aliorum
+            <lb ed="#S" n="89"/>sequuntur.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e885">
+            ¶ Quarto est notandum. quod alius meo
+            <lb ed="#S" n="90"/>iudicio sit modus magis artificialis et
+            pro<lb ed="#S" n="91" break="no"/>prius. qui ab Egidio sumitur.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e892">
+            ¶ Pro quo
+            scien<lb ed="#S" n="92" break="no"/>dum. quod prout dictum est. multiplicatio
+            supposi<lb ed="#S" n="93" break="no"/>torum in diuinis magis similis plrficationi suppositorum
+            <lb ed="#S" n="94"/>sub vno genere quae indiuiduorum sub specie. de hoc sats
+            <lb ed="#S" n="95"/>dictum est prius. Et ex hoc non sunt plures in deo
+            rela<lb ed="#S" n="96" break="no"/>tiones similes sed dissimiles. Non enim sunt plures
+            <lb ed="#S" n="97"/>ibi paternitates vel filiationes plures sed omnes
+            re<lb ed="#S" n="98" break="no"/>lationes quae ibi sunt: diuersarum sunt specierum. et
+            <lb ed="#S" n="99"/>haec est prima suppositio quo ad istum modum
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e912">
+            <lb ed="#S" n="100"/>¶ Secunda suppositio haec omnia in modo exprimendi
+            <lb ed="#S" n="101"/>inuenta sunt ad melius exprimendum et notificandum
+            <lb ed="#S" n="102"/>personas et earum condiciones. cum hoc sit summe
+            dif<lb ed="#S" n="103" break="no"/>ficile in rebus tam difficilibus: et omnino omnem
+            ima<lb ed="#S" n="104" break="no"/>ginationem creaturae excedentibus.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e925">
+            ¶ Tercia
+            sup<lb ed="#S" n="105" break="no"/>positio. persona dicit essentiam cum proprietate
+            <lb ed="#S" n="106"/>quo ad nostun modum intelligendi: vt dicit
+            Da<pb ed="#S" n="116-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ma. liub. iii. ca. vi. et ideo licet ibi non sit
+            com<lb ed="#S" n="2" break="no"/>positio vel rerum pluralitas proprie in persona. in
+            <lb ed="#S" n="3"/>nostro tamen intellectu de eadem re est vera
+            <lb ed="#S" n="4"/>compositio. qui intellectus noster
+            intelligen<lb ed="#S" n="5" break="no"/>do personam vel hypostasim: etiam intelligit
+            si<lb ed="#S" n="6" break="no"/>mul essentiam et proprietatem
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e947">
+            ¶ Uerum est quod haec
+            pro<lb ed="#S" n="7" break="no"/>prietas: vt dictum est prius: est essentia vel
+            perso<lb ed="#S" n="8" break="no"/>na. vt posterius magis dicetur.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e954">
+            ¶ Quarto
+            in<lb ed="#S" n="9" break="no"/>fertur ex illo. quod ideo paternitas dicitur
+            proprie<lb ed="#S" n="10" break="no"/>tas: quia personae patris est constitutiua. Et
+            si<lb ed="#S" n="11" break="no"/>mili modo de filiatione ad filium. et de processione
+            <lb ed="#S" n="12"/>ad spiritum sanctum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e966">
+            ¶ Ex quo consequenter vult
+            il<lb ed="#S" n="13" break="no"/>le doctor. quod sic tot sunt species sub genere quit
+            <lb ed="#S" n="14"/>sub eadem differentiae constitutiuae fuerint
+            <lb ed="#S" n="15"/>vt vult philosophus. vii. metaphysice. itam tot sint
+            <lb ed="#S" n="16"/>proprietates constitutiuae personarum quot
+            <lb ed="#S" n="17"/>fuerint personae. Recte enim sicut differentia
+            con<lb ed="#S" n="18" break="no"/>stituit speciem cum genere. ita quodam remoto
+            <lb ed="#S" n="19"/>modo intelligendi proprietas cum essentia
+            con<lb ed="#S" n="20" break="no"/>stituit personam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e986">
+            ¶ Ex quo patet. quod iuxta hunc
+            <lb ed="#S" n="21"/>modum non possunt poni plures proprietates
+            posi<lb ed="#S" n="22" break="no"/>tiuae quam tres. quia tot praecise debent poni
+            proprieta<lb ed="#S" n="23" break="no"/>tes quot personae. sed non nisi tres sunt personae.
+            <lb ed="#S" n="24"/>ergo. Maior patet ex tercia suppositione et quarta.
+            pro<lb ed="#S" n="25" break="no"/>prietas enim dicitur ideo proprietas: quia ad nostrum
+            <lb ed="#S" n="26"/>modum intelligendi est constitutiua personae.
+            Di<lb ed="#S" n="27" break="no"/>nor patet de se. Et haec sunt satis probabilia.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1004">
+            ¶
+            Quin<lb ed="#S" n="28" break="no"/>to notandum. quod praecise quattuor ponuntur relatio
+            <lb ed="#S" n="29"/>nes in diuinis ad intra. quae si quinque diuerse
+            nomini<lb ed="#S" n="30" break="no"/>bus exprimantur: sunt tamen iu re praecise quattuor.
+            <lb ed="#S" n="31"/>scilicet paternitas: filiatio et spiratio: et communis
+            <lb ed="#S" n="32"/>notio. Patet. quia duae sunt ex parte principii
+            produ<lb ed="#S" n="33" break="no"/>centis. scilicet generatio et communis spiratio. et duae
+            <lb ed="#S" n="34"/>sunt ex parte principii producti. videlicet
+            filia<lb ed="#S" n="35" break="no"/>tio et processio.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1024">
+            ¶ Sexto notandum. quod praecise
+            <lb ed="#S" n="36"/>sunt quinque notiones. scilicet dictae quattuor
+            relati<lb ed="#S" n="37" break="no"/>ones quae ducunt in noticiam personarum. et
+            <lb ed="#S" n="38"/>innascibilitas quae ducit in noticiam patris.
+            <lb ed="#S" n="39"/>Quomodo autem ipsa sit communis notio:
+            pate<lb ed="#S" n="40" break="no"/>bit postea.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1037">
+            ¶ Septimo notandum. quod notio
+            <lb ed="#S" n="41"/>importat tria. Primo aliquid pertinens ad
+            ori<lb ed="#S" n="42" break="no"/>ginem. Cuius ratio est. quia personae per origines
+            di<lb ed="#S" n="43" break="no"/>stinguuntur: vel saltem per relationes quae ad
+            ori<lb ed="#S" n="44" break="no"/>gines antecedunt. et ideo non innotescit nobis
+            <lb ed="#S" n="45"/>nisi ad id quod aliquo modo ad originem
+            <lb ed="#S" n="46"/>pertinet.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1053">
+            ¶ Secundo dicit aliquid speciale.
+            spe<lb ed="#S" n="47" break="no"/>ciale vocando omne id quod non omnibus
+            conue<lb ed="#S" n="48" break="no"/>nit. quia quod commune est omnibus: non notificat
+            <lb ed="#S" n="49"/>personam
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1063">
+            ¶ Tercio dicit aliquid pertinens ad
+            digni<lb ed="#S" n="50" break="no"/>tatem. eo quod notiones ducant in personarum noticiam.
+            <lb ed="#S" n="51"/>Modo persona est hypostasis distincta proprie
+            <lb ed="#S" n="52"/>tate pertinente ad dignitatem.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1072">
+            ¶ Qctauo est
+            no<lb ed="#S" n="53" break="no"/>tandum. quod ea quae dicunt originem: vel dicunt eam
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>affirmatiue vel negatiue. Nam beatus Augin.
+            <lb ed="#S" n="55"/>v. de tri. ca. vii. dicit. quod negatio sit in eodem
+            <lb ed="#S" n="56"/>genere cum sua affirmatione. vnde quia originem
+            ne<lb ed="#S" n="57" break="no"/>gat: eam saltem connotando: aliquo modo
+            <lb ed="#S" n="58"/>ad originem pertinet.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1090">
+            ¶ Ex his potest sumi
+            distin<lb ed="#S" n="59" break="no"/>ctio et sufficientia relationum. QQuia cum omnis
+            <lb ed="#S" n="60"/>notio dicat originem. vel ergo affirmatiue vel
+            <lb ed="#S" n="61"/>negatiue. Si affirmatiue: vel dicit eam in
+            <lb ed="#S" n="62"/>ordine ad id quod producit: vel quod
+            produ<lb ed="#S" n="63" break="no"/>citur. Si ad id quod producit: vel ergo dicit hoc
+            ge<lb ed="#S" n="64" break="no"/>neraliter: et ex hoc non sumitur aliqua notio: quia
+            <lb ed="#S" n="65"/>notio debet aliquod speciale importare. als
+            <lb ed="#S" n="66"/>enim non duceret in noticiam personae. vt creatio quae
+            <lb ed="#S" n="67"/>dicit originem generaliter ad id quod producit.
+            <lb ed="#S" n="68"/>ergo non est notio Uel dicit originem in ordine
+            <lb ed="#S" n="69"/>ad id quod producit specialiter. et hoc contingit
+            <lb ed="#S" n="70"/>dupliciter. vel quia dicit in ordine ad id quod
+            <lb ed="#S" n="71"/>producit per modum naturae: quia generat. sic est
+            <lb ed="#S" n="72"/>paternitas. Uel per modum voluntatis quia
+            spi<lb ed="#S" n="73" break="no"/>rat. et sic erit communis spiratio vel notio
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1125">
+            ¶ Si
+            <lb ed="#S" n="74"/>autem dicat originem in ordine ad id quod
+            produ<lb ed="#S" n="75" break="no"/>citur: hoc etiam contingit dupliciter. vel enim vt
+            <lb ed="#S" n="76"/>producitur per modum naturae: sic erit filiatio. vel
+            <lb ed="#S" n="77"/>in ordine ad id quod per modum voluntatis
+            <lb ed="#S" n="78"/>producitur: et erit spiratio. Et sic habemus
+            <lb ed="#S" n="79"/>quattuor notiones: prout notio importat
+            <lb ed="#S" n="80"/>originem affirmatiue. Si autem origo
+            negati<lb ed="#S" n="81" break="no"/>ue importetur: aut actiue aut passiue. Si
+            <lb ed="#S" n="82"/>actiue: vt non producere: cum nullam
+            digni<lb ed="#S" n="83" break="no"/>tatem dicat: nullam notionem importat. quaa
+            <lb ed="#S" n="84"/>notio debet dicere dignitatem. vt dictum est.
+            <lb ed="#S" n="85"/>Sed si passiue. hoc contingit dupliciter. vel
+            <lb ed="#S" n="86"/>enim negat productionem generaliter: vel
+            spe<lb ed="#S" n="87" break="no"/>cialiter. Si specialiter: vt non produci hoc
+            <lb ed="#S" n="88"/>modo: vel illo modo. sic est adhuc nimis
+            con<lb ed="#S" n="89" break="no"/>mune. quia speciale negatum fit commune ad
+            <lb ed="#S" n="90"/>omnia: quae sub speciali non includuntur. vt non
+            <lb ed="#S" n="91"/>Socrates est omne quod non est Socrates.
+            <lb ed="#S" n="92"/>Sic non produci modo filii: conuenit omni
+            eo<lb ed="#S" n="93" break="no"/>quod non generatur. Unde quia notio aliquod
+            <lb ed="#S" n="94"/>speciale debet importare: inde nulla notio
+            <lb ed="#S" n="95"/>potest sumi.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1175">
+            ¶ Si vero negetur generaliter: vt
+            nur<lb ed="#S" n="96" break="no"/>lo modo produci. hoc potest adhuc intelligi
+            du<lb ed="#S" n="97" break="no"/>pliciter. vel enim pure negando. et sic est
+            commu<lb ed="#S" n="98" break="no"/>ne essentiae et patri. vel negando produci et
+            at<lb ed="#S" n="99" break="no"/>firmando producere. sic venit innascibilitas
+            <lb ed="#S" n="100"/>quae patri est propria. eo quod non producatur:
+            <lb ed="#S" n="101"/>sed producat. sic surgunt dictae quinque
+            no<lb ed="#S" n="102" break="no"/>tiones: quarum tres sunt in patre: scilicet genera
+            <lb ed="#S" n="103"/>tio et notio siue spiratio communis: et
+            innasci<lb ed="#S" n="104" break="no"/>bilitas. Duae in filio. scilicet filiatio et spiratio
+            <lb ed="#S" n="105"/>communis. Et vna in spiritu sancto: scilicet
+            proces<lb ed="#S" n="106" break="no"/>sio. Et licet tres sint in patre: et duae in
+            filio<pb ed="#S" n="117-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>non tamen sunt nisi quattuor. quia spiratio siue
+            no<lb ed="#S" n="2" break="no"/>tio communis conuenit ambobus.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1208">
+            ¶ Ex qua
+            sufficien<lb ed="#S" n="3" break="no"/>tia patet et sumi potest sufficientia relationum. Nam
+            <lb ed="#S" n="4"/>cum omnis relatio dicat habitudinem praesone ad
+            per<lb ed="#S" n="5" break="no"/>sonam: vel ergo ratione producentis per respectum ad
+            <lb ed="#S" n="6"/>productum: vel econuerso. Si primum: hoc
+            dupli<lb ed="#S" n="7" break="no"/>citer: vel enim dicit habitudinem producentis per
+            <lb ed="#S" n="8"/>modum nuturae: sic est paternitas. vel per modum
+            <lb ed="#S" n="9"/>voluntatis: sic est communis spiratio. Si autem
+            <lb ed="#S" n="10"/>secundum. scilicet econuer: ohoc eodem modo fit dupliciter.
+            <lb ed="#S" n="11"/>quia vel dicit habitudinem personae producte per
+            <lb ed="#S" n="12"/>modum naturae: sic est filiatio. vel per modum
+            vo<lb ed="#S" n="13" break="no"/>luntatis: et est processio.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1235">
+            ¶ Ex quibus si placet
+            vi<lb ed="#S" n="14" break="no"/>dere iuxta hunc modum: patet tres esse
+            proprie<lb ed="#S" n="15" break="no"/>tates. scilicet paternitatem: filiationem: processionem
+            <lb ed="#S" n="16"/>Iuxta numerum personarum quattuor esse relatio
+            <lb ed="#S" n="17"/>nes. scilicet dictas tres: et communem notionem seu
+            spi<lb ed="#S" n="18" break="no"/>rationem. Et quinque esse notiones. scilicet dictas quittu
+            <lb ed="#S" n="19"/>or: et innascibilitatem
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1251">
+            ¶ Sed diceres. nunquid
+            <lb ed="#S" n="20"/>in ordine ad intellectum nostrum supposita prius
+            <lb ed="#S" n="21"/>distinguuntur relationibus quam proprietatibus. Et
+            vi<lb ed="#S" n="22" break="no"/>detur quod sic. quia sic videtur ante dictum esse: secundum beatum
+            <lb ed="#S" n="23"/>Thomam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1262">
+            ¶ Et patet. quia certum est quod in diuinis
+            <lb ed="#S" n="24"/>non sunt nili essentia absoluta et tres res
+            rela<lb ed="#S" n="25" break="no"/>tiuae. scilicet pater et filius et spiritus sanctus. Modo
+            <lb ed="#S" n="26"/>res relatiuae videntur principaliter inter se
+            distin<lb ed="#S" n="27" break="no"/>gui suis reiationibus.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1273">
+            ¶ Et tercio. quia
+            propri<lb ed="#S" n="28" break="no"/>etas vtique videtur esse extranea: cum proprium
+            <lb ed="#S" n="29"/>non dicat quid est esse rei: ex primo topicorum.
+            <lb ed="#S" n="30"/>Relatio autem inquantum talis est: videtur
+            essen<lb ed="#S" n="31" break="no"/>tialis esse rei relatae. quales sunt personae
+            diui<lb ed="#S" n="32" break="no"/>nae. Modo distinctio prior est que est per
+            essen<lb ed="#S" n="33" break="no"/>tialia: quam quae est per additamenta. igitur videtur
+            <lb ed="#S" n="34"/>quod prius ordine cognoscendi: personae
+            distinguan<lb ed="#S" n="35" break="no"/>tur relationibus quae proprietatibus.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1293">
+            ¶
+            Respon<lb ed="#S" n="36" break="no"/>detur. quod haec dubitatio non sit de rebus. quia
+            <lb ed="#S" n="37"/>tres relationes sunt etiam tres proprietates. Et
+            <lb ed="#S" n="38"/>ergo quantum fuerit ex parte rerum: non prius
+            pro<lb ed="#S" n="39" break="no"/>prietatibus quam relationibus. nec econuerso
+            per<lb ed="#S" n="40" break="no"/>sonae ab inuicem distinguerentur. Sed
+            dubita<lb ed="#S" n="41" break="no"/>tio esst in ordine ad intellectum nostrum. vtrum
+            <lb ed="#S" n="42"/>scilicet nos prius intelligamus personarum
+            institu<lb ed="#S" n="43" break="no"/>tionem in esse suo personali: et ab inuicem
+            distin<lb ed="#S" n="44" break="no"/>ctionem per proprietates vel per relationes.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1315">
+            ¶
+            Se<lb ed="#S" n="45" break="no"/>cundo praemitto. quod cum iuxta dicta personarum
+            <lb ed="#S" n="46"/>distinctio magis assimiletur distinctioni
+            spe<lb ed="#S" n="47" break="no"/>cierum sub vno genere: quam indiuiduorum
+            sub<lb ed="#S" n="48" break="no"/>vna specie. eo quod ibi sint plures proprietates
+            <lb ed="#S" n="49"/>vel relationes similes id quod in ordine ad
+            <lb ed="#S" n="50"/>intellectum nostrum instituit personam: debet se
+            <lb ed="#S" n="51"/>habere per modum alicuius dantis esse specificum
+            <lb ed="#S" n="52"/>personae in se.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1336">
+            ¶ Tercio praemitto: quod relationes
+            <lb ed="#S" n="53"/>videntur esse inquantum tales: comperationes
+            per<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>sonarum ad alias personas. et sic aliquo modo
+            <lb ed="#S" n="55"/>habere respectum ad extra: licet non extra
+            natu<lb ed="#S" n="56" break="no"/>ram: tamen extra suppositum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1348">
+            ¶ Quarto
+            prae<lb ed="#S" n="57" break="no"/>mitto. quod proprietas dicit habitudinem personae
+            <lb ed="#S" n="58"/>ad seipsam inquantum talis. Quia quantum
+            ali<lb ed="#S" n="59" break="no"/>quid alicui est proprium: sic non importat aliquid
+            <lb ed="#S" n="60"/>extrinsecum respectu alterius suppositi
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1359">
+            ¶
+            Quin<lb ed="#S" n="61" break="no"/>to ex hoc infero: quod licet eadem res: putam
+            paater<lb ed="#S" n="62" break="no"/>nitas sit relatio et proprietas. inquantum tamen
+            <lb ed="#S" n="63"/>relatio est: sic est distinctiua. sic enim per eam fit
+            re<lb ed="#S" n="64" break="no"/>lationis oppositio inter patrem et filium. Et per
+            <lb ed="#S" n="65"/>tercium praemissorum vt est relatio: dicit respectum ad
+            <lb ed="#S" n="66"/>extra: scilicet ad filium. Et inquantum est
+            proprie<lb ed="#S" n="67" break="no"/>tas est constitutiua. quia vt sic magis dicit
+            <lb ed="#S" n="68"/>habitudinem personae ad seipsam: et ad intra per
+            <lb ed="#S" n="69"/>quartum praemissorum. quia vt proprietas est:
+            ali<lb ed="#S" n="70" break="no"/>quo modo habet se vt in se constituens esse
+            pa<lb ed="#S" n="71" break="no"/>tris. quia respicit principaliter personam ad in.
+            <lb ed="#S" n="72"/>tra.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1388">
+            ¶ Ex his videtur respondendum ad dubium:
+            <lb ed="#S" n="73"/>quod in ordine ad intellectum nostrum personae per
+            pri<lb ed="#S" n="74" break="no"/>us constituuntur proprietatibus suis:
+            inquanm<lb ed="#S" n="75" break="no"/>tum sunt proprietates: quam relationibus
+            inquan<lb ed="#S" n="76" break="no"/>tum sunt relationes. Patet. quia vt est
+            propri<lb ed="#S" n="77" break="no"/>etas: dicit respectum ad intra: et est constitutiua.
+            <lb ed="#S" n="78"/>vt dictum est in quinto praemissorum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1404">
+            ¶ Secundo
+            vi<lb ed="#S" n="79" break="no"/>detur. quod eodem modo personae prius distinguuntur
+            <lb ed="#S" n="80"/>per relationes inquantum relationes sunt. quam per
+            pro<lb ed="#S" n="81" break="no"/>prietates inquantum sunt proprietates. Patet
+            <lb ed="#S" n="82"/>per idem notabile. quia relatio importat
+            oppo<lb ed="#S" n="83" break="no"/>sitionem relatiuam inter personas: et respectum ad
+            <lb ed="#S" n="84"/>extra: vt dicit quintum notabile praemissum. et
+            <lb ed="#S" n="85"/>ergo vt relationes sunt: per prius nobis
+            distin<lb ed="#S" n="86" break="no"/>guunt. vt ex dictis patet. nam constituunt vt
+            pro<lb ed="#S" n="87" break="no"/>prietates: sed vt relationes distinguunt.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1426">
+            ¶
+            Cor<lb ed="#S" n="88" break="no"/>relarium. valde parua est differentia inter mentem
+            <lb ed="#S" n="89"/>sancti Thomae: et opinionem secundam. quia
+            <lb ed="#S" n="90"/>res sunt eaedem proprietates et relationes: vt
+            di<lb ed="#S" n="91" break="no"/>ctum est. Sed sanctus Thomas respiciens
+            <lb ed="#S" n="92"/>ipsas: inquantum per eas intellectus noster
+            in<lb ed="#S" n="93" break="no"/>ter personas distinguit: vocat eas relationes.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1443">
+            <lb ed="#S" n="94"/>¶ Alii autem considerantes easdem res: inquantum
+            <lb ed="#S" n="95"/>per eas intellectus noster apprehendit personas:
+            <lb ed="#S" n="96"/>vt in esse suo personali constitutas vocant eas
+            pro<lb ed="#S" n="97" break="no"/>prietates.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1454">
+            ¶ Tercio videtur: seu tercia
+            proposi<lb ed="#S" n="98" break="no"/>tio. Hae res in ordine ad intellectum nostrum
+            di<lb ed="#S" n="99" break="no"/>ci debentu priores simpliciter: inquantum
+            intelligun<lb ed="#S" n="100" break="no"/>tur vt proprietates: quam inquantum intelliguntur vt
+            <lb ed="#S" n="101"/>relationes. Patet. quia inquantum sunt
+            proprieta<lb ed="#S" n="102" break="no"/>tes: intelliguntur vt distinguentes personas in
+            <lb ed="#S" n="103"/>stitutas. Modo apud animam prius est personam
+            <lb ed="#S" n="104"/>esse quam ipsam institutam ab alia distingui. eo
+            <lb ed="#S" n="105"/>quod distingui praesupponit esse. Unde modus
+            secun<lb ed="#S" n="106" break="no"/>dus videtur eligibilior: quam modus sancti
+            Tho<pb ed="#S" n="117-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>mae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1480">
+            ¶ Ad motiua in contrarium adducta dicatur.
+            <lb ed="#S" n="2"/>quod oetus Thomas dixerit relationes
+            constitue<lb ed="#S" n="3" break="no"/>re inquantum tales. respiciens principaliter ad
+            di<lb ed="#S" n="4" break="no"/>stinctionem. non autem multum curauit rigorose
+            di<lb ed="#S" n="5" break="no"/>stinguere inter institutionem et distinctionem.
+            <lb ed="#S" n="6"/>eo quod in re significata sit idem.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1493">
+            ¶ Ad secundum.
+            con<lb ed="#S" n="7" break="no"/>ceditur assumptum. Conceditur etiam quod ad nostrum
+            in<lb ed="#S" n="8" break="no"/>tellectum relationes distinguunt in re res rela
+            <lb ed="#S" n="9"/>tas. sed inquantum relationes sunt non instituunt:
+            <lb ed="#S" n="10"/>sed distinguunt. Instituunt autem vt sunt
+            proprie<lb ed="#S" n="11" break="no"/>tates. et ergo vt sic ad intellectum nostrum sunt
+            pri<lb ed="#S" n="12" break="no"/>ores.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1509">
+            ¶ Ad tercium. licet proprietas in creaturis
+            <lb ed="#S" n="13"/>extraneum dicat: quando proprium capitur stricte: in
+            di<lb ed="#S" n="14" break="no"/>uinis tamen paternitas vt paternitas: et vt
+            pro<lb ed="#S" n="15" break="no"/>prietas intelligitur: nihil extra ponit. sed vt
+            pro<lb ed="#S" n="16" break="no"/>prietas personam patris instituit.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1520">
+            ¶ Secundum
+            du<lb ed="#S" n="17" break="no"/>bium. vtrum omnis relatio sit personae constitutiua et
+            <lb ed="#S" n="18"/>distinctiua?
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1528">
+            ¶ Ad quod respondendum. quod omnis
+            rela<lb ed="#S" n="19" break="no"/>tio in diuinis sine dubio est personarum
+            distincti<lb ed="#S" n="20" break="no"/>ua. Cum enim ibi sit relatio diuersitatis. quamuis
+            <lb ed="#S" n="21"/>non inter res diuersas proprie. scilicet absolutas: sed
+            <lb ed="#S" n="22"/>distinctas oportet quod omnis relatio sit ibi
+            distin<lb ed="#S" n="23" break="no"/>ctiua. Unde et communis notio est distinctiua
+            pa<lb ed="#S" n="24" break="no"/>tris et filii vt producentium: a spiritu sancto vt a persona
+            <lb ed="#S" n="25"/>producta.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1546">
+            ¶ Secundo dicitur. quod non omnis relatio
+            <lb ed="#S" n="26"/>est ibi constitutiua. quia communis notio non
+            in<lb ed="#S" n="27" break="no"/>stituit aliquam personam. cum sit communis
+            pa<lb ed="#S" n="28" break="no"/>tri et filio.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1555">
+            ¶ Ex quo iterum apparet vltima
+            propo<lb ed="#S" n="29" break="no"/>sitio praemissae dubitationis quod proprietas
+            simpli<lb ed="#S" n="30" break="no"/>citer prior est vtt talis: quam relatio vt relatio. quia
+            <lb ed="#S" n="31"/>quamuis omnis relatio distinguat: non omnis
+            ta<lb ed="#S" n="32" break="no"/>men instituit in diuinis. Omnis autem proprie
+            <lb ed="#S" n="33"/>tas saltem positiua instituit: vt dictum est.
+            Pa<lb ed="#S" n="34" break="no"/>tet etiam per idem quintum praemissorum. quod relatio vt
+            <lb ed="#S" n="35"/>relatio distinguit. sed non instituit: inquantum
+            <lb ed="#S" n="36"/>talis.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1575">
+            ¶ Tercium dubium. vtrum
+            innascibili<lb ed="#S" n="37" break="no"/>tas prout est notio proprium dici possit? Renur quod
+            <lb ed="#S" n="38"/>prout proprium dicitur omne id quod conuenit
+            <lb ed="#S" n="39"/>soli. siue dicat quid persona sit: siue quid non
+            <lb ed="#S" n="40"/>sit: sic est proprium patris. Sed capiendo proprium
+            <lb ed="#S" n="41"/>stricte pro eo quod soli conuenit. et in ordine
+            <lb ed="#S" n="42"/>ad intellectum nostrum eius personam in esse
+            con<lb ed="#S" n="43" break="no"/>stituit. sic non est alicuius personae proprium. eo quod
+            <lb ed="#S" n="44"/>licet dicat quid patri non conueniat: quia non est
+            <lb ed="#S" n="45"/>ab alio. et forte etiam quid ei conueniat.
+            pu<lb ed="#S" n="46" break="no"/>ta quod alia persona sit ab ipso: non tamen
+            institu<lb ed="#S" n="47" break="no"/>it personam patris: iuxta modum intelligendi
+            <lb ed="#S" n="48"/>nostrum. vnde sic non est proprietas.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1604">
+            ¶ Quartum
+            du<lb ed="#S" n="49" break="no"/>bium. vtrum isti termini notio: proprietas:
+            re<lb ed="#S" n="50" break="no"/>latio etc. sint primae impositionis termini vel secum
+            <lb ed="#S" n="51"/>dae
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1613">
+            ¶ Ad quod videtur dicendum: quod sint
+            termi<lb ed="#S" n="52" break="no"/>ni secundae intentionis. quia significant nomina
+            qui<lb ed="#S" n="53" break="no"/>bus ducimur in noticias personarum. Quod
+            per<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>suadeo sic quia quandoque dicuntur notiones: vt
+            <lb ed="#S" n="55"/>dictum est. Mondo si pro rebus sumerentur
+            notio<lb ed="#S" n="56" break="no"/>nes: quae non essent signa. manifestum est quod
+            in<lb ed="#S" n="57" break="no"/>nascibilitas et paternitas non facerent
+            nume<lb ed="#S" n="58" break="no"/>rum. pro eadem enim re stant seu supponunt. sic
+            <lb ed="#S" n="59"/>tamen quod paternitas dicat quid pater sit et in
+            <lb ed="#S" n="60"/>nascibilitas quid pater non sit. vna tamen
+            <lb ed="#S" n="61"/>res est. Et ergo cum dicuntur quinque notiones
+            <lb ed="#S" n="62"/>necesse est quod hoc intelligatur secundum quique modos
+            <lb ed="#S" n="63"/>exprimendi vel intelligendi. quibus aliquo
+            mo<lb ed="#S" n="64" break="no"/>do ducimur in noticiam personarum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1646">
+            ¶
+            Eo<lb ed="#S" n="65" break="no"/>dem modo proprietas dicit nomen
+            conuertibi<lb ed="#S" n="66" break="no"/>le cum persona: exprimens rem qui no ad nostrum modum
+            <lb ed="#S" n="67"/>intelligendi constituentem personam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1655">
+            ¶ Simili modo
+            re<lb ed="#S" n="68" break="no"/>lationes dicuntur hi termini: paternitas: filiatio etc.
+            <lb ed="#S" n="69"/>eo quod exprimant res quibus personae adinuicem
+            refe<lb ed="#S" n="70" break="no"/>runtur. et quibus per intellectum nostrum abinuicem
+            di<lb ed="#S" n="71" break="no"/>stinguuntur.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1666">
+            ¶ Sed contra dices. Cum valde
+            <lb ed="#S" n="72"/>multi sint tales termini plures quam quinque notio
+            <lb ed="#S" n="73"/>nes erunt.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1673">
+            ¶ Secundo. quia sic missio filu erit
+            no<lb ed="#S" n="74" break="no"/>tio. quia est nomen ducens in noticiam personae: teste b.
+            <lb ed="#S" n="75"/>Aug. iiii. de tri. ca. xx. dicente. quod mitti filium
+            <lb ed="#S" n="76"/>est cognoscere quod ab alio est. et haec non est aliqua
+            prae<lb ed="#S" n="77" break="no"/>missarum notionum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1684">
+            ¶ Tercio. Appropriata
+            <lb ed="#S" n="78"/>etiam ducunt in noticiam personarum. vt
+            poten<lb ed="#S" n="79" break="no"/>tia in patrem etc. erunt itaque etiam notiones
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1691">
+            <lb ed="#S" n="80"/>¶ Quarto Eodem modo arguitur de relationibus
+            <lb ed="#S" n="81"/>ibi enim sunt plures aliae quam dictae quattuor. scilicet
+            <lb ed="#S" n="82"/>imago. Dicit enim Aug. vii. de tri. ca. primo.
+            <lb ed="#S" n="83"/>Quid autem absurdius quam imaginem ad se
+            di<lb ed="#S" n="84" break="no"/>cii Modo filius est imago patris: vt dictum est
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1705">
+            <lb ed="#S" n="85"/>¶ Ita est ibi verbum quod non solum dicit
+            respe<lb ed="#S" n="86" break="no"/>ctum ad patrem: sed etiam ad creaturas. dicente
+            <lb ed="#S" n="87"/>Aug. in li. lxxxiii. q. q. xlvi. cum dicitur. Ind
+            princi<lb ed="#S" n="88" break="no"/>pio erat verbum: quod graece logos dicitur. latine
+            <lb ed="#S" n="89"/>dicitur ratio: seu verbum vel sermo. sed in hoc loco verius
+            <lb ed="#S" n="90"/>interpetatur verbum: vt significetur non solum ad
+            pa<lb ed="#S" n="91" break="no"/>trem respectus. sed etiam ad illa quae facta sunt per
+            <lb ed="#S" n="92"/>verbum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1725">
+            ¶ Tercio. ita nomen doni vel dati: quae
+            <lb ed="#S" n="93"/>secundum Aug. v. de tri ca. xiii. non solum referuntur ac
+            <lb ed="#S" n="94"/>dantem: sed etiam ad eos qui ipsum donum vel datum
+            <lb ed="#S" n="95"/>recipiunt scilicet ad nos. ergo in illis nominibus est alia
+            rela<lb ed="#S" n="96" break="no"/>tio quam in hoc nomine processio.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1736">
+            ¶ Ad illa respondetur. Ad
+            <lb ed="#S" n="97"/>primum. quod quamuis plures sint termincoincidentes
+            <lb ed="#S" n="98"/>in significando. tamen non coincidentes non videntur esse
+            <lb ed="#S" n="99"/>nisi quinque praedicti. quorum sufficientia prius est
+            <lb ed="#S" n="100"/>expressa.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1747">
+            ¶ Ad secundum. quod missio temporalis filii:
+            <lb ed="#S" n="101"/>reducitur ad filiationem. non enim ponit in nume
+            <lb ed="#S" n="102"/>rum cum aeterna. scilicet cum filiatione. Nec missio
+            tem<lb ed="#S" n="103" break="no"/>poralis spiritus sancti cum processione aeterna. vt dictum
+            <lb ed="#S" n="104"/>est prius.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1758">
+            ¶ Ad tercium. appropriata non sunt
+            no<lb ed="#S" n="105" break="no"/>tiones. eo quod non dicunt aliquid speciale. Et sed
+            <lb ed="#S" n="106"/>ducant aliquo modo in noticiam personae: hoctum qua
+            <pb ed="#S" n="118-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>non nisi mediantibo notionibus praenumeratis.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1771">
+            <lb ed="#S" n="2"/>¶ Ad quartam: de relationibus. quod imago in filio
+            <lb ed="#S" n="3"/>dicit in eo non aliam relationem a filiatione. Unde
+            <lb ed="#S" n="4"/>Aug. ibidem: eo imago est quo filius.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1781">
+            ¶ Ad
+            <lb ed="#S" n="5"/>quintam: de verbo dicendum. quod respectus
+            ver<lb ed="#S" n="6" break="no"/>bi ad creaturas non ponit realem relationem
+            <lb ed="#S" n="7"/>in deo. Sed nos inrelligentes ipsum verbum
+            <lb ed="#S" n="8"/>sic esse rationem factibilium in eo
+            apprehendi<lb ed="#S" n="9" break="no"/>mus. Relatio autem in proposito dicit
+            nomi<lb ed="#S" n="10" break="no"/>na specialia exprimentia realem relationem
+            <lb ed="#S" n="11"/>in deo.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1799">
+            ¶ Et eodem modo ad tercium quod spiritus sanctus
+            <lb ed="#S" n="12"/>in eo quod datur vel dabilis est nobis: nullam rea
+            <lb ed="#S" n="13"/>lem relationem acquirit: distinctam contra
+            rela<lb ed="#S" n="14" break="no"/>tionem secundum quod est praecedens. in nobis tamen bene
+            <lb ed="#S" n="15"/>surgit specialis quaedam relatio.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1810">
+            ¶ Quintum
+            <lb ed="#S" n="16"/>dubium. Quomodo hi termini possint
+            de<lb ed="#S" n="17" break="no"/>scribi? Respondetur. sub aliorum emendatione
+            <lb ed="#S" n="18"/>Notio potest sic ex dictis describi. Est nomen
+            <lb ed="#S" n="19"/>speciale importans dignitatem originis in
+            diui<lb ed="#S" n="20" break="no"/>nis: natum aliquo modo ducere in noticiam
+            perso<lb ed="#S" n="21" break="no"/>nae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1826">
+            ¶ Relatio sic. est nomen speciale in
+            diui<lb ed="#S" n="22" break="no"/>nis: importans dignitatem originis qua
+            perso<lb ed="#S" n="23" break="no"/>na refertur ad personam quae ab ipsa est: vel ad ipsam a
+            <lb ed="#S" n="24"/>qua est.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1835">
+            ¶ Proprietas est nomen speciale: soli
+            conue<lb ed="#S" n="25" break="no"/>niens in diuinis: dignitatem dicens originis iuxta
+            <lb ed="#S" n="26"/>intellectum nostrum persona constituitur in esse. Haec de
+            <lb ed="#S" n="27"/>primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3fp8i-Dd1e1845">
+          <head xml:id="mdiqss-a3fp8i-Hd1e1847">Articulus 2</head>
+          <head xml:id="mdiqss-a3fp8i-Hd1e1849" type="question-title">Quid nomine hypostasis intelligendum sit et an admittendum sit in divinis</head>
+          <p xml:id="mdiqss-a3fp8i-d1e1852">
+            <lb ed="#S" n="28"/>Quo ad secundum
+            <lb ed="#S" n="29"/>articulum est sciendum. quod Damascenus libro. i. c.
+            <lb ed="#S" n="30"/>v. describit hypostasim sic. Hypostasis est
+            sub<lb ed="#S" n="31" break="no"/>stantia cum accidentibus. Et capit accidens
+            large<lb ed="#S" n="32" break="no"/>prout proprietas relatiua comprehenditur sub accntente.
+            <lb ed="#S" n="33"/>Unde corrigens eam ibidem dicit: quod hypostasis est
+            <lb ed="#S" n="34"/>habens quod commune est cum proprietatibus
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1870">
+            ¶ Cui
+            <lb ed="#S" n="35"/>concordat Boecius libro de tri. dicens. quod
+            hy<lb ed="#S" n="36" break="no"/>postasis apud graecos est principaliter indiuiduum
+            <lb ed="#S" n="37"/>substantiae: quod nos primam substantiam dicimus.
+            signa<lb ed="#S" n="38" break="no"/>tum autem per primam substantiam est aliquid completum et
+            <lb ed="#S" n="39"/>distinctum. et incommunicabile in genere substantiae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1883">
+            ¶ Unde
+            <lb ed="#S" n="40"/>quia antiqui opinati sunt indiuidua eiusdem
+            <lb ed="#S" n="41"/>speciei accidentibus distingui et non natura
+            specifica<lb ed="#S" n="42" break="no"/>Ido Damascenus volens definire indiuiduum
+            <lb ed="#S" n="43"/>substantiae vel primam substantiam: dicit. quod sit substantia cum
+            ac<lb ed="#S" n="44" break="no"/>cidentibus: intelligens idem per illud quod Boecius
+            <lb ed="#S" n="45"/>Sed prout ad diuina refertur: est habens commune cum
+            pro<lb ed="#S" n="46" break="no"/>prietatibus.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1902">
+            ¶ Unde concedendum. quod omnia haec
+            no<lb ed="#S" n="47" break="no"/>mina fere idem valent. et ideo in deo idem dicunt res
+            <lb ed="#S" n="48"/>naturae: suppositum: persona: hypostasis et
+            in<lb ed="#S" n="49" break="no"/>communicabile. Dicunt enim id in quo est natura communis
+            <lb ed="#S" n="50"/>cum proprietate.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1913">
+            ¶ Uerum est quod hypostase dicat
+            ali<lb ed="#S" n="51" break="no"/>quid incommunicabile subsistens innatura diuina. non
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>enim importat nomen hypostasis determinatam rationem
+            <lb ed="#S" n="53"/>distinctionis. Sed persona includit distinctionem
+            ratio<lb ed="#S" n="54" break="no"/>nia ad dignitatem pertinentis. quia dicit aliquid
+            sub<lb ed="#S" n="55" break="no"/>sistens in natura intellectuali: quod nomen
+            hypo<lb ed="#S" n="56" break="no"/>stasis non importat. quamuis graeci hoc nomine
+            hy<lb ed="#S" n="57" break="no"/>postasis intelligant: prout ipsam diuinis
+            attribu<lb ed="#S" n="58" break="no"/>unt. vt dicit Boecius.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1935">
+            ¶ Sed nomen patris
+            ad<lb ed="#S" n="59" break="no"/>dit rationem dignitatis spetilis distinguentis. scilicet
+            rela<lb ed="#S" n="60" break="no"/>tionem paternitatis. Unde hypostas dicit subsistens
+            <lb ed="#S" n="61"/>distinctum seu incommunicabile. Hypo stase diuina
+            <lb ed="#S" n="62"/>dicit subsistens diuinum distinctum relatione: cum
+            <lb ed="#S" n="63"/>in deo non sit alia distinctio. vt pst dicetur
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1948">
+            ¶
+            Per<lb ed="#S" n="64" break="no"/>sona dicit subsistens diuinum distinctum
+            distin<lb ed="#S" n="65" break="no"/>ctione relationis ad dignitatem partinentis. Sed pater
+            <lb ed="#S" n="66"/>dicit subsistens diuinum distinctum relatione
+            di<lb ed="#S" n="67" break="no"/>gnitatis: quae est paternitas.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e1959">
+            ¶ Quibus praemissis est
+            con<lb ed="#S" n="68" break="no"/>clusio responsalis haec. quod tres sint in deo
+            hyposta<lb ed="#S" n="69" break="no"/>ses. probatur ratione adducta pus oppositum. Et ex
+            a<lb ed="#S" n="70" break="no"/>lio. quia tot sunt in deo hypostases quot personae. si
+            <lb ed="#S" n="71"/>tres sunt in eo personae. igitur. patet maior ex dictis. et
+            <lb ed="#S" n="72"/>patet minor ex plusibus loc hus primi superius di. ii. et. ium
+            <lb ed="#S" n="73"/>et ex diuersis locis. hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3fp8i-Dd1e1976">
+          <head xml:id="mdiqss-a3fp8i-Hd1e1978">Articulus 3</head>
+          <p xml:id="mdiqss-a3fp8i-d1e1980">
+            <lb ed="#S" n="74"/>Quantum ad
+            ter<lb ed="#S" n="75" break="no"/>cium articulum sic procedam. quod in hac
+            questi<lb ed="#S" n="76" break="no"/>one videbo. an abstractis proprietatibus ad
+            <lb ed="#S" n="77"/>huc maneret distinctio hypostasum. Secundo
+            <lb ed="#S" n="78"/>ex hoc respondebo ad quesitum hic succinctim. quia
+            <lb ed="#S" n="79"/>in sequenti quaestione de hac materia. scilicet
+            quo<lb ed="#S" n="80" break="no"/>modo personae siuem hypostases abinuicem
+            distin<lb ed="#S" n="81" break="no"/>guantur. erit complet ior sermo
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2000">
+            ¶ Est igitur quo
+            <lb ed="#S" n="82"/>ad primum aduertendum. de abstracta relatione
+            <lb ed="#S" n="83"/>vel proprietate manere hypostases: potest
+            intel<lb ed="#S" n="84" break="no"/>ligi dupliciter. Uno modo quo ad rem: sicut
+            ab<lb ed="#S" n="85" break="no"/>stractis accidentibus vel proprietatibus
+            accidenta<lb ed="#S" n="86" break="no"/>libus a materia remaneret materia. et abstractis
+            <lb ed="#S" n="87"/>accntentibus intellectus manere intellectus. et sic quaestio
+            <lb ed="#S" n="88"/>intelligeretur de abstractione reali quae vna res
+            re<lb ed="#S" n="89" break="no"/>aliter auferretur ab alia. et haec in diuinis non habet
+            lo<lb ed="#S" n="90" break="no"/>cum. eo quod ibi non est additio alicuius formae super
+            <lb ed="#S" n="91"/>essentiam: quae non transeat in essentiam. vnde quicquid
+            <lb ed="#S" n="92"/>in deo est identice est essentia.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2026">
+            ¶ Secundo modo
+            po<lb ed="#S" n="93" break="no"/>test imaginari. quod haec abstractio fiat per
+            intel<lb ed="#S" n="94" break="no"/>lectum. vt cum eadem res pluribus conceptibus
+            im<lb ed="#S" n="95" break="no"/>portatur: potest ipsa abstractiue considerari secundum
+            con<lb ed="#S" n="96" break="no"/>ceptum priorem vel communiorem: secluso
+            conce<lb ed="#S" n="97" break="no"/>ptu posteriori. vt cum eadem anima sit vegetatiua
+            <lb ed="#S" n="98"/>anima et sensitiua: potest per intellectum ipsa
+            considerari<lb ed="#S" n="99" break="no"/>vt vegetatiua secludendo sensitiuam
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2044">
+            ¶ Secundo
+            <lb ed="#S" n="100"/>est notandum. quod cum in diuinis sit summa
+            sim<lb ed="#S" n="101" break="no"/>plicitas: proprietas non addit aliquam
+            en<lb ed="#S" n="102" break="no"/>titatem essentiae: realiterus est o eet vtretrrut
+            atrr<pb ed="#S" n="118-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>quia fieret ibi realis compositio proprietatis cum
+            <lb ed="#S" n="2"/>subiecto: quae tali simplicitati repugnat. et ideo
+            <lb ed="#S" n="3"/>quamuis hypostasr sit suppositum incommunicabile. et
+            <lb ed="#S" n="4"/>essentia sit communis tribus. tamen non est putandum quod hoc
+            <lb ed="#S" n="5"/>sit per aliquid superadditum essentiae: cum hoc non
+            <lb ed="#S" n="6"/>sit in diuinis. sed hoc est propter summam
+            simplici<lb ed="#S" n="7" break="no"/>tatem ibi penitus impossibile. sed essentia proprietate
+            re<lb ed="#S" n="8" break="no"/>latiua dicitur esse hypostase siue persona: quae tamen proprie
+            <lb ed="#S" n="9"/>tas est in re idem personae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2076">
+            ¶ Tercio est notandum. quod
+            a<lb ed="#S" n="10" break="no"/>pud animam sunt hae quattuor: quorum semper
+            poste<lb ed="#S" n="11" break="no"/>rius addit super praecedens. omnia tamen eandem rem
+            dicen<lb ed="#S" n="12" break="no"/>tia. scilicet essentia: cuius conceptus sequitur apud animam vt
+            <lb ed="#S" n="13"/>mere simplex et absolutus
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2087">
+            ¶ Secundo est conceptus
+            <lb ed="#S" n="14"/>hypostas quie supponit pro supposito. quod
+            rea<lb ed="#S" n="15" break="no"/>liter est essentia: sed addit super essentiam
+            diui<lb ed="#S" n="16" break="no"/>nam relationem siue diuinam proprietatem
+            distin<lb ed="#S" n="17" break="no"/>ctiuam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2098">
+            ¶ Tercio venit nomen personae quod
+            super<lb ed="#S" n="18" break="no"/>hypostasim addit condicionem ad
+            dignita<lb ed="#S" n="19" break="no"/>tem pertinentem.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2105">
+            ¶ Et quarto venit nomen patris quod
+            <lb ed="#S" n="20"/>adhuc addit in conceptu paternitatem. quae est speilis
+            <lb ed="#S" n="21"/>dignitas personae
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2112">
+            ¶ Quarto est notandum. quod quedam
+            <lb ed="#S" n="22"/>dicunt. quod subtractis per intellectum relationibus
+            <lb ed="#S" n="23"/>adhuc esset in diuinis intelligere distinctionem
+            hy<lb ed="#S" n="24" break="no"/>postasum vel plurium suppositorum. quod satis
+            <lb ed="#S" n="25"/>difficile: et non verum videtur.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2123">
+            ¶ Tunc possum t
+            po<lb ed="#S" n="26" break="no"/>ni de hac materia propositiones. Prima quod
+            ab<lb ed="#S" n="27" break="no"/>lata re quam dicit proprietas in diuinis: omnino
+            <lb ed="#S" n="28"/>nihil remaneret. Patet. quia proprietas vt paternitas
+            <lb ed="#S" n="29"/>vel filiatio: cum non dicat formam superadditam
+            <lb ed="#S" n="30"/>vt dictum est in secundo notabili: sed personam quae est
+            essen<lb ed="#S" n="31" break="no"/>tia. tolle eam et tolles personam cum essentia: cum ipsa
+            <lb ed="#S" n="32"/>sit essentia. ergo nec manebit tali ablatione
+            posi<lb ed="#S" n="33" break="no"/>ta: nec essentia nec persona.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2144">
+            ¶ Secunda quod
+            loquen<lb ed="#S" n="34" break="no"/>do de abstractione secundo modo dicta: bene stat non
+            <lb ed="#S" n="35"/>intelligere aliquid esse patrem in deo. et tamen
+            intelli<lb ed="#S" n="36" break="no"/>gere ibi esse personas: et non intelligere ibi
+            perso<lb ed="#S" n="37" break="no"/>nas. et tamen intelligere ibi esse hypostases. probatur
+            <lb ed="#S" n="38"/>sic. Qonocumque aliquid se habet ad aliud per modum
+            <lb ed="#S" n="39"/>posterioris: bene stat apud animam manere prius
+            <lb ed="#S" n="40"/>et communius ablato posteriori et spiritliori. sed sic se
+            <lb ed="#S" n="41"/>habet esse patrem respectu personae. et esse personam respectu
+            <lb ed="#S" n="42"/>hypostase. igitur. Patet maior. bene stat aliquid
+            ap<lb ed="#S" n="43" break="no"/>prehendere per modum animalis. et non apprehendere ipsum
+            <lb ed="#S" n="44"/>per modum rationalis: eo quod rationale praesupponit esse
+            <lb ed="#S" n="45"/>animal. Minor declaratur nam paternitas in deo dicit
+            <lb ed="#S" n="46"/>determinatam dignitatem quam persona importat in
+            <lb ed="#S" n="47"/>communi. Modo commune est prius ordine cognitionis quam
+            spe<lb ed="#S" n="48" break="no"/>ciale. et ergo bene posset aliquis intelligere in deo
+            <lb ed="#S" n="49"/>esse distinctas personas. et non apprehendere
+            ali<lb ed="#S" n="50" break="no"/>quam determinatam proprietatem.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2183">
+            ¶ Eodem modo
+            <lb ed="#S" n="51"/>est de persona respectu hypostasis. nam persona
+            si<lb ed="#S" n="52" break="no"/>gnat supposita diuina sub ratione
+            distincto<lb ed="#S" n="53" break="no"/>rum: aliqua condicione dignitatem
+            importan<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tia. et hypostasis dicit supposita diuina
+            nu<lb ed="#S" n="55" break="no"/>de sub ratione distinctionis. Modo bene stat quod
+            in<lb ed="#S" n="56" break="no"/>tellectus intelligat supposita esse distincta
+            <lb ed="#S" n="57"/>et tamen non simul intelligat: quod hoc sit sub ratione
+            <lb ed="#S" n="58"/>alicuius condicionis ad dignitatem partinentis:
+            pro<lb ed="#S" n="59" break="no"/>ut notum est.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2206">
+            ¶ Tercia conclusio. quod non intellecta
+            <lb ed="#S" n="60"/>proprietate non intelligeretur persona vel hypostasis
+            <lb ed="#S" n="61"/>iuxta eum modum: iuxta quem est hypostas in
+            diui<lb ed="#S" n="62" break="no"/>nis. Patet. quia hyposta se est ibi realiter per realem
+            di<lb ed="#S" n="63" break="no"/>stinctionem proprietatum: vt post dicetur. Uel igitur
+            <lb ed="#S" n="64"/>intelligens hypostases vt nunc sunt: intelligit
+            <lb ed="#S" n="65"/>distinctionem proprietatum: et si sic non intelligit
+            <lb ed="#S" n="66"/>sine distinctione proprietatum: vel non intelligit
+            <lb ed="#S" n="67"/>distinctionem proprietatum. et ex consequenti non
+            in<lb ed="#S" n="68" break="no"/>telligit distinctionem suppositorum vt ibi sunt
+            <lb ed="#S" n="69"/>quia impossibile est quod distinctionem intelligat in
+            <lb ed="#S" n="70"/>suppositis: non intelligendo rationem alicuius
+            di<lb ed="#S" n="71" break="no"/>stinctionis: quae cum non sit aliquo modo in essentia
+            <lb ed="#S" n="72"/>oportet quod intelligatur in proprietatibus vel
+            relationi<lb ed="#S" n="73" break="no"/>bus eorum quae intelliguntur vt distincta.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2239">
+            ¶ Ex
+            <lb ed="#S" n="74"/>hoc sequitur conrrelarie. quod quocumque modo
+            ab<lb ed="#S" n="75" break="no"/>stractis proprietatibus simpliciter: ab
+            strahen<lb ed="#S" n="76" break="no"/>tur etiam supposita: vt sunt in deo. quia si
+            reali<lb ed="#S" n="77" break="no"/>ter tolluntur: tollitur essentia. vt dicit prima
+            pro<lb ed="#S" n="78" break="no"/>positio. scilicet tolluntur abstractione rationis: non manet
+            <lb ed="#S" n="79"/>distinctio in essentia. ergo nec intelliguntur
+            sup<lb ed="#S" n="80" break="no"/>posita vt nunc sunt.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2257">
+            ¶ Quarta quod abstractis
+            <lb ed="#S" n="81"/>proprietatibus adhuc de deo maneret apud
+            in<lb ed="#S" n="82" break="no"/>tellectum conceptus personae. sed non eo modo quo in
+            <lb ed="#S" n="83"/>deo est vere vel ponitur persona. Patet. quia quamuis
+            <lb ed="#S" n="84"/>philosophi distinctiuas proprietates in deo non
+            intel<lb ed="#S" n="85" break="no"/>lexerint: tamen deum posuerunt esse aliquid per se
+            sub<lb ed="#S" n="86" break="no"/>sistens: distinctum et incommunicabile in
+            natu<lb ed="#S" n="87" break="no"/>ra intellectuali. ergo personam. ergo primu pars vera. Patet
+            <lb ed="#S" n="88"/>secunda pars. quia hoc modo intelligeretur deus esse persona
+            <lb ed="#S" n="89"/>sua essentia absoluta sine proprietate
+            relati<lb ed="#S" n="90" break="no"/>ua. et hoc ita non est: nec eo modo deum ponimus esse
+            <lb ed="#S" n="91"/>personam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2283">
+            ¶ Pro secunda parte articuli est notandum. quod
+            <lb ed="#S" n="92"/>cum querimus. vtrum hypostases his tribus
+            propri<lb ed="#S" n="93" break="no"/>etatibus distinguantur. non debet intelligi vtrum
+            <lb ed="#S" n="94"/>illis terminis paternitas filiatio duo supposita
+            <lb ed="#S" n="95"/>distinguantur. quia manifestum est quod non. quamuis prout
+            <lb ed="#S" n="96"/>nomen proprietas est secundae impositionis illi termum
+            vo<lb ed="#S" n="97" break="no"/>centur proprietates. vt in primo articulo dictum est. sed
+            <lb ed="#S" n="98"/>intendimus vtrum illis rebus pro quibus dicti
+            termin<lb ed="#S" n="99" break="no"/>supponunt: quae res sunt in deo diuina
+            supposi<lb ed="#S" n="100" break="no"/>ta: inuicem habeant distinctionem.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2306">
+            ¶ Secundo est
+            no<lb ed="#S" n="101" break="no"/>tandum. quod tres personas illis rebus distingui ver
+            <lb ed="#S" n="102"/>constitui potest intelligi dupliciter. Uno modo tanquam quibus
+            <lb ed="#S" n="103"/>dam formalitatibus. proprietatibus vel modis
+            su<lb ed="#S" n="104" break="no"/>peradditis personis vel essentiae. Alio modo tanquam
+            <lb ed="#S" n="105"/>his quae in essentia simplici sunt tres personae
+            <lb ed="#S" n="106"/>his proprietatibus constitutae: et abinuicem
+            distin<pb ed="#S" n="119-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ctae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2326">
+            ¶ Tunc illis praemissis sit. v. conclusio.
+            Hypo<lb ed="#S" n="2" break="no"/>stases diuinae non instituuntur nec distinguuntur
+            <lb ed="#S" n="3"/>his tribus proprietatidus tanquam sibi superadditis
+            <lb ed="#S" n="4"/>vel etiam essentiae. probatur sic. quia si essent superadditae
+            <lb ed="#S" n="5"/>personis vel essentiae: in deo esset realis compositio vel
+            <lb ed="#S" n="6"/>accidentium cum substantia. vel plurium substantiarum.
+            Con<lb ed="#S" n="7" break="no"/>sequens omnimode absurdum. et consequentia tenet. quia si
+            <lb ed="#S" n="8"/>proprietas esset formalitas: quidditas vel modus
+            <lb ed="#S" n="9"/>etc. superadditus: cum idem non addatur sibiipsi. Uet
+            <lb ed="#S" n="10"/>tale additum esset accidens. et tunc necessario esset
+            <lb ed="#S" n="11"/>compositio accidentalis. eo quod inimaginabile
+            <lb ed="#S" n="12"/>esset accidens addi subiecto: et non inhaerere illi
+            <lb ed="#S" n="13"/>et praesertim denominans subiectum
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2355">
+            ¶ Si autem
+            po<lb ed="#S" n="14" break="no"/>neretur esse substantia: tunc esset ibi pluralitas substantiarum
+            <lb ed="#S" n="15"/>scilicet vna addita: et alicui adderetur
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2362">
+            ¶ Haec
+            con<lb ed="#S" n="16" break="no"/>clusio patet ex his quae dicta fuerunt in quaestione
+            <lb ed="#S" n="17"/>sexta: de numero personarum in arti. ii. vbi in
+            conclu<lb ed="#S" n="18" break="no"/>sione secunda probatum fuit: quod essentia diuina non
+            di<lb ed="#S" n="19" break="no"/>stinguatur a proprietate personali. et quod proprietas
+            <lb ed="#S" n="20"/>personalis sit persona. Et ideo non plus de hoc.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2375">
+            ¶
+            Cor<lb ed="#S" n="21" break="no"/>relarium. non est imaginandum quod pater vel hypostase
+            <lb ed="#S" n="22"/>patris sit institutum ex essentia et paternitate
+            <lb ed="#S" n="23"/>essentie superaddita. quia tunc persona patris esset
+            <lb ed="#S" n="24"/>composita ex essentia et proprietate
+            persona<lb ed="#S" n="25" break="no"/>li. et ita esset addita essentiae: cuius contrarium dicit
+            con<lb ed="#S" n="26" break="no"/>clusio.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2391">
+            ¶ Secundum. nec est credendum. quod pater vel
+            per<lb ed="#S" n="27" break="no"/>sona patris sit vnum suppositum: cui paternitas est
+            <lb ed="#S" n="28"/>addita. vt forma distincta a supposito: dans
+            <lb ed="#S" n="29"/>supposito aliquod formale esse: sicut esse patrem vel
+            hy<lb ed="#S" n="30" break="no"/>postasim vel aliquod consimle. patet ex conclusione
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2403">
+            ¶ Et
+            <lb ed="#S" n="31"/>de hoc non est mirandum multum. quia in creaturis non
+            <lb ed="#S" n="32"/>est paternitas aliqua forma addita patri. sed dicitur
+            <lb ed="#S" n="33"/>creatura pater paternitate: quae est ipsamet
+            crea<lb ed="#S" n="34" break="no"/>tura per respectum ad filium.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2414">
+            ¶ Sexta conclusio. quod
+            <lb ed="#S" n="35"/>tres hypostases vel tres personae illis proprietati
+            <lb ed="#S" n="36"/>bus constituuntur: et distinguuntur secundo modo. sic. scilicet quod in
+            <lb ed="#S" n="37"/>essentia diuina simplici sunt tres illae
+            proprieta.<lb ed="#S" n="38" break="no"/>tes tres distinctae personae illis proprietatibus
+            eter<lb ed="#S" n="39" break="no"/>naliter constitutae et distinctae. Ista conclusio praet
+            <lb ed="#S" n="40"/>quia cum ibi sint personae quae distinguuntur ab omni quod
+            <lb ed="#S" n="41"/>non est deus: per diuinam essentiam: opus est quod etiam
+            <lb ed="#S" n="42"/>sit ibi aliqua res: vel quod sint ibi aliquae tres
+            <lb ed="#S" n="43"/>tes: quibus ab inuicem distinguantur in esse
+            perso<lb ed="#S" n="44" break="no"/>nali. et hae non possent poni nisi proprietates persona
+            <lb ed="#S" n="45"/>les. igitur etc. Consequentia tenet. et maior rationis
+            <lb ed="#S" n="46"/>patet. quia distinctae sunt hypostases. et vtique ex
+            <lb ed="#S" n="47"/>hoc sequitur quod ibi erit aliquid vel aliquae res:
+            <lb ed="#S" n="48"/>quo vel quibus est ipsarum distinctio. Minor
+            pro<lb ed="#S" n="49" break="no"/>batur ex dictis. quia cum non distinguantur in
+            essen<lb ed="#S" n="50" break="no"/>tia: nec per aliquid commune: oportet quod rebus eis
+            pro<lb ed="#S" n="51" break="no"/>prius inter se distinguantur. Res autem propria
+            propri<lb ed="#S" n="52" break="no"/>etas personalis est ex significatione nominis. igitur
+            to<lb ed="#S" n="53" break="no"/>ta conclusio vera.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2458">
+            ¶ De hac conclusione erit
+            ma<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>ior sermo in sequenti quaestione.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2464">
+            ¶ Dico autem
+            consti<lb ed="#S" n="55" break="no"/>tutam aeternaliter personam patris paternitate diuina:
+            <lb ed="#S" n="56"/>non quod aliquis eum instituerit vel constituerit. sed
+            <lb ed="#S" n="57"/>nominaliter intelligendo constitutum: hoc est ex
+            na<lb ed="#S" n="58" break="no"/>tura rei aeternaliter esse patrem sua
+            paternita<lb ed="#S" n="59" break="no"/>te. et distinctum ab aliis personis paternitate.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2477">
+            <lb ed="#S" n="60"/>¶ Septima conclusio. huiusmodi proprietates vt
+            di<lb ed="#S" n="61" break="no"/>cuntur. proprietates magis habent apud intellectum nostrum
+            <lb ed="#S" n="62"/>modum constitutiuum: et vt dicuntur relationes magis
+            <lb ed="#S" n="63"/>habent modum distinctiuum. patet ex dictis in. i. arti
+            <lb ed="#S" n="64"/>quia in diuinis proprietas respectu suppositi aliqui
+            <lb ed="#S" n="65"/>modo intelligitur vt forma. et ergo vt sic modum
+            ha<lb ed="#S" n="66" break="no"/>bet constitutiuum. relatio autem diuersitatis aliqui
+            <lb ed="#S" n="67"/>modo vt opposita relatiue. et ex consequenti vt
+            distin<lb ed="#S" n="68" break="no"/>ctiua cum suo opposito correlatiuo. hoc d. iii.
+            ar<lb ed="#S" n="69" break="no"/>ti.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2501">
+            ¶ Ad rationes principales. Ad primam contra primum
+            <lb ed="#S" n="70"/>suppositum. quod innascibilitas et esse ingenitum: cum
+            <lb ed="#S" n="71"/>sint notiones negatiuae: non sunt propriae. eo quod non
+            <lb ed="#S" n="72"/>constituunt hypostases. Secundo quod vt iarge
+            vo<lb ed="#S" n="73" break="no"/>cantur proprietates: quod sic reducantur ad paternitatem:
+            eo<lb ed="#S" n="74" break="no"/>quod negant esse ab alio. et ponunt alium esse ab ipso:
+            <lb ed="#S" n="75"/>quod recte conuenit paternitati.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2518">
+            ¶ Ad secundam. quod esse
+            <lb ed="#S" n="76"/>imaginem patri est idem cum esse filium vel cum filiatione
+            <lb ed="#S" n="77"/>et ideo non est proprietas distincta. Unde beatus
+            <lb ed="#S" n="78"/>Augustin. dicit: quod eo est imago quo filius.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2527">
+            ¶ Ad
+            <lb ed="#S" n="79"/>terciam negetur maior. quia communis notio siue
+            spi<lb ed="#S" n="80" break="no"/>ratio nulli personae est propria. nec aliquam
+            in<lb ed="#S" n="81" break="no"/>stituit: vt dictum est in primo arti. Et ad
+            probati<lb ed="#S" n="82" break="no"/>onem dicitur. quod licet communis notio vel spiratio non
+            <lb ed="#S" n="83"/>sit simpliciter commune. eo quod essentiae vel spiritui sancto
+            <lb ed="#S" n="84"/>non conuenit. est tamen commune pluribus personis scilicet
+            pa<lb ed="#S" n="85" break="no"/>tri et filio. et hoc sufficit ad hoc quod non sit
+            pro<lb ed="#S" n="86" break="no"/>prium.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2547">
+            ¶ Ad quartam negetur maior. quia non oportet quod
+            <lb ed="#S" n="87"/>omnis notio sit proprietas: vt quia forte est
+            negati<lb ed="#S" n="88" break="no"/>ua. et sic non proprie instituit: sicut
+            innascibili<lb ed="#S" n="89" break="no"/>tas. vel quia est communis sicut spiratio actiua vel conentis
+            <lb ed="#S" n="90"/>notio: quae conuenit patri et filio. et haec etiam non
+            <lb ed="#S" n="91"/>instituit aliquod suppositum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2560">
+            ¶ Ad probationem
+            <lb ed="#S" n="92"/>maioris dicitur. quod aliquid bene potest notificare per
+            <lb ed="#S" n="93"/>soram: licet non sit positiue proprium. vt
+            innasci<lb ed="#S" n="94" break="no"/>bilitas notificat patrem in non produci. et
+            commu<lb ed="#S" n="95" break="no"/>nis notio patrem et filium: inquantum concordi
+            vo<lb ed="#S" n="96" break="no"/>luntate spiritum sanctum spirant.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2573">
+            ¶ Ad quintam negetur
+            ante<lb ed="#S" n="97" break="no"/>cedens. Et ad probationem quod proprium naturae diuinae
+            <lb ed="#S" n="98"/>hoc debet sumi per respectum ad naturam: sicut ess
+            omnipo<lb ed="#S" n="99" break="no"/>tentem: aeternum etc. sed propria suppositorum debent
+            su<lb ed="#S" n="100" break="no"/>mi per respectum ad hypostasim. Ad philosophunum in. v.
+            <lb ed="#S" n="101"/>thopicorum. dicatur: quod non est ad propositum. quia
+            di<lb ed="#S" n="102" break="no"/>uinae hypostases comparatae ad essentiam non
+            <lb ed="#S" n="103"/>habent rationem primarum substantiarum vel indiuiduorum
+            <lb ed="#S" n="104"/>sub vna specie: sed magis habent aliquo modo rationem
+            <lb ed="#S" n="105"/>specierum comperatarum ad vnum genus. vt dictum
+            <lb ed="#S" n="106"/>e: modo proprietates sequuntur species.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2597">
+            ¶ Ad
+            ra<pb ed="#S" n="119-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tiones arguentes contra secundum suppositum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2605">
+            ¶ Ad
+            pri<lb ed="#S" n="2" break="no"/>mam. quod quamuis hypostasis in creaturis dicat
+            nu<lb ed="#S" n="3" break="no"/>merum: eo quod in creaturis est semper aliqua
+            composi<lb ed="#S" n="4" break="no"/>tio. tamen translatum ad diuina solum dicit quid
+            <lb ed="#S" n="5"/>perse subsistens incommunicabile in natura
+            intellectu<lb ed="#S" n="6" break="no"/>ali: nec aliquam materialitatem importat
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2618">
+            ¶ Uerum
+            <lb ed="#S" n="7"/>est tamen. quod dicit substantiam cum proprietate: vbiproprietas
+            ali<lb ed="#S" n="8" break="no"/>quo modo habet se per modum formae. quia per modum
+            consti<lb ed="#S" n="9" break="no"/>tuentis et distinguents. et substantia per modum materie: et hoc
+            <lb ed="#S" n="10"/>qui ad modum intelligendi nostrum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2629">
+            ¶ Ad
+            confirmati<lb ed="#S" n="11" break="no"/>onem dicitur. quod Hiero. non prohibuerit nomen
+            hy<lb ed="#S" n="12" break="no"/>postasis simpliciter. nec ex parte nominis voluit
+            <lb ed="#S" n="13"/>ibi essealiquod malum: sed dixit hoc propter versutias
+            <lb ed="#S" n="14"/>haereticorum: qui ex eo quod hypostaser apud graecos
+            <lb ed="#S" n="15"/>signat substantiam: et graeci in diuinis concedunt tres
+            <lb ed="#S" n="16"/>subas sicut tres hypoitases: ideo inferebant: cum
+            sim<lb ed="#S" n="17" break="no"/>plices concedebant tres hypostases tres esse in deo
+            <lb ed="#S" n="18"/>substnas. quod in sermone latino non est concedendum.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2649">
+            <lb ed="#S" n="19"/>¶ Unde veneuum istud prouenit ex tribus. primum ex
+            <lb ed="#S" n="20"/>penuria vocabulorum. ratione quorum aliter iste terminus
+            <lb ed="#S" n="21"/>substantia significat eis substantiam cu connotatione
+            dis<lb ed="#S" n="22" break="no"/>creta et suppositali: nobis ante significat substantiam
+            <lb ed="#S" n="23"/>indresenter communiter: siue suppositum sit siue non.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2662">
+            <lb ed="#S" n="24"/>¶ Secundum erat simplicitas simplicium fidelium
+            <lb ed="#S" n="25"/>qui de tali aequocatione nesciuerunt distinguere.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2669">
+            <lb ed="#S" n="26"/>¶ Et tercium versutia haereticorum: qui concedentibus
+            <lb ed="#S" n="27"/>simplicibus more loquendi graeco dicebant. in
+            grae<lb ed="#S" n="28" break="no"/>co tantum sonare hypostasim sicut substantiam. et iodeo cum in
+            <lb ed="#S" n="29"/>deo sint tres hypostases: vt et graeci dicunt et
+            la<lb ed="#S" n="30" break="no"/>tini: erunt in eo tres substantie. Et ideo Hniero. ne
+            sim<lb ed="#S" n="31" break="no"/>plices deciperentur aequocatione. voluit quod ante
+            con<lb ed="#S" n="32" break="no"/>suetum vsum vocabuli: eo non vterentur sine
+            di<lb ed="#S" n="33" break="no"/>stinctione. De isto autem nunc non est tanta cura: eo
+            <lb ed="#S" n="34"/>quod nunc vocabulum est vsitatum: et error
+            Arriano<lb ed="#S" n="35" break="no"/>rum plures in deo substantias ponentium: per dei gratiam est
+            <lb ed="#S" n="36"/>extirpatus.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2696">
+            ¶ Ad secundam probationem antecedentis
+            <lb ed="#S" n="37"/>primi. quod in creaturis hypostaser dicit substantiam cum
+            ac<lb ed="#S" n="38" break="no"/>cidentalibus proprietatibus: quibus surgit proprietas
+            indi<lb ed="#S" n="39" break="no"/>uidualis in deo: ante non signat proprie accidens: sed in
+            <lb ed="#S" n="40"/>eo sumptum dicit substantiam cum proprietate
+            constitu<lb ed="#S" n="41" break="no"/>tiua personae in natura. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2709">
+            ¶ Ad terciam
+            <lb ed="#S" n="42"/>probationem antecedentis. quod illa interpretatio nominis res
+            <lb ed="#S" n="43"/>naturae. quae alicui creaturae supponitur: non habet
+            lo<lb ed="#S" n="44" break="no"/>cum in diuinis. sed dicitur res naturae vel suppositum
+            <lb ed="#S" n="45"/>naturae: in quo modo considerando natura diuina
+            <lb ed="#S" n="46"/>aliquo modo habet se per modum communis: et proprietas ratio
+            <lb ed="#S" n="47"/>ne cuius dicitur res naturae diuinae: se habet per
+            mo<lb ed="#S" n="48" break="no"/>dum specificantis. et hoc est diuinum suppositum: cum
+            <lb ed="#S" n="49"/>natura constituentis. quae tamen proprietas identice idem
+            <lb ed="#S" n="50"/>est cum natura. nec aliquam entitatem ponit quae non
+            <lb ed="#S" n="51"/>est natura.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2733">
+            ¶ Ad quartam probationem. quod nomen
+            <lb ed="#S" n="52"/>personae: vt ante dictum est. signat de sua
+            significati<lb ed="#S" n="53" break="no"/>one premaria rem per se existentem et absolutam.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>et secundaria significatione prout habet esse in
+            <lb ed="#S" n="55"/>diuinis significat relationem: siue proprietates
+            <lb ed="#S" n="56"/>relatiuas. quae in diuinis supposita constituunt
+            <lb ed="#S" n="57"/>Et ita eodem modo hypostas exquo
+            distin<lb ed="#S" n="58" break="no"/>ctionem et incommunicabilitatem importat: primo
+            <lb ed="#S" n="59"/>importat substantiam: secundo ratione distinctionis quam
+            <lb ed="#S" n="60"/>importat: quae in diuinis non est nisi per relationem
+            <lb ed="#S" n="61"/>etiam dicit relationem. et sic neganda est
+            ma<lb ed="#S" n="62" break="no"/>ior: non est in sufficiens distinctio. sed dicendum
+            <lb ed="#S" n="63"/>est quod hypostaser importet vtrumque simul:
+            ordi<lb ed="#S" n="64" break="no"/>ne tamen dicto.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2766">
+            ¶ Ad hoc quod additur: quod
+            re<lb ed="#S" n="65" break="no"/>latio distinguit. et hypostase deberet dici quid
+            <lb ed="#S" n="66"/>distinctum. Dicitur quod relatio inquantum relatio est
+            <lb ed="#S" n="67"/>distinctiua est in diuinis: sed inquantum proprie
+            <lb ed="#S" n="68"/>tas est constitutiua. Modo hypostaser per
+            proprieta<lb ed="#S" n="69" break="no"/>tem vt talis est constituta: per eandem vt relatio est:
+            <lb ed="#S" n="70"/>distinguitur a corpore.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2782">
+            ¶ Ad secundam rationem
+            princi<lb ed="#S" n="71" break="no"/>palem negetur consequentia. Et ad probationem conceditur
+            <lb ed="#S" n="72"/>quod hypostase sit persona proprietate ad
+            digni<lb ed="#S" n="73" break="no"/>tatem partinente distincta: et hoc bene arguit
+            di<lb ed="#S" n="74" break="no"/>stinctionem conceptuum: et compositionem in anima:
+            <lb ed="#S" n="75"/>in re autem non ponit compositionem: eo quod
+            pro<lb ed="#S" n="76" break="no"/>prietas illa est ipsamet persona. vt
+            paterni<lb ed="#S" n="77" break="no"/>tas est pater: non enim aliquid superadditum
+            po<lb ed="#S" n="78" break="no"/>nit.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2802">
+            ¶ Ad terciam: negando consequentiam. et ad
+            pro<lb ed="#S" n="79" break="no"/>bationem conceditur quod hypostas sit subsistentia
+            <lb ed="#S" n="80"/>prout subsistentia tantum valet sicut persona.
+            <lb ed="#S" n="81"/>Et conceditur quod haec subsistentia sit essentia et etiam
+            <lb ed="#S" n="82"/>susantia: non tamen sequitur quod quia tres subsistentiae
+            <lb ed="#S" n="83"/>sut quod tres substantiae sint um haetres subsistentiae
+            <lb ed="#S" n="84"/>nn icunturtria entia.. bsoluta: sed vnum
+            siue<lb ed="#S" n="85" break="no"/>v.. ubstania: quamuis sint tres res relatiuae. quia
+            <lb ed="#S" n="86"/>trious proprietatibus relatiuis distinctae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2823">
+            ¶ Ad
+            <lb ed="#S" n="87"/>rationes arguentes contra quaesitum. Ad primam:
+            <lb ed="#S" n="88"/>negando antecedens quod hypostases non
+            distin<lb ed="#S" n="89" break="no"/>guantur relationibus. Ad primam probationem negetur
+            <lb ed="#S" n="90"/>antecedens. Et ad probationem conceditur sicut dictum
+            <lb ed="#S" n="91"/>est. quod ablatis relationibus ad imaginationem
+            <lb ed="#S" n="92"/>vel per subtractionem intellectus maneret essentia
+            <lb ed="#S" n="93"/>communis. Sed quia relationes ablatae essent
+            qui<lb ed="#S" n="94" break="no"/>bus distinguuntur supposita: non maneret in
+            <lb ed="#S" n="95"/>ea distinctio suppositorum. non enim sunt ibi
+            plu<lb ed="#S" n="96" break="no"/>ra absoluta: sed vnum solum. quod est tria supposita
+            <lb ed="#S" n="97"/>relationibus distincta.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2849">
+            ¶ Ad secundam probationem
+            <lb ed="#S" n="98"/>dicitur. quod cum dicitur. hypostase est persona
+            distinctap<lb ed="#S" n="99" break="no"/>prietate etc. ibi persona ponitur tanquam exprimens
+            sup<lb ed="#S" n="100" break="no"/>positum diuinum. et hoc quod additur. distincta
+            proprieta<lb ed="#S" n="101" break="no"/>te etc. hoc ponitur non tanquam superadditum personae.
+            <lb ed="#S" n="102"/>vel supposito diuino: sed ad exprimendam
+            con<lb ed="#S" n="103" break="no"/>notationem quam addit hic terminus persona super
+            <lb ed="#S" n="104"/>huncterminum hypostas.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2867">
+            ¶ Unde si proprietatem
+            seclu<lb ed="#S" n="105" break="no"/>deres simil secluderes personam. eo modo quo nunc
+            <lb ed="#S" n="106"/>est in deo.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2874">
+            ¶ Uel potest dici quod ibi ponatur cum
+            <pb ed="#S" n="120-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>proprietate etc non tamquam superadditum sed tanquam
+            intra<lb ed="#S" n="2" break="no"/>neum. et de conditione intrinseca personae. vt si
+            descri<lb ed="#S" n="3" break="no"/>bendo hominem diceres quod est animal cum anima rationali
+            <lb ed="#S" n="4"/>numquid ergo seclusa ab homine anima rationali manebit
+            <lb ed="#S" n="5"/>animal: constat quod non. si. scilicet impposito tollas
+            proprieta<lb ed="#S" n="6" break="no"/>tem: cum sit de intrinseitate per sonae: non manebit
+            <lb ed="#S" n="7"/>persona eo modo quo nunc ponitur in deo.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2896">
+            ¶ Ad
+            ter<lb ed="#S" n="8" break="no"/>ciam probationem. quod non sit simile de proprietate
+            relati<lb ed="#S" n="9" break="no"/>ua in creaturis: saltem quo ad relatiua
+            diuersi<lb ed="#S" n="10" break="no"/>tatis: et in diuinis. quia in creaturis relationes non
+            <lb ed="#S" n="11"/>constituunt supposita: in diuinis vero constituunt propter
+            <lb ed="#S" n="12"/>simplicitatem essentiae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2909">
+            ¶ Ad quartam. quod pater
+            eo<lb ed="#S" n="13" break="no"/>dem est quis quo pater. Et ad improbationem quando didis
+            <lb ed="#S" n="14"/>quod filius est quis: conceditur. et quod non paternitate: sed
+            filiati<lb ed="#S" n="15" break="no"/>one est quis. nam non est inconueniens quod diuersae
+            perso<lb ed="#S" n="16" break="no"/>nae diuersis singulae sint personae: et in substantiis
+            <lb ed="#S" n="17"/>est sic: quia homo in re: eodem est animal quo homo: tamen
+            <lb ed="#S" n="18"/>asinus est animal et non homo.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2926">
+            ¶ Ad secundam
+            princi<lb ed="#S" n="19" break="no"/>palem dicitur: quod in diuinis pater non potest
+            intelli<lb ed="#S" n="20" break="no"/>gi vt pater: non intellecta sua proprietate. Ad
+            pro<lb ed="#S" n="21" break="no"/>bationem quando dicitur. quod pater possit intelligi
+            ingeni<lb ed="#S" n="22" break="no"/>tus. Rpdnn quod si ingenitus teneatur negatiue: vel
+            <lb ed="#S" n="23"/>pro persona quae non est ab alio: tunc intelligendo
+            a<lb ed="#S" n="24" break="no"/>liquid vt ingenitum: non intelligeretur vt pater
+            <lb ed="#S" n="25"/>quia sic ingenitum conuenit essentiae.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2944">
+            ¶ Si autem in
+            <lb ed="#S" n="26"/>genitum caperetur pro persona non genita: a qua
+            <lb ed="#S" n="27"/>est alia persona: tunc non posset intelligi aliquid
+            <lb ed="#S" n="28"/>ingenitum: nisi aequiualenter intelligendo
+            propri<lb ed="#S" n="29" break="no"/>etatem. eo quod imprlicatur ab eo esse emanationem
+            <lb ed="#S" n="30"/>alterius personae: quae si fuerit per modum intellectus
+            <lb ed="#S" n="31"/>erit generatio quae est paternitas. si veo per modum
+            vo<lb ed="#S" n="32" break="no"/>luntatis praesupponitur emanatio per intellectum
+            <lb ed="#S" n="33"/>via originis.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2964">
+            ¶ Uel breuius posset dici. quod
+            intel<lb ed="#S" n="34" break="no"/>ligendo patrem vt ingenitum: non intelligeretur
+            for<lb ed="#S" n="35" break="no"/>maliter vt pater: nec vt persona: eo modo quo nunc in
+            <lb ed="#S" n="36"/>diuinis eum ponimus esse personam.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2973">
+            ¶ Ad
+            confir<lb ed="#S" n="37" break="no"/>firmationem quod arguit pro conclusione. iiii. tercii
+            ar<lb ed="#S" n="38" break="no"/>ticuli. quia gentiles non ponunt in deo bypostasim
+            <lb ed="#S" n="39"/>vel personam eo modo quo nos: vt in ea dictum
+            <lb ed="#S" n="40"/>est.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e2984">
+            ¶ Ad terciam. negetur antecedens. quod
+            proprieta<lb ed="#S" n="41" break="no"/>tes sint posteriores quam hypostasis. Et ad
+            pro<lb ed="#S" n="42" break="no"/>bationem dicitur. quod quamuis sint respectiuae: tamen habent
+            <lb ed="#S" n="43"/>se vt constitutiuae suppositorum: et ideo sunt simul
+            <lb ed="#S" n="44"/>eis coaeternae: respectiua autem quae adueniunt
+            sup<lb ed="#S" n="45" break="no"/>posito constituto sunt eo posteriora: et
+            reducun<lb ed="#S" n="46" break="no"/>tur ad ipsum. nec per illa habet suppositum distinctio
+            <lb ed="#S" n="47"/>nem.
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e3002">
+            ¶ Ad quartam. negetur consequentia. Et ad
+            probati<lb ed="#S" n="48" break="no"/>onem dicitur. quod licet proprietates distinguentes
+            hypo<lb ed="#S" n="49" break="no"/>stases sint respectiuae: tamen quia huiusmodi respectus non
+            <lb ed="#S" n="50"/>ponunt in re realem distinctionem additam substantiae: ideo
+            hi<lb ed="#S" n="51" break="no"/>postasis constituta est substantia et res absoluta ratione
+            il<lb ed="#S" n="52" break="no"/>ia: quia hypostaser transit in substantiam
+          </p>
+          <p xml:id="mdiqss-a3fp8i-d1e3016">
+            ¶ Qnia quae
+            addu<lb ed="#S" n="53" break="no"/>cuntur pro partibus oppositis conceduntur. quia sunt pro
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>dictis. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

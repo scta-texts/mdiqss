@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 35</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 35</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="140-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3mco2"><!-- l1q35 -->
+        <head xml:id="mdiqss-a3mco2-Hd1e101">Quaestio 35</head>
+        <head xml:id="mdiqss-a3mco2-Hd1e103" type="question-title">Utrum sicut Pater diligit amore quem spiravit, ita etiam potens sit potentia quam genuit</head>
+        <p xml:id="mdiqss-a3mco2-d1e106">
+          <lb ed="#S" n="20"/>CIrca eandem
+          <lb ed="#S" n="21"/>distinctionem quaeritur secundo: et est
+          quae<lb ed="#S" n="22" break="no"/>stio tricesimaquinta. Utrum sicut
+          <lb ed="#S" n="23"/>pater diligit amore quem spirauit. ita etiam
+          <lb ed="#S" n="24"/>potens sit potentia quam genuit? Quae quaestio
+          <lb ed="#S" n="25"/>supponit: quod pater diligat amore quem
+          spi<lb ed="#S" n="26" break="no"/>rauit. De quo supposito dictum fuit et visum
+          <lb ed="#S" n="27"/>quaestione. xiiii. quae mota fuit circa
+          distin<lb ed="#S" n="28" break="no"/>ctionem decimam: in quarto articulo illius
+          quae<lb ed="#S" n="29" break="no"/>stionis. et ideo nunc breuius de hoc est transeum
+          <lb ed="#S" n="30"/>dum.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e132">
+          ¶ Arguitur tamen contra ipsum sic. Illo pater non
+          di<lb ed="#S" n="31" break="no"/>ligit quo non existit. Sed non existit spiritusancto
+          <lb ed="#S" n="32"/>ergo nec diligit. Tenet consequentia: et patet maior. quia
+          <lb ed="#S" n="33"/>idem est: diligere dei et esse dei. quia secundum Aug xv. de
+          <lb ed="#S" n="34"/>tri. ca. viii. Quicquid secundum qualitatem in illa
+          sim<lb ed="#S" n="35" break="no"/>plici natura dicitur: secundum essentiam est intelligendum
+          <lb ed="#S" n="36"/>et ideo quo non est: illo non videtur diligere.
+          Mi<lb ed="#S" n="37" break="no"/>nor nota est.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e150">
+          ¶ Secundo sic. Omnis dilectio qua
+          <lb ed="#S" n="38"/>pater diligit est formaliter in patre. Spiritus sanctus
+          <lb ed="#S" n="39"/>non est formaliter in patre. ergo non est dilectio
+          <lb ed="#S" n="40"/>qua pater diligit. Tenet consequentia. et patet maior
+          <lb ed="#S" n="41"/>quia sicut cognitio qua aliquid cognoscit est actus
+          <lb ed="#S" n="42"/>immanens intellectui. ita dilectio qua aliquid
+          <lb ed="#S" n="43"/>diligit est formaliter immanens voluntati
+          dili<lb ed="#S" n="44" break="no"/>gentis. Minor nota est. quia licet vna persona
+          cir<lb ed="#S" n="45" break="no"/>cunsessionaliter sit in alia. tamen non formaliter. quia hoc
+          <lb ed="#S" n="46"/>repugnat rationi personae.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e173">
+          ¶ Tercio. in patre
+          ni<lb ed="#S" n="47" break="no"/>hil est a spiritu sancto. ergo nec diligit spiritusancto.
+          Con<lb ed="#S" n="48" break="no"/>sequentia videtur tenere. quia in diligente est aliquid ab
+          <lb ed="#S" n="49"/>eo quo diligit. Antecedens est notum. quia in patre non est nisi
+          es<lb ed="#S" n="50" break="no"/>sentia et proprietas: quorum nullum est a spiritu sancto
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e184">
+          <lb ed="#S" n="51"/>¶ Secundo loco arguitur pro quaesito sic. quia omnis qui
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>operatur per aliquod: et non potest agere sine eo. habet
+          poten<lb ed="#S" n="53" break="no"/>tiam ab co. sed pater operatur per potentiam genitam. et non potest
+          <lb ed="#S" n="54"/>sine ea igitur. Maior videtur nota. quia si non haberet
+          <lb ed="#S" n="55"/>potentiam ab eo: posset agere sine eo. Minor patet
+          <lb ed="#S" n="56"/>quia pater operatur filio et per filium. Ioh. i. Omnia per ipsum
+          <lb ed="#S" n="57"/>facta sunt. et nequit pater operari sine filio. qua
+          quaecum<lb ed="#S" n="58" break="no"/>que proter facit: haec et filius similiter facit Io. v.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e206">
+          ¶ Secundo
+          <lb ed="#S" n="59"/>sic. pater est potens sua virtute. ergo potentia genita.
+          <lb ed="#S" n="60"/>conseuetia tenet. quia potentia genita. scilicet christus est virtus
+          <lb ed="#S" n="61"/>patris. iuxta illud apostoli. i. ad Cort. i. Nos
+          praedi<lb ed="#S" n="62" break="no"/>camus christum dei virtutem et dei sapientiam.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e217">
+          ¶
+          Ter<lb ed="#S" n="63" break="no"/>cio. illo pater potens est per quod in opera procedit. sed per
+          <lb ed="#S" n="64"/>potentiam genitam in opera procedit. igitur. Patet maior
+          <lb ed="#S" n="65"/>quia sicut illo sapiens est quo nouit. ita illo
+          po<lb ed="#S" n="66" break="no"/>tens est quo operatur. quia vt nosse ad sapientiam sic
+          <lb ed="#S" n="67"/>operatio ad potentiam. et minor nota est. quia omnia
+          fa<lb ed="#S" n="68" break="no"/>cit per filium Joh. i.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e233">
+          ¶ Confirmatur sic quia cu haec sic
+          <lb ed="#S" n="69"/>catholica. Patr operatur per filium: siue per potentiam
+          <lb ed="#S" n="70"/>genitam. vel li per dicit instrumentum: quod non est
+          di<lb ed="#S" n="71" break="no"/>cendum. quia cum filius sit deus: ei repugnat esse
+          <lb ed="#S" n="72"/>instrumentum. iterum tunc pater indigens esset. si in
+          agen<lb ed="#S" n="73" break="no"/>do instrumento egeret. vel li per dicit causam
+          <lb ed="#S" n="74"/>et si sic: tunc filius est causa agendi patri. ergodat patri
+          <lb ed="#S" n="75"/>agere. ergo est potentia per quam operatur pater.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e251">
+          <lb ed="#S" n="76"/>¶ Forte dicetur quod li per dicit subaucentem. ergo eodem
+          <lb ed="#S" n="77"/>modo deberet dici pater operari per spiritum sanctum sicut per
+          fili<lb ed="#S" n="78" break="no"/>um: cum in eo non sit minus subaucntas.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e261">
+          ¶ Et si
+          di<lb ed="#S" n="79" break="no"/>catur. quod per appropriationem dicatur potius posse per
+          fi<lb ed="#S" n="80" break="no"/>lium quam per spiritum sanctum.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e268">
+          ¶ Contra. potentia non est plus
+          <lb ed="#S" n="81"/>appropriata filio quam spiritui sancto. quia nulli eorum sed
+          <lb ed="#S" n="82"/>patri.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e275">
+          ¶ Item quae esset ratio huius approprationis.
+          </p>
+        <p xml:id="mdiqss-a3mco2-d1e277">
+          ¶ Sed
+          <lb ed="#S" n="83"/>pro supposito est magister in litera. et beatus Augi. vi. de
+          <lb ed="#S" n="84"/>tri. ca. xv. dicit. Non est aliquis duorum quo
+          ge<lb ed="#S" n="85" break="no"/>nitus a gignente diligitur. genitoremque suum
+          dili<lb ed="#S" n="86" break="no"/>git. Ubi manifeste dicit patrem diligere spiritu
+          <lb ed="#S" n="87"/>sancto: qui non est pater nec filius.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e290">
+          ¶ Et in
+          opposi<lb ed="#S" n="88" break="no"/>tum quaesiti arguitur sic. quia si pater esset potens
+          poten<lb ed="#S" n="89" break="no"/>tia genita. vel hoc esset prout potentia esset
+          geni<lb ed="#S" n="90" break="no"/>to propria. et hoc non. quia potentia est communis tribus. vel
+          <lb ed="#S" n="91"/>prout esset ei appropriata. et hoc non. quia potentia est
+          <lb ed="#S" n="92"/>appropriata patri. ergo nullo modo.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e303">
+          ¶ Et confirmatur
+          <lb ed="#S" n="93"/>quia pater non est per filium. vel potentia genita. ergo nec est
+          <lb ed="#S" n="94"/>potens potentia genita. consequentia tenet. quia idem est in
+          <lb ed="#S" n="95"/>deo esse et posse. et antecedens patet.
+        </p>
+        <p xml:id="mdiqss-a3mco2-d1e313">
+          ¶ In quaestione
+          pri<lb ed="#S" n="96" break="no"/>mo videndum est breuiter de supposito pro
+          ma<lb ed="#S" n="97" break="no"/>iori complemento eorum quae dicta fuerunt superius
+          <lb ed="#S" n="98"/>arti. quarto quaestionis. xiiii. circa
+          decimamdi<lb ed="#S" n="99" break="no"/>stin. motae. Secundo de quaesito.
+        </p>
+        <div xml:id="mdiqss-a3mco2-Dd1e324">
+          <head xml:id="mdiqss-a3mco2-Hd1e326">Articulus 1</head>
+          <p xml:id="mdiqss-a3mco2-d1e328">
+            <lb ed="#S" n="100"/>Pro primo est
+            sci<lb ed="#S" n="101" break="no"/>endum. quod agens aliquam actionem tripliciter
+            <lb ed="#S" n="102"/>potest denominani agere. scilicet a forma quae agit
+            ab<pb ed="#S" n="141-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>uctione quam producit. et ab effectu producto
+            <lb ed="#S" n="2"/>quem per actionem in esse constituit. vt
+            calefaci<lb ed="#S" n="3" break="no"/>ens calefacit caliditate que in ipso est. vel
+            <lb ed="#S" n="4"/>virtute calefactiua.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e348">
+            ¶ Item calefacit
+            calefacti<lb ed="#S" n="5" break="no"/>one: sicut actione tendente in terminum. Et
+            <lb ed="#S" n="6"/>tertio etiam calefacit forma caliditatis quam
+            <lb ed="#S" n="7"/>calefactione in esse constituit. sicut in
+            natura<lb ed="#S" n="8" break="no"/>libus dicitur. quod arbor foret floribus.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e359">
+            ¶ Et in spiritua
+            <lb ed="#S" n="9"/>libus eodem modo intellectus producens in se
+            con<lb ed="#S" n="10" break="no"/>ceptum siue verbum: dicitur intelligere specie
+            intelli<lb ed="#S" n="11" break="no"/>gibili tanquam forma qua producit verbum
+            men<lb ed="#S" n="12" break="no"/>tale: quod idem est quod conceptus. Dicitur etiam
+            in<lb ed="#S" n="13" break="no"/>telligere intellectione vel actione quae quasi est via
+            <lb ed="#S" n="14"/>ad ipsum conceptum. Et dicitur intelligere conceptu:
+            <lb ed="#S" n="15"/>quem intellectione in esse constituit. quae quamuis idem
+            <lb ed="#S" n="16"/>sit quod prima intellectio vel actus intelligendi:
+            <lb ed="#S" n="17"/>tamen in ratione distinguitur. quia intellectio
+            signifi<lb ed="#S" n="18" break="no"/>cat eum quasi per modum fieri. vnde vel conceptus
+            <lb ed="#S" n="19"/>significat ipsum per modum facti vel in esse
+            con<lb ed="#S" n="20" break="no"/>stituti.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e388">
+            ¶ Similiter est in actibus voluntatis. nam
+            <lb ed="#S" n="21"/>diligens dilectione gratuita. Primo dicitur
+            dili<lb ed="#S" n="22" break="no"/>gere habitum charitatis: a qua actus
+            diligen<lb ed="#S" n="23" break="no"/>di oritur: si sit dilectio ciuilis: habitu
+            amici<lb ed="#S" n="24" break="no"/>tiae. Secundo dicitur diligere actuali dilectione quae
+            <lb ed="#S" n="25"/>amor appellatur. Et tertio effectu per diligere
+            <lb ed="#S" n="26"/>vel dilectionem in esse constituto: cui quia nomen
+            <lb ed="#S" n="27"/>non est impositum etiam vocatur amor. et sic quis
+            <lb ed="#S" n="28"/>dicitur diligere amore: vel vt actuali dilecti
+            <lb ed="#S" n="29"/>ne et actu. vel vt termino dilectionis in esse
+            con<lb ed="#S" n="30" break="no"/>stituto.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e413">
+            ¶ Secundo est notandum. quod spiritussanctus
+            <lb ed="#S" n="31"/>est persona constituta ex concordia voluntatis
+            spi<lb ed="#S" n="32" break="no"/>ratiua patris et filii. Sicut enim in trinitate: quae
+            <lb ed="#S" n="33"/>deus est: filius non sumitur ad similitudinem actus
+            in<lb ed="#S" n="34" break="no"/>telligendi: eo quod non transit: sed in aeternum
+            perma<lb ed="#S" n="35" break="no"/>net. sed potius ad similitudinem verbi per
+            intelle<lb ed="#S" n="36" break="no"/>ctionem in esse constituti. sicut cum dicimus.
+            pa<lb ed="#S" n="37" break="no"/>ter dicit se filio. li filio non sumitur ex
+            habitu<lb ed="#S" n="38" break="no"/>dine actus. sed in habitudine termini ex
+            a<lb ed="#S" n="39" break="no"/>ctu constituti. sic conformiter spussanatus non
+            su<lb ed="#S" n="40" break="no"/>mitur in eadem: iuxta similitudinem actus
+            dilectio<lb ed="#S" n="41" break="no"/>nis in nobis: eo quod etiam habet rationem maxime
+            <lb ed="#S" n="42"/>permanentis. sed ad similitudinem eius quod in
+            <lb ed="#S" n="43"/>nobis ex actu dilectionis in esse constituitur.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e444">
+            <lb ed="#S" n="44"/>¶ Tertio est notandum. quod iuxta hunc modum
+            <lb ed="#S" n="45"/>dicitur pater diligere filium et econuerso spiritu
+            <lb ed="#S" n="46"/>sancto vel amore procedente tanquam termino
+            <lb ed="#S" n="47"/>mutua notionali dilectione in esse constituto.
+            <lb ed="#S" n="48"/>sicut dicit venerabilis Hugo de sancto victore
+            <lb ed="#S" n="49"/>quod eum dicitur pater et filius diligunt se spiritu
+            san<lb ed="#S" n="50" break="no"/>cto: ablatiuus construitur in habitudine
+            qua<lb ed="#S" n="51" break="no"/>si effectus formalis id est denominantis. et dicit quasi
+            <lb ed="#S" n="52"/>effectus. quia in diuinis proprie non est effectus.
+            <lb ed="#S" n="53"/>sed quasi effectus id est quasi terminus dilectione
+            noti<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>onali ambbrum productus vel in esse constitutus.
+            <lb ed="#S" n="55"/>Unde sensus propositionis est. patr et filius se diligunt
+            spiri<lb ed="#S" n="56" break="no"/>tu sancto id est spirant vel spirando producunt
+            spi<lb ed="#S" n="57" break="no"/>ritum sanctum vt amorem vnius in alterum.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e478">
+            ¶ Illis
+            prae<lb ed="#S" n="58" break="no"/>missis est conclusio responsalis. quod pater diligit
+            spiritu<lb ed="#S" n="59" break="no"/>sancto procedente ab eo. patet ex dictis. quia spirans
+            <lb ed="#S" n="60"/>rationabiliter denominatur ab effectu quem spirando
+            <lb ed="#S" n="61"/>producit. modo pater diligendo filium
+            produ<lb ed="#S" n="62" break="no"/>cit spirando spiritum sanctum seu arnorem. ergo ab
+            il<lb ed="#S" n="63" break="no"/>lo amore producto rationabiliter denominatur amare:
+            <lb ed="#S" n="64"/>vel diligere. tenet consequentia. et maior patet ex
+            pri<lb ed="#S" n="65" break="no"/>mo notabili. et minor ex secundo.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e498">
+            ¶ Forte
+            dice<lb ed="#S" n="66" break="no"/>tur. diligere aliquem est ei velle bonum. si ergo
+            <lb ed="#S" n="67"/>pater diligit filium spiritu sancto: vult ei bonum
+            <lb ed="#S" n="68"/>spiritusancto. quod non videtur.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e507">
+            ¶ Secundo.
+            <lb ed="#S" n="69"/>nunquid circunscripto per intellectum spiritu
+            <lb ed="#S" n="70"/>sancto adhuc pater diligeret filium.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e514">
+            ¶
+            Ter<lb ed="#S" n="71" break="no"/>tio. nunquiod li diligere dicit actum dilectionis
+            <lb ed="#S" n="72"/>in supposito. quod si sic. queritur vtrum dilectionis
+            <lb ed="#S" n="73"/>essentialis? et hoc non. quia si diligunt
+            essen<lb ed="#S" n="74" break="no"/>tia. vel dicit dilectionem notionalem. et tunc
+            <lb ed="#S" n="75"/>diligere spiritusancto esset spirare
+            spiritusan<lb ed="#S" n="76" break="no"/>cto. modo hoc non videtur.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e531">
+            ¶ Et quarto. quia
+            <lb ed="#S" n="77"/>sequi videtur. diligunt spiritusancto. ergo
+            di<lb ed="#S" n="78" break="no"/>lectio eorum est a spiritu sancto. quod non
+            vi<lb ed="#S" n="79" break="no"/>detur.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e540">
+            ¶ Quinto quaeritur. quid pater
+            dili<lb ed="#S" n="80" break="no"/>gat spiritu sancto: vtrum solum filium vel etiam se
+            <lb ed="#S" n="81"/>et etiam nos?
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e547">
+            ¶ Ad primum dicitur. quod illa
+            descri<lb ed="#S" n="82" break="no"/>ptio dilegere tracta ad deum datur de
+            dilecti<lb ed="#S" n="83" break="no"/>one essentiali: et non notionali. quia pater non
+            <lb ed="#S" n="84"/>vult spiritusancto bonum filio. sed magis
+            <lb ed="#S" n="85"/>sua essentiali dilectione: vel paterna
+            dile<lb ed="#S" n="86" break="no"/>ctione.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e560">
+            ¶ Ad secundam. quod sit essentiali
+            dile<lb ed="#S" n="87" break="no"/>ctione. sed non notionali. quia tunc non spirarent
+            <lb ed="#S" n="88"/>amorem communem qui esset dilectio vnius ad
+            <lb ed="#S" n="89"/>alterum. et econtra.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e569">
+            ¶ Ad tertiam dicitur. quod li
+            dili<lb ed="#S" n="90" break="no"/>gere dicit actum notionalem: siue actum
+            dile<lb ed="#S" n="91" break="no"/>ctionis notionalis. et tamen negetur quod
+            diffe<lb ed="#S" n="92" break="no"/>rant dici. vel quod tantum valeat sicut dicere.
+            spi<lb ed="#S" n="93" break="no"/>rant spiritusancto. Nam quamuis dicere patris
+            <lb ed="#S" n="94"/>et generare patris idem sint. tamen conceditur
+            <lb ed="#S" n="95"/>quod pater dicat se verbo. quia dicere
+            impor<lb ed="#S" n="96" break="no"/>tat habitudinem quam pater acquirit ex
+            perso<lb ed="#S" n="97" break="no"/>na producta: quae est manifestatio perfecta
+            <lb ed="#S" n="98"/>personae patris quae est in verbo producto. et non
+            <lb ed="#S" n="99"/>conceditur quod pater generat se verbo. quia non sic
+            <lb ed="#S" n="100"/>significat. quia generare dicit habitudinem
+            <lb ed="#S" n="101"/>termini producti. sicut haec expressa sunt in
+            quae<lb ed="#S" n="102" break="no"/>stione praecedenti. sic etam quamuis diligere
+            no<lb ed="#S" n="103" break="no"/>tionale patris et filii idem sit quod spirare
+            <lb ed="#S" n="104"/>tamen alium modum habet importandi apud
+            <lb ed="#S" n="105"/>animam. nam diligere importat personam
+            e<lb ed="#S" n="106" break="no"/>manatam et habitudinem quam abea habent personae:
+            <pb ed="#S" n="141-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>a quibus emanat: scilicet quod ea vt termino
+            produ<lb ed="#S" n="2" break="no"/>cto habent mutuum amorem. Spirare autem
+            si<lb ed="#S" n="3" break="no"/>gnificat magis habitudinem termini
+            produ<lb ed="#S" n="4" break="no"/>cti. et ideo quia non est spirituslanctus comproducens
+            <lb ed="#S" n="5"/>suippsius: non dicuntur spirare spiritu sancto: ne scilicet
+            <lb ed="#S" n="6"/>intelligatur quod sit sui spirator.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e626">
+            ¶ Ad quartam
+            <lb ed="#S" n="7"/>quod non sequitur. quia maior dicit habitudinem
+            <lb ed="#S" n="8"/>principii. et non sic sumitur ablatiuus scilicet spiritu
+            san<lb ed="#S" n="9" break="no"/>cto. quia non sumitur prout importat principium quo
+            <lb ed="#S" n="10"/>producitur spiritus sanctus. sed magis sumitur in
+            ra<lb ed="#S" n="11" break="no"/>tione termini producti vel spiratione in esse
+            con<lb ed="#S" n="12" break="no"/>stituti.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e643">
+            ¶ Pro quinta ratione est prima propositio
+            <lb ed="#S" n="13"/>quod quamuis dilectione essentiali non diligat se
+            de<lb ed="#S" n="14" break="no"/>us pater spiritu sancto. tamen dilectione
+            notiona<lb ed="#S" n="15" break="no"/>li diligit se spiritu sancto. Prima pars patet.
+            <lb ed="#S" n="16"/>quia dilectione essentiale pater diligit se sua
+            <lb ed="#S" n="17"/>essentia. quae non est terminus productus
+            spira<lb ed="#S" n="18" break="no"/>tione spiritus sancti. Secunda pars patet. quia patrem
+            <lb ed="#S" n="19"/>diligere se dilectione notionali: est ipsum se
+            a<lb ed="#S" n="20" break="no"/>more producto diligendum manifestare: vel
+            <lb ed="#S" n="21"/>exprimere. vnde sicut dicit se verbo. quia verbo
+            si<lb ed="#S" n="22" break="no"/>di aequali se infinitum esse productum exprimit:
+            <lb ed="#S" n="23"/>vel manifestat. ita diligat se notionaliter
+            spi<lb ed="#S" n="24" break="no"/>ritu sancto. quia se infinite diligendum aperit
+            <lb ed="#S" n="25"/>amore infinito producto.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e674">
+            ¶ Et in eodem
+            sen<lb ed="#S" n="26" break="no"/>su est secunda propositio quod filius diligit se
+            noti<lb ed="#S" n="27" break="no"/>onaliter spiritu sancto. sicut patet de patre.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e681">
+            ¶ Sed
+            <lb ed="#S" n="28"/>contra primam partem primae conclonis dicit Egidius.
+            <lb ed="#S" n="29"/>quod pater diligit se spiritu sancto dilectione
+            essen<lb ed="#S" n="30" break="no"/>tiali. Mouetur ad hoc. quia spiritusianctus spiratur
+            <lb ed="#S" n="31"/>a patre et filio: dilectione essentiali quae
+            corre<lb ed="#S" n="32" break="no"/>spondet in generatione filii: quod est intelligere.
+            <lb ed="#S" n="33"/>et etiam dilectione notionali quae in generatione filii
+            <lb ed="#S" n="34"/>correspondet ei quod est dicere. generat enim pater
+            <lb ed="#S" n="35"/>filium: intelligendo suam essentiam et dicendo
+            su<lb ed="#S" n="36" break="no"/>am personam. et ergo quia vtramque dilectionem spiritus
+            <lb ed="#S" n="37"/>sanctus procedendo includit: dicit quod secundum
+            vtran<lb ed="#S" n="38" break="no"/>que dilectionem patrem et filium de nominat se
+            dilige<lb ed="#S" n="39" break="no"/>re.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e710">
+            ¶ Quod confirmat. quia vel essentia est radica
+            <lb ed="#S" n="40"/>le principium notionalium actuum. vel non. si
+            di<lb ed="#S" n="41" break="no"/>catur quod sic. tunc potentia spirandi est essentia.
+            <lb ed="#S" n="42"/>et ex consequenti ex dilectione essentiali spiratur
+            spiri<lb ed="#S" n="43" break="no"/>tussctus: sicut ex notionali. ergo personae non
+            mi<lb ed="#S" n="44" break="no"/>nus diligunt se spiritu sancto notionali
+            dilecti<lb ed="#S" n="45" break="no"/>one vt termino quam essentiali. Si dicatur quod non
+            <lb ed="#S" n="46"/>ergo potentia spirandi esset relatio. et non esset
+            <lb ed="#S" n="47"/>essentia: contra prius dicta.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e730">
+            ¶ Secundo. quia si
+            no<lb ed="#S" n="48" break="no"/>tionaliter pater se diligit spiritusancto.
+            er<lb ed="#S" n="49" break="no"/>go in se spirat amorem vt in obiectum: quod non
+            <lb ed="#S" n="50"/>est verum. quia spirat in filium.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e739">
+            ¶ Respondetur ad
+            pri<lb ed="#S" n="51" break="no"/>mum. salua reuerentia tanti doctoris: quod
+            commu<lb ed="#S" n="52" break="no"/>niter doctores nostri dicunt. quod quia pater
+            ha<lb ed="#S" n="53" break="no"/>bet essentiam non ab alio: ita etiam essentialem
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>dilectionem dicitur habere non ab alio. nec etiam
+            <lb ed="#S" n="55"/>dicitur eam habere alio vt termino producto. nam
+            <lb ed="#S" n="56"/>quamuis notio communis qua pater et filius spirant
+            <lb ed="#S" n="57"/>spiritum sanctum: sit pater et filius: inquantum in eis est
+            con<lb ed="#S" n="58" break="no"/>cors voluntas: faecunditate suae essentiae spiram
+            <lb ed="#S" n="59"/>di spiritum sanctum: et spreirent dilectione essentiali tam
+            <lb ed="#S" n="60"/>quam potentia spiratiua quae est essentia. tamen
+            <lb ed="#S" n="61"/>quia proprietas personalis producta non
+            produ<lb ed="#S" n="62" break="no"/>citur ab essentia: sed a patre et filio: nec essentia
+            <lb ed="#S" n="63"/>producitur quae est in spiritu sancto. nec dilectio
+            <lb ed="#S" n="64"/>essentialis producitur. ide o tanquam terminus non
+            de<lb ed="#S" n="65" break="no"/>nominat spiritus sanctus: quamuis sit dilectio
+            essen<lb ed="#S" n="66" break="no"/>tialis: personas producentes diligere dilectione
+            <lb ed="#S" n="67"/>essentiali: sed notionali. Unde ad formam
+            con<lb ed="#S" n="68" break="no"/>cesso toto antecedente: negetur consequentia. non enim debet de
+            <lb ed="#S" n="69"/>nominari vt termino productionis: nisi illo quod
+            pro<lb ed="#S" n="70" break="no"/>ducitur. modo essentialis dilectio non producitur.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e788">
+            <lb ed="#S" n="71"/>¶ Ad confirmationem conceditur quod spiritus sanctus
+            pro<lb ed="#S" n="72" break="no"/>ducitur essentiali dilectione tanquam potentia
+            spi<lb ed="#S" n="73" break="no"/>ratiua. sed consequentia non valet cum infertur: quod ergo pater
+            pro<lb ed="#S" n="74" break="no"/>ducens debeat ab ea denominari: cum ipsa non
+            <lb ed="#S" n="75"/>sit terminus productionis.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e801">
+            ¶ Ad secundam. quod quia
+            <lb ed="#S" n="76"/>amor dicit actum prout est in amatum. ideo
+            vter<lb ed="#S" n="77" break="no"/>que tam pater quam filius spiritusancto vt termino
+            produ<lb ed="#S" n="78" break="no"/>cto se diligit: manifestando amore infinito
+            <lb ed="#S" n="79"/>producto se esse infinitum amabile: sicut etiam
+            <lb ed="#S" n="80"/>eodem ostendit filius patrem: et pater filium
+            infi<lb ed="#S" n="81" break="no"/>nitum diligibile.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e817">
+            ¶ Tertia propositio. pater
+            noti<lb ed="#S" n="82" break="no"/>onabiliter diligit spiritum scuum spiritu sancto. est enim
+            <lb ed="#S" n="83"/>sensus eius. pater spirando spiritum scuum ostendit spiritu
+            <lb ed="#S" n="84"/>sancto id est amore producto ipsum amorem esse in
+            <lb ed="#S" n="85"/>finitum diligibile: sicut se manifestat
+            spi<lb ed="#S" n="86" break="no"/>rando per infinitum amorem productum esse
+            infi<lb ed="#S" n="87" break="no"/>nitum amabile. Unde sicut catholice conceditur.
+            <lb ed="#S" n="88"/>quod pater dicat verbum verbo. nam sicut se
+            expri<lb ed="#S" n="89" break="no"/>mit verbo: vel manifestat vt infinitum
+            produ<lb ed="#S" n="90" break="no"/>ctum. sic eode verbo exprimit lis manifestat verbum esse in
+            <lb ed="#S" n="91"/>finitum productum: eo quod omnia per ipsum dicit siue
+            fa<lb ed="#S" n="92" break="no"/>cit. et sic diligere importat actum: spiritum sanctum
+            <lb ed="#S" n="93"/>terminum actus. et spiritu sancto in ablatiuo
+            rati<lb ed="#S" n="94" break="no"/>onem actus. sicut dicimus. ego diligo amorem
+            <lb ed="#S" n="95"/>meum ipso amore.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e850">
+            ¶ Quarta propositio.
+            quan<lb ed="#S" n="96" break="no"/>uis spiritusanctus se diligat seipso: sed non a seipso
+            <lb ed="#S" n="97"/>amore essentiali: non tamen diligit se seipso amor
+            <lb ed="#S" n="98"/>re notionali. Prima pars patet. quia quaelibet
+            perso<lb ed="#S" n="99" break="no"/>na sicut est ipsa essentiam. ita est essentialis amor
+            <lb ed="#S" n="100"/>sui: cum essentia sit amor vel dilectio: primae
+            <lb ed="#S" n="101"/>Ioh. iiii. deus est caritas vel dilectio. Sen
+            <lb ed="#S" n="102"/>cunda pars patet. quia non a seipso habet essentiam
+            <lb ed="#S" n="103"/>ergo nec amorem essentialem. vnde quicquid habet a
+            <lb ed="#S" n="104"/>patre: habet et a filio. Tertia pars patet. quia
+            di<lb ed="#S" n="105" break="no"/>ligere notionaliter importat actum spuandi et
+            <lb ed="#S" n="106"/>personam. modo spiritus scitus non spirat se.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e876">
+            ¶ Dicetur
+            <pb ed="#S" n="142-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>nunquid possit dici quod diligat se personaliter: eo
+            <lb ed="#S" n="2"/>quod amor est producti.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e887">
+            ¶ Respondetur quod si sic capetur
+            <lb ed="#S" n="3"/>diligere pro esse amorem productum et intransitiue
+            <lb ed="#S" n="4"/>circumscribendo actum spirationis: sic quod diligere
+            <lb ed="#S" n="5"/>quasi sumeretur passiue: diligere esset proprium
+            <lb ed="#S" n="6"/>spiritus sancti. quia proprium eius est quod sit amor
+            <lb ed="#S" n="7"/>productus. Sed modus iste non est consuetus: quam
+            <lb ed="#S" n="8"/>uis eum ponat beatus Thom. in scripto. dis.
+            <lb ed="#S" n="9"/>praesentis quastione prima arti. ii. in solutione vlti.
+            <lb ed="#S" n="10"/>argumenti.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e908">
+            ¶ Quinta propositio. pater et
+            fili<lb ed="#S" n="11" break="no"/>us diligunt creaturas spiritu sancto: tam
+            essen<lb ed="#S" n="12" break="no"/>tialiter quam notionaliter. quia cum processio
+            perso<lb ed="#S" n="13" break="no"/>narum sit ratio processionis creaturae: eo quod prina
+            <lb ed="#S" n="14"/>est et causa posteriorum. Unde sicut processio
+            ver<lb ed="#S" n="15" break="no"/>bi est ratio emanationis creaturarum per modum
+            <lb ed="#S" n="16"/>intellectus. et vt sunt in natura: eo quod est
+            pri<lb ed="#S" n="17" break="no"/>mum verbum. ita spiritus sanctus est ratio
+            ema<lb ed="#S" n="18" break="no"/>nationis earum per modum voluntatis liberalis.
+            <lb ed="#S" n="19"/>et vt recipiunt diuina dona: eo quod est primum
+            <lb ed="#S" n="20"/>donum quo deus dat omnia alia. et ideo pater
+            <lb ed="#S" n="21"/>et filius diligunt nos spiritu sancto dilectione
+            es<lb ed="#S" n="22" break="no"/>sentiali. et sic li diligunt dicit influentiam et
+            ef<lb ed="#S" n="23" break="no"/>ficientiam totius trinitatis. Et in ablatiuo.
+            <lb ed="#S" n="24"/>puta spiritu sancto significatur ratio efficientiae
+            <lb ed="#S" n="25"/>quae est spiritus sanctus: non ex parte dei: sed ex
+            per<lb ed="#S" n="26" break="no"/>te creaturae recipientis dona dei ratione primi
+            do<lb ed="#S" n="27" break="no"/>ni: quo deus disposuit se omnia daturum. Facit
+            <lb ed="#S" n="28"/>enim creaturam tota trinitas. Ratio autem
+            faci<lb ed="#S" n="29" break="no"/>endi per modum intellectus secundum quam esse
+            recipi<lb ed="#S" n="30" break="no"/>unt: est filius. qui est vt ars patris. et ide
+            o<lb ed="#S" n="31" break="no"/>pater dicitur verbo creaturam facere: sed non
+            dili<lb ed="#S" n="32" break="no"/>gere. Sed deus siue trinitas dat munera
+            <lb ed="#S" n="33"/>sua creaturae: liberaliter eam faciendo per
+            mo<lb ed="#S" n="34" break="no"/>dum voluntatis. et est ratio dationis spiritu s sanctus
+            <lb ed="#S" n="35"/>qui est primum donum. ideo dicitur deus spiritu sancto
+            <lb ed="#S" n="36"/>creaturam diligere essentialiter. spiritu sancto non
+            <lb ed="#S" n="37"/>filio. quia non per modum voluntatis vel doni
+            ema<lb ed="#S" n="38" break="no"/>nat. ad quam voluntatem spectat ratio dilectionis.
+            <lb ed="#S" n="39"/>Sed etiam pater et filius dicuntur diligere.
+            cre<lb ed="#S" n="40" break="no"/>aturam spiritu sancto notionaliter. quia spirant
+            spiri<lb ed="#S" n="41" break="no"/>tum sanctum qui est ratio omnis liberalis
+            donari<lb ed="#S" n="42" break="no"/>onis factae a deo creaturae. Et importabit li:
+            <lb ed="#S" n="43"/>diligere principali sua representatione non
+            ha<lb ed="#S" n="44" break="no"/>bitudinem efficientiae respectu creaturae. sed
+            ratio<lb ed="#S" n="45" break="no"/>nem huius efficientiae: et ipsam efficientiam
+            per<lb ed="#S" n="46" break="no"/>modum sequaelae importabit: ac si diceretur.
+            dili<lb ed="#S" n="47" break="no"/>gunt spiritu sancto creaturam id est spirant primum
+            do<lb ed="#S" n="48" break="no"/>num: quod est ratio liberalis collationis
+            facien<lb ed="#S" n="49" break="no"/>de creaturae: ratione cuius dant mumera creaturae
+            <lb ed="#S" n="50"/>haec est sententia beati Tho. in scripto dist. pra
+            <lb ed="#S" n="51"/>sente quaestione prima arti. iii. in corpore positio
+            <lb ed="#S" n="52"/>nis. Et haec de primo articulo
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3mco2-Dd1e1003">
+          <head xml:id="mdiqss-a3mco2-Hd1e1005">Articulus 2</head>
+          <p xml:id="mdiqss-a3mco2-d1e1007">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="53"/>Pro secundo
+            prin<lb ed="#S" n="54" break="no"/>cipali est notandum. quod verborum diuinis
+            perso<lb ed="#S" n="55" break="no"/>nis attributorum quaedam sunt substantiua. vt
+            <lb ed="#S" n="56"/>esse. quaedam adiectiua. vt caetera verba. Item
+            <lb ed="#S" n="57"/>aliorum verborum quaedam dicuntu formam in anima:
+            <lb ed="#S" n="58"/>et motum quasi rei ad animam. vt sape nosse vl
+            <lb ed="#S" n="59"/>intelligere. Et alia non. Item quod aliorum quaedam
+            <lb ed="#S" n="60"/>dicunt effectum in creatura. vt facere regere
+            <lb ed="#S" n="61"/>operari. Quaedam non: sed solum respectum. vt
+            pos<lb ed="#S" n="62" break="no"/>se velle: quae important essentiam in ord ine
+            <lb ed="#S" n="63"/>ad opera tiones immanentes: vel personas
+            ip<lb ed="#S" n="64" break="no"/>sas. quamquam bene importent respectus ad
+            crea<lb ed="#S" n="65" break="no"/>turas. Unde tertium genus dicitur verborum
+            praectico<lb ed="#S" n="66" break="no"/>rum: eo quod effectus dei in creaturis important:
+            <lb ed="#S" n="67"/>alia genera non sic.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1044">
+            ¶ Secundo est notandum
+            <lb ed="#S" n="68"/>quod est idem sensus dicere. pater est potens
+            po<lb ed="#S" n="69" break="no"/>tentia genita. sicut dicere. pater est potens per
+            <lb ed="#S" n="70"/>potentiam genitam. quia eundem sensum apud
+            ani<lb ed="#S" n="71" break="no"/>mam important. causalitatem enim vel rationem
+            prin<lb ed="#S" n="72" break="no"/>cipii: quam de notat praepositio per: etiam denotant
+            <lb ed="#S" n="73"/>illi ablatiui sic recti. vt idem est dicere.
+            ig<lb ed="#S" n="74" break="no"/>nis agit caliditate. et dicere. ignis agit
+            per<lb ed="#S" n="75" break="no"/>caliditatem.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1064">
+            ¶ Tertio est notandum. quod per quando
+            <lb ed="#S" n="76"/>additur verbo absoluto: vel etiam secundo vel
+            quar<lb ed="#S" n="77" break="no"/>to generi importat auctoritatem. vt cum dicitur. iste est
+            <lb ed="#S" n="78"/>per illum. sensus est: quod est auctoritate illius.
+            <lb ed="#S" n="79"/>Et iste est sapiens per Iohnem. sensus est quod
+            au<lb ed="#S" n="80" break="no"/>ctoritas sapientiae est in iohamne. vel quod iohannes
+            <lb ed="#S" n="81"/>fecit eum sapientem. Eodem modo. vult per petrum.
+            <lb ed="#S" n="82"/>id est. petrus fecit eum hoc velle. Sed cum verb
+            <lb ed="#S" n="83"/>tertii generis siue practicis importat
+            subau<lb ed="#S" n="84" break="no"/>ctoritatem. vt ignis calefacit per caliditatem.
+            <lb ed="#S" n="85"/>non est sensus quod auctoritas calefaciendi sit
+            <lb ed="#S" n="86"/>in caliditate. sed sensus est quod caliditas est
+            <lb ed="#S" n="87"/>instrumentum. et quod auctoritas est in igne. vel
+            se<lb ed="#S" n="88" break="no"/>cans secat per securim.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1095">
+            ¶ Ex quo sequitur quod
+            <lb ed="#S" n="89"/>haec est vera. pater operatur per filium. siue per
+            sa<lb ed="#S" n="90" break="no"/>pientiam genitam. quia subtiauctoritas est in filio.
+            <lb ed="#S" n="91"/>vnde sensus est quod filius operatur: sed quod hoc habet a
+            <lb ed="#S" n="92"/>patre in quo est auctoritas. vt dux regit per
+            aduo<lb ed="#S" n="93" break="no"/>catum. sensus: quod aduocatus regit: sed hoc habet
+            <lb ed="#S" n="94"/>a duce: in quo est auctoritas regendi.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1112">
+            ¶ Sequitur
+            <lb ed="#S" n="95"/>secundo. quod sensus huius. pater est potens per potentiam
+            <lb ed="#S" n="96"/>genitam: est iste. quod pater est potens: sed quod hoc habet a
+            <lb ed="#S" n="97"/>potentia geuita in quae est aucoritatas potentiae. patet.
+            <lb ed="#S" n="98"/>quia ibi prponitur respectu verbi absoluti vel
+            parti<lb ed="#S" n="99" break="no"/>cipii quarti generis. et ergo importat auctoritatem in re
+            pro<lb ed="#S" n="100" break="no"/>d supponit actus cui additur per tertium
+            praemis<lb ed="#S" n="101" break="no"/>sorum.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1130">
+            ¶ Quibus praemissis est conclusio responsalis: haec
+            <lb ed="#S" n="102"/>propositio. pater est potens potentia quam genuit.
+            <lb ed="#S" n="103"/>est falsa. patet. quia idem valet acsi diceretur. pater est
+            <pb ed="#S" n="142-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>potens per potentiam quam genuit: per secundum
+            praemis<lb ed="#S" n="2" break="no"/>sorum: cuius sensus est per correlarium praemissum. quod in
+            <lb ed="#S" n="3"/>sapientia genita sit auctoritas potentiae quae pater est
+            po<lb ed="#S" n="4" break="no"/>tens. quod est simpliciter falsum. quia auctrtas est in patre
+            <lb ed="#S" n="5"/>.non in sapientia genita.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1152">
+            ¶ Correlarium. haec consequentia
+            <lb ed="#S" n="6"/>non valem. pater facit omnia per sapientiam genitam.
+            er<lb ed="#S" n="7" break="no"/>go est potens per eam. sequitur ex dictis. quia sensus
+            <lb ed="#S" n="8"/>illarum sunt penitus distincti: propter diuersum
+            mo<lb ed="#S" n="9" break="no"/>dum importandi auctoritatem vt dictum est. Sicut
+            <lb ed="#S" n="10"/>etiam non sequitur. dux regit per aduocatum. ergo est
+            do<lb ed="#S" n="11" break="no"/>minus vel potens per aduocatum. quia antecedens est
+            ve<lb ed="#S" n="12" break="no"/>grum. consequens falsum. aduocatus enim potens est
+            per<lb ed="#S" n="13" break="no"/>ducem. et non econtra. Hoc de. ii. arte.
+            <lb ed="#S" n="14"/>Ad rationes
+            princi<lb ed="#S" n="15" break="no"/>pales.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1176">
+            ¶ Ad primam. quod quamuis pater non
+            dili<lb ed="#S" n="16" break="no"/>gat essentialiter: nisi sua essentia quae existit. tamen
+            <lb ed="#S" n="17"/>notionaliter diligit spiritusancto filium et seipsum
+            <lb ed="#S" n="18"/>vt dictum est. tanquam fine dilectionis notialis
+            pro<lb ed="#S" n="19" break="no"/>ducto. Ad beat num Augus. dicentem. quod sapere in
+            <lb ed="#S" n="20"/>deo est idem quod esse. et ita dilige re. Respondetur. quod
+            <lb ed="#S" n="21"/>loquatur de diligere et sape essentialiter. non
+            no<lb ed="#S" n="22" break="no"/>tionaliter dictis.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1194">
+            ¶ Ad secundam. quod pater dicitur
+            dilige<lb ed="#S" n="23" break="no"/>re aliquo dupliciter Uno modo tanquam forma. et
+            om<lb ed="#S" n="24" break="no"/>nis talis dilectio quae pater sic diligit: debet esse
+            <lb ed="#S" n="25"/>formaliter in patre. Alio modo tanquam termino
+            pro<lb ed="#S" n="26" break="no"/>ducto notionaliter. scilicet tanquam amore producto
+            <lb ed="#S" n="27"/>spiratione actiua. et hoc modo negetur maior. Ad
+            <lb ed="#S" n="28"/>probationem. conceditur quod omnis sapientia vel
+            cogni<lb ed="#S" n="29" break="no"/>tio vel verbum quo aliquid formaliter cognoscit
+            <lb ed="#S" n="30"/>debet esse in cognoscente. et illa dileciio quae quis
+            <lb ed="#S" n="31"/>formaliter diligit: debet esse in diligente. sed
+            ali<lb ed="#S" n="32" break="no"/>quis bene dicitur dicere verbo producto res ad
+            ex<lb ed="#S" n="33" break="no"/>tra. vt pater omnia dicit verbo. quod ie non est
+            for<lb ed="#S" n="34" break="no"/>maliter in ipso. sic etiam diligit dilectionc
+            produ<lb ed="#S" n="35" break="no"/>cta tanquam termino suae productionis vel spiratio
+            <lb ed="#S" n="36"/>nis. et talem dilectionem non oportet formaliter esse
+            <lb ed="#S" n="37"/>in patre producente vel diligente.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1229">
+            ¶ Ad tertiam
+            <lb ed="#S" n="38"/>per idem: negando consequentiam quia quamuis in patre
+            ni<lb ed="#S" n="39" break="no"/>hil sit a spiritusancto. et ideo eo formaliter non
+            dili<lb ed="#S" n="40" break="no"/>git. tamen diligit eo notionalitertanquam termino
+            pro<lb ed="#S" n="41" break="no"/>ducto voluntate quae spirat.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1241">
+            ¶ Ad rationes
+            ar<lb ed="#S" n="42" break="no"/>guentes pro quaesito.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1246">
+            ¶ Ad primam negando
+            maio<lb ed="#S" n="43" break="no"/>rem. quia operari ad aliquid dicit in illo subauctontatem
+            <lb ed="#S" n="44"/>non auctoritatem. Unde anima specie intelligibili vel
+            <lb ed="#S" n="45"/>sensibili agit in se cognitionem: quam sine ea
+            <lb ed="#S" n="46"/>facere nequit. et tamen non habet virtutem a specie. sed
+            <lb ed="#S" n="47"/>magis species ab anima: vel a sensibili. et
+            domi<lb ed="#S" n="48" break="no"/>ficator secat securi vel serra: sine quae sic
+            seca<lb ed="#S" n="49" break="no"/>re non potest. et men non habet potentiam ab ipsis. et
+            <lb ed="#S" n="50"/>dux regit per ministros. nec potest debite regere
+            <lb ed="#S" n="51"/>sine ministris. non tamen habet potentiam a minstrinis
+            <lb ed="#S" n="52"/>sed ministri ab ipso.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1270">
+            ¶ Ad secundam. quod pater est
+            po<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>tens sua virtute: quae ipse est. vel in eo est
+            forma<lb ed="#S" n="54" break="no"/>liter. et haec non est filius. sed non oportet quod sit
+            po<lb ed="#S" n="55" break="no"/>tens virtute sua: eo quod originaliter est ab
+            ip<lb ed="#S" n="56" break="no"/>so: et sic filius. Primae ad Corinth. primo.
+            <lb ed="#S" n="57"/>est virtus patris. quia est originaliter a patre
+            <lb ed="#S" n="58"/>et habet virtutem apatre.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1287">
+            ¶ Ad tertiam sicut
+            <lb ed="#S" n="59"/>ad primam negetur maior. quia patrem per filium
+            om<lb ed="#S" n="60" break="no"/>nia operari: non dicit nisi in filio subauctori
+            <lb ed="#S" n="61"/>tatem: et in patre auctoritatem. vt dictum est:
+            <lb ed="#S" n="62"/>et cum dicitur quod sicut sapiens est eo quo nouit
+            <lb ed="#S" n="63"/>ita potens est eo quo operatur. Dicatur quod non sit
+            <lb ed="#S" n="64"/>simile. quia sapiens dicit formam
+            intrinse<lb ed="#S" n="65" break="no"/>cam et quasi motum rei ad animam. et ideo
+            <lb ed="#S" n="66"/>extrinseco non dicitur sapiens sed operari est
+            <lb ed="#S" n="67"/>verbum practicum significans habitudinem
+            <lb ed="#S" n="68"/>cause ad effectum. et ergo stat bene quod operetur
+            <lb ed="#S" n="69"/>per extrinsecum: licet eo non sit potens.
+            Pos<lb ed="#S" n="70" break="no"/>set etiam dici: quod formaliter non operatur filio.
+            <lb ed="#S" n="71"/>sed potentia quae in ipso est. scilicet sua
+            essen<lb ed="#S" n="72" break="no"/>tia operatur. tamen et facit per filium: quia
+            proce<lb ed="#S" n="73" break="no"/>dens per modum intellectus siue nature est
+            <lb ed="#S" n="74"/>ratio omnibus aliis per modum naturae ex
+            isten<lb ed="#S" n="75" break="no"/>di siue fiendi.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1326">
+            ¶ Ad confirmationem quod in ista
+            <lb ed="#S" n="76"/>pater operatur per filium. li per dicit in filio
+            subau<lb ed="#S" n="77" break="no"/>ctoritatem: et auctoritatem in patre. ac si
+            dice<lb ed="#S" n="78" break="no"/>retur. pater operatur per filium: quem
+            produ<lb ed="#S" n="79" break="no"/>cendo disposuit se per eum omnia per
+            mo<lb ed="#S" n="80" break="no"/>dum naturae producturum. et ergo diuisio quae
+            <lb ed="#S" n="81"/>assumitur in maiore negatur. Et quando
+            di<lb ed="#S" n="82" break="no"/>citur. quod tunc eodem modo de beret dici
+            pa<lb ed="#S" n="83" break="no"/>trem operari et spiritum sanctum. quia in eo etiam
+            <lb ed="#S" n="84"/>est subauctoritas. Dicitur quod non sit simile. quia
+            <lb ed="#S" n="85"/>ope ratio est per virtuteenque appropriatur filio.
+            <lb ed="#S" n="86"/>sicut prime Ad Corinh primo christus
+            dici<lb ed="#S" n="87" break="no"/>tur dei virtus. Quare auem appro prietur est
+            <lb ed="#S" n="88"/>ratio. quia productur a patre secundum
+            omnimo<lb ed="#S" n="89" break="no"/>dam potentiam ctiam equaleum sibi. quia per
+            <lb ed="#S" n="90"/>generationem quae est actus perfecte potentiae:
+            <lb ed="#S" n="91"/>vt habet secundo de anima: producitur: qua
+            acci<lb ed="#S" n="92" break="no"/>pit aequalem virtutem cum ter atre. Etiam vt
+            <lb ed="#S" n="93"/>possit conspirare spiritum sanctum. et quia
+            vir<lb ed="#S" n="94" break="no"/>tus est terminus poteniiae: vel potentia vel
+            <lb ed="#S" n="95"/>timata: est virtus appropriata filio: et dicitur
+            <lb ed="#S" n="96"/>virtus patris: sicut brachium et dextra. Ad
+            <lb ed="#S" n="97"/>hoc autem quod dicitur: quod potentia non plus
+            appropri<lb ed="#S" n="98" break="no"/>atur filio. etc. Dicitr quod quamuis potentia non:
+            ta<lb ed="#S" n="99" break="no"/>mem virtus appropriatur ei: ob cam praedictam. Unde
+            <lb ed="#S" n="100"/>potist dici quod vtus dicit dispositionem quasi
+            me<lb ed="#S" n="101" break="no"/>diam imter potentiam et actum: quae potentia
+            ordina<lb ed="#S" n="102" break="no"/>tur ad actum: et ideo filio appropatur: quem pater
+            <lb ed="#S" n="103"/>disposuit vt esset medium quasi productionis
+            <lb ed="#S" n="104"/>suae potentiae super creaturas: eo quod in eo
+            dispo<lb ed="#S" n="105" break="no"/>suit se omnia producturum. non tamen est negandum
+            <pb ed="#S" n="143-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quin etiam spiritu sancto pater diligat creatuas
+            <lb ed="#S" n="2"/>et dona liberalia eis confert: licet eo non
+            pro<lb ed="#S" n="3" break="no"/>ducat. vt dictum est in fine secundi arti.
+          </p>
+          <p xml:id="mdiqss-a3mco2-d1e1404">
+            ¶ Qmns
+            <lb ed="#S" n="4"/>rationes ad partes oppositas sunt pro dictis
+            <lb ed="#S" n="5"/>Hec de questione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1736 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 2, Quaestio 17</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 2, Quaestio 17</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="288-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a4c7ls"><!-- l2q17 -->
+        <head xml:id="mdiqss-a4c7ls-Hd1e101">Quaestio 17</head>
+        <head xml:id="mdiqss-a4c7ls-Hd1e103" type="question-title">Utrum sicut gratia, quae est virtus, voluntatem bonam efficit, sic et ipsa eadem actus meritorii causa principalis sit</head>
+        <p xml:id="mdiqss-a4c7ls-d1e106">
+          <lb ed="#S" n="3"/>DEcimosepti<lb ed="#S" n="4" break="no"/>mo quaeritur circa distinctionem. xx
+          <lb ed="#S" n="5"/>vi. et sequentem. Utrum sicut gratia
+          <lb ed="#S" n="6"/>quae est virtus voluntatem bonam efficit: sic et
+          <lb ed="#S" n="7"/>ipsa eadem actus meritorii causa principalis
+          <lb ed="#S" n="8"/>sit. Quae quaestio duo supponit: et tertium
+          <lb ed="#S" n="9"/>quaerit. Primo enim supponit quod gratia sit virtus.
+          <lb ed="#S" n="10"/>Secundo quod ipsa efficiat bonam voluntatem. Et
+          ter<lb ed="#S" n="11" break="no"/>tio quaerit. vtrum ipsa sit causa principalis actus
+          <lb ed="#S" n="12"/>meritorii. Primum suppositum respicit
+          distin<lb ed="#S" n="13" break="no"/>ctionem. xxvii. Alia duo praesentem.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e132">
+          ¶ Contra quod
+          <lb ed="#S" n="14"/>arguitur sic. Si gratia esset virtus: maxime eset
+          <lb ed="#S" n="15"/>charitas. Modo non videtur esse charitas. ergo etc.
+          <lb ed="#S" n="16"/>maior nota est. quia cum nulla alia virtute
+          ma<lb ed="#S" n="17" break="no"/>gis conuenit. Et minor probatur primo
+          auctori<lb ed="#S" n="18" break="no"/>tate magistri distin. xxvi. c. iiii. dicentis. quod
+          gra<lb ed="#S" n="19" break="no"/>tia praeueniens bonam voluntatem et praeparans est
+          <lb ed="#S" n="20"/>fides cum dilectione. modo nullum istorum est
+          chari<lb ed="#S" n="21" break="no"/>tas: vt notum est fides enim a charitate
+          distin<lb ed="#S" n="22" break="no"/>guitur. vte primae ad Corinth. xiii. Nunc manet
+          <lb ed="#S" n="23"/>fides spes et charitas. tria haec. Item dilectio
+          <lb ed="#S" n="24"/>non est charitas: sed forte actus eius.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e158">
+          ¶
+          Se<lb ed="#S" n="25" break="no"/>cundo probatur minor. quia charitas innititur gratiae
+          <lb ed="#S" n="26"/>in eius operatione meritoria. ergo distinguitur
+          <lb ed="#S" n="27"/>a gratia. tenet consequentia. quia nihil innititur sibi in rebus
+          <lb ed="#S" n="28"/>dependentibus. et antecedens probatur auctoritate beati Augu.
+          <lb ed="#S" n="29"/>xv. de trini. c. xviii. dicentis. quod charitas est
+          il<lb ed="#S" n="30" break="no"/>lud donum quod diuidit inter filios regni et
+          fi<lb ed="#S" n="31" break="no"/>lios perditionis aeternae. Unde omnes caeterae
+          virtu<lb ed="#S" n="32" break="no"/>tes si debent essem meritoriae: innituntur
+          carita<lb ed="#S" n="33" break="no"/>ti vt fundamento. Et in libro de praedestinati
+          <lb ed="#S" n="34"/>one sanctorum dicit. quod gratia praeuenit charitatem
+          <lb ed="#S" n="35"/>Nam opus charitatis et omnis alterius
+          virtu<lb ed="#S" n="36" break="no"/>tis dicitur gratum per gratiam praesuppositam. sicut
+          cali<lb ed="#S" n="37" break="no"/>dum dicitur calidum per caliditatem.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e190">
+          ¶
+          Secun<lb ed="#S" n="38" break="no"/>do sic. Sicut se habet esse spirituale ad opera
+          <lb ed="#S" n="39"/>ri spirituale. sic se habet principium essendi ad
+          <lb ed="#S" n="40"/>principium operandi. sed esse spirituale realiter
+          dif<lb ed="#S" n="41" break="no"/>fert ab operari spirituali. ergo etia principium essendi
+          <lb ed="#S" n="42"/>spirituale differt a principio operandi spirituali.
+          <lb ed="#S" n="43"/>Tunc vltra. Sed gratia est principium eenedi
+          spi<lb ed="#S" n="44" break="no"/>rituale. ergo etiam differt a principio operandi: quod
+          <lb ed="#S" n="45"/>est virtus siue caritas siue alia. maior
+          pa<lb ed="#S" n="46" break="no"/>tet conuenienti similitudine. quia sicut causa ad
+          <lb ed="#S" n="47"/>causam: ita effectus ad effectum. minor
+          no<lb ed="#S" n="48" break="no"/>ta est. quia esse spirituale manet in somno: et
+          <lb ed="#S" n="49"/>non operari. et antecedens secundae consequentiae patet per illud
+          <lb ed="#S" n="50"/>apostoli primae ad Corinth. xv. Gratia dei sum
+          <lb ed="#S" n="51"/>id quod sum. Qo autem virtus sit principium
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>operandi: patet. ii. aethicorum. Uirtus opus reddit
+          <lb ed="#S" n="53"/>bonum. et primo de caelo. Uirtus attenditur
+          pe<lb ed="#S" n="54" break="no"/>nes excellentiae terminum. id est penes vltimum
+          <lb ed="#S" n="55"/>potentiae in agere.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e234">
+          ¶ Tertio. Quia illa
+          rea<lb ed="#S" n="56" break="no"/>liter distinguuntur quorum propria subiecta sunt
+          <lb ed="#S" n="57"/>distincta. Sed gratiae et virtutis propria
+          subie<lb ed="#S" n="58" break="no"/>cta distinguuntur. igitur. patet maior. quia eadem
+          <lb ed="#S" n="59"/>forma non est in diuersis subiectis propriis
+          <lb ed="#S" n="60"/>patet minor. quia proprium subiectum gratiae videtur esse
+          <lb ed="#S" n="61"/>essentia animae. sed virtutum subiectum videtur
+          es<lb ed="#S" n="62" break="no"/>se potentia animae.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e252">
+          ¶ Quarto. quia formae sic se
+          <lb ed="#S" n="63"/>habentes quod actus vnius est continuus: et
+          alte<lb ed="#S" n="64" break="no"/>rius interpolatus: non sunt vna forma.
+          mo<lb ed="#S" n="65" break="no"/>do actus gratiae videtur esse continuus. scilicet
+          grati<lb ed="#S" n="66" break="no"/>ficare animam deo. et virtutis vel charitatis
+          <lb ed="#S" n="67"/>non. patet maior de se. et minor patet. quia actus
+          <lb ed="#S" n="68"/>virtutum in hac vita nequeunt esse continui
+          pro<lb ed="#S" n="69" break="no"/>pter necessitatem quietis.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e270">
+          ¶ Item quinto.
+          Uir<lb ed="#S" n="70" break="no"/>tus manet sine gratia. ergo non est idem.
+          con<lb ed="#S" n="71" break="no"/>sequentia tenet. quia idem nequit separari a
+          se<lb ed="#S" n="72" break="no"/>ipso. antecedens patet de fide et de spe: quae
+          ma<lb ed="#S" n="73" break="no"/>nent sine gratia gratum faciente: vt cum
+          pec<lb ed="#S" n="74" break="no"/>cato mortali. vt vult apostolus prime ad
+          Co<lb ed="#S" n="75" break="no"/>rinth. xiii.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e286">
+          ¶ Confirmatur. quia diuersitas
+          dif<lb ed="#S" n="76" break="no"/>ferentiarum diuisiuarum arguit diunsitatem rerum.
+          <lb ed="#S" n="77"/>modo virtutis et gratiae sunt diuersae differentiae
+          diui<lb ed="#S" n="78" break="no"/>siuae igitur. patet maior de se. et minor liquat. quia
+          <lb ed="#S" n="79"/>gratia diuiditur in operantem et cooperantem. vt patet per
+          <lb ed="#S" n="80"/>magistrum in principio dis. xxvi. virtus vero in
+          vir<lb ed="#S" n="81" break="no"/>tutem theologicam et moralem.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e302">
+          ¶ Secundo loco
+          <lb ed="#S" n="82"/>arguitur. quod gratia non faciat bonam voluntatem: quod e
+          <lb ed="#S" n="83"/>secundum suppositum. primo sic. Uoluntas primi
+          <lb ed="#S" n="84"/>hominis fuit bona. et tamen non erat in gratia. igitur.
+          te<lb ed="#S" n="85" break="no"/>net consequentia. et maior patet Ben. ii. Uidit des
+          cun<lb ed="#S" n="86" break="no"/>cta quae fecerat: et erant valde bona. et minor
+          <lb ed="#S" n="87"/>patet per dicta in vltimo arter. q. praecedentis.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e319">
+          ¶ Secundo
+          <lb ed="#S" n="88"/>sic. Possibile est quod voluntas sit bona et non
+          <lb ed="#S" n="89"/>sit in gratia. ergo. etc. tenet consequentia. et maior probatur sit
+          <lb ed="#S" n="90"/>cum minore. quia ex puris naturalibus
+          volun<lb ed="#S" n="91" break="no"/>tas potest esse bona et ex illis non habetur gram. igitur
+          <lb ed="#S" n="92"/>maior patet. quia ex puris naturalibus potest
+          volun<lb ed="#S" n="93" break="no"/>tas dcum super omnia diligere. probatur hoc. quia hoc rectum
+          <lb ed="#S" n="94"/>dictamen rationis potest dictare. et quare voluntas non
+          <lb ed="#S" n="95"/>posset se illi iudicio conformare. et minor patet
+          <lb ed="#S" n="96"/>per beatum Aug. super illud ad Ronn. ix. Non est
+          <lb ed="#S" n="97"/>volentis neque currentis. vbi dicit. non ideo miseretur
+          <lb ed="#S" n="98"/>deus. quia voluit et cucurrit: sed ideo voluit: quia
+          mi<lb ed="#S" n="99" break="no"/>sertus est deus. Et in eptula ad Bonifacium papam
+          <lb ed="#S" n="100"/>Non gratiam dei aliquid meriti praecedit humani
+          <lb ed="#S" n="101"/>Et in li. de spitu et litera dicit. Illius gratiae percipiendae
+          <lb ed="#S" n="102"/>quae voluntatem hominis sanat vt sanata legem
+          im<lb ed="#S" n="103" break="no"/>pleat: nulla merita praecedunt. igitur
+          gra<lb ed="#S" n="104" break="no"/>tia non habetur ex naturalibus. vnde subdit
+          <pb ed="#S" n="289-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>quod non esset gratia: nisi daretur gratuita.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e365">
+          ¶
+          Ter<lb ed="#S" n="2" break="no"/>tio. Homo absque gratia potest bonum velle et
+          <lb ed="#S" n="3"/>facere. ergo potest esse bona: et non ex gratia
+          <lb ed="#S" n="4"/>patet antecedens. quia est dominus suorum actuum:
+          <lb ed="#S" n="5"/>a principio vsque in finem. iii. aethicorum. Item
+          ali<lb ed="#S" n="6" break="no"/>as esset necessitata ad malum: et sic non esset
+          li<lb ed="#S" n="7" break="no"/>bera. quia vbi necessitas ibi non est
+          liber<lb ed="#S" n="8" break="no"/>tas: nec meritum. vt dicit magister distin. xxv.
+          se<lb ed="#S" n="9" break="no"/>cundi. ca. x. et patet consequentia. quia sicut ex malum
+          <lb ed="#S" n="10"/>velle et facere dicitur mala: ita videtur quod ex
+          bo<lb ed="#S" n="11" break="no"/>num velle et facere debeat dici bona.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e389">
+          ¶
+          Con<lb ed="#S" n="12" break="no"/>firmatur sic. quod quodlibet ens magis potest in
+          <lb ed="#S" n="13"/>id quod est sibi connaturale: quam in id quod suae
+          <lb ed="#S" n="14"/>naturae disconuenit. sed bonum velle et facerem
+          <lb ed="#S" n="15"/>est homini connaturale: et potest in malum
+          vel<lb ed="#S" n="16" break="no"/>le et facere: quod est suae naturae contrarium. ergo a
+          <lb ed="#S" n="17"/>fortiori potest in bo num velle et facere.
+          con<lb ed="#S" n="18" break="no"/>sequentia tenet. et maior rations nota est. quia
+          ni<lb ed="#S" n="19" break="no"/>hil natura existentium aliter assuescit. vt
+          di<lb ed="#S" n="20" break="no"/>cit philosophus. ii. aethicorum primo. Et minor patet
+          <lb ed="#S" n="21"/>quia obiectum voluntatis est bo num. vt
+          di<lb ed="#S" n="22" break="no"/>cit quintus articulus quaestionis praecedentis. et
+          <lb ed="#S" n="23"/>tertia pars. quod homo possit in malum facere.
+          <lb ed="#S" n="24"/>patet. quia multi peccant. sed quod malum sit
+          na<lb ed="#S" n="25" break="no"/>turae hominis contrarium: dicit Dama
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e422">
+          ¶
+          Quar<lb ed="#S" n="26" break="no"/>to. quia bona voluntas praecedit fidem. ergo
+          era<lb ed="#S" n="27" break="no"/>tiam. consequentia tenet. quia sine fide
+          impos<lb ed="#S" n="28" break="no"/>sibile est placere deo. ad Hebreos. xi. et
+          ante<lb ed="#S" n="29" break="no"/>cedens patet per beatum Augustiuum super IJo
+          <lb ed="#S" n="30"/>hannem omelis. ix. tractantem illud apostoli ad
+          Ro<lb ed="#S" n="31" break="no"/>manos. x. Corde creditur ad iusticiam: ore
+          <lb ed="#S" n="32"/>autem confessio fit ad salutem. dicentem. Caetera
+          <lb ed="#S" n="33"/>potest homo nolens: credere non potest nisi volens
+          <lb ed="#S" n="34"/>ergo fides est ex voluntate.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e444">
+          ¶ Et confirmatur. quia
+          <lb ed="#S" n="35"/>bona cogitatio praecedit fidem ergo bona
+          vo<lb ed="#S" n="36" break="no"/>luntas. probatur consequentia. quia videtur quod bona
+          <lb ed="#S" n="37"/>cogitatio inferat et faciat bonam voluntatem:
+          <lb ed="#S" n="38"/>nisi aliunde esset obstaculum. antecedens patet
+          <lb ed="#S" n="39"/>per beatum Augustinum tractantem illud verbum
+          <lb ed="#S" n="40"/>iecundae ad Corinth. iii. Non quod sufficientes
+          si<lb ed="#S" n="41" break="no"/>mus cogitare aliquid ex nobis: quasi ex
+          no<lb ed="#S" n="42" break="no"/>bis. vbi dicit. quis non videat prius esse
+          co<lb ed="#S" n="43" break="no"/>gitare quam credere. nullus enim credit aliquid
+          <lb ed="#S" n="44"/>nisi prius cogitauerit esse credendum.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e468">
+          ¶
+          Ter<lb ed="#S" n="45" break="no"/>tio loco arguitur. quod gratia non sit principalis causa
+          <lb ed="#S" n="46"/>actus meritorii. scilicet contra quesitum primo
+          <lb ed="#S" n="47"/>sic. Nulla qualitas infusa est principalis
+          cau<lb ed="#S" n="48" break="no"/>sa actus meritorii. omnis gratia est qualitas
+          in<lb ed="#S" n="49" break="no"/>fusa. igitur. etc. patet maior. quia principalis
+          cau<lb ed="#S" n="50" break="no"/>sa est ex deo acceptante: non ex qualitate.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e485">
+          <lb ed="#S" n="51"/>¶ Et ex alio. quia stante quaecunque qualitate
+          infu<lb ed="#S" n="52" break="no"/>sa et ex ea qualibet actione procedente in
+          volun<lb ed="#S" n="53" break="no"/>tate si deus non acceptaret: non esset
+          meritori<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>us actus. minor supponitur.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e497">
+          ¶ Secundo sic.
+          nul<lb ed="#S" n="55" break="no"/>lum accidens videtur esse principalis causa alicuisis
+          <lb ed="#S" n="56"/>actus. modo gratia est quoddam accidens. patet
+          ma<lb ed="#S" n="57" break="no"/>ior. quia accidentia videntur esse instrumenta.
+          srsp<lb ed="#S" n="58" break="no"/>stantiarum. non autem principale vt virtus
+          instru<lb ed="#S" n="59" break="no"/>mentum est voluntatis et caliditas ignis. minor
+          <lb ed="#S" n="60"/>nota est. quia gratia est in anima quam
+          grati<lb ed="#S" n="61" break="no"/>ficat tanquam in subiecto.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e515">
+          ¶ Tertio. quia vel
+          gra<lb ed="#S" n="62" break="no"/>tia semper eodem modo ageret: et si sic. tunc si
+          suc<lb ed="#S" n="63" break="no"/>cessiue deus contraria praeciperet: gratia esset in
+          con<lb ed="#S" n="64" break="no"/>trarium mandati diuini: sicut Abraae primo
+          praece<lb ed="#S" n="65" break="no"/>pit immolare filium. secundo quod non extenderet
+          <lb ed="#S" n="66"/>manum suam super puerum Gen. xxii. Uel ageret
+          <lb ed="#S" n="67"/>conformiter mandato dei. et sic contrario modo
+          <lb ed="#S" n="68"/>aliter deo praecipiente. et si sic: tunc esset agens
+          ratio<lb ed="#S" n="69" break="no"/>nale. quia agere omnibus eodem modo se
+          haben<lb ed="#S" n="70" break="no"/>tibus contrario modo. vel posse in opposita videtur
+          es<lb ed="#S" n="71" break="no"/>se proprium agentis rationalis. vt habetur. ix.
+          me<lb ed="#S" n="72" break="no"/>tha.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e541">
+          ¶ Quarto sic. actus meritorius est
+          princi<lb ed="#S" n="73" break="no"/>palius a voluntate quam a gratia. igitur. consequentia tenet
+          <lb ed="#S" n="74"/>antecedens probatur. quia voluntas eum elicit et in se
+          fa<lb ed="#S" n="75" break="no"/>cit. hoc autem gratia facere non sufficit: nihil
+          <lb ed="#S" n="76"/>enim potest elicere nisi voluntate principaliter
+          e<lb ed="#S" n="77" break="no"/>liciente: alis posset voluntatem cogere.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e554">
+          ¶ Et
+          con<lb ed="#S" n="78" break="no"/>firmatur sic. quia vel gratia faceret totum
+          a<lb ed="#S" n="79" break="no"/>ctum: sic quod nihil eius esset principaliter a
+          volun<lb ed="#S" n="80" break="no"/>tate? et si sic: tunc voluntas non posset actum
+          su<lb ed="#S" n="81" break="no"/>um tollere: vel meritorium actum dimittere.
+          <lb ed="#S" n="82"/>quod falsum est. et patet consequentia. quia gratia esset
+          <lb ed="#S" n="83"/>eius principale producens quo ad totum. modo
+          <lb ed="#S" n="84"/>manente principali producente: manere videtur
+          <lb ed="#S" n="85"/>productum: nec minus principerale poterit in
+          <lb ed="#S" n="86"/>pedire magis principale. Uel gratia faceret
+          a<lb ed="#S" n="87" break="no"/>liquam partem actus meritorii principaliter: et
+          <lb ed="#S" n="88"/>aliam voluntas. et non videtur quare potius
+          <lb ed="#S" n="89"/>vnam quam aliam vel nullam. et tunc habetur
+          pro<lb ed="#S" n="90" break="no"/>positum.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e585">
+          ¶ Quinto. Si gratia principaliter
+          fa<lb ed="#S" n="91" break="no"/>ceret actum meritorium: sequeretur quod seper in siueret
+          <lb ed="#S" n="92"/>voluntatem: propositis duobus actibus: quid esset
+          <lb ed="#S" n="93"/>magis eligendum. falsitas consequentis patet:
+          per<lb ed="#S" n="94" break="no"/>glo. super illud apostoli ad Phimli. primo dicentis.
+          mi<lb ed="#S" n="95" break="no"/>hi viuere christus est: et mori lucrum. dicit glosa
+          <lb ed="#S" n="96"/>mihi viuere in carne est meritum: et mori fructus
+          <lb ed="#S" n="97"/>operis quad eligam ignro. et probatur consequentia. quia exquo est
+          prin<lb ed="#S" n="98" break="no"/>cipalis casa actus meritorii: inclinaret et detr mina
+          <lb ed="#S" n="99"/>ret voluntatem ad id quod esset melius.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e608">
+          ¶ Sexto.
+          <lb ed="#S" n="100"/>quia vel omnis gratia aequalite inclinaret voluntatem: quod non
+          <lb ed="#S" n="101"/>videtur verum. quia maior fortius vidturinclinare: vel
+          ma<lb ed="#S" n="102" break="no"/>ior fortius inclinaret et si sic: cum voluntas sit
+          vir<lb ed="#S" n="103" break="no"/>tutis finitae posset esse tanta quod necessitaret
+          volunta<lb ed="#S" n="104" break="no"/>tem: et sic tolleret meritum. cum non esset liubsana posita
+          <lb ed="#S" n="105"/>necessitate.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e624">
+          ¶ septimo. si esset causa meriti
+          princi<lb ed="#S" n="106" break="no"/>pas: esset causa erroris. falsitas patet. quia absit
+          <pb ed="#S" n="289-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>quod error sit a gratia. consequentia tenet. quia in casu
+          a<lb ed="#S" n="2" break="no"/>ctus erroneus potest esse meritorius. vt si quis
+          cre<lb ed="#S" n="3" break="no"/>dens esse diem veneris existens in carcere
+          <lb ed="#S" n="4"/>abstineret a carnibus: talis meretur. et tamen errat
+          <lb ed="#S" n="5"/>credendo quod sit dies veneris. vt suppono.
+          vo<lb ed="#S" n="6" break="no"/>lo enim quod sit dies iouis. quamuis hoc eum lateat.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e646">
+          <lb ed="#S" n="7"/>¶ In contrarium et pro primo supposito. quod gratia sit
+          vi<lb ed="#S" n="8" break="no"/>tus: est magister dis. xxvii. c. v. in fine. dicens quod
+          <lb ed="#S" n="9"/>gratia virtus non incongrue nominatur. quia
+          volunta<lb ed="#S" n="10" break="no"/>tem hominis infirmam sanat et adiuuat.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e657">
+          ¶ Et
+          pro<lb ed="#S" n="11" break="no"/>secundo supposito. quod gratia faciat bonam
+          volunta<lb ed="#S" n="12" break="no"/>tem: est magister dis. xxvi. c primo et. c. iii. eiusdem
+          <lb ed="#S" n="13"/>dicens. Itaque bona voluntas comitatur gratiam
+          <lb ed="#S" n="14"/>non gratias voluntatem. quod probat auctoritate beatin
+          Au<lb ed="#S" n="15" break="no"/>gusti. ad bonifacium papam dicentis. et ponitur in
+          <lb ed="#S" n="16"/>glosa super illo verbo ad Roma. v. Cum fides
+          <lb ed="#S" n="17"/>impetret iustificationem: sicut vnicuique deus
+          <lb ed="#S" n="18"/>partitus est mensuram fidei: non gratiam dei
+          ali<lb ed="#S" n="19" break="no"/>quid meriti praecedit humani: sed ipsa meretur
+          <lb ed="#S" n="20"/>augeri: vt aucta mereatur perfici: voluntate communi
+          <lb ed="#S" n="21"/>tante non ducente. pedisseque non praeuia. ecce
+          pro<lb ed="#S" n="22" break="no"/>positum
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e686">
+          ¶ Sed pro quesito arguitur per magistrm
+          <lb ed="#S" n="23"/>dis xxvii. huius secund. c. vi dicentem. quod in bonis
+          <lb ed="#S" n="24"/>merendis causae principalitas gratiae attribuitur
+          <lb ed="#S" n="25"/>quia principalis causa bonorum meritorum est
+          <lb ed="#S" n="26"/>et per textum de consecra. distin. quarta. c.
+          pla<lb ed="#S" n="27" break="no"/>cuit. vbi dicit textus canonis.
+          Anarhema<lb ed="#S" n="28" break="no"/>sit: qui dicit gratiam valere tantum ad
+          remissio<lb ed="#S" n="29" break="no"/>nem peccatorum: et non conferre adiutorium ad
+          <lb ed="#S" n="30"/>bene operandum. Et sequitur. Anathema sit
+          <lb ed="#S" n="31"/>qui dicit gratiam ad hoc necessariam: vt
+          fa<lb ed="#S" n="32" break="no"/>cilius agamus. et non omnino vt bene
+          aga<lb ed="#S" n="33" break="no"/>mus. vbi canon vult. quod opus solum
+          princi<lb ed="#S" n="34" break="no"/>paliter bene fit a gratia.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e715">
+          ¶ Et confirmatur ratione. quia
+          <lb ed="#S" n="35"/>opus meritorium vel principaliter est meritorium
+          <lb ed="#S" n="36"/>a natura: et hic est error Pelagii volentis quod
+          <lb ed="#S" n="37"/>possemus ex puris naturalibus meritoric
+          a<lb ed="#S" n="38" break="no"/>gere: vel a gratia. et habetur propositum.
+        </p>
+        <p xml:id="mdiqss-a4c7ls-d1e727">
+          ¶ In
+          <lb ed="#S" n="39"/>hac quaestione erunt tres articuli: iuxta
+          mate<lb ed="#S" n="40" break="no"/>rias tactas in arguendo. Primus erit de
+          <lb ed="#S" n="41"/>primo supposito. an gratia sit virtus.
+          Se<lb ed="#S" n="42" break="no"/>cundo. vtrum ad voluntatem esse bonam
+          effe<lb ed="#S" n="43" break="no"/>ctiue exigatur gratiae concursus. Et tertio:
+          an<lb ed="#S" n="44" break="no"/>a gratia effectiue fiat principaliter actus
+          bo<lb ed="#S" n="45" break="no"/>nus et meritorius.
+        </p>
+        <div xml:id="mdiqss-a4c7ls-Dd1e745">
+          <head xml:id="mdiqss-a4c7ls-Hd1e747">Articulus 1</head>
+          <head xml:id="mdiqss-a4c7ls-Hd1e749" type="question-title">Utrum gratia sit virtus</head>
+          <p xml:id="mdiqss-a4c7ls-d1e752">
+            <lb ed="#S" n="46"/>Quantum ad
+            Pri<lb ed="#S" n="47" break="no"/>mum: est primo notandum pro intellectu ter
+            <lb ed="#S" n="48"/>minorum: quod duplex est gratia. scilicet increata quae
+            <lb ed="#S" n="49"/>deus est. et creata: quae a deo est. De
+            incre<lb ed="#S" n="50" break="no"/>ata non est ad presens. quia licet in se sit
+            vir<lb ed="#S" n="51" break="no"/>tus infinita. ipsa tamen non e st virtus
+            forma<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>lis intellectus vel affectus.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e771">
+            ¶ Et si dicatur quod
+            <lb ed="#S" n="53"/>legitur in psalmo. Diligam te domine virtus mea
+            <lb ed="#S" n="54"/>secundum vnam transiationem vel fortitudo mea. secundum
+            <lb ed="#S" n="55"/>aliam translationem vel spes mea a
+            iuuentu<lb ed="#S" n="56" break="no"/>te mea. et caeterae similes sacrae scripturae
+            locu<lb ed="#S" n="57" break="no"/>tiones.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e784">
+            ¶ Dicatur. quod vt dicit magister in primo
+            li<lb ed="#S" n="58" break="no"/>bro dis. xvii. quod huiusmodi locutiones sunt causa
+            <lb ed="#S" n="59"/>les. vt dicitur dominus virtus nostra: fortitudo
+            <lb ed="#S" n="60"/>nostra: vel spes nostra. quia facit in nobis
+            vir<lb ed="#S" n="61" break="no"/>tutem fortitudinem siue specm.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e796">
+            ¶ Creata gratia: vt
+            <lb ed="#S" n="62"/>innuit magister dis xxv. ca. ix. dupliciter
+            sumi<lb ed="#S" n="63" break="no"/>tur.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e803">
+            ¶ Uno modo generaliter. et sic dicitur gratia
+            quic<lb ed="#S" n="64" break="no"/>quid sine meritis datur. Hoc modo natura et quae
+            <lb ed="#S" n="65"/>libet pars naturae potest vocari gratra. quia
+            <lb ed="#S" n="66"/>a deo sine meritis data.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e812">
+            ¶ Alio modo
+            specia<lb ed="#S" n="67" break="no"/>liter: et dicitur bonum additum naturae sine
+            meri<lb ed="#S" n="68" break="no"/>tis. hoc modo anima hominis non diceretur
+            gra<lb ed="#S" n="69" break="no"/>tia hominis: quia est natura hominis: sed donum
+            <lb ed="#S" n="70"/>anime superadditum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e823">
+            ¶ Et haec patria est adhuc
+            <lb ed="#S" n="71"/>duplex. scilicet gratis data solum. et sic est bonum
+            <lb ed="#S" n="72"/>additum naturae per deum: quo tamen posito non
+            <lb ed="#S" n="73"/>oportet esse deo gratum. sicut fides in formis.
+            <lb ed="#S" n="74"/>vel spes scientiae. donum prophetiae. eloquentiae
+            <lb ed="#S" n="75"/>et virtutes morales. immo et bona vrilia
+            exte<lb ed="#S" n="76" break="no"/>riora. de his omnibus non est ad praesens.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e839">
+            ¶ Alio
+            <lb ed="#S" n="77"/>modo dicitur gratia donum additum naturae
+            <lb ed="#S" n="78"/>reddens de o gratum. et dicitur gratia gratum
+            <lb ed="#S" n="79"/>faciens. et de isto solum loqui volo. non est
+            <lb ed="#S" n="80"/>enim quaestio quin quaelibet virtus sit gratia
+            <lb ed="#S" n="81"/>gratis data. Iuxta illud apostoli primae ad
+            <lb ed="#S" n="82"/>Corinthios. iiii. Quid habes quod non
+            ac<lb ed="#S" n="83" break="no"/>cepisti:
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e857">
+            ¶ Secundo est notandum quod gratia
+            <lb ed="#S" n="84"/>gratum faciens quamuis vna sit: tamen
+            di<lb ed="#S" n="85" break="no"/>uersimode nominatur: diuersis suis
+            respecti<lb ed="#S" n="86" break="no"/>bus. quia per respectum ad effectum dicitur
+            <lb ed="#S" n="87"/>operans. inquantum a peccato liberat: et
+            volun<lb ed="#S" n="88" break="no"/>tatem ad bene velle praeparat. Et quasi
+            ea<lb ed="#S" n="89" break="no"/>dem consideratione dicitur praeueniens. quia
+            <lb ed="#S" n="90"/>ante eam voluntas non est bona. vnde
+            pri<lb ed="#S" n="91" break="no"/>us est eam aduenire quam voluntatem bonam
+            <lb ed="#S" n="92"/>esse. ideo praeueniens appellatur. Item
+            dici<lb ed="#S" n="93" break="no"/>tur cooperans. inquantum voluntatem quam
+            <lb ed="#S" n="94"/>fecit bonam et bene velle iuuat exequi quae
+            be<lb ed="#S" n="95" break="no"/>ne vult. vt scilicet per eam meritorie oprrentur
+            <lb ed="#S" n="96"/>Et eadem ratione dicitur subsequens. quia sic
+            iu<lb ed="#S" n="97" break="no"/>uat liberum arbitrium ad meritorie agendum.
+            <lb ed="#S" n="98"/>Unde beatus Augustinus libro de gratia et
+            <lb ed="#S" n="99"/>libero arbitrio. cap. xxiiii: et assumitu a
+            magen<lb ed="#S" n="100" break="no"/>stro in littera distinctione. xxvi. caplulio.
+            pri<lb ed="#S" n="101" break="no"/>mo in sensu. et in libro de natura et gratia dicit.
+            <lb ed="#S" n="102"/>gratia preueniens hominis voluntatem
+            praepa<lb ed="#S" n="103" break="no"/>rat: subsequens eam adiuuat gratia prtue
+            <lb ed="#S" n="104"/>nit voluntatem vt saluemur: subsequitur
+            <pb ed="#S" n="290-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>vt sanati vegetemur. praeuenit voluntatem vt
+            <lb ed="#S" n="2"/>velit: sequitur: ne frustra velit.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e915">
+            ¶ Item
+            compa<lb ed="#S" n="3" break="no"/>rata ad subiectum vocatur gratia cognitionis:
+            inquan<lb ed="#S" n="4" break="no"/>tum a fide incipit. quia eam praesupponit.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e922">
+            ¶ Diteur
+            <lb ed="#S" n="5"/>affectionis: inquantum voluntatem afficit et
+            deo<lb ed="#S" n="6" break="no"/>gratam reddit.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e929">
+            ¶ Uocatur etiam perfectionis:
+            in<lb ed="#S" n="7" break="no"/>quantum opus in bonum perficit.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e934">
+            ¶ Item
+            quan<lb ed="#S" n="8" break="no"/>doque denominatur ab opposito: inquantum iuuat
+            <lb ed="#S" n="9"/>contra malum tentationis: vocatur gratia
+            prote<lb ed="#S" n="10" break="no"/>ctionis. Secundo: inquantum iuuat contra paenas
+            per<lb ed="#S" n="11" break="no"/>secutionis dicitur gratia liberationis. Inquantum
+            <lb ed="#S" n="12"/>iuuat contra malum culpae: dicitur gratia extracti
+            <lb ed="#S" n="13"/>onis. Et inquantum eripit a malo miseriae
+            se<lb ed="#S" n="14" break="no"/>quentis culpam dicitur gratia saluationis. quae
+            no<lb ed="#S" n="15" break="no"/>mina sumuntur ab Esaya. capitulo. xxxi.
+            di<lb ed="#S" n="16" break="no"/>cente. Proteget dominus hirlum: protegens et
+            libe<lb ed="#S" n="17" break="no"/>rans transiens et saluans. haec autem omnia nomina
+            <lb ed="#S" n="18"/>supponunt pro eadem re.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e960">
+            ¶ Tertio est
+            notan<lb ed="#S" n="19" break="no"/>dum: quod vt dicit magister distinctione. xxvii. huius
+            <lb ed="#S" n="20"/>secundi. c. primo. Uirtus est bona qualitas
+            <lb ed="#S" n="21"/>mentis qua recte viuitur: qua nullus male vtitur
+            <lb ed="#S" n="22"/>quam deus solus in homine operatur. Et trahitur
+            <lb ed="#S" n="23"/>diffinitio ex verbis beati Augustini primo li
+            re<lb ed="#S" n="24" break="no"/>tractationum. c. ix. Et definitio videtur dari de
+            <lb ed="#S" n="25"/>solis virtutibus infusis. quaes solus deus
+            infun<lb ed="#S" n="26" break="no"/>dit. quia dicitur in fine. quam deus solus in homine
+            <lb ed="#S" n="27"/>operatur: ad differentiam virtutis acquisitae ex
+            consuetu<lb ed="#S" n="28" break="no"/>dine bene agendi.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e984">
+            ¶ Quarto est notam. quod de
+            <lb ed="#S" n="29"/>isto supposito doctores nostri sunt varii
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e990">
+            ¶ quidam
+            <lb ed="#S" n="30"/>enim dicunt. quod gratia non sit virtus: sed sit origo
+            vir<lb ed="#S" n="31" break="no"/>tutum. sicut radix ex qua pullulant alie
+            vir<lb ed="#S" n="32" break="no"/>tutes.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e999">
+            ¶ Secundi dicunt. quod charit asni te
+            <lb ed="#S" n="33"/>singularum virtutum formale et habitus ipsi sint
+            <lb ed="#S" n="34"/>materiale.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1006">
+            ¶ Tertii dicunt. quodomnimode idem
+            <lb ed="#S" n="35"/>sit quod virtus secundum rem: sed non secundum rationem. quia
+            <lb ed="#S" n="36"/>virtus dicitur inquatum disponit ad bene opari.
+            <lb ed="#S" n="37"/>gratia in quantum reddit deo acceptum. Si
+            placu<lb ed="#S" n="38" break="no"/>erit alicui aliqua istarum opionum: dicat consequenter.
+            <lb ed="#S" n="39"/>quia probabiles sunt.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1019">
+            ¶ Mgiter Thomas
+            de<lb ed="#S" n="40" break="no"/>argentina dicit. quod gratia large vocetur virtus. quia est
+            <lb ed="#S" n="41"/>bona qualitas mentis quam solus deus in homine
+            fa<lb ed="#S" n="42" break="no"/>cit. sed non est proprie loquendo virtus: et rationes eius
+            <lb ed="#S" n="43"/>tactae sunt ante oppositum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1030">
+            ¶ Quinto est notandum:
+            <lb ed="#S" n="44"/>quod cum gratia dicitur iustificare ex fide et dilectione: si
+            <lb ed="#S" n="45"/>hoc acciperetur: prout gratia includeret fidem et dilecti
+            <lb ed="#S" n="46"/>onem: tunc non posset gratia sic capta dici aliqua
+            <lb ed="#S" n="47"/>vna forma. quia nihil vnum fit ex duobus
+            exesten<lb ed="#S" n="48" break="no"/>tibus in actu. scilicet ex fide et charitate. quia sunt
+            vir<lb ed="#S" n="49" break="no"/>tutes theologicae distinctae. vt habtur. i. ad Corum
+            <lb ed="#S" n="50"/>xium.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1048">
+            ¶ Illis praemissis sit prima conclusio haec.
+            gra<lb ed="#S" n="51" break="no"/>tia gratum faciens etsi non conuertitur cum virtute:
+            <lb ed="#S" n="52"/>tamen est aliquae virtus. patet prima pars. quia fides
+            infor<lb ed="#S" n="53" break="no"/>mis non est gratia talis. vel fortitudo in susa vel
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>acquisita non est gratia faciens gratum. quia
+            <lb ed="#S" n="55"/>huiusmodi posset manere: saltem informis
+            homi<lb ed="#S" n="56" break="no"/>ne peccante mortaliter: et tunc non esset charus
+            <lb ed="#S" n="57"/>neque gratus. ergo tunc non esset in gratia.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1069">
+            ¶
+            pro<lb ed="#S" n="58" break="no"/>batur secunda pars. primo si velimus stare in
+            dif<lb ed="#S" n="59" break="no"/>finitione magistri prius allegata: tunc non est
+            quae<lb ed="#S" n="60" break="no"/>stio quin gratia sit virtus. cum sit bona
+            quali<lb ed="#S" n="61" break="no"/>tas mentis qua recte viuitur. et qua nullus
+            <lb ed="#S" n="62"/>male vtitur. etc.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1082">
+            ¶ Secundo. Si velimus stare in
+            <lb ed="#S" n="63"/>definitione hhilosophi. ii aethicorum. c. vi. quae videtur
+            <lb ed="#S" n="64"/>esse generalissima de virtute. quod virtus est quae
+            <lb ed="#S" n="65"/>habentem perficit et opus eius reddit
+            bo<lb ed="#S" n="66" break="no"/>num. Item non dubium quin sit virtus: cum
+            per<lb ed="#S" n="67" break="no"/>ficiat habentem ad deum et ad proximum. et opus eius
+            <lb ed="#S" n="68"/>reddit charum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1098">
+            ¶ Tertio. Si velimus
+            di<lb ed="#S" n="69" break="no"/>cere quod virtus sit qualitas acquisita post rei
+            pro<lb ed="#S" n="70" break="no"/>ductionem disponens rem ad bonum: sicut philosophus
+            vi<lb ed="#S" n="71" break="no"/>detur innuere in praedicamento qualitatis. et. vii. prhisico
+            <lb ed="#S" n="72"/>rum. patet. quod adhuc sit virtus. quia omnes dictae
+            par<lb ed="#S" n="73" break="no"/>ticulae sibi conueniunt.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1111">
+            ¶ Item quarto. Si stare
+            <lb ed="#S" n="74"/>velimus in eo quod dicit philosophus primo caeli. quod
+            vir<lb ed="#S" n="75" break="no"/>tus attendatur secundum excellentiae terminum. patet quod
+            <lb ed="#S" n="76"/>sit virtus. quia extrema qualitatum perficientium
+            <lb ed="#S" n="77"/>hominem.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1122">
+            ¶ Et si dicatur quod in hac vita non sit
+            <lb ed="#S" n="78"/>summa gratia in aliquo homine. non obstat: ita nec
+            <lb ed="#S" n="79"/>fides forte summa: nec charitas summa in
+            <lb ed="#S" n="80"/>hac vita est: cum scriptum sit discipulos dixisse
+            <lb ed="#S" n="81"/>christo. Auge nobis fidem. suscipiunt enim
+            virtu<lb ed="#S" n="82" break="no"/>tes magis et minus. et ergo hoc non obstat.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1135">
+            ¶
+            quin<lb ed="#S" n="83" break="no"/>to potest sic argui. omnis qualitas acquisita
+            inex<lb ed="#S" n="84" break="no"/>istens subiecto faciens ipsum bene esse ex
+            be<lb ed="#S" n="85" break="no"/>ne operari est virtus illius subiecti. sed gratia est
+            <lb ed="#S" n="86"/>huiusmodi. igitur. patet minaior. quia quid est aliud
+            vir<lb ed="#S" n="87" break="no"/>tus alicus et et minor in singulis suis partibus
+            no<lb ed="#S" n="88" break="no"/>na est fideli. gratia enim gratu faciens est
+            quali<lb ed="#S" n="89" break="no"/>tas a deo creata: et anime infusa reddens eam
+            <lb ed="#S" n="90"/>deo charam. vt dictum est. Item faciens eam
+            operari<lb ed="#S" n="91" break="no"/>meritorie. scilicet opera deo chara ad vitam aeternam.
+            <lb ed="#S" n="92"/>non enim potest voluntas nostra aliquid boni: nisi
+            di<lb ed="#S" n="93" break="no"/>uinitus adiuuetur per gratiam cooperantem. vt dicit
+            <lb ed="#S" n="94"/>magister. c. i. dis. xxvi. Et apostolus cum dixisset se
+            omni<lb ed="#S" n="95" break="no"/>bus abundantius laborasse. dicit. non ego: sed gratiao
+            <lb ed="#S" n="96"/>de i mecum. i. ad Co. xv. ergo est qualitas acquisita per
+            <lb ed="#S" n="97"/>ficiens subiectum in esse et in agere: et quiod est hoc nisi
+            ver<lb ed="#S" n="98" break="no"/>tus
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1173">
+            ¶ Secunda conclusio. sicut gratia gratum faciens non est
+            <lb ed="#S" n="99"/>idem alicui virtuti quae non est charitas: ita ipsa
+            <lb ed="#S" n="100"/>est charitati idem. licet in nominum ratione aliqualis sit diur
+            <lb ed="#S" n="101"/>sitas. prima pars conclusionis patet. quia qualibet virtute quae
+            <lb ed="#S" n="102"/>non est caritas remanente sublata caritate sola
+            <lb ed="#S" n="103"/>non ammodo manet gratia. et tamen si esset eadem alicui
+            <lb ed="#S" n="104"/>earum remaneret. ergo illa pars est vera. consequentia taet. et
+            ma<lb ed="#S" n="105" break="no"/>ior patet. quia sinecaritate nemo est deo charus s
+            <lb ed="#S" n="106"/>ue gratus ad aeternam vitam: etiam si omnes alias
+            <pb ed="#S" n="290-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>haberet virtutes et earum operationes: vt
+            habe<lb ed="#S" n="2" break="no"/>tur primae ad Corith. xiii. et minor nota est. quia
+            <lb ed="#S" n="3"/>manentibus his quibus res est eadem: manet ipsa
+            <lb ed="#S" n="4"/>res.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1206">
+            ¶ Secunda pars patet. tum quia omnibus aliis
+            <lb ed="#S" n="5"/>seclusis per potentiam diuinam a charitate. et
+            <lb ed="#S" n="6"/>anima hominis adhuc maneret anima grata deo.
+            <lb ed="#S" n="7"/>quod non esset si gratia esset alia res a
+            charita<lb ed="#S" n="8" break="no"/>te. quia tunc gratia esset ablata. quia omnes aliae
+            <lb ed="#S" n="9"/>formae ponuntur ablatae.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1219">
+            ¶ Tum etiam. quia
+            prae<lb ed="#S" n="10" break="no"/>cise essedem sunt operationes charitatis et
+            gra<lb ed="#S" n="11" break="no"/>tiae gratum facientis. ad quid ergo ponerentur
+            diuer<lb ed="#S" n="12" break="no"/>sae formae. assumptum patet. quia vtriusque effectus est
+            <lb ed="#S" n="13"/>reddere deo charum siue gratum et meritorie
+            o<lb ed="#S" n="14" break="no"/>perantem. saltem stante vsu liberi arbitrii.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1232">
+            ¶ Tum
+            <lb ed="#S" n="15"/>etiam tertio. quia si poneretur virtus distincta
+            <lb ed="#S" n="16"/>cum non sit moralis. esset theologica. et sic
+            <lb ed="#S" n="17"/>essent quattuor virtutes theologicae. scilicet.
+            si<lb ed="#S" n="18" break="no"/>des: spes: charitas: et gratia
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1243">
+            ¶ Et quarto. hoc
+            <lb ed="#S" n="19"/>sonat nomen charitatis. Charis enim
+            grece<lb ed="#S" n="20" break="no"/>est gratia latine. inde charitas.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1250">
+            ¶ Sed macgstr
+            <lb ed="#S" n="21"/>Thomas de argentina tenens contrariam opinion est
+            <lb ed="#S" n="22"/>nititur soluere primam rationem: quarto articulo
+            quae<lb ed="#S" n="23" break="no"/>stionis quam mouet circa distinctionem. xxvi.
+            <lb ed="#S" n="24"/>secundi. negando consequentiam. omnibus aliis ablatis
+            <lb ed="#S" n="25"/>ab anima praeter charitatem adhuc manet
+            gra<lb ed="#S" n="26" break="no"/>tia. ergo charitas est gratia. et causam dicit quod in
+            <lb ed="#S" n="27"/>simili non valeat. quia non sequitur: dicit. omnibus
+            <lb ed="#S" n="28"/>aliis ablatis a figura adhuc manet lin ea
+            <lb ed="#S" n="29"/>ergo figura est linea. quia dicit quod consequentis sit
+            fal<lb ed="#S" n="30" break="no"/>sum. quia linea est species quantitatis. et figura quae
+            <lb ed="#S" n="31"/>litatis.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1277">
+            ¶ Secundo etiam. quia non est possibile:
+            <lb ed="#S" n="32"/>creaturam manere et seper ari a relatione qua
+            re<lb ed="#S" n="33" break="no"/>fertur in deum: et tamen dicunt multi quod
+            rela<lb ed="#S" n="34" break="no"/>tio illa differat a suo fundamento.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1286">
+            ¶ Sed
+            <lb ed="#S" n="35"/>salua reuerentia tanti doctoris: haec solio non
+            <lb ed="#S" n="36"/>videtur bona. quia imaginatio non capit: quod a non
+            <lb ed="#S" n="37"/>sit b nec aliquid ipsius b. et econtra. et deum
+            con<lb ed="#S" n="38" break="no"/>seruare solum a simul conseruanda b. quia istd
+            <lb ed="#S" n="39"/>manifestam contra dictionem includit. Sit
+            ei<lb ed="#S" n="40" break="no"/>a charitas et begratia. quae nec est charitas
+            <lb ed="#S" n="41"/>nec pars eius. sicut etiam nula pars
+            charita<lb ed="#S" n="42" break="no"/>tis per aduersarium est aliquid ipsius gratiae. tunc
+            <lb ed="#S" n="43"/>sequitur. deus in anima solum conseruat a. et eius
+            <lb ed="#S" n="44"/>partes. ergo non conseruat in ea aliquid aliud
+            ab<lb ed="#S" n="45" break="no"/>a: per exponentes: et per te adhuc manet b. ergo
+            <lb ed="#S" n="46"/>deus conseruat aliquid aliud ab a et parte eius.
+            <lb ed="#S" n="47"/>hec habent se augulariter in figura logicorum
+            <lb ed="#S" n="48"/>nec exempla sunt ad propositum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1319">
+            ¶ Unde
+            pri<lb ed="#S" n="49" break="no"/>mum non valet. quia linea esto quod non esset figura
+            <lb ed="#S" n="50"/>tamen est terminus figurae. gratia autem si non sit
+            <lb ed="#S" n="51"/>charitas: non est aliqua pars eius: vel aliquid
+            <lb ed="#S" n="52"/>eius: cum quaelibet pars charitatis sit
+            cha<lb ed="#S" n="53" break="no"/>ritas: sicut quilibet gradus albedinis
+            albe<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>do.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1336">
+            ¶ Secundum etiam non valet. quia relatio
+            crea<lb ed="#S" n="55" break="no"/>turae ad deum non est nisi ipsa creatura. Et est
+            <lb ed="#S" n="56"/>satis derogare omnipotentiae dei: dicere quod
+            de<lb ed="#S" n="57" break="no"/>us non possit facere angelum: nisi simul
+            faci<lb ed="#S" n="58" break="no"/>at aliam rem. Et quod non possit conseruare aliquam
+            <lb ed="#S" n="59"/>substantiam vel qualitatem: nisi mediante de
+            pen<lb ed="#S" n="60" break="no"/>dentia distincta supaddita. Tum quia vti
+            <lb ed="#S" n="61"/>quo hanc dependentiam non per aliam conseruat
+            <lb ed="#S" n="62"/>quia esset processus in infinitum. quare ergo non
+            <lb ed="#S" n="63"/>aeque bene conseruaret immediate qualitatem
+            <lb ed="#S" n="64"/>vel substantiam. Tum etiam. quia haec de pendentria
+            <lb ed="#S" n="65"/>non dependeret a deo nisi mediante
+            fundamen<lb ed="#S" n="66" break="no"/>to cui superadditur. et sic non posset dici: quid
+            im<lb ed="#S" n="67" break="no"/>mediatius dependeret a deo. Tum etiam quia
+            <lb ed="#S" n="68"/>gratia non videtur esse nuda relatio: cum
+            rela<lb ed="#S" n="69" break="no"/>tio vt relatio non sit principium actionis: sicut
+            <lb ed="#S" n="70"/>est gratia.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1373">
+            ¶ Ad secundam rationem dicit ibidem
+            <lb ed="#S" n="71"/>magister Thomas quod nihil referat vel
+            inconue<lb ed="#S" n="72" break="no"/>nientis sit. quod idem sit actus distinctorum. quia
+            <lb ed="#S" n="73"/>materiae et formae est vnus actus. scilicet compositi
+            <lb ed="#S" n="74"/>quae sunt tamen diuersa: necaliquo modo idem.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1384">
+            <lb ed="#S" n="75"/>¶ Si fas est dicere: miror de talibus
+            superfici<lb ed="#S" n="76" break="no"/>alibus solionibus. quae nihil faciunt a d mentem
+            <lb ed="#S" n="77"/>arguentis. nullus enim dubitat: quin diunsorum
+            <lb ed="#S" n="78"/>quae faciunt vnum: sicut actus et potentia
+            pos<lb ed="#S" n="79" break="no"/>sit esse idem actus. scilicet compositi. sed diuersorum
+            <lb ed="#S" n="80"/>actuum etiam seorsum agentium: esse sic omnino
+            eum<lb ed="#S" n="81" break="no"/>dem actum. quod non possit facere nisi illud quod
+            <lb ed="#S" n="82"/>aliud et econtra.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1405">
+            ¶ Istud non est imaginatus
+            <lb ed="#S" n="83"/>aliquis philosophus. Si enim omne illud faceret
+            dul<lb ed="#S" n="84" break="no"/>cedo lactis quod facit eius albedo. et econtra
+            <lb ed="#S" n="85"/>nunquam fuisset cognitum quod albedo differret a
+            <lb ed="#S" n="86"/>dulcedine. modo impossibile est quod aliud
+            face<lb ed="#S" n="87" break="no"/>ret gratia gratum faciens quam illud quod charitas.
+            <lb ed="#S" n="88"/>et econtra. quia vtra que facit deo acceptum ad
+            <lb ed="#S" n="89"/>vitam aeternam. <sic>naec</sic> aliud nata est facere
+            fina<lb ed="#S" n="90" break="no"/>liter quam hoc. et sunt secundum aduersarium forme
+            di<lb ed="#S" n="91" break="no"/>slinctae: quarum vna non est aliquid alterius: ne
+            <lb ed="#S" n="92"/>econtra. quomodo igitur capit imaginatio quod
+            <lb ed="#S" n="93"/>erunt formae distinctae quarum sic omnimode vnus
+            <lb ed="#S" n="94"/>est actus.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1436">
+            ¶ Sed forre dices quod gratia sit
+            for<lb ed="#S" n="95" break="no"/>ma charitatis. Istud negat magister
+            tho<lb ed="#S" n="96" break="no"/>mas in eadem quaestione et bene. quia proprie
+            lo<lb ed="#S" n="97" break="no"/>quendo nulla forma vna componitur ex
+            parti<lb ed="#S" n="98" break="no"/>bus diuersarum rationumessentialium intrinsece
+            <lb ed="#S" n="99"/>cum ex pluribus existentibus in actu non fiat vnum
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1449">
+            <lb ed="#S" n="100"/>¶ Sed tertia pars conclusionis quod in ratione
+            dif<lb ed="#S" n="101" break="no"/>ferant. patet. quia gratia signat illam
+            qualita<lb ed="#S" n="102" break="no"/>tem quae est charitas principalius per
+            respe<lb ed="#S" n="103" break="no"/>ctum ad deum: inquantum ea dicitur anima deo
+            cha<lb ed="#S" n="104" break="no"/>ra vel dilectio dei gratuita vltra naturalia
+            <lb ed="#S" n="105"/>ad vitam aeternam in ea impressa: et eandem
+            <lb ed="#S" n="106"/>qualitatem significat hic terminus charitas
+            <pb ed="#S" n="291-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>in ordine ad voluntatem quae per ipsam
+            dili<lb ed="#S" n="2" break="no"/>git deum et proximum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1475">
+            ¶ Correlarium. Gratia
+            <lb ed="#S" n="3"/>est virtus theologica principalis. patet. quia
+            <lb ed="#S" n="4"/>est charitas quae est principalis inter virtutes
+            <lb ed="#S" n="5"/>theologicas. quia radix est omnium virtutum.
+            <lb ed="#S" n="6"/>vt dicit beatus Augustinus in sermone de
+            <lb ed="#S" n="7"/>laudibus charitatis: vt patet ex secunda
+            par<lb ed="#S" n="8" break="no"/>te conclusionis. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a4c7ls-Dd1e1492">
+          <head xml:id="mdiqss-a4c7ls-Hd1e1494">Articulus 2</head>
+          <head xml:id="mdiqss-a4c7ls-Hd1e1496" type="question-title">Utrum ad voluntatem esse bonam effective requiratur gratiae concursus</head>
+          <p xml:id="mdiqss-a4c7ls-d1e1499">
+            <lb ed="#S" n="9"/>Quantum ad
+            secun<lb ed="#S" n="10" break="no"/>dum articulum. scilicet. Utrum ad voluntatem esse
+            <lb ed="#S" n="11"/>bonam effectiue requeratur gratiae concursus. id
+            <lb ed="#S" n="12"/>est. Utrum gratia faciat voluntat est bonam. et
+            lo<lb ed="#S" n="13" break="no"/>quar de gratia gratum faciente.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1512">
+            ¶ Ubi primo
+            <lb ed="#S" n="14"/>est notandum. quod de hac materia satis late
+            di<lb ed="#S" n="15" break="no"/>ctum fuit in quaestio. xx. primi de charitate.
+            <lb ed="#S" n="16"/>quae idem est (vt dictum est in praecedenti
+            arti<lb ed="#S" n="17" break="no"/>culo) quod gratia. Et ideo breuius transeundo
+            <lb ed="#S" n="18"/>pauca hic de hoc dicam. quia recte sicut requiritur
+            <lb ed="#S" n="19"/>concursus charitatis ita gratiae.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1528">
+            ¶ Secundo noto
+            <lb ed="#S" n="20"/>quod voluntatem esse bonam potest intelligi dupliciter
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1534">
+            <lb ed="#S" n="21"/>¶ Uno modo quo ad essentiam.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1539">
+            ¶ Alio modo
+            <lb ed="#S" n="22"/>quo ad bonitatem superadditam. Essentialis
+            bo<lb ed="#S" n="23" break="no"/>nitas sequitur entitatem rei. vt de hoc etiam est
+            <lb ed="#S" n="24"/>dictum in quaestionibus primi. quod quaelibet entitas
+            <lb ed="#S" n="25"/>tanta est bonitas quanta est entitasi.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1550">
+            ¶ Sed
+            <lb ed="#S" n="26"/>voluntatem esse bonam bonitate superaddita hoc
+            <lb ed="#S" n="27"/>potest intelligi dupliciter.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1557">
+            ¶ Uno modo bonitate qua
+            <lb ed="#S" n="28"/>meritorie possit agere ad vitam aeternam. et hoc
+            <lb ed="#S" n="29"/>dupliciter. quia vel secundum potentiam dei
+            absolu<lb ed="#S" n="30" break="no"/>tam. vel secundum potentiam eius ordinatam.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1566">
+            ¶ Alio
+            <lb ed="#S" n="31"/>modo bonitate non faciente charum ad
+            meri<lb ed="#S" n="32" break="no"/>torie agendum. et hoc dupliciter. quia vel bonitate
+            <lb ed="#S" n="33"/>originali siue iusticia originali. de quae prius
+            <lb ed="#S" n="34"/>dictum est in vltimo articulo quaestionis
+            praeceden<lb ed="#S" n="35" break="no"/>tis. quod non fuerit gratia gratum faciens. Secum
+            <lb ed="#S" n="36"/>do modo. bonitate quae desideraret statum
+            beati<lb ed="#S" n="37" break="no"/>dinis. licet ex illa eam non possit mereri. quam
+            <lb ed="#S" n="38"/>bonitatem quidam vocant virtutes
+            mora<lb ed="#S" n="39" break="no"/>les. et voluntatem habentem hanc: bonam
+            mo<lb ed="#S" n="40" break="no"/>raliter dispositiue vel habitualiter
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1590">
+            ¶ Illis
+            prae<lb ed="#S" n="41" break="no"/>missis sit prima propositio haec. Quamuis ad omnem
+            <lb ed="#S" n="42"/>bonitatem voluntatis requiratur gratia increata:
+            <lb ed="#S" n="43"/>tamen ad nullam bonitatem voluntatis praeter quam ad
+            <lb ed="#S" n="44"/>ad se bonam in se et ad meritorie agendum
+            re<lb ed="#S" n="45" break="no"/>quiritur gratum faciens gratia creata. Prima pars
+            <lb ed="#S" n="46"/>conclusionis patet. quia nulla potest esse bonitas
+            <lb ed="#S" n="47"/>voluntatis nisi a deo: sicut nec aliqua
+            enti<lb ed="#S" n="48" break="no"/>tas.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1611">
+            ¶ Secunda pars patet inductiue in aliis
+            mo<lb ed="#S" n="49" break="no"/>dis: bo nitas essentialis sequitur essentiam
+            volun<lb ed="#S" n="50" break="no"/>tatis. et manet cum peccato mortali etiam in dam
+            <lb ed="#S" n="51"/>natis: cum naturalia maneant in paenis.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1620">
+            ¶ Item
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>iusticia originalis fuit in voluntate absque
+            <lb ed="#S" n="53"/>illa gratia. vt dictum est in vltimo arter. quaestio
+            <lb ed="#S" n="54"/>nis praecedentis.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1631">
+            ¶ Item voluntas bona
+            boni<lb ed="#S" n="55" break="no"/>tate addita qua quis desiderat beatitudinem.
+            <lb ed="#S" n="56"/>licet non meritorie. patet per auctoritatem beati Augst. in
+            <lb ed="#S" n="57"/>libro de praedestinatione sanctorum cito pst
+            prin<lb ed="#S" n="58" break="no"/>cipium tractantis illud verbum apostoli. ii. ad
+            Co<lb ed="#S" n="59" break="no"/>rinth. iii Non quod sufficientes simus cogitare
+            a<lb ed="#S" n="60" break="no"/>liquid a nobis quasi a nobis. dicentis. quod
+            cogi<lb ed="#S" n="61" break="no"/>tare bonum possumus ante fidem. ergo
+            desidera<lb ed="#S" n="62" break="no"/>re beatitudinem ante charitatem vel gratiam
+            pos<lb ed="#S" n="63" break="no"/>sumus.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1653">
+            ¶ Et super psalmo. cxviii. tractans
+            il<lb ed="#S" n="64" break="no"/>lud. Concupiuit anima mea desiderare
+            iusti<lb ed="#S" n="65" break="no"/>ficationes tuas in omni tempe. dicit. quod
+            pro<lb ed="#S" n="66" break="no"/>pheta oret: quod quasi gradibus ad iustificati
+            <lb ed="#S" n="67"/>ones dei perueniatur. Primus enim est gradus
+            <lb ed="#S" n="68"/>vt videatur quam sint vtiles et honestae. deinde vt
+            <lb ed="#S" n="69"/>earum concupiscatur desiderium. postremo vt
+            perfici<lb ed="#S" n="70" break="no"/>ente gratia delectet earum operatio. Eccequod
+            deside<lb ed="#S" n="71" break="no"/>rium gratiae et beatitudinis praecedit gratiam gratum
+            fa<lb ed="#S" n="72" break="no"/>cientem.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1675">
+            ¶ Et patet illa pars. quia ista
+            boni<lb ed="#S" n="73" break="no"/>tas voluntatis addita stat in philosophis
+            gentili<lb ed="#S" n="74" break="no"/>bus. vt dicit beatus ille Hieronymus in
+            epi<lb ed="#S" n="75" break="no"/>stola ad Demetriadem virginem. et fuit
+            alle<lb ed="#S" n="76" break="no"/>gata in quinta conclusione tertii articuli dictae
+            quae<lb ed="#S" n="77" break="no"/>stionis vigesimae primae. Item etiam haec bonam
+            <lb ed="#S" n="78"/>voluntas est in attritis de peccato mortali in
+            qui<lb ed="#S" n="79" break="no"/>bus nondum est gratia gratum faciens.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1693">
+            ¶ Sed
+            <lb ed="#S" n="80"/>tertia pars. scilicet quod ad meritoriae agendum reque
+            <lb ed="#S" n="81"/>ratur gratia saltem de lege ordinata. patet. quia
+            re<lb ed="#S" n="82" break="no"/>quiritur charitas creata. vt in tertia conclusio
+            <lb ed="#S" n="83"/>ne secundi articuli dictae quae stionis vigesimae
+            pri<lb ed="#S" n="84" break="no"/>mi fuit dictum. ergo gratia gratum faciens. quia
+            <lb ed="#S" n="85"/>charitas non est sine illa. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1710">
+            ¶
+            Se<lb ed="#S" n="86" break="no"/>cunda conclusio. Quamuis de lege absoluta
+            de<lb ed="#S" n="87" break="no"/>us sine gratia creata possit voluntatem habere
+            <lb ed="#S" n="88"/>acceptam ad vitam eternam: tamen secundum legem
+            ordi<lb ed="#S" n="89" break="no"/>natam gratia gratum faciens praeuenit
+            volunta<lb ed="#S" n="90" break="no"/>tem bonam ad eandem vitam.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1723">
+            ¶ Prima pars
+            <lb ed="#S" n="91"/>patet per secundam conclusionem secundi articuli dictae
+            quae<lb ed="#S" n="92" break="no"/>stione. xx. in qua dicebatur quod deus de lege ab
+            <lb ed="#S" n="93"/>soluta possit alicui dare salutem. nullam
+            cha<lb ed="#S" n="94" break="no"/>ritatem habenti. ergo etiam non habenti gratiam
+            crea<lb ed="#S" n="95" break="no"/>tam.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1736">
+            ¶ Secunda pars patet per magistrum in littera
+            <lb ed="#S" n="96"/>et fuit allegata auctoritas pro secundo supposito
+            <lb ed="#S" n="97"/>ad oppositum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1743">
+            ¶ Et potest probari ratione. quia ad
+            <lb ed="#S" n="98"/>vitam eternam consequendam de lege ordinata
+            <lb ed="#S" n="99"/>requiritur aliquid quod leuet voluntatem vltra
+            il<lb ed="#S" n="100" break="no"/>lud quod a natura potest. et quicquid sit illud: hoc
+            <lb ed="#S" n="101"/>vocatur gratia gratum faciens. ergo conclusio est
+            ve<lb ed="#S" n="102" break="no"/>ra. maior est manifesta. quia quod aliquif ex
+            <lb ed="#S" n="103"/>puris naturalibus possit mereri vitam
+            aeter<lb ed="#S" n="104" break="no"/>nam: est error Pelagii. et ad hoc adducit
+            <pb ed="#S" n="291-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>magister in litera plures auctoritates. et minor
+            <lb ed="#S" n="2"/>patet. quia quicquid hoc sit: ille homo fit deo
+            <lb ed="#S" n="3"/>ad aeterna gratus. ergo non immerito
+            voca<lb ed="#S" n="4" break="no"/>tur gratia faciens hominem gratum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1774">
+            ¶ Confirmatur
+            <lb ed="#S" n="5"/>sic. quia vel homo ex naturalibus potest mereri
+            <lb ed="#S" n="6"/>aliquid quod est totaliter super hominem. et hoc non.
+            <lb ed="#S" n="7"/>quia primo naturalia non possunt: nisi in
+            aequa<lb ed="#S" n="8" break="no"/>le sibi.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1785">
+            ¶ Secundo. quia ex puris naturalibus
+            <lb ed="#S" n="9"/>homo non potest deo aliquid condignum
+            solue<lb ed="#S" n="10" break="no"/>re quod debet. scilicet eidem agere gratias de illis.
+            <lb ed="#S" n="11"/>et aliis gratuitis donis. quomodo ergo poterit reddere
+            <lb ed="#S" n="12"/>aliquid quod plus valeat: si non potest
+            satisface<lb ed="#S" n="13" break="no"/>re de his quae sibi credita sunt: et tamen
+            ma<lb ed="#S" n="14" break="no"/>gis videntur posse satisfacere quam dantem
+            exce<lb ed="#S" n="15" break="no"/>dendo cum ad maiora scilicet munera
+            obli<lb ed="#S" n="16" break="no"/>gare. minor patet de se.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1806">
+            ¶ Tertio sic. Ex puris
+            <lb ed="#S" n="17"/>naturalibus non potest potest homo mereri
+            pre<lb ed="#S" n="18" break="no"/>sentis vitae perpetuitatem. ergo neque gloriam animae
+            <lb ed="#S" n="19"/>et corporis resuscitationem. consequentia tenet. quia quod
+            <lb ed="#S" n="20"/>non potest minus: nec maius. maius autem est
+            <lb ed="#S" n="21"/>gloriam aeternam consequi quam vitam praesentem
+            conti<lb ed="#S" n="22" break="no"/>nuari. et maius est a morte ad vitam aeternam
+            <lb ed="#S" n="23"/>suscitari quam in habita vita continuari.
+            ante<lb ed="#S" n="24" break="no"/>cedens patet per illud psalmi. lxxxviii. Quis
+            <lb ed="#S" n="25"/>est homo qui viuit: et non videbit mortem. quae
+            <lb ed="#S" n="26"/>si diceret nullus. Sratutum enim est
+            homi<lb ed="#S" n="27" break="no"/>nibus seml mori.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1832">
+            ¶ Correlarium. Nulla
+            volun<lb ed="#S" n="28" break="no"/>tas creata est bona meritorie sine creata erga
+            <lb ed="#S" n="29"/>tia: sequitur ex conclusione.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1839">
+            ¶ Tertia conclusio.
+            Li<lb ed="#S" n="30" break="no"/>cet de lege ordinata aliqui sint de facto salui
+            <lb ed="#S" n="31"/>cum ita exili gratia quod nullus saluabitur fortiter cum
+            mi<lb ed="#S" n="32" break="no"/>nori. tamen infinite minor illa pro salute finali
+            <lb ed="#S" n="33"/>ter sufficeret viatori. prima pars patet de his
+            <lb ed="#S" n="34"/>qui salui sunt ex sola gratia baptismali. quia
+            <lb ed="#S" n="35"/>nullus vnquam saluabitur cum minori.
+            Secun<lb ed="#S" n="36" break="no"/>da pars patet. quia gratia baptismalis infinite
+            re<lb ed="#S" n="37" break="no"/>missibilis est: cum sit forma gradualis. vte
+            per<lb ed="#S" n="38" break="no"/>illud Aug. Gratia meretur augeri: vt aucta
+            <lb ed="#S" n="39"/>mereatur perfici. ad Bonifacium papam. et est in
+            <lb ed="#S" n="40"/>glosa super illud ad Ronn. v. Iustificati
+            gra<lb ed="#S" n="41" break="no"/>tis. et ergo ea infinite minor ad huc esset
+            gra<lb ed="#S" n="42" break="no"/>tia. consequentia tenm. quia gratia est qualitas
+            vnifor<lb ed="#S" n="43" break="no"/>mis: cuius quaelibet pars gtadualis est gratia
+            <lb ed="#S" n="44"/>et vltra. ergo infinite minor redderet gratum
+            <lb ed="#S" n="45"/>crgo constitueret reperta in morte decedentem
+            <lb ed="#S" n="46"/>in numero saluandorum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1878">
+            ¶ Correlarium. Ex
+            pri<lb ed="#S" n="47" break="no"/>ma parte sequi videtur. multi homines saluam
+            <lb ed="#S" n="48"/>di in beatitudine essentiali et accidentali
+            e<lb ed="#S" n="49" break="no"/>runt aequales. patet de his qui de cedunt in sola
+            <lb ed="#S" n="50"/>gratia baptismali. quia cum illa (vt supponitur ad
+            <lb ed="#S" n="51"/>presens) sit in omnibus aequalis in omnibus sic
+            dece<lb ed="#S" n="52" break="no"/>dentibus aequale praemium correspondebit.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1894">
+            ¶ Secundum
+            <lb ed="#S" n="53"/>correlarium ex secunda parte. Infinita apparet
+            de<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>pietas circa quenlibet christianum. patet. quia gratis
+            <lb ed="#S" n="55"/>in baptismate tantum contulit bonum quod
+            infini<lb ed="#S" n="56" break="no"/>te remissius finaliter in aliqua repartum ipsum constitue
+            <lb ed="#S" n="57"/>ret aeternaliter beatum in anima: et in fine temporis in
+            cor<lb ed="#S" n="58" break="no"/>pore gloriosum. per secundam partem conclusionis.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1911">
+            ¶
+            Ter<lb ed="#S" n="59" break="no"/>tium correlarium Quilibet baptisatus tenetur
+            fi<lb ed="#S" n="60" break="no"/>naliter seruare hoc donum. patet. quia accepit ipsum
+            <lb ed="#S" n="61"/>ad salutem: nec auferetur ei nisi sponte sua propria
+            <lb ed="#S" n="62"/>subeat ad peccatum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1923">
+            ¶ Quartum correlarium. M
+            <lb ed="#S" n="63"/>to amplius caeteris paribus peccat christianus in
+            <lb ed="#S" n="64"/>eodem actu quam infidelis. patet. quia priuat se
+            colla<lb ed="#S" n="65" break="no"/>ta gratia: et se sua sponte de tanto bono constituit
+            <lb ed="#S" n="66"/>ingratum. hoc autem non facit infidel. Item cadit et
+            <lb ed="#S" n="67"/>agit contra vorum quod in baptismate fecit et hoc
+            <lb ed="#S" n="68"/>non facit infidelis.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1939">
+            ¶ Quintum correlarium.
+            om<lb ed="#S" n="69" break="no"/>nis adultus finaliter in gratia decedens amplius
+            <lb ed="#S" n="70"/><sic>consequaetur</sic> praemium quam si decessisset statim post
+            ba<lb ed="#S" n="71" break="no"/>ptismum: ante ad aliquod tempus susceptum. probatur ex
+            <lb ed="#S" n="72"/>secunda parte conclusionis sic. quia decedet cum
+            ampliori<lb ed="#S" n="73" break="no"/>gratia et merito. ergo plus habebit de gloria et de praemio
+            <lb ed="#S" n="74"/>consequentia nota est. quia dominus dabit vnicuique secudndm
+            o<lb ed="#S" n="75" break="no"/>pera sua. Apoci. ii. patet antecedens. quia habebit meritum
+            <lb ed="#S" n="76"/>pro suscepta gratia in baptismate. et meritum pro
+            <lb ed="#S" n="77"/>finalis gratiae <sic>assecutionae</sic> vel continuatione. haec at
+            <lb ed="#S" n="78"/>sunt maior gratia correspondens vire quam esset
+            so<lb ed="#S" n="79" break="no"/>la gratia baptismalis
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1969">
+            ¶ Forte dicetur. quod iste
+            for<lb ed="#S" n="80" break="no"/>te perdidit gratiam bapt: smalem: et quod finaliter
+            re<lb ed="#S" n="81" break="no"/>surgens resurget fortassis cum minori vel
+            aequa<lb ed="#S" n="82" break="no"/>li: quare erg plus praemiaretur quam si in gratia baptis
+            <lb ed="#S" n="83"/>mali a principio decessisset.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e1980">
+            ¶ Secundo. tal
+            for<lb ed="#S" n="84" break="no"/>tasse poterit tot commisisse vicia quod finale
+            di<lb ed="#S" n="85" break="no"/>minuerent sibi praemium. ergo non oet quod maius
+            praemi<lb ed="#S" n="86" break="no"/>um consequetur. probatur antecedens. et consequentia nota videtur. quia
+            <lb ed="#S" n="87"/>opera bona etiam extra charitatem facta minuunt
+            <lb ed="#S" n="88"/>paenam in praescito. ergo etiam opera mala
+            diminue<lb ed="#S" n="89" break="no"/>rent gloriam in praedestinato: a simll. et antecedens patet. quia
+            <lb ed="#S" n="90"/>aliter deus non esset iustus iudex: si tantum
+            pritumi<lb ed="#S" n="91" break="no"/>ret in inferno hominem semper bonum intendentem
+            <lb ed="#S" n="92"/>vel saepe non baptisatum: sicut alium semper male
+            agen<lb ed="#S" n="93" break="no"/>tem.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2004">
+            ¶ Respondetur ad primam. supponendo quod deus
+            re<lb ed="#S" n="94" break="no"/>suscitatum a peccato mortali ad gratiam quod gratia
+            <lb ed="#S" n="95"/>prior saltem resuscitetur quo ad meritum. alis deus
+            <lb ed="#S" n="96"/>non plene indulgeret. quia meritum prius
+            conces<lb ed="#S" n="97" break="no"/>sae gratiae non redderet. Et patet per illud ad
+            Ro<lb ed="#S" n="98" break="no"/>ma. erga. Omnia cooperantur in bonum his qui secundum
+            <lb ed="#S" n="99"/>propositum vocati sunt sancti. vbi glo. etiam
+            pec<lb ed="#S" n="100" break="no"/>catum mortale. modo hoc non esset verum: si meritum
+            <lb ed="#S" n="101"/>gratiae praecedentis non restitueretur. Unde patet quod iste
+            <lb ed="#S" n="102"/>habebit praemium pro gratia in quaeresusci: atus est. et pro
+            erga<lb ed="#S" n="103" break="no"/>tia baptismali quam peccando perdidit et resur
+            <lb ed="#S" n="104"/>gendo quo ad praemium reaccepit: et sic plus
+            praemiabi<lb ed="#S" n="105" break="no"/>tur quam si in sola prima mortuus esset.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2033">
+            ¶ Per hoc
+            <lb ed="#S" n="106"/>ad formam rationis. quod quicquid sit de antecedente: de
+            quo<pb ed="#S" n="292-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>fortasse alias dicetr. consequentia non valet. quia etiam si in
+            <lb ed="#S" n="2"/>minore resurgeret actuali. quia tamen cum illa
+            re<lb ed="#S" n="3" break="no"/>surgendo pro illa et pro prima prae miabitur: magis
+            <lb ed="#S" n="4"/>habebit praemium quam si cum sola prima decessisset
+            <lb ed="#S" n="5"/>.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2052">
+            ¶ Ad secundam quod quamuis peccata perpetrata
+            praemi<lb ed="#S" n="6" break="no"/>um differre valeant popter reatum culpae quem
+            <lb ed="#S" n="7"/>paena habet tollere: non tamen valent diminue
+            <lb ed="#S" n="8"/>re praemium: secundum dei iusticiam misericorditer praemiam
+            <lb ed="#S" n="9"/>tem in vita praesenti dona gratiae receptae. patet.
+            <lb ed="#S" n="10"/>quia tota praemiabitur et quaelibet eius pars: et non
+            <lb ed="#S" n="11"/>minus propter culpam postquam de ea fuerit
+            sa<lb ed="#S" n="12" break="no"/>tisfactum. quam si finalis intensi ue et extensine
+            fu<lb ed="#S" n="13" break="no"/>isset in eo sine culpa. Et ad probationem quod non
+            <lb ed="#S" n="14"/>sit simile de operibus bonis praescitorum. quia deus
+            pu<lb ed="#S" n="15" break="no"/>nit citra condignum. et ergo illa minuunt eis
+            <lb ed="#S" n="16"/>paenam: et praemiat vltra condignum. et ergo peccata
+            <lb ed="#S" n="17"/>non minuunt premium susceptae gratiae proporcio
+            <lb ed="#S" n="18"/>natum. Hoc de secundo arter.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a4c7ls-Dd1e2084">
+          <head xml:id="mdiqss-a4c7ls-Hd1e2086">Articulus 3</head>
+          <head xml:id="mdiqss-a4c7ls-Hd1e2088" type="question-title">Utrum a gratia fiat principaliter actus bonus et meritorius</head>
+          <p xml:id="mdiqss-a4c7ls-d1e2091">
+            <lb ed="#S" n="19"/>Quantum ad
+            terti<lb ed="#S" n="20" break="no"/>um articulum videndum est de quaesito. scilicet
+            <lb ed="#S" n="21"/>Utrum a gratia fiat principaliciter actus bonus et
+            me<lb ed="#S" n="22" break="no"/>ritoriuset Et loqui intendo de gratia creata: et de
+            <lb ed="#S" n="23"/>actu meritorio vitae aeternae
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2104">
+            ¶ Pro quo est
+            no<lb ed="#S" n="24" break="no"/>tandum: quod in actu meritorio duo possumus
+            <lb ed="#S" n="25"/>considerare. Primum substantiam actus.
+            Se<lb ed="#S" n="26" break="no"/>cundum quod est meritorius siue ad vitam etnam
+            <lb ed="#S" n="27"/>deo acceptus.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2115">
+            ¶ Secundo est notandum quod ad
+            <lb ed="#S" n="28"/>actum esse meritorium tria videntur concurrere.
+            pri<lb ed="#S" n="29" break="no"/>mum gratia: vt dictum est in praecedenti articulo.
+            <lb ed="#S" n="30"/>quia sine ea voluntas nec in se est bona: ne
+            po<lb ed="#S" n="31" break="no"/>test in opera meritoria. secundum voluntas. patet. quia
+            <lb ed="#S" n="32"/>sine voluntate creata non est meritum. quia cus esset
+            <lb ed="#S" n="33"/>meritum si non creaturae rationalis. et tertio
+            diui<lb ed="#S" n="34" break="no"/>na acceptatio. quia quantumcumque a primis
+            duo<lb ed="#S" n="35" break="no"/>bus fieret actus: si deus eum non acceptaret:
+            <lb ed="#S" n="36"/>ad vitam aeternam non esset meritorius. queritur
+            <lb ed="#S" n="37"/>igitur a quo istorum principalius est actus
+            meri<lb ed="#S" n="38" break="no"/>torius.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2142">
+            ¶ Prima propositio. Principalius omnis
+            <lb ed="#S" n="39"/>actus quo quis meretur: meritorius est ex
+            accepta<lb ed="#S" n="40" break="no"/>tione diuina: quam ex parte voluntatis vel gratiae.
+            pro<lb ed="#S" n="41" break="no"/>batur sic. ex illo principalius est actus
+            me<lb ed="#S" n="42" break="no"/>ritorius quod non potest stare quin sit meritorius quam
+            <lb ed="#S" n="43"/>ex illis positis stat eum non esse menentorium.
+            <lb ed="#S" n="44"/>sed sic est quod posita acceptatione semper est actus
+            <lb ed="#S" n="45"/>meritorius. nec illa stante potest non esse
+            merito<lb ed="#S" n="46" break="no"/>rius. et aliis positis saltem de lege absoluta stat
+            <lb ed="#S" n="47"/>eum non esse meritorium. si desit acceptatio.
+            er<lb ed="#S" n="48" break="no"/>go conclusio vera. maior patet ex terminis. quia hoc
+            respe<lb ed="#S" n="49" break="no"/>ctu dati effectus est principalior causa quo posito
+            seper<lb ed="#S" n="50" break="no"/>esset effectus quam illud quod accidentaliter se habet ad
+            ef<lb ed="#S" n="51" break="no"/>fectum. minor patet. quia non stat quod sit acceptatio
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>et non mereatur homo. Posset tamen deus actum etiam
+            <lb ed="#S" n="53"/>ex gratia et libero arbitrio productum non
+            accepta<lb ed="#S" n="54" break="no"/>re ad aliquod meritum. prout de se notum est.
+            princi<lb ed="#S" n="55" break="no"/>palius enim voluntas dei est causa rerum quam causa creata.
+            si<lb ed="#S" n="56" break="no"/>cut sunt gratia et liberum arbitrium. Cum vt dicit
+            a<lb ed="#S" n="57" break="no"/>postolus ad Romn. ix. Cui vult miseretur. et
+            <lb ed="#S" n="58"/>quem vult indurat.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2190">
+            ¶ Correlari. In actu
+            bo<lb ed="#S" n="59" break="no"/>no vt meritorius est principale est dei accepta
+            <lb ed="#S" n="60"/>tio. et accessoria sunt liberum arbitrium et gratia
+            cau<lb ed="#S" n="61" break="no"/>sa meriti. patet ex conclusione. quia sine illis posset
+            es<lb ed="#S" n="62" break="no"/>se meritum et non sine dei acceptatione.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2201">
+            ¶ Secum
+            <lb ed="#S" n="63"/>dum correlarium. Ipsius actus in esse meritorii
+            <lb ed="#S" n="64"/>formale est dei acceptatio. et materiale quasi
+            <lb ed="#S" n="65"/>gratia et liberum arbitrium. patet. quia acceptatio
+            diui<lb ed="#S" n="66" break="no"/>na semper dat esse meriti: sicut forma dat esse rei.
+            <lb ed="#S" n="67"/>non autem oportet quod hoc faciat gratia. cum secundum potentiam
+            <lb ed="#S" n="68"/>dei absolutam stet actum esse a gratia. tamen nullius
+            <lb ed="#S" n="69"/>meriti. sicut stat posita materia non esse formam
+            <lb ed="#S" n="70"/>dantem esse specificum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2221">
+            ¶ Secunda conclusio. Licet
+            a<lb ed="#S" n="71" break="no"/>ctus sub ea ratione quae meritorius est principalius
+            <lb ed="#S" n="72"/>sit ex gratia quam libero arbitrio. tamen inquantum
+            enti<lb ed="#S" n="73" break="no"/>tas est plus et principalius est a voluntate quam a
+            <lb ed="#S" n="74"/>gratia gratum faciente domino. prima pars patet per
+            au<lb ed="#S" n="75" break="no"/>ctoritates allegatas pus oppositum quaesiti. Et
+            <lb ed="#S" n="76"/>ad Roma. vi. vita aeterna dicitur esse gratia. non
+            <lb ed="#S" n="77"/>liberum arbitrium. vbi glo. quod deus sua
+            miserati<lb ed="#S" n="78" break="no"/>one nos ad vitam aeternam perducit. Haec autem
+            <lb ed="#S" n="79"/>miseratio in nobis fit infusione gratiae operantis et
+            <lb ed="#S" n="80"/>cooperantis. Propter quod dicit glou. ad Corin.
+            <lb ed="#S" n="81"/>iii. super illo verbo. Non quod simus sufficientes
+            ali<lb ed="#S" n="82" break="no"/>quied ex nobis quasi ex nobis. quod gratia siue
+            chari<lb ed="#S" n="83" break="no"/>tas non datur secundum merita: sed facit omnia merita.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2252">
+            <lb ed="#S" n="84"/>¶ Secundo sic. quia omnis actus productiuus
+            ali<lb ed="#S" n="85" break="no"/>cuius finis debet esse proporcionatus illi fini.
+            <lb ed="#S" n="86"/>sed magis gratia proporcionata est merito quam
+            vo<lb ed="#S" n="87" break="no"/>luntas vel liberum arbitrium. ergo. etc. consequentia nota est
+            <lb ed="#S" n="88"/>et maior patet. quia proporcionantur dispositiones
+            fi<lb ed="#S" n="89" break="no"/>nibus ad quis. cum actus actiuorum sint in
+            pati<lb ed="#S" n="90" break="no"/>ente disposito. et minor patet. quia certum est quod
+            vi<lb ed="#S" n="91" break="no"/>ta aeterna excedat naturalia hominis nec ex se
+            <lb ed="#S" n="92"/>aliquam ad eam habent viam. via autem qua dominus
+            <lb ed="#S" n="93"/>eam disposuit est gratia faciens voluntatem
+            <lb ed="#S" n="94"/>bo nam in se et proficientem opere.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2278">
+            ¶ Secunda pars patet.
+            <lb ed="#S" n="95"/>quia quo ad susntam actus voluntas se habet
+            principa<lb ed="#S" n="96" break="no"/>liter post deum elicitiue. quia vt sic gratia est eius quasi
+            <lb ed="#S" n="97"/>cooperans in eliciendo. vnde et ipsa dicitur domina actus:
+            <lb ed="#S" n="98"/>et non gratia.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2290">
+            ¶ Correlarium. Ordo actionis
+            me<lb ed="#S" n="99" break="no"/>ritoriae a viatore talis est. Nam primum est gratia
+            <lb ed="#S" n="100"/>praeueniens et voluntatem faciens velle bene: et
+            iu<lb ed="#S" n="101" break="no"/>uans ad meritorie perficere. secundum voluntas ad
+            <lb ed="#S" n="102"/>iuta gratia actum bonum libere eliciens. et tertium.
+            fi<lb ed="#S" n="103" break="no"/>nale et formale deus acceptans productum
+            <lb ed="#S" n="104"/>actum ad praemium aeternum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2306">
+            ¶ Secundum correl.
+            <pb ed="#S" n="292-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quod gratia in productione actus meritorii non
+            <lb ed="#S" n="2"/>solum requiritur vt purgans voluntatem: nec
+            so<lb ed="#S" n="3" break="no"/>lum vt assistens libero arbitrio: nec solum
+            <lb ed="#S" n="4"/>vt cum ea liberum arbitrium possit facilius
+            pro<lb ed="#S" n="5" break="no"/>ducere actionem meritoriam: nec solum vt
+            si<lb ed="#S" n="6" break="no"/>gnum diuinae acceptationis: sed vt principaliter
+            fa<lb ed="#S" n="7" break="no"/>ciens meritoriam actionem. sicut dictum est in
+            au<lb ed="#S" n="8" break="no"/>ctoritatibus pro conclusione allegatis. et dx prima
+            <lb ed="#S" n="9"/>parte conclusionis. est enim principalis post dei
+            acce<lb ed="#S" n="10" break="no"/>ptationem causa meritoriae actionis. Unde
+            glo<lb ed="#S" n="11" break="no"/>sa super il lud de penitentia dis. ii. Charitas est
+            glo<lb ed="#S" n="12" break="no"/>riosa in perseuerantibus: victoriosa in
+            mariyri<lb ed="#S" n="13" break="no"/>bus: operosa in omnibus fidelibus. dicit quod ipsa sit
+            <lb ed="#S" n="14"/>effectiua bonorum operum. Et beatus Augu. in
+            <lb ed="#S" n="15"/>exhortationibus suis contra Iulianum. Pudi
+            <lb ed="#S" n="16"/>cicia nos pudicos facit. iusticia iustos.
+            pi<lb ed="#S" n="17" break="no"/>etas pios. et gratia deo et hominibus gratos facit.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2350">
+            <lb ed="#S" n="18"/>¶ Tertium correlarium. Idem effectus vno
+            mo<lb ed="#S" n="19" break="no"/>do fit principalius a gratia. scilicet inquantum est
+            prae<lb ed="#S" n="20" break="no"/>paratiuus ad finem: et alio modo a voluntate
+            <lb ed="#S" n="21"/>scilicet inquantum in se claudit propriam entitatem
+            <lb ed="#S" n="22"/>patet ex conclusione. Hoc de. iii. arti.
+            <lb ed="#S" n="23"/>Illis premissis
+            re<lb ed="#S" n="24" break="no"/>spondetur ad rationes principales.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2368">
+            ¶ Ad primam.
+            con<lb ed="#S" n="25" break="no"/>ceditur maior. et negetur minor: quod gratia non sit
+            ca<lb ed="#S" n="26" break="no"/>ritas. Ad magistrum dicentem: quod gratia praeueniens
+            <lb ed="#S" n="27"/>est fides cum dilecratione. Dicitur quod magister velit: quod
+            <lb ed="#S" n="28"/>cum datur gratia gratum faciens: faciens
+            volunta<lb ed="#S" n="29" break="no"/>tem bonam: datur qualitas bona praesupponens
+            fi<lb ed="#S" n="30" break="no"/>dem actualem vel habitualem: dans dilectionem
+            <lb ed="#S" n="31"/>actualem in potentibus vti ratione. actualem scilicet quae
+            <lb ed="#S" n="32"/>voluntas actu bene vult. vel habitualem: vt
+            <lb ed="#S" n="33"/>in infantibus. ita quod auctoritas non loquitur de
+            gra<lb ed="#S" n="34" break="no"/>tia quo ad id quod est: sed quo ad ea quae secum portat:
+            <lb ed="#S" n="35"/>cum infunditur. simil enim in fidelibus cum infunditur:
+            <lb ed="#S" n="36"/>fides datur et spes et dilectio qua bene volunt.
+            <lb ed="#S" n="37"/>fides et spes tanquam dispositiones praesuproposirae:
+            <lb ed="#S" n="38"/>si debeat esse gratia. et dilectio tanquam effectus
+            <lb ed="#S" n="39"/>ipsius gratiae quem simil tempore producit in sua infusione.
+            <lb ed="#S" n="40"/>Et tertius modus loquendi satis consuetus. Dici
+            <lb ed="#S" n="41"/>mus enim quod ira sit appetitus vindictae. et hoc est
+            <lb ed="#S" n="42"/>formaliter. Dicimus etiam quod sit ebulitio sangui
+            <lb ed="#S" n="43"/>uis circa oor. et hoc est causaliter. quia ex hoc
+            produ<lb ed="#S" n="44" break="no"/>citur ira. Dicimus insuper quod virtus sit bna
+            qua<lb ed="#S" n="45" break="no"/>litas mentis quae recte viuitur. vt dicit magister distin.
+            <lb ed="#S" n="46"/>xxvii. c. primo. Et dicimus quod sit bonus vsus
+            bo<lb ed="#S" n="47" break="no"/>norum quibus possemus male vti. vt dicit beatus
+            <lb ed="#S" n="48"/>Aug. primo retractationum. c. ix. et assumitur
+            <lb ed="#S" n="49"/>a magistro dis. xxvi. c. vlti. et hoc est effectiue.
+            <lb ed="#S" n="50"/>Ita in proposito. gratia est fides in dilectione.
+            <lb ed="#S" n="51"/>is est gratia cum infunditur secum ducit fidem
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>et agit dilectionem quo voluntas est aetu
+            bo<lb ed="#S" n="53" break="no"/>na.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2436">
+            ¶ Ad secundam probationem minoris: nego
+            <lb ed="#S" n="54"/>antecedens de vi sermonis: intelligendo ipsum quod
+            cha<lb ed="#S" n="55" break="no"/>ritas innititur gratiae. Ad beatum Augs.s dicentem
+            <lb ed="#S" n="56"/>quod charitas innititur gratiae: si de gratia increata
+            in<lb ed="#S" n="57" break="no"/>telligeretur: tunc non esset contra dicta. Si autem de
+            <lb ed="#S" n="58"/>creata: tunc est sensus beati Augst. quod prior sit
+            ra<lb ed="#S" n="59" break="no"/>tio gratiae quam charitatis. eo quod vt dictum est in
+            se<lb ed="#S" n="60" break="no"/>cundo articulo: gratia dicitur. eo quod ea anima deo est
+            <lb ed="#S" n="61"/>grata et accepta. et haec acceptatio prior est quam
+            ca<lb ed="#S" n="62" break="no"/>ritas creata vel eius actus. Dicitur igitur
+            chari<lb ed="#S" n="63" break="no"/>tas in suis actibus inniti gratiae id est acceptationi
+            <lb ed="#S" n="64"/>diuinae. Uel facilius. charitas id est opera
+            chari<lb ed="#S" n="65" break="no"/>tatis quibus diligimus deum et proxinm innititur ergo
+            <lb ed="#S" n="66"/>tiae id est acceptationi diuinae qua scilicet huiusmodi sunt deo
+            <lb ed="#S" n="67"/>chara et accepta. Tamen in re charitas est
+            gra<lb ed="#S" n="68" break="no"/>tia: et econtra. nec aliud vultbeatus
+            Augusti<lb ed="#S" n="69" break="no"/>nus.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2473">
+            ¶ Ad secundum principale quando dicitur sic. Sicut se
+            <lb ed="#S" n="70"/>habet esse spirituale ad operari spirituale: sic se
+            ha<lb ed="#S" n="71" break="no"/>bet principium essendi ad principium operandi.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2481">
+            <lb ed="#S" n="72"/>¶ Dtur primo. quod tam gratia quam charitas quia idem
+            <lb ed="#S" n="73"/>sunt est principium formale essendi spirituale. quia
+            <lb ed="#S" n="74"/>eis anima viuit spiritualiter tamquam forma infusa
+            <lb ed="#S" n="75"/>licet principium essendi spirituale subiectum sit ipsa
+            <lb ed="#S" n="76"/>met creatura rationalis spiritualiter viuens.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2494">
+            ¶
+            Secun<lb ed="#S" n="77" break="no"/>do dicitur. quod tam gratiae quam charitatis actus primus
+            <lb ed="#S" n="78"/>est reddere animam deo charam et gratam. sicut
+            <lb ed="#S" n="79"/>actus primus animae est reddere suppositum
+            vi<lb ed="#S" n="80" break="no"/>uum. vt habetur. ii. de anima.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2505">
+            ¶ Tertio dicitur. quod tam
+            gra<lb ed="#S" n="81" break="no"/>tiae quam charitatis quae idem est: operari
+            secun<lb ed="#S" n="82" break="no"/>dum est facere actus primos meritorios vitae
+            <lb ed="#S" n="83"/>aeternae. scilicet actuales vel habituales electio
+            <lb ed="#S" n="84"/>nes meritorias. et cooperando perficere illas.
+            <lb ed="#S" n="85"/>vt magister dicit distin. xxvi. c. i.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2518">
+            ¶
+            Quar<lb ed="#S" n="86" break="no"/>to. quod operari secundum gratiae vel charitatis est
+            sin<lb ed="#S" n="87" break="no"/>gularum virtutum operationes reddere viuas
+            <lb ed="#S" n="88"/>scilicet vitae aeternae meritorias. quae sine gratia
+            es<lb ed="#S" n="89" break="no"/>sent mortuae: etiam quantumlibet essent alias
+            <lb ed="#S" n="90"/>recrae. Exquo consequenter conceditur. quod stet opus
+            <lb ed="#S" n="91"/>esse rectum. et in nulla deficere circunstantia
+            <lb ed="#S" n="92"/>et tamen non esse viuum vita meritoria: vel
+            es<lb ed="#S" n="93" break="no"/>se mortuum. sic quod non mereatur aeternam vitam
+            <lb ed="#S" n="94"/>Patet. quia talis fuit dilectio dei super
+            om<lb ed="#S" n="95" break="no"/>nia in angelis ante infusionem gratiae gatum
+            <lb ed="#S" n="96"/>facientis. vel etiam in primis parentibus vsque
+            <lb ed="#S" n="97"/>ad peccatum exclusiue. habuerunt enim dilectio
+            <lb ed="#S" n="98"/>nem dei super omnia ex rectitudine naturali
+            <lb ed="#S" n="99"/>voluntatis ad deum: quae tamen non erat viua vita
+            <lb ed="#S" n="100"/>aeterna meritoria vitae eternae: vel mortua quam
+            <lb ed="#S" n="101"/>tum ad priuationem huius vitae: licet non
+            <lb ed="#S" n="102"/>erat mortua ex culpa: quia ea non
+            mereban<lb ed="#S" n="103" break="no"/>tur: eo quod nondum acceperunt vnde poterant
+            <lb ed="#S" n="104"/>proficere.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2562">
+            ¶ Per hoc ad formam rationis. transe
+            <pb ed="#S" n="293-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>at maior. quia sicut se habet ad operari. ita
+            <lb ed="#S" n="2"/>principium essendi ad principium operandi.
+            loquen<lb ed="#S" n="3" break="no"/>do de operari primo. scilicet quod est dare
+            forma<lb ed="#S" n="4" break="no"/>liter ipsum viuere spirituale. quia hoc dat
+            gra<lb ed="#S" n="5" break="no"/>tia vel charitas. Et in eodem sensu negetur
+            <lb ed="#S" n="6"/>minor. quod esse formale spirituale differat ab
+            o<lb ed="#S" n="7" break="no"/>perari primo spirituali. Charitas enim quae est
+            for<lb ed="#S" n="8" break="no"/>male esse spirituale: est etiam formale operari
+            pri<lb ed="#S" n="9" break="no"/>mum. quia est formaliter vita spiritualis. sicut anima
+            <lb ed="#S" n="10"/>quae est actus primus formalis: est vitale
+            es<lb ed="#S" n="11" break="no"/>se naturae: et vitale opari primum quo est vita
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2593">
+            <lb ed="#S" n="12"/>¶ Et si quaeratur. Si charitas vel gratia est
+            su<lb ed="#S" n="13" break="no"/>um operari formale primum respectu cuius
+            operan<lb ed="#S" n="14" break="no"/>tis et Potest dici quod respectu dei qui ea dat
+            <lb ed="#S" n="15"/>formaliter vitam spiritualem ipsi animae sicut
+            ani<lb ed="#S" n="16" break="no"/>ma est formalis actus primus respectu cuius
+            <lb ed="#S" n="17"/>respectu suarum causarum ea formaliter
+            viuifi<lb ed="#S" n="18" break="no"/>cantium corpus viuum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2612">
+            ¶ Sed loquendo de
+            <lb ed="#S" n="19"/>operari secundo. scilicet quod procedit ab esse primo.
+            ne<lb ed="#S" n="20" break="no"/>getur similitudo. quia esse viui differt a suo
+            ope<lb ed="#S" n="21" break="no"/>rari. tamen principium essendi est anima que
+            eti<lb ed="#S" n="22" break="no"/>am est principium operandi operationes vitales
+            <lb ed="#S" n="23"/>ita gratia est principium essendi. et differt tam ipsa
+            <lb ed="#S" n="24"/>quam esse spirituale animae a motu voluntatis qui est
+            <lb ed="#S" n="25"/>eius operari: cuius tamen ipsa est principium
+            ac<lb ed="#S" n="26" break="no"/>tiuum in esse meritorii. vt dictum est. Idem est
+            <lb ed="#S" n="27"/>principium essendi composito et operandi. scilicet sua
+            <lb ed="#S" n="28"/>forma in naturalibus: ita et in spiritualibus idem
+            <lb ed="#S" n="29"/>est principium essendi formale et producendi
+            ope<lb ed="#S" n="30" break="no"/>ra bona spiritualia. Et ad probationem dicitur: quod non
+            <lb ed="#S" n="31"/>oporteat quod semper sicut se habet causa ad causam:
+            <lb ed="#S" n="32"/>ita effectus ad effectum. nec econtra. nam
+            mul<lb ed="#S" n="33" break="no"/>tiplices effectus possunt esse ab eadem causa. vt
+            <lb ed="#S" n="34"/>ab anima vita compositi et operationes vitales.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2649">
+            <lb ed="#S" n="35"/>¶ Uel posset dici: quod non sit inconueniens quod idem
+            <lb ed="#S" n="36"/>sit causa et principium essendi spiritualiter et
+            ope<lb ed="#S" n="37" break="no"/>randi spiritualiter. vt gratia vel charitas tamen hoc est
+            <lb ed="#S" n="38"/>alio modo. quia essendi gratia est causa in
+            gene<lb ed="#S" n="39" break="no"/>re causae formalis: et agendi vel operandi in
+            <lb ed="#S" n="40"/>genere causae efficientis. Et non est
+            inconueni<lb ed="#S" n="41" break="no"/>ens quod eadem causa diuersorum effectuum sit
+            causa<lb ed="#S" n="42" break="no"/>diuerso modo causandi. et sic non habet se sic
+            <lb ed="#S" n="43"/>causa ad causam sicut effectus ad effectum
+            <lb ed="#S" n="44"/>quia causa est vna: quamuis effectus sint dium
+            <lb ed="#S" n="45"/>si.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2675">
+            ¶ Ad tertiam negetur minor. substantia enim
+            <lb ed="#S" n="46"/>propria tam gratiae quam charitatis est voluntas
+            <lb ed="#S" n="47"/>Et ad probationem dicitur. quod anima vocatur subiectum
+            <lb ed="#S" n="48"/>gratiae: inquantum reddit eam gratam deo quo ad se
+            <lb ed="#S" n="49"/>totam. quia simil cum ea scilicet gratia infunduntur omnes
+            <lb ed="#S" n="50"/>perfectiones theologicae. omnes partes animae
+            perficien<lb ed="#S" n="51" break="no"/>tes. ipsa tamen est radicaliter in voluntate. quia est
+            ca<lb ed="#S" n="52" break="no"/>ritas quae inquantum charitas dicitur esse in
+            volun<lb ed="#S" n="53" break="no"/>tate: eo quam dilectio a qua denominatur charitas:
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>est actus voluntatis. Et breuiter haec ratio apd
+            <lb ed="#S" n="55"/>me parum concludit: eo quod omnis potentia
+            principa<lb ed="#S" n="56" break="no"/>lis animae est ipsamet anima. Idem enim est
+            volun<lb ed="#S" n="57" break="no"/>tas animae: et ipsa anima loquendo de potentia
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2706">
+            <lb ed="#S" n="58"/>¶ Ad quartam quod tam charitatis quam gratiae actus
+            <lb ed="#S" n="59"/>primus qui est dare animam viuam spiritualiter est
+            con<lb ed="#S" n="60" break="no"/>tinuus. Sed secundus actus scilicet agere volitio
+            <lb ed="#S" n="61"/>ne actuali meritoria ille est interpolatus:
+            <lb ed="#S" n="62"/>et ille est gratiae sicut charitatis. vt magister dicit in litera
+            <lb ed="#S" n="63"/>quia gratia cooperans facit perficere. et operans velle
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2722">
+            <lb ed="#S" n="64"/>¶ Ad quintam. illa arguit quod non omnis virtus sit
+            <lb ed="#S" n="65"/>gratia. et hoc est pro dictis in primo articlio.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2729">
+            ¶ Ad
+            <lb ed="#S" n="66"/>confirmationem. quod diuersitas doenarum diuisiua
+            <lb ed="#S" n="67"/>rum non fundatur super diunsitate rerum: sed rationum
+            <lb ed="#S" n="68"/>aliter enim dicitur animal et aliter mobile a seipso secundum
+            con<lb ed="#S" n="69" break="no"/>trarios motus: quamuis idem sint. Uerum est tamen
+            <lb ed="#S" n="70"/>quod isti termini virtus et e raueta dfferent sicut magis
+            con<lb ed="#S" n="71" break="no"/>mune et minus commune. vt in prima conclusione dictum
+            <lb ed="#S" n="72"/>est. Et ergo non est mirum si aliae sint dffemrentiae diuisi
+            <lb ed="#S" n="73"/>uae generis vel superioris: et aliae inferioris.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2750">
+            ¶ Ad
+            <lb ed="#S" n="74"/>rationes factas contra secundum suppositum quo dicebatur:
+            <lb ed="#S" n="75"/>gratiam facere voluntatem bonam.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2757">
+            ¶ Ad primam qud
+            <lb ed="#S" n="76"/>voluntas primi hominis let esset bona essentialiter
+            <lb ed="#S" n="77"/>et bona iusticia originali ac multiplici gratia
+            gra<lb ed="#S" n="78" break="no"/>tis data. tamen non erat bona gratia gratum faciente
+            <lb ed="#S" n="79"/>neque ad meritoriae agendum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2768">
+            ¶ Ad secundam quod
+            <lb ed="#S" n="80"/>ex puris naturalibus voluntas non possit esse
+            <lb ed="#S" n="81"/>bona meritorie de lege communi. Et ad probationem
+            <lb ed="#S" n="82"/>quod quamuis antecedens esset verum: scilicet quod voluntas ex
+            pu<lb ed="#S" n="83" break="no"/>ris naturalibus posset deum super omnia diligere.
+            <lb ed="#S" n="84"/>non tamen hoc esset meritorie. quia ita fuit in Adam
+            <lb ed="#S" n="85"/>ante peccatum vel ab instanti creationis. immo ita
+            fu<lb ed="#S" n="86" break="no"/>it in omnibus aliis. scilicet angelis: vt prius dictum est: quod in
+            instan<lb ed="#S" n="87" break="no"/>ti primo suae creationis deum super omnia dilexerunt
+            <lb ed="#S" n="88"/>sed quia non ex gratia: non debebatur huic dilectioni
+            vi<lb ed="#S" n="89" break="no"/>ta aeterna: nec erat illius meritoria.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2792">
+            ¶ Ad
+            ter<lb ed="#S" n="90" break="no"/>tiam. quod quamuis voluntas ex puris naturalibus
+            <lb ed="#S" n="91"/>possit bonum velle et perficere: saltem in genere: quia
+            <lb ed="#S" n="92"/>ita potuit Adam in statu innocentiae: hoc
+            ta<lb ed="#S" n="93" break="no"/>men velle vel perficere non esset meritorium vitae
+            <lb ed="#S" n="94"/>aeternae. quia sine gratia.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2805">
+            ¶ Secundo. quod ex puris
+            natu<lb ed="#S" n="95" break="no"/>ralibus non potest bonum velle et perficere in natura
+            <lb ed="#S" n="96"/>lapsa: nisi speciali dono gratuito praeuenta. vt
+            fu<lb ed="#S" n="97" break="no"/>it dictum superius in quae. xx. primi de charitate. et
+            <lb ed="#S" n="98"/>ad philosophum. quod philosophus voluerit quod operationum domini
+            <lb ed="#S" n="99"/>sumus a principio vsque ad finem vitae ciuilis.
+            <lb ed="#S" n="100"/>quo ad facere et non facere. non tamen ad
+            facien<lb ed="#S" n="101" break="no"/>dum bonum nisi praeuenti gratia dei gratis data.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2823">
+            ¶ Ad
+            <lb ed="#S" n="102"/>secundam probationem. quod esset necessitata ad
+            ma<lb ed="#S" n="103" break="no"/>lum. Respondeo quod non habeo consequentis pro inconuenienti
+            <lb ed="#S" n="104"/>in genere sibi derelicta. quia sine gratia in natura
+            lap<lb ed="#S" n="105" break="no"/>sa in genere non potest vitare peccatum: verum est quod in
+            spe<lb ed="#S" n="106" break="no"/>cie et singularitur non sequatur. quia respectu cuiuslibet
+            <pb ed="#S" n="293-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>actus singularis mali potest facere et non
+            fa<lb ed="#S" n="2" break="no"/>r cere.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2846">
+            ¶ Ad confirmationem dicitur primo quod in
+            natu<lb ed="#S" n="3" break="no"/>ra lapsa propter fomitem et appetitum sensitiuum
+            <lb ed="#S" n="4"/>cui nata est voluntas se confirmare: pronior est
+            vo<lb ed="#S" n="5" break="no"/>luntas ad malum. scilicet ad delectationes inhone
+            <lb ed="#S" n="6"/>stas et ad fugam tristium sustinendorum: quam ad
+            bo<lb ed="#S" n="7" break="no"/>na. Iuxta illud Gen. eeri. Sensus et
+            cogita<lb ed="#S" n="8" break="no"/>tio humani cordis in malum prona sunt ab
+            a<lb ed="#S" n="9" break="no"/>dolescentia sua. Et haec est mens philosoph. ii. aethico.
+            <lb ed="#S" n="10"/>dicentis. Uoluptates nobis ex puero
+            connutri<lb ed="#S" n="11" break="no"/>untur: propter quod difficile est conterere hanc passi
+            <lb ed="#S" n="12"/>onem continuatam vitae.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2870">
+            ¶ Secundo dicitur: quod in
+            natu<lb ed="#S" n="13" break="no"/>ra integra quamuis ex parte naturae impellebatur:
+            <lb ed="#S" n="14"/>vel magis proprie agebatur siue incliabatur ad
+            <lb ed="#S" n="15"/>bonum. tamen quia libere voluntatis erat potuit se
+            <lb ed="#S" n="16"/>fectere a bono: ratione libertatis non bene vsae.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2881">
+            <lb ed="#S" n="17"/>¶ Terrio dicitur quod tam nunc quam tunc ex puris
+            natu<lb ed="#S" n="18" break="no"/>ralibus potest in malum. quia hoc non est difficile:
+            <lb ed="#S" n="19"/>cum facile sit deuiare a signo. sed non potest nunc:
+            <lb ed="#S" n="20"/>nec potuit tunc in bonum meritoriae vitae aeterne
+            <lb ed="#S" n="21"/>ex naturalibus. licet tunc potuerit in genere. quia hoc
+            <lb ed="#S" n="22"/>bonum excedit naturam hominis. et ergo ad illud non
+            <lb ed="#S" n="23"/>potest: nisi gratia gratum faciente quae eleuat hominem
+            <lb ed="#S" n="24"/>super naturalia: ad hoc quod anima sit grata deo
+            <lb ed="#S" n="25"/>et possit in opera deo accepta.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2903">
+            ¶ Ad formam
+            <lb ed="#S" n="26"/>conceditur maior in agentibus naturalibus. sed in
+            <lb ed="#S" n="27"/>agentibus liberis non oportet quod magis possint in
+            <lb ed="#S" n="28"/>conuenientia suae naturae quam disconuenientia:
+            pro<lb ed="#S" n="29" break="no"/>pter libertatem arbitrii: quae licet semper feratur in
+            ap<lb ed="#S" n="30" break="no"/>parens bonum: et sic conformiter agit suae nature in
+            <lb ed="#S" n="31"/>genere. tamen in specie propter libertatem aequaliter potest
+            <lb ed="#S" n="32"/>deficere sicut bene agere. nisi dei gratia praeueniatur
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2921">
+            <lb ed="#S" n="33"/>¶ Ad quartam rundet magister in litera disr. xxvi.¬.
+            <lb ed="#S" n="34"/>vi. dicens. quod illam auctoritatem dicat beatus Aug.
+            <lb ed="#S" n="35"/>quia fides non datur nisi volenti: non tamen praecedit
+            bo<lb ed="#S" n="36" break="no"/>na voluntas meritorie fidem.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2932">
+            ¶ Potest etiam
+            dici<lb ed="#S" n="37" break="no"/>quod non sit inconueniens quod concedatur quod voluntas
+            bo<lb ed="#S" n="38" break="no"/>na bonitate naturae vel ex dono gratuito dei
+            <lb ed="#S" n="39"/>praeparata ad fidem suscipiendam vel ad desideram
+            <lb ed="#S" n="40"/>das iustificationes dei praecedat fidem. sed
+            volun<lb ed="#S" n="41" break="no"/>tasbona simplicite scilicet meritoria vitae aeternae
+            prae<lb ed="#S" n="42" break="no"/>supposnit fidem et gratiam.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2949">
+            ¶ Per idem respondetur ad
+            con<lb ed="#S" n="43" break="no"/>firmationem quod bona cogitatio quae praecedit fidem
+            <lb ed="#S" n="44"/>non est meritoria vitae aeternae. sicut nec attritio
+            <lb ed="#S" n="45"/>in paenitente. sed est bona: gratuita praeuentione
+            dei<lb ed="#S" n="46" break="no"/>trahente voluntatem versus se: vt desideret
+            deside<lb ed="#S" n="47" break="no"/>rium iustificationum dei: quamuis nondum sit iusta.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2962">
+            <lb ed="#S" n="48"/>¶ Ad rationes factas cotraquaesitum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2967">
+            ¶ Ad id est quod
+            argu<lb ed="#S" n="49" break="no"/>it pro. i. conclusione tertim ar. verum est enim quod per
+            comparati<lb ed="#S" n="50" break="no"/>onem ad acceptationem dei gratia non est
+            princi<lb ed="#S" n="51" break="no"/>palis causa meriti. sed per comparationem ad
+            volun<lb ed="#S" n="52" break="no"/>tatem gratia est principalis causa meriti.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e2978">
+            ¶ Ad
+            se<lb ed="#S" n="53" break="no"/>cundam: conceditur maior quo ad substantiam actas.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>sed quo ad esse meritorium negetur maior et hcs
+            <lb ed="#S" n="55"/>parando gratiam ad voluntatem creatam. Ad
+            pro<lb ed="#S" n="56" break="no"/>bationem quando dicitur quod omne accidens sit instatum substantiae
+            <lb ed="#S" n="57"/>principaliter agentis. Ista potest concedi. et consequenter quod
+            <lb ed="#S" n="58"/>gratia infusa sit instratum ipsius dei: quo dirigit
+            vo<lb ed="#S" n="59" break="no"/>luntatem ad merendum. et sic voluntas in
+            ordi<lb ed="#S" n="60" break="no"/>ne ad mereri est posterior gratia. quia deus
+            faci<lb ed="#S" n="61" break="no"/>ens voluntatem mereri: per prius coniungitur gratiae quam
+            <lb ed="#S" n="62"/>voluntati: iuxta legem ordinatam. Sed tamen substantia
+            <lb ed="#S" n="63"/>actus est principalius: vt dictum est a
+            volun<lb ed="#S" n="64" break="no"/>tate quam a gratia. Sed quod sit actus meritorius hoc est
+            <lb ed="#S" n="65"/>principaliter a deo: quod facit deus cum gratia. bonitas
+            <lb ed="#S" n="66"/>enim meriti est supra voluntatem. et ergo a forma
+            <lb ed="#S" n="67"/>supra suam naturam hanc fieri necesse est.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3015">
+            ¶ Ad
+            <lb ed="#S" n="68"/>tertiam. quod gratia semper agit conformiter mandatis dei
+            <lb ed="#S" n="69"/>et ergo si deus contrario modo praeciperet quia inculesiat ad
+            <lb ed="#S" n="70"/>obedientiam successiue contrario modo inclinaret.
+            <lb ed="#S" n="71"/>Ad improbationem cum dicitur. quod tunc esset agens
+            ratio<lb ed="#S" n="72" break="no"/>nale. negetur consequentia. quia non cognoscit. sed
+            suppo<lb ed="#S" n="73" break="no"/>sita cognitione intellectus repraesentante legem
+            dei<lb ed="#S" n="74" break="no"/>vt illi obtem paret: voluntatem inclinat: sicut etiam
+            <lb ed="#S" n="75"/>virtus acquisita inclinat voluntatem
+            confor<lb ed="#S" n="76" break="no"/>miter rectae rationi. et non determinate ad vnum
+            <lb ed="#S" n="77"/>modum agendi: sed conformiter rationi. nec est ex hoc
+            <lb ed="#S" n="78"/>agens rationale. Et cum dicitur quod omnibus eodem modo
+            <lb ed="#S" n="79"/>se habentibus posse in opposita est proprium
+            <lb ed="#S" n="80"/>potentiae rationalis. dicitur quod hoc sit verum in his qui sunt
+            <lb ed="#S" n="81"/>libere voluntatis. non autem est sic de gratia: quia
+            vo<lb ed="#S" n="82" break="no"/>luntatem non habet. nec est voluntas: sed per fectio
+            <lb ed="#S" n="83"/>eius.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3052">
+            ¶ Secundo dici potest quod non omnia habent se
+            <lb ed="#S" n="84"/>eodem modo. cum dominus aliter et aliter
+            prae<lb ed="#S" n="85" break="no"/>cipit. Item posset dici de gratia sicut virtute quod prcnum
+            <lb ed="#S" n="86"/>eundem modum proportionis secmumper inclinat. scilicet
+            <lb ed="#S" n="87"/>vt ex amore conformiter agatur diuinae
+            volun<lb ed="#S" n="88" break="no"/>tati: sed quo ad actus producendos saepe aliter
+            <lb ed="#S" n="89"/>et aliter inclinat: secundum quod ratio dictat. alia et
+            <lb ed="#S" n="90"/>alia fore deo accepta.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3071">
+            ¶ Ad quartam. quod quia
+            <lb ed="#S" n="91"/>voluntas actum meritorium libere in se producit
+            <lb ed="#S" n="92"/>ideo principalius est actus meritorius a
+            volun<lb ed="#S" n="93" break="no"/>tate quam a gratia quo ad substiam actus. sed quo ad
+            <lb ed="#S" n="94"/>esse meriti vel quo ad attingere beatitudin
+            <lb ed="#S" n="95"/>nem principaliter est a deo acceptante eum ad illa
+            <lb ed="#S" n="96"/>mediante gratia. et ideo sic principalius est a gratia:
+            <lb ed="#S" n="97"/>quam a voluntate.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3089">
+            ¶ Ad confirmationem quod gratia
+            <lb ed="#S" n="98"/>post deum facit totum actum et quamlibet eius
+            par<lb ed="#S" n="99" break="no"/>tem in esse meritorii. quia vt dictum est ipsa est
+            in<lb ed="#S" n="100" break="no"/>strumentum quo mediante deus facit voluntatem
+            <lb ed="#S" n="101"/>meritorie agere: et vt sic nihil eius est
+            princi<lb ed="#S" n="102" break="no"/>paliter a voluntate. et negetur consequentia. ergo voluntas
+            <lb ed="#S" n="103"/>non possetactum suum tollere. quia substantia actus est
+            <lb ed="#S" n="104"/>ab ea principalius quam a gratia. et ablato actu non
+            <lb ed="#S" n="105"/>esset per eum meritum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3109">
+            ¶ Ad quintam. negetur consequentia
+            <lb ed="#S" n="106"/>quia gratia non est instructiua: sed fides. est
+            <pb ed="#S" n="294-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>tamen affectiua. quia disponit voluntatem
+            <lb ed="#S" n="2"/>Ad probationem consequentiae. quod quamuis gratia
+            determi<lb ed="#S" n="3" break="no"/>net voluntatem ad optimum respectu finis. non
+            <lb ed="#S" n="4"/>tamen determinat eam ad optimum respectu
+            <lb ed="#S" n="5"/>mediorum. quia hoc est opus prudentiae et consilii:
+            <lb ed="#S" n="6"/>et spectat ad intellectum eligere medium
+            apti<lb ed="#S" n="7" break="no"/>us propter deum ex gratia.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3133">
+            ¶ Ad sextam quod maior
+            <lb ed="#S" n="8"/>gratia caeteris paribus fortius inclinat. et cum
+            <lb ed="#S" n="9"/>infertur quod possit esse tanta quod eam immobilitaret
+            <lb ed="#S" n="10"/>in bonum. Dicitur quod ita erit in patria et hoc erit
+            <lb ed="#S" n="11"/>in augmentum libertatis. scilicet non posse flecti in
+            <lb ed="#S" n="12"/>malum. et ita erat in virgine maria post
+            con<lb ed="#S" n="13" break="no"/>ceptum saluatoris: quod non potuit ferri in malum
+            <lb ed="#S" n="14"/>erat tamen libera in facere et non facere iuxta illud
+            <lb ed="#S" n="15"/>quod iudicabat optimum. In hac autem vita
+            <lb ed="#S" n="16"/>communiter tanta non datur quim voluntas ex
+            mo<lb ed="#S" n="17" break="no"/>bilitate sua possit ferri in malum. Et cum
+            dici<lb ed="#S" n="18" break="no"/>tur quod tolleret meritum. Ditur quod hoc non oportet
+            <lb ed="#S" n="19"/>stante via. quia quamdiu est in via ex fide et ex spe
+            <lb ed="#S" n="20"/>et firmatione gratiae potest mereri. esto quod in
+            ma<lb ed="#S" n="21" break="no"/>tre domini fuerit necessitas ad bonum: tamen mansit
+            <lb ed="#S" n="22"/>status viae. et ergo merendi. non enim ex
+            pronita<lb ed="#S" n="23" break="no"/>te ad malum magis meretur homo: sed minus
+            <lb ed="#S" n="24"/>quia minus firmiter operatur bonum.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3172">
+            ¶ Ad
+            <lb ed="#S" n="25"/>septimam. negetur consequentia. et ad probationem
+            <lb ed="#S" n="26"/>ad mittitur casus. sed gratia non est causa illius
+            <lb ed="#S" n="27"/>erroris: nec ilse error meriti: nisi forte per
+            ac<lb ed="#S" n="28" break="no"/>cidens. sed gratia est causa meriti: eo quod
+            vo<lb ed="#S" n="29" break="no"/>luntatem detinet secundum dictamen conscientiae
+            <lb ed="#S" n="30"/>in bono quo meretur. quamuis error intersiter
+            <lb ed="#S" n="31"/>tamen ex illo non est principaliter: sed solum
+            <lb ed="#S" n="32"/>per accidens ratio merendi.
+          </p>
+          <p xml:id="mdiqss-a4c7ls-d1e3192">
+            ¶ Omnia quae
+            <lb ed="#S" n="33"/>adducta sunt pro <sic>partae</sic> opposita sunt
+            pro<lb ed="#S" n="34" break="no"/>dictipe Mec de que.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

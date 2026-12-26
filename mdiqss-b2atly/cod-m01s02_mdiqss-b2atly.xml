@@ -1,0 +1,1658 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Quaestio 5</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Quaestio 5</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="376-v"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2atly"><!-- l3q5 -->
+        <head xml:id="mdiqss-b2atly-Hd1e101">Quaestio 5</head>
+        <head xml:id="mdiqss-b2atly-Hd1e103" type="question-title">Utrum sicut nullis praecedentibus meritis patrum Verbum incarnatum est, sic ad Verbi incarnationem virgo mater in aliquo operata sit</head>
+        <p xml:id="mdiqss-b2atly-d1e106">
+          <lb ed="#S" n="59"/>QUinto
+          queri<lb ed="#S" n="60" break="no"/>tur circa dist. quarta. vtrum sicut
+          <lb ed="#S" n="61"/>nullis praecedentibus meritis patrum
+          ver<lb ed="#S" n="62" break="no"/>bum incarnatum est: sic ad verbi incarnationem
+          vir<lb ed="#S" n="63" break="no"/>go mater in aliquo operata sit? Quae quaestio
+          sup<lb ed="#S" n="64" break="no"/>ponit: quod nullis patrum praecedentibus meritis verbum
+          <lb ed="#S" n="65"/>dei est incarnatum. quod intelligas non de
+          caren<lb ed="#S" n="66" break="no"/>tia totalis meriti in patribus: sed quod nullum fuerit
+          <lb ed="#S" n="67"/>in eis meritum incarnationis
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e128">
+          ¶ Contra quod arguitur
+          <lb ed="#S" n="68"/>sic. Sacati patres meruerunt incarnationem verbi
+          <lb ed="#S" n="69"/>dei. ergo suppositum falsum. Consequentia nota est.
+          <lb ed="#S" n="70"/>antecedens probatur multiplitr. Primo per glo. super
+          <lb ed="#S" n="71"/>illud pass. Fiat misericordia tua domine super nos.
+          di<lb ed="#S" n="72" break="no"/>centem. quod ibi insinuetur desiderium prophetae do
+          in<lb ed="#S" n="73" break="no"/>carnatione: et meritum impletionis. ergo meruerunt
+          <lb ed="#S" n="74"/>patres vt impleretur.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e146">
+          ¶ Secundo. sancti patres ex
+          <lb ed="#S" n="75"/>pectabant iudicium dei patris de genere humano
+          <lb ed="#S" n="76"/>Sed partes expectantes in iudicio merentur sententiam
+          <lb ed="#S" n="77"/>igitur. Patet maior per illud prophetae Esa. xxvi
+          <lb ed="#S" n="78"/>In semita iudiciorum tuorum sustinuimus te.
+          <lb ed="#S" n="79"/>Minor nota est.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e160">
+          ¶ Tercio. qui meretur aliquid:
+          <lb ed="#S" n="80"/>meretur omne quod est necessarium ad illud. Sed
+          <lb ed="#S" n="81"/>sancti patres merebantur vitam aeternam: quae non pote
+          <lb ed="#S" n="82"/>rat haberi sine incarnatione verbi. ergo
+          mere<lb ed="#S" n="83" break="no"/>bantur verbi incarnationem.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e171">
+          ¶ Quarto. quia
+          di<lb ed="#S" n="84" break="no"/>cit glo. super illud pt. Propter miseriam inopumet
+          <lb ed="#S" n="85"/>gemitum pauperum: nunc exurgam dicit dominus. exur
+          <lb ed="#S" n="86"/>ga id est mittam filium: propter gemitum pauperum id s eorum
+          <lb ed="#S" n="87"/>qui pro malisgemunt: et pro peccatis conteruntur.
+          <lb ed="#S" n="88"/>ergo si propter gemitum digni sunt missione
+          fi<lb ed="#S" n="89" break="no"/>lii. videtur quod incarnatio verbi eorum meritis
+          fu<lb ed="#S" n="90" break="no"/>erit impetrata.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e189">
+          ¶ Quinto. qui meretur quod
+          <lb ed="#S" n="91"/>maius est meretur etiam quod minus est. Sed
+          pa<lb ed="#S" n="92" break="no"/>tres meruerunt suam beatitudinem: quae maior
+          <lb ed="#S" n="93"/>est quam incarnatio filii. cum huoi incarnatio
+          <lb ed="#S" n="94"/>filii sit facta propter illam. ergo meruerunt
+          eti<lb ed="#S" n="95" break="no"/>amfilii incarnationem
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e202">
+          ¶ Sexto. qui petit
+          pie<lb ed="#S" n="96" break="no"/>pure perseueranter et ad propriam salutem:
+          me<lb ed="#S" n="97" break="no"/>retur exaudiri. Sed sancti patres hoc modo pete
+          <lb ed="#S" n="98"/>bant incarnationem filii. ergo etc. Maior patet
+          <lb ed="#S" n="99"/>Matthaei. vii. et minor patet Esa. lxiium.
+          oran<lb ed="#S" n="100" break="no"/>te propheta. Utinam dirumperes celos et
+          de<lb ed="#S" n="101" break="no"/>scenderes.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e218">
+          ¶ Septimo. quia ecclesia cantat
+          <lb ed="#S" n="102"/>de beata virgine. quod meruit portare regem
+          omni<lb ed="#S" n="103" break="no"/>um. ergo ad minus eius meritis videtur
+          ver<lb ed="#S" n="104" break="no"/>bum incarnatum
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e227">
+          ¶
+          </p>
+        <p xml:id="mdiqss-b2atly-d1e230">
+          ¶ Deinde arguitur pro quesito ad
+          <pb ed="#S" n="377-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>virgo Maria ad verbi incarnationem aliquo
+          <lb ed="#S" n="2"/>modo operata sit. quod probatur auctoritate
+          Damasce<lb ed="#S" n="3" break="no"/>ni: dicentis. quod superuenit spiritus sanctus in eam secundum
+          <lb ed="#S" n="4"/>verbum quod dixerat ei angelus. purgans eam
+          <lb ed="#S" n="5"/>et potentiam deitatis verbi receptiuam praeparans
+          si<lb ed="#S" n="6" break="no"/>mul et generatiuam. ergo habuit potentiam
+          gene<lb ed="#S" n="7" break="no"/>ratiuam a spiritu sancto. ergo habuit se coactiue.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e252">
+          <lb ed="#S" n="8"/>¶ Secundo. quia vera mater operatur ad
+          generatio<lb ed="#S" n="9" break="no"/>nem filii. Sed virgo fuit vera mater christi. igitur.
+          Pa<lb ed="#S" n="10" break="no"/>tet maior. tum quia puerum conseruat in debitis
+          <lb ed="#S" n="11"/>qualitatibus. tum quia materiam administrat et
+          pu<lb ed="#S" n="12" break="no"/>rificat: vt dicit philosophus. xv. de animalibus. tum quia
+          <lb ed="#S" n="13"/>puero nutrimentum praestat: sine quo viuere non
+          <lb ed="#S" n="14"/>valeret ordine naturae. Minor nota est
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e270">
+          ¶
+          Ter<lb ed="#S" n="15" break="no"/>cio. quia cantat ecclesia. quod Maria eum
+          genu<lb ed="#S" n="16" break="no"/>it. Modo generare est agere: vt notum est.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e277">
+          ¶ Sed
+          <lb ed="#S" n="17"/>in contrarium et pro supposito est textus ad
+          Li<lb ed="#S" n="18" break="no"/>tum. iii. ca. dicens. Non ex operibus iusticiae quae
+          <lb ed="#S" n="19"/>fecimus nos: sed secundum suam misericordiam saluos
+          <lb ed="#S" n="20"/>nos fecit. ergo sine meritis praecedentibus
+          fu<lb ed="#S" n="21" break="no"/>it illa apparitio. illa autem non fuit nisi filii
+          in<lb ed="#S" n="22" break="no"/>carnatio. ergo filii incarnatio non fuit ex
+          me<lb ed="#S" n="23" break="no"/>ritis patrum.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e295">
+          ¶ Idem dicit glo. super illud
+          psal<lb ed="#S" n="24" break="no"/>mi. Respice in testamentum serui tui.
+          memen<lb ed="#S" n="25" break="no"/>to promissionis quia merita deficiunt. et loqui
+          <lb ed="#S" n="26"/>tur de promissione incarnationis. ergo videtur quod
+          <lb ed="#S" n="27"/>fuerit sine meritis.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e306">
+          ¶ Secundo. quia
+          incar<lb ed="#S" n="28" break="no"/>natio saluatoris est totius meriti
+          fundamen<lb ed="#S" n="29" break="no"/>tum. ergo patres non poterant eam mereri.
+          <lb ed="#S" n="30"/>Lenet consequentia. quia non videtur ex quo
+          <lb ed="#S" n="31"/>meruissent: cum omne meritum supponat eam.
+          <lb ed="#S" n="32"/>Antecedens patet. quia non est aliud nomen sub
+          <lb ed="#S" n="33"/>celo: datum hominibus: in quo oporteat nos
+          <lb ed="#S" n="34"/>saluos fieri Actuum quarto. Ergo nomen christi
+          <lb ed="#S" n="35"/>et incarnatio elus est fundamentum totius
+          <lb ed="#S" n="36"/>meriti ecclesiae.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e329">
+          ¶ Sed contra quaesitum est tex
+          <lb ed="#S" n="37"/>tus ad Galathas. iiii. vbi dicitur. Deus vel
+          <lb ed="#S" n="38"/>filius dei factus ex muliere. ergo mulier non
+          <lb ed="#S" n="39"/>fecit eum. sed spiritus sanctus eum formauit ex
+          <lb ed="#S" n="40"/>ea.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e340">
+          ¶ Secundo. quia glo. super illo verbo ad
+          Ro<lb ed="#S" n="41" break="no"/>manos primo. Qui factus est ei ex semine
+          <lb ed="#S" n="42"/>Dauid secundum carnem: dicit. quod apostolus dicat:
+          <lb ed="#S" n="43"/>factus. et non natus. Aliud est enim ex semine
+          <lb ed="#S" n="44"/>admixto sanguinis coagulo generare.
+          ali<lb ed="#S" n="45" break="no"/>ud non commixtione: sed dei virtute procreare.
+          <lb ed="#S" n="46"/>Possunt enim homines filios generare: sed
+          <lb ed="#S" n="47"/>non facere. ergo virgo mater se solam videtur
+          ha<lb ed="#S" n="48" break="no"/>buisse quasi administrans materiam. et non vt
+          <lb ed="#S" n="49"/>coagens.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e362">
+          ¶ Tercio. quia Damascenus
+          di<lb ed="#S" n="50" break="no"/>cit. quod copulauerit sibi de purissiiuis et
+          san<lb ed="#S" n="51" break="no"/>ctissimis virginis sanguinibus: non seminans
+          <lb ed="#S" n="52"/>sed per spiritum sanctum creans. Modo creatio in
+          <lb ed="#S" n="53"/>nullo debetur creaturae. quare nec virgini.
+        </p>
+        <p xml:id="mdiqss-b2atly-d1e373">
+          ¶ In
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>hac quaestione erunt tres articuli. Primus
+          <lb ed="#S" n="55"/>de supposito. Secundus de quaesito. Et
+          terci<lb ed="#S" n="56" break="no"/>us de multiplici dubio.
+        </p>
+        <div xml:id="mdiqss-b2atly-Dd1e384">
+          <head xml:id="mdiqss-b2atly-Hd1e386">Articulus 1</head>
+          <head xml:id="mdiqss-b2atly-Hd1e388" type="question-title">Utrum nullis praecedentibus meritis patrum Verbum Dei sit incarnatum</head>
+          <p xml:id="mdiqss-b2atly-d1e391">
+            <lb ed="#S" n="57"/>In primo itaque
+            ar<lb ed="#S" n="58" break="no"/>ticulo videndum est: an nullis praecedentibus
+            <lb ed="#S" n="59"/>meritis patrum verbum dei sit incarnatum: Ubi
+            <lb ed="#S" n="60"/>recolendum est primo quod in secundo libro
+            di<lb ed="#S" n="61" break="no"/>ctum est. questione. xviii. de merito congrui. et de
+            <lb ed="#S" n="62"/>merito condigni. quia de vtroque posset
+            intelli<lb ed="#S" n="63" break="no"/>gi. et quomodo quis possit mereri vitam
+            aeter<lb ed="#S" n="64" break="no"/>nam de condigno. et quomodo non. in quarto
+            arti<lb ed="#S" n="65" break="no"/>culo illius. quomodo etiam primam gratiam et quo
+            <lb ed="#S" n="66"/>modo non: in tercio articulo eiusdem: vbi de hoc
+            <lb ed="#S" n="67"/>multa sunt dicta.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e417">
+            ¶ Secundo est notandum. quod
+            <lb ed="#S" n="68"/>antiquitus in patribus adultis: modus
+            me<lb ed="#S" n="69" break="no"/>ritorie agendi videtur fuisse concessus isto modo.
+            <lb ed="#S" n="70"/>Primum processit quidam tractus ad intra quo
+            <lb ed="#S" n="71"/>deus ipsis inspirauit: vt viam quererent
+            sa<lb ed="#S" n="72" break="no"/>lutis. secundum illud Johannis. vi. Nemo potest
+            <lb ed="#S" n="73"/>venire ad me: nisi pater qui misit me
+            traxe<lb ed="#S" n="74" break="no"/>rit eum
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e435">
+            ¶ Secundo praeuentio voluntatis: qua se
+            <lb ed="#S" n="75"/>voluntas huic tractui elegit sponte
+            confor<lb ed="#S" n="76" break="no"/>mare. Inspirauit enim deus quid bonum
+            es<lb ed="#S" n="77" break="no"/>set. et cum voluntate produxit electionem eius.
+            <lb ed="#S" n="78"/>quod docuit esse bonum inspirando.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e447">
+            ¶ Tercio.
+            <lb ed="#S" n="79"/>debita diligentia de obtinendo ea quae
+            neces<lb ed="#S" n="80" break="no"/>saria sunt ad salutem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e454">
+            ¶ Quarto. sacrificium
+            pro<lb ed="#S" n="81" break="no"/>peccato originali cum infusione fidei de
+            futu<lb ed="#S" n="82" break="no"/>ro Messia siue redemptore: et aliis virtuti
+            <lb ed="#S" n="83"/>bus theologicis. Et hoc in gentibus vsque
+            <lb ed="#S" n="84"/>ad publicationem legis diuinae nouae. Sed in
+            <lb ed="#S" n="85"/>iudaeis vsque ad circumcisionem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e467">
+            ¶ His autem
+            <lb ed="#S" n="86"/>concessis: iste factus est haeres regni. et filius
+            <lb ed="#S" n="87"/>dei adoptiuus in primo instanti infusionis
+            ha<lb ed="#S" n="88" break="no"/>rum virtutum theologicarum. Non tamen ex
+            me<lb ed="#S" n="89" break="no"/>rito suo proprie: sicut etiam infans baptizatus
+            <lb ed="#S" n="90"/>filius est regni. non autem ex merito suo: sed ex
+            <lb ed="#S" n="91"/>merito christi tunc futuri: nunc iam nati et
+            passi<lb ed="#S" n="92" break="no"/>sedentis ad dexteram patris
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e485">
+            ¶ Forte dicetur quod iste
+            <lb ed="#S" n="93"/>meruerit primam gratiam de congruo cum illa
+            prae<lb ed="#S" n="94" break="no"/>uentione diuina: vt in dicto. iii. articulo.
+            quar<lb ed="#S" n="95" break="no"/>ta conclusione dictae. xviii. quaestionis est dictum.
+            <lb ed="#S" n="96"/>ergo etiam de congruo meretur regnum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e496">
+            ¶
+            Respon<lb ed="#S" n="97" break="no"/>detur. quod mihi videtur ssalua reuerentia melius
+            di<lb ed="#S" n="98" break="no"/>centium: et profundius haec intelligentium)
+            conse<lb ed="#S" n="99" break="no"/>quentiam non esse bonam. quauia ista dispositio ad
+            <lb ed="#S" n="100"/>sacrificium tunc: vel ad baptismum modo: vt detea
+            <lb ed="#S" n="101"/>tur peccatum originale sicut in cathecumino.
+            praece<lb ed="#S" n="102" break="no"/>dere potest infusionem gratiae: quam pro statu gratiae credi
+            <lb ed="#S" n="103"/>mus dari in baptismo. et in lege scripta in
+            circunci<lb ed="#S" n="104" break="no"/>sione. In lege vero naturae in oblatione sacrificii
+            <pb ed="#S" n="377-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>vel alicuius huiusmodi. quod fiebat in remedium
+            ori<lb ed="#S" n="2" break="no"/>ginalis peccati Modo ante gratiam disponendo
+            <lb ed="#S" n="3"/>se ad purificationem originalis: non meretur
+            re<lb ed="#S" n="4" break="no"/>gnum. cum sine charitate nullus placeat deo
+            <lb ed="#S" n="5"/>Et ergo istud mereri de congruo primae gratiae
+            <lb ed="#S" n="6"/>praesertim ante deletionem originalis: no est
+            ali<lb ed="#S" n="7" break="no"/>ud in adultis: quam tractum spiritus sancti pro
+            viri<lb ed="#S" n="8" break="no"/>bus imitari. et non ponere obicem. quin homo
+            <lb ed="#S" n="9"/>hoc impleat per quod ab originali liberatus
+            <lb ed="#S" n="10"/>gratiam dei acquirat. Cum autem hoc fiat saepe
+            ante<lb ed="#S" n="11" break="no"/>acceptionem sacramenti: non videtur quod mereatur per
+            <lb ed="#S" n="12"/>hoc vitam aeternam. quia est sine charitate.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e546">
+            <lb ed="#S" n="13"/>¶ Si dicatur. quod iste si disponendo se debite
+            <lb ed="#S" n="14"/>moreretur: praeuentus ante sacrificium vel baptismum
+            <lb ed="#S" n="15"/>ipse saluaretur. ergo statim cum incipit se
+            dispo<lb ed="#S" n="16" break="no"/>nere: habet gratiam
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e558">
+            ¶ Respondetur. quod exquo facit quod
+            <lb ed="#S" n="17"/>in seipso est: si moreretur: pie creditur quod baptizatus
+            <lb ed="#S" n="18"/>esset baptismo flaminis. Sed non sequitur quod
+            propte<lb ed="#S" n="19" break="no"/>rea tali necessitate non accidente circa
+            bap<lb ed="#S" n="20" break="no"/>tisma recipiat gratiam spiritu sancti: quae in lege noua in
+            <lb ed="#S" n="21"/>baptismo infunditur. cum sacramenta ipsa
+            effici<lb ed="#S" n="22" break="no"/>unt hoc quod figurant. vt in quarto dicetur
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e574">
+            ¶ Unde
+            <lb ed="#S" n="23"/>videor mihi. quod iste sit filius regni ex merito
+            <lb ed="#S" n="24"/>christi solo. et non ex suo. Nam quaeritur. Qando ipse meretur
+            <lb ed="#S" n="25"/>regnum: non ante instans infusionis gratiae. quia non est
+            <lb ed="#S" n="26"/>ante in charitate. Nec post. quia meritum quod
+            <lb ed="#S" n="27"/>sequetur: non facit eum filium regni in instanti
+            prae<lb ed="#S" n="28" break="no"/>cedente. Nec in ipso instanti infusionis meretur
+            <lb ed="#S" n="29"/>quia tunc primo habitum gratiae accipit. cuius esse
+            na<lb ed="#S" n="30" break="no"/>tura prius est quam eius mereri
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e594">
+            ¶ Unde videor
+            mi<lb ed="#S" n="31" break="no"/>hi. quod aptatio ad gratiam sacramenti sufficientur
+            prae<lb ed="#S" n="32" break="no"/>miata sit infusione gratiae. et sic etiam praemiatum sit
+            to<lb ed="#S" n="33" break="no"/>tum meritum congrui quod praecessit. Quod autem ei
+            <lb ed="#S" n="34"/>protunc si moreretur daretur ianua regni. hoc
+            vide<lb ed="#S" n="35" break="no"/>tur mihi esse non ex eius merito: sed ex merito
+            <lb ed="#S" n="36"/>christi: sicut etiam in infante baptizato
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e610">
+            ¶ Uerum est
+            <lb ed="#S" n="37"/>quod aliter posset dici. quod sicut de congruo meretur
+            pri<lb ed="#S" n="38" break="no"/>mam gratiam. ita etiam de congruo meretur regni
+            ia<lb ed="#S" n="39" break="no"/>nuam. ex quo de lege ordinata dei est. quod omnis
+            <lb ed="#S" n="40"/>qui est in gratia: sit filius regni: saltem secundum
+            praesen<lb ed="#S" n="41" break="no"/>tem iusticiam.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e623">
+            ¶ Quinto videor mihi. quod quis
+            ha<lb ed="#S" n="42" break="no"/>bita hac gratia prima: agendo secundum eam mereatur
+            vi<lb ed="#S" n="43" break="no"/>tam eternam.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e630">
+            ¶ Sexto. quod eius acceptatio ad
+            <lb ed="#S" n="44"/>vitam principaliter sit ex merito passionis christi.
+            <lb ed="#S" n="45"/>siue in praeuia infusione gratiae: siue in executio
+            <lb ed="#S" n="46"/>ne bonorum. Non enim est aliud nomen datum
+            <lb ed="#S" n="47"/>hominibus. in quo oportet nos saluos fieri.
+            <lb ed="#S" n="48"/>vt habetur Actuum quarto. Ex quo sequitur
+            ter<lb ed="#S" n="49" break="no"/>cium. quod omnis acceptatio ad vitam sit principali
+            <lb ed="#S" n="50"/>ter ex merito christi: quem dedit deus propicia
+            <lb ed="#S" n="51"/>torem pro peccatis nostris.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e651">
+            ¶ Nunc ergo venit
+            <lb ed="#S" n="52"/>difficultas vtrum patres sancti meruerint de
+            con<lb ed="#S" n="53" break="no"/>digno vel de congruo aduentum christi in
+            car<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>nem. Secundo etiam: vtrum christus homo aliquo
+            <lb ed="#S" n="55"/>modo meruerit suae naturae assumptionem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e663">
+            ¶
+            Qui<lb ed="#S" n="56" break="no"/>bus praemissis: est prima conclusio haec quod christus
+            <lb ed="#S" n="57"/>homo non meruit ante suae humanitatis
+            assum<lb ed="#S" n="58" break="no"/>ptionem: vt sua humanitas assumeretur
+            Pa<lb ed="#S" n="59" break="no"/>tet. quia de mente beati Augustini est. et
+            as<lb ed="#S" n="60" break="no"/>sumit magister in littera. quod nulla merita
+            il<lb ed="#S" n="61" break="no"/>lius hominis praecesserunt: vt filio dei in persona
+            <lb ed="#S" n="62"/>vniretur.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e681">
+            ¶ Et patet ratione. quia si meruit. vel
+            <lb ed="#S" n="63"/>meruit secundum quod deus. et hoc non. quia deo non
+            con<lb ed="#S" n="64" break="no"/>uenit mereri. vel secundum quod homo. et hoc non. quia
+            <lb ed="#S" n="65"/>ante assumptionem humanitatis non fuit homo.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e690">
+            <lb ed="#S" n="66"/>¶ Secunda conclusio. Nec antiqui patres
+            <lb ed="#S" n="67"/>meruerunt incarnationem verbi de condigno.
+            <lb ed="#S" n="68"/>Probatur sic. quia si sic: tunc eis fuisset facta
+            <lb ed="#S" n="69"/>iniuria: nisi verbum fuisset incarnatum. et sic
+            ver<lb ed="#S" n="70" break="no"/>bum fuisset obligatum incarnari. quod
+            fal<lb ed="#S" n="71" break="no"/>sum est. Et patet consequentia per
+            descriptio<lb ed="#S" n="72" break="no"/>nem meriti condigni. quia quod quis de
+            con<lb ed="#S" n="73" break="no"/>digno meruit: si ei non tribuatur: iniuria ei fit
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e710">
+            <lb ed="#S" n="74"/>¶ Secundo. quia omnes antiqui plus
+            fue<lb ed="#S" n="75" break="no"/>runt praemiati quam de condigno meruerunt. igitur
+            <lb ed="#S" n="76"/>Patet consequentia. Probatur antecedens. quia
+            <lb ed="#S" n="77"/>quanto plus meruerunt: tanto maiorem
+            gra<lb ed="#S" n="78" break="no"/>tiam et plura bona opera a domino receperunt. et ex
+            <lb ed="#S" n="79"/>consequenti ampliores erant dei debitores. Non
+            <lb ed="#S" n="80"/>crgo eis quicquam debebat deus. ergo plus
+            prae<lb ed="#S" n="81" break="no"/>miati fuerunt quammeruerunt
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e730">
+            ¶ Tercio. quia
+            nul<lb ed="#S" n="82" break="no"/>lorum determinatorum hominum purorum meritum
+            <lb ed="#S" n="83"/>extendit se de condigno ad exaltationem toti
+            <lb ed="#S" n="84"/>us naturae: et satisfactionem pro tota natura.
+            <lb ed="#S" n="85"/>Sed in christi incarnatione exaltata est
+            to<lb ed="#S" n="86" break="no"/>ta natura humana: et pro omni culpa totius
+            na<lb ed="#S" n="87" break="no"/>turae debita: exhibita satisfactione hoc de
+            con<lb ed="#S" n="88" break="no"/>digno non meruerunt patres. Consequentia
+            te<lb ed="#S" n="89" break="no"/>net. quia ipsi fuerunt vtique in determinato
+            nume<lb ed="#S" n="90" break="no"/>ro. Et patet maior. quia puri homines quicquid
+            pote<lb ed="#S" n="91" break="no"/>rant mereri saris exile fuit pro seipsis. Patet
+            mi<lb ed="#S" n="92" break="no"/>nor. quia natura humana tota exaltata est per
+            <lb ed="#S" n="93"/>hanc assumptionem in filium dei.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e760">
+            ¶ Secundo. pro omnibus
+            <lb ed="#S" n="94"/>omnium hominum criminibus est satisffactum quo ad
+            natu<lb ed="#S" n="95" break="no"/>ram humanam.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e767">
+            ¶ Quarto. quod est principium
+            meri<lb ed="#S" n="96" break="no"/>ti totius non potest ab aliquo mereri de condigno
+            <lb ed="#S" n="97"/>Modo incarnatio est principium omnis meriti. igitur.
+            <lb ed="#S" n="98"/>Maior nota est. Unde enim aut exqui mereretur hoc
+            <lb ed="#S" n="99"/>aliquis. Et minor est tercium praemissorum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e778">
+            ¶ Quinto
+            <lb ed="#S" n="100"/>quia quod est super omne meritum purorum hominum non
+            ha<lb ed="#S" n="101" break="no"/>bebatur ex condigno merito sanctorum patrum. sed
+            incar<lb ed="#S" n="102" break="no"/>natio verbi est super omne meritum purorum hominum.
+            <lb ed="#S" n="103"/>igitur. Maior nota est. et patet minor. quia omne
+            me<lb ed="#S" n="104" break="no"/>ritum purorum hominum solum ad aliqualem
+            participati<lb ed="#S" n="105" break="no"/>onem beatitudinis et deitatis in ipsis sufficienter
+            ter<lb ed="#S" n="106" break="no"/>minatur DMdo incarnatio est super illud. quia per isam
+            <pb ed="#S" n="378-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>plenitudo diuinitatis habitat in homine Chpriso
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e802">
+            <lb ed="#S" n="2"/>¶ Tercia conclusio. quod large loquendo de merito. scilicet
+            <lb ed="#S" n="3"/>prout vocatur animi praeparatio ad aliquid habendum
+            <lb ed="#S" n="4"/>vel etiam vt citius aliquid fiat. sic decongruo
+            san<lb ed="#S" n="5" break="no"/>cti patres meruerunt christi vel verbi dei incarnatio
+            <lb ed="#S" n="6"/>nem. Paet. quia ipsi deuotissimis mentibus christi
+            incar<lb ed="#S" n="7" break="no"/>nationem sedulo expectabant. In quorum persona
+            <lb ed="#S" n="8"/>dixit Esaias Esa. lxiiii. Utinam dirumpes
+            cae<lb ed="#S" n="9" break="no"/>los et descenderes. Et Moyses. Obsecro domine
+            <lb ed="#S" n="10"/>inquit Exo. iiii. mitte quem missurus es. et ita
+            in<lb ed="#S" n="11" break="no"/>aliis sacrae scripturae loeis.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e826">
+            ¶ Sed qudhoc solum
+            <lb ed="#S" n="12"/>de congruo meruerunt: patet. quia de condigno
+            nihil<lb ed="#S" n="13" break="no"/>meruerunt proprie: cum quanto fuerunt deuotio
+            <lb ed="#S" n="14"/>res: tanto deo maiores fuerant debitores.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e835">
+            <lb ed="#S" n="15"/>¶ Quarta conclusio. quod nec proprie de condigno
+            <lb ed="#S" n="16"/>meruerunt incarnationis beneficium: quo ad ipsum
+            <lb ed="#S" n="17"/>quod est in se. patet per rationes adductas ad
+            conclusi<lb ed="#S" n="18" break="no"/>onem secundam tum quia hoc est principerium meriti congrui.
+            <lb ed="#S" n="19"/>tum quia nulla congruitas ex parte humani
+            meri<lb ed="#S" n="20" break="no"/>ti est: vt tota diuinitas se infundat naturae
+            <lb ed="#S" n="21"/>humanae: nec etiam vt. pro infinitis hominibus per
+            <lb ed="#S" n="22"/>incarnationis et passionis mysterium deo
+            patri<lb ed="#S" n="23" break="no"/>satistiat. nec etiam quod homo in deum ascendat
+            <lb ed="#S" n="24"/>Hoc enim et quodlibet horum solum est liberalis
+            do<lb ed="#S" n="25" break="no"/>natio. et non ex parte meritoriae actionis. Hoc de
+            <lb ed="#S" n="26"/>primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2atly-Dd1e865">
+          <head xml:id="mdiqss-b2atly-Hd1e867">Articulus 2</head>
+          <head xml:id="mdiqss-b2atly-Hd1e869" type="question-title">Utrum ad incarnationem Verbi Dei Virgo Mater aliquo modo operata sit</head>
+          <p xml:id="mdiqss-b2atly-d1e872">
+            <lb ed="#S" n="27"/>In secundo
+            arti<lb ed="#S" n="28" break="no"/>cuio videndum est. vtrum ad incarnationem
+            <lb ed="#S" n="29"/>verbi dei virgo mater aliquo modo operata
+            <lb ed="#S" n="30"/>sit?
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e883">
+            ¶ Pro quo primo notandum est. quod secundum philosophum
+            <lb ed="#S" n="31"/>in. xv de animali bus. In generatione
+            commu<lb ed="#S" n="32" break="no"/>ni seu consueta animalis per propagationem
+            <lb ed="#S" n="33"/>seminis concurrit aliquid vt materia. scilicet
+            san<lb ed="#S" n="34" break="no"/>guis maternus. Secundo aliquid per modum
+            <lb ed="#S" n="35"/>agentis. scilicet semen paternum. Aliquid per modum
+            <lb ed="#S" n="36"/>recipientis siue locantis. sclcet maternus vterus. Ixem
+            <lb ed="#S" n="37"/>concurrit aliquid per modum custodientis semina
+            rece<lb ed="#S" n="38" break="no"/>pta. scilicet in debita iua qualitate et debita locatione
+            <lb ed="#S" n="39"/>Concurrit aliquid per modum nutrientis faetum et ad
+            <lb ed="#S" n="40"/>agentis. scilicet sanguis purus maternus.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e907">
+            ¶ Unde non
+            <lb ed="#S" n="41"/>sunt phlebotomisandae mulieres postquam
+            conce<lb ed="#S" n="42" break="no"/>perunt in primis quattuor mensibus. ne humidum
+            <lb ed="#S" n="43"/>materiale formationi faetus subtrahatur. Nec pus
+            <lb ed="#S" n="44"/>septimum mensem. quia tunc faetus est magnus
+            <lb ed="#S" n="45"/>et plurimo indigens nutrimento. et ergo pbleboto
+            <lb ed="#S" n="46"/>mia posset faetui esse nociua. Unde Hyppocras
+            <lb ed="#S" n="47"/>quarto Amprhorismorum dicit In principio
+            prae<lb ed="#S" n="48" break="no"/>gnantes purgare sic conuenit. a quarto mense vsque
+            <lb ed="#S" n="49"/>ad septimum mensem. minus vero has. Mino
+            <lb ed="#S" n="50"/>ra vero et seniora vereri oportet.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e932">
+            ¶ Secundo est
+            notan<lb ed="#S" n="51" break="no"/>dum. quod in recipiendo et custodiendo ac locando
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>semina. et in ministrando et praeparando matert
+            <lb ed="#S" n="53"/>am ex qua haec augentur: sunt matris. vt philosophus
+            <lb ed="#S" n="54"/>vult in loco praedicto. Similiter exhibendo
+            ma<lb ed="#S" n="55" break="no"/>teriam de qua faetus in vtero nutriatur. quia
+            si<lb ed="#S" n="56" break="no"/>cut materiam primam exhibet: de qua corpus
+            for<lb ed="#S" n="57" break="no"/>matur. ita animato exhibet vnde nutriatur
+            vs<lb ed="#S" n="58" break="no"/>que ad debitam maturitatem faetus: quae erit
+            <lb ed="#S" n="59"/>tempore natiuitatis.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e956">
+            ¶ Exhis tercio apparet
+            <lb ed="#S" n="60"/>quod in generatione communi seu consueta hominis
+            <lb ed="#S" n="61"/>mater multipliciter se habeat actiue. Primo
+            <lb ed="#S" n="62"/>enim agit praeparando materiam de qua puer
+            for<lb ed="#S" n="63" break="no"/>mabitur. Non enim ex qualibet materia potest:
+            <lb ed="#S" n="64"/>sed ex sanguine materno: quem mater actiue
+            <lb ed="#S" n="65"/>in se producit ex nutrimento per virtutem suam
+            <lb ed="#S" n="66"/>vegetatiuam
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e974">
+            ¶ Secundo locat semina patris
+            <lb ed="#S" n="67"/>et proprium in vtero clauso. Et sine dubio istud
+            <lb ed="#S" n="68"/>locare est agere. vel non sine agere matris.
+            re<lb ed="#S" n="69" break="no"/>cepto enim semine claudit se maternus vterus
+            <lb ed="#S" n="70"/>quae clausura fit ab anima matris
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e985">
+            ¶ Tercio
+            <lb ed="#S" n="71"/>locatam materiam debita virtute pro
+            formati<lb ed="#S" n="72" break="no"/>one perueri: complexione propria seruat et
+            cu<lb ed="#S" n="73" break="no"/>stodit. Hoc autem est agere.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e994">
+            ¶ Quarto
+            nutri<lb ed="#S" n="74" break="no"/>mentum pueri decoquit. digerendo cibum sus
+            <lb ed="#S" n="75"/>ceptum et sanguinem aptum ad faetum
+            nutri<lb ed="#S" n="76" break="no"/>endum transmittendo. haec omnia sunt manifesta
+            <lb ed="#S" n="77"/>in generatione hominis in communi seu consueta
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1005">
+            <lb ed="#S" n="78"/>¶ Quarto est notandum. quod seminis paterni est
+            orga<lb ed="#S" n="79" break="no"/>nizare. semen maternum disponere. et
+            qualita<lb ed="#S" n="80" break="no"/>tes complexionales singulis menbris
+            indu<lb ed="#S" n="81" break="no"/>cere. et augere vsque ad animae introductionem
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1017">
+            <lb ed="#S" n="82"/>¶ Post introductionem animae. haec facit anima. scilicet
+            nu<lb ed="#S" n="83" break="no"/>trit faetum: et auget eum. et decoquendo membra soli
+            <lb ed="#S" n="84"/>dat: et maturat: vsque ad maturitatem partus
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1026">
+            <lb ed="#S" n="85"/>¶ Quinto est notandum. quod in incarnatione verbi
+            si<lb ed="#S" n="86" break="no"/>mul instantanee formata est caro. et anima
+            in<lb ed="#S" n="87" break="no"/>fusa et simul assumpta. proutboc it magister di. ii.
+            <lb ed="#S" n="88"/>ca. iii. Non enim est ibi sicut in caeteris
+            genera<lb ed="#S" n="89" break="no"/>tionibus puerorum communi modo genitorum. In quibus
+            <lb ed="#S" n="90"/>faetus animatur si sit masculus circa sextam se
+            <lb ed="#S" n="91"/>ptimanam: corpore ante concepto. et in vtero
+            <lb ed="#S" n="92"/>existente in continua praeparatione ad
+            susce<lb ed="#S" n="93" break="no"/>patonem animae.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1048">
+            ¶ Non sic est factum in
+            incarnati<lb ed="#S" n="94" break="no"/>one verbi: sed subito corpus totum
+            organisa<lb ed="#S" n="95" break="no"/>tum: et simul anima infusa: et vtraque natura a
+            sup<lb ed="#S" n="96" break="no"/>posito verbi coassumpta est.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1057">
+            ¶ Unde Augusti. libro
+            <lb ed="#S" n="97"/>de fide ad Petrum. ca silic. Firmissime tene et nut
+            <lb ed="#S" n="98"/>latenus dubites: non carnem christi sine
+            di<lb ed="#S" n="99" break="no"/>uinitate conceptam in vtero virginis:
+            prius<lb ed="#S" n="100" break="no"/>quam susciperetur a verbo. sed ipsum verbum domini
+            <lb ed="#S" n="101"/>suae carnis acceptione conceptum: ipsamque
+            <lb ed="#S" n="102"/>carnem verbi incarnatione conceptam. Haec
+            <lb ed="#S" n="103"/>Aug.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1075">
+            ¶ Modo ex hoc sequitur. quod exquo
+            car<lb ed="#S" n="104" break="no"/>nem concepit verbi incarnatione. et non accepit
+            <pb ed="#S" n="378-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>carnem anted animam. cum eam acceperit mediante anima.
+            <lb ed="#S" n="2"/>vt dicit magister ca. v. in dicta dist. Sequitur
+            ita<lb ed="#S" n="3" break="no"/>que: quod simul caro sit concepta et assumpta per
+            <lb ed="#S" n="4"/>verbum et animata. Et cum creatio animae
+            neces<lb ed="#S" n="5" break="no"/>sario sit instantanea: sequitur quod haec omnia in
+            eo<lb ed="#S" n="6" break="no"/>dem instanti fuerint acta. scilicet earo formata. anima
+            <lb ed="#S" n="7"/>sibi infusa. et vtraque a verbo suppositata: verbum
+            <lb ed="#S" n="8"/>etiam incarnatum
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1101">
+            ¶ Quibus praemissis:
+            dimis<lb ed="#S" n="9" break="no"/>sis diuersis modis dicendi doctorum de hac
+            <lb ed="#S" n="10"/>materia: est prima conclusio haec. Maria non est
+            <lb ed="#S" n="11"/>minus. vere mater christi hominis: quam
+            quaecum<lb ed="#S" n="12" break="no"/>que mater naturalis sui filii quem genuit.
+            Pro<lb ed="#S" n="13" break="no"/>batur sic. quia non minus aegit Maria ad
+            ge<lb ed="#S" n="14" break="no"/>nerationem sui filii: quam quaecumque mater
+            natura<lb ed="#S" n="15" break="no"/>lis ad generationem sui. Sed manifestum est. quod
+            <lb ed="#S" n="16"/>ex hoc aliqua mater dicitur sui filii mater. quia
+            a<lb ed="#S" n="17" break="no"/>git ea quae sunt matris ad eius generationem.
+            <lb ed="#S" n="18"/>ergo etiam Maria debet vere dici mater christi.
+            <lb ed="#S" n="19"/>Tenet consequentia. et patet maior. quia spiritus sanctus
+            <lb ed="#S" n="20"/>non videtur aliud fecisse quantum ad
+            generati<lb ed="#S" n="21" break="no"/>onem corporis pro generatione illius hominis
+            subi<lb ed="#S" n="22" break="no"/>to et sine successione: quam illud quod facit semen
+            <lb ed="#S" n="23"/>patris infusum successiue Et ergo omnia illa quae
+            <lb ed="#S" n="24"/>facit mater in generatione communi: fecit virgo
+            <lb ed="#S" n="25"/>Maria in generatione christi. Non enim suppleuit
+            <lb ed="#S" n="26"/>spiritus sanctus vicem matris. quia sic non vere fuisset
+            fili<lb ed="#S" n="27" break="no"/>us hominis. nec pater nec mater ad eius erg enerationem
+            <lb ed="#S" n="28"/>concurrisset.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1148">
+            ¶ Confirmatur sic. quia aliquo modo magio
+            <lb ed="#S" n="29"/>vere est beata virgo mater christi: quam caeterae matres
+            suo<lb ed="#S" n="30" break="no"/>rum filiorum. ergo conclusio est vera. Consequentia
+            te<lb ed="#S" n="31" break="no"/>net. Et antecedens pro prima parte patet. quia si esset (vt
+            <lb ed="#S" n="32"/>dicunt medicis quod vtrumque requireretur semen: tam
+            <lb ed="#S" n="33"/>patris quammtris in generatione faetus: tunc caeterorum
+            fi<lb ed="#S" n="34" break="no"/>liorum matres: suorum filiorum corpora non
+            administra<lb ed="#S" n="35" break="no"/>rent tota: sed tantum partim. et partim patres.
+            <lb ed="#S" n="36"/>Uirgo autem benedicta totam materiam
+            cor<lb ed="#S" n="37" break="no"/>poris christi ministrauit: cum factus sit de
+            puris<lb ed="#S" n="38" break="no"/>simis eius sanguibus: vt Damascenus
+            di<lb ed="#S" n="39" break="no"/>cit. et communiter est concessum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1174">
+            ¶ Sed dato quod non
+            <lb ed="#S" n="40"/>sit sic. sed quod semper solum semen matris intret
+            sub<lb ed="#S" n="41" break="no"/>stantiam pueri: vt volunt philosophi. adbuc ad
+            mi<lb ed="#S" n="42" break="no"/>nus in formatione corporis admiscetur semini
+            ma<lb ed="#S" n="43" break="no"/>terno semen ptris: sicut agens passo. vnde media
+            <lb ed="#S" n="44"/>te concurrit ad minus alius homo. Non sic
+            <lb ed="#S" n="45"/>erat in generatione christi. quia sola ex parte hominis
+            <lb ed="#S" n="46"/>concurrebat virgo mater. Unde verius et
+            puri<lb ed="#S" n="47" break="no"/>us eius fuit filius quam aliarum et communium
+            ma<lb ed="#S" n="48" break="no"/>trum est suus filius.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1196">
+            ¶ Secunda conclusio.
+            Ui<lb ed="#S" n="49" break="no"/>deor mihi vere. quod beata virgo non aegerit alia
+            spe<lb ed="#S" n="50" break="no"/>cie actionis ad generationem sui filii: quod caeterae
+            <lb ed="#S" n="51"/>matres faciunt ad generationem suorum filiorum
+            <lb ed="#S" n="52"/>Probatur sic. quia quicquid est viri: suppleuit
+            spiritussan<lb ed="#S" n="53" break="no"/>ctus. erg conclusio est vera. Consequentia nota est da
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>si omne quod ad semen viri pertinet: spiritus sanctus
+            <lb ed="#S" n="55"/>adimpleuit. tunc aegit praecise santavirgo sicut alie
+            <lb ed="#S" n="56"/>matres agunt. Et antecedens patet Lu. i. inquarente
+            vir<lb ed="#S" n="57" break="no"/>gine quomodo fieret sine cognitione viri? Respondit
+            <lb ed="#S" n="58"/>angelus. Spiritus sanctus superueniet inte etc.
+            vbi<lb ed="#S" n="59" break="no"/>innuit. quod id quod inaliis facit consortium
+            vi<lb ed="#S" n="60" break="no"/>ri: hoc in ea fieret artificio spiritus sancti.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1227">
+            ¶
+            Secun<lb ed="#S" n="61" break="no"/>do. quia ad quid spiritus sanctus aliquid quod patris
+            <lb ed="#S" n="62"/>esset: non per se immediate fecisset. et omne quod
+            <lb ed="#S" n="63"/>matris erat virgini reliquisset: nisi vt loco
+            pa<lb ed="#S" n="64" break="no"/>tris filius dei esset homo a deo factus. et loco
+            <lb ed="#S" n="65"/>matris esset homo ex virgine genitus.
+            Pa<lb ed="#S" n="66" break="no"/>tet quod sic congruebat. ergo conclusio est vera
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1243">
+            ¶ Ter
+            <lb ed="#S" n="67"/>cia conclusio. Nulla matr habet se actiue ad
+            or<lb ed="#S" n="68" break="no"/>ganizationem et formationem membrorum:
+            prin<lb ed="#S" n="69" break="no"/>cipalium et minus principalium: seu etiam
+            quan<lb ed="#S" n="70" break="no"/>tum ad faetus coagulationem. Probatur. quia
+            <lb ed="#S" n="71"/>si mater ad istas actiones concurreret: vel
+            con<lb ed="#S" n="72" break="no"/>curreret eadem actione qua semen patris.
+            <lb ed="#S" n="73"/>Et hoc non. quia tunc mulier posset generare sine
+            <lb ed="#S" n="74"/>coniunctione viri. Falsitas patet secundum communemcursum. Patet
+            <lb ed="#S" n="75"/>consequentia. quia tali actione ageret semen mater
+            <lb ed="#S" n="76"/>num: quali ageret semen viri. <sic>aergo</sic> mater posset
+            <lb ed="#S" n="77"/>administrare agens. Et certum est quod habeat in
+            <lb ed="#S" n="78"/>se passum. quid ergo plus requireretur?
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1274">
+            ¶ Ul
+            <lb ed="#S" n="79"/>ageret alia actione quam semen patris. et si sic:
+            <lb ed="#S" n="80"/>mmpediret actionem seminis patris. quia hoc
+            <lb ed="#S" n="81"/>vno modo formaret: et semen matris alio
+            <lb ed="#S" n="82"/>modo. Ista est de mente philosophi. xv. de
+            anima<lb ed="#S" n="83" break="no"/>libus. Et est satis manifesta. quia ratio
+            a<lb ed="#S" n="84" break="no"/>pud considerantem debite concludere videtur.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1291">
+            <lb ed="#S" n="85"/>¶ Contra dicunt alii. quia saetus saepe in
+            or<lb ed="#S" n="86" break="no"/>ganis plus matri assimilatu quam patri. ergo
+            vi<lb ed="#S" n="87" break="no"/>detur quod plus aegerit: vel quod coaegerit ad
+            organi<lb ed="#S" n="88" break="no"/>zationem. Lenet consequentia. quia vnde alis
+            veni<lb ed="#S" n="89" break="no"/>ret in puero maior similitudo matris: Respondetur
+            <lb ed="#S" n="90"/>negando consequentiam. quia talis maior similitudo
+            <lb ed="#S" n="91"/>potest <sic>deuenirae</sic> ex parte passi. si enim semen maternum
+            <lb ed="#S" n="92"/>a singulis menbris matris principalibus abscindit
+            <lb ed="#S" n="93"/>videtur quod non sit mirum: quod faetus matre
+            mini<lb ed="#S" n="94" break="no"/>stranti materiam: magis assimiletur. Qua
+            <lb ed="#S" n="95"/>lia enim fuerint semina: tales
+            proportiona<lb ed="#S" n="96" break="no"/>biliter ipsis inducuntur figurae et
+            organiza<lb ed="#S" n="97" break="no"/>tiones. saepe et colores. vt sicut sol dissoluit
+            cae<lb ed="#S" n="98" break="no"/>ram: et indurat lutum. quia actus
+            actiuo<lb ed="#S" n="99" break="no"/>rum sunain patiente praedisposito. et ergo ad
+            <lb ed="#S" n="100"/>modum passi saepe figurantur et disponuntur
+            <lb ed="#S" n="101"/>effectus.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1333">
+            ¶ Confert etiam quod imaginatio
+            pa<lb ed="#S" n="102" break="no"/>rentum saepe figuram siue lineamenta
+            pre<lb ed="#S" n="103" break="no"/>bet genito. Modo pater in generatione
+            <lb ed="#S" n="104"/>videtur principaliter tunc imaginari:
+            sal<lb ed="#S" n="105" break="no"/>tem saepe circa figuram et faciem mulieris:
+            <lb ed="#S" n="106"/>de qua quidem generat. vnde et fetui eius
+            <pb ed="#S" n="379-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>figuram et speciem ingerit et praestat.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1353">
+            ¶ Quarta
+            con<lb ed="#S" n="2" break="no"/>clusio. Uirgo Maria nihil coaegit spiritui
+            <lb ed="#S" n="3"/>sancto quo ad faetus coagulationem: vel
+            mem<lb ed="#S" n="4" break="no"/>brorum organizationem. Patet. quia non aegit
+            <lb ed="#S" n="5"/>alia specie actionis: quam aliae matres ad suorum
+            <lb ed="#S" n="6"/>filiorum generationem Sed alie matres ad
+            ta<lb ed="#S" n="7" break="no"/>lia non agunt. ergo conclusio vera. Consequentia
+            no<lb ed="#S" n="8" break="no"/>ta est et maior est conclusio secunda. et minor conclusio
+            <lb ed="#S" n="9"/>tercia.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1373">
+            ¶ Sed diceres. quod Damascenus dicit.
+            <lb ed="#S" n="10"/>quod spiritus sanctus praestitit matri vim generatiuam. ergo
+            vi<lb ed="#S" n="11" break="no"/>detur quod velit. quod vim acceperit actiuam talis
+            actio<lb ed="#S" n="12" break="no"/>nis: qualem habent aliae matres ex semine.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1382">
+            ¶ Ad
+            <lb ed="#S" n="13"/>hoc respondetur. quod haec non fuerit mens Damasceni
+            <lb ed="#S" n="14"/>quia talem vim frustra dedisset spiritus sanctus
+            vir<lb ed="#S" n="15" break="no"/>gini. Tum quia illa virtus ad matrem non spectat.
+            <lb ed="#S" n="16"/>Cum quia subito corpus dominicum ipse
+            for<lb ed="#S" n="17" break="no"/>mauerat perfectum in omnibus lineamentis
+            <lb ed="#S" n="18"/>suis: qualiter non agit virtus creaturae. quod
+            er<lb ed="#S" n="19" break="no"/>go postea virtus formatiua membrorum
+            fe<lb ed="#S" n="20" break="no"/>cisset matri: cum per spiritum sanctum formatio
+            fue<lb ed="#S" n="21" break="no"/>rat adimpleta.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1404">
+            ¶ Sed sciendum est. quod virtus
+            <lb ed="#S" n="22"/>generatiua recepta in matre: vna cum
+            natu<lb ed="#S" n="23" break="no"/>ra vniuersali et particulari ipsius matris
+            ma<lb ed="#S" n="24" break="no"/>millas ingrossat. et ad lactis generationem
+            con<lb ed="#S" n="25" break="no"/>fortando calorem naturalem coadunat. et
+            <lb ed="#S" n="26"/>expellit superfluum sanguinem pro nutritione
+            fae<lb ed="#S" n="27" break="no"/>tus disconuenientem. et plurima alia facit: quae
+            <lb ed="#S" n="28"/>matri conueniunt pro sui faetus maturatione: et
+            conse<lb ed="#S" n="29" break="no"/>quenti nutritione. Et haec sicut spiritus sanctus corpus
+            <lb ed="#S" n="30"/>dominicum ex purissimis sanguinibus virginis
+            for<lb ed="#S" n="31" break="no"/>mauerat: ita consequenter hanc virtutem
+            generati<lb ed="#S" n="32" break="no"/>uam scilicet vt lac generaretur in mamillis virgineis. et
+            <lb ed="#S" n="33"/>alia quae ad matrem pertinent filium concipientem
+            operan<lb ed="#S" n="34" break="no"/>te semine viri: virgini etiam ministrabat. Et hoc
+            <lb ed="#S" n="35"/>vult Damascenus vt credo: non quod dederat
+            <lb ed="#S" n="36"/>matri illud quod est proprium patris: loco cuius erat
+            <lb ed="#S" n="37"/>spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1442">
+            ¶ Quinta conclusio. Recte sic
+            coopera<lb ed="#S" n="38" break="no"/>ta est virgo Maria spiritui sancto in generatione sui
+            fi<lb ed="#S" n="39" break="no"/>lii: sicut aliae matres semini paterno in generatione
+            su<lb ed="#S" n="40" break="no"/>orum filiorum. Patet ex dictis. quia ita videtur
+            congruis<lb ed="#S" n="41" break="no"/>se. nec est aliud rationale: nisi sancti doctores
+            con<lb ed="#S" n="42" break="no"/>trarium assererent. quod ego a nullo comperi.
+            Cor<lb ed="#S" n="43" break="no"/>relarium. multipliciter egit virgo ad filii sui
+            benedi<lb ed="#S" n="44" break="no"/>ctam generationem. Patet. quia multipliciter agunt aliae
+            <lb ed="#S" n="45"/>matres. et sic ipsa. igitur. Consequentia nota est. et
+            ma<lb ed="#S" n="46" break="no"/>ior patet per tercium notabile. Minor est conclusio
+            praece<lb ed="#S" n="47" break="no"/>dens. Haec de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2atly-Dd1e1468">
+          <head xml:id="mdiqss-b2atly-Hd1e1470">Articulus 3</head>
+          <p xml:id="mdiqss-b2atly-d1e1472">
+            <lb ed="#S" n="48"/>Quantum ad
+            terci<lb ed="#S" n="49" break="no"/>um articulum: restat videre de multiplici
+            du<lb ed="#S" n="50" break="no"/>bio. Quorum primum est: an virgo Maria
+            me<lb ed="#S" n="51" break="no"/>ruerit generare vel portare saluatorem: Et
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>videtur quod sic. Quia dicitur et cantat ecclesia. quod eius
+            <lb ed="#S" n="53"/>viscera meruerunt portare christum dominum.
+            Op<lb ed="#S" n="54" break="no"/>positum videtur dictum in primo articulo. quia
+            di<lb ed="#S" n="55" break="no"/>ctum est. quod non praecedentibus meritis verbum
+            <lb ed="#S" n="56"/>dei est incarnatum. ergo nec a virgine portatum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1496">
+            <lb ed="#S" n="57"/>¶ Secundum est hoc. vtrum conceptio et
+            gene<lb ed="#S" n="58" break="no"/>ratio christi: aliqualiter naturalis posit
+            di<lb ed="#S" n="59" break="no"/>ci: Quod non. quia facta est immediata
+            opera<lb ed="#S" n="60" break="no"/>tione sanctus spiritus
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1507">
+            ¶ Sed oppositum videtur. quia
+            <lb ed="#S" n="61"/>dictum est. quod virgo Maria recte se habuerit ad
+            <lb ed="#S" n="62"/>eam sicut aliae matres. Modo illae generant
+            natura<lb ed="#S" n="63" break="no"/>liter. ergo et virgo Maria.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1516">
+            ¶ Tercium: vtrum virgo
+            ma<lb ed="#S" n="64" break="no"/>ria fuerit mater domini nostri naturalis? Et videtur quod
+            <lb ed="#S" n="65"/>non. quia non videtur nisi administrasse materiam
+            <lb ed="#S" n="66"/>Modo ex hoc non videtur fieri mater naturalis igitur
+            <lb ed="#S" n="67"/>etc. Patet et maior et minor. quia Adam ministrabat
+            <lb ed="#S" n="68"/>matiam Euae. vt habetur Gen. ii. et tamen non fuit
+            <lb ed="#S" n="69"/>mater Euae.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1533">
+            ¶ Quartum dubium. vtrum virgo beata
+            <lb ed="#S" n="70"/>possit dici mater dei: Quod non Quia creatura non
+            <lb ed="#S" n="71"/>videtur posse generare creatorem. Sed
+            econtra<lb ed="#S" n="72" break="no"/>rio. quia videtur quod sit mater christi qui est deus. ergo est
+            ma<lb ed="#S" n="73" break="no"/>ter dei.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1544">
+            ¶ Ad primam harum dubitationum: est
+            pri<lb ed="#S" n="74" break="no"/>ma propositio haec. Beata virgo non meruit christi
+            <lb ed="#S" n="75"/>incarnationem: nec de congruo: nec de
+            condi<lb ed="#S" n="76" break="no"/>gno. Patet. quia ipsa non meruit id quod erat
+            <lb ed="#S" n="77"/>principium et origo sui meriti: vt dictum est in
+            pri<lb ed="#S" n="78" break="no"/>mo articulo. Modo christi incarnatio est
+            funda<lb ed="#S" n="79" break="no"/>mentum et origo omnis meriti. igitur etc Patet maior.
+            <lb ed="#S" n="80"/>vtique nullus potest aedificare nisi super fundamento
+            <lb ed="#S" n="81"/>et ergo nullus potest mereri illud: quod est omnis meriti
+            fun<lb ed="#S" n="82" break="no"/>damentum. Contradictio enim videtur esse. quod
+            me<lb ed="#S" n="83" break="no"/>ritum praecedat illud super quod omne meritum est
+            <lb ed="#S" n="84"/>fundatum. Et minor nota est quia omne
+            meri<lb ed="#S" n="85" break="no"/>tum gratiae vel viae dependet ex fide mediatoris:
+            <lb ed="#S" n="86"/>qui est christus iesus.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1575">
+            ¶ Secundo. quia anima christi
+            <lb ed="#S" n="87"/>non meruit assumi. ergo nec mater virgo meruit christi
+            <lb ed="#S" n="88"/>incarnationem. Consequentia tenet. quia
+            abundan<lb ed="#S" n="89" break="no"/>tior gratia fuit collata anime christi. cui non est datus
+            <lb ed="#S" n="90"/>spiritus ad mensuram Io. iii. que virgini. Si ergo non
+            il<lb ed="#S" n="91" break="no"/>la anima christi meruit assumi per gratiam maiorem sibi
+            <lb ed="#S" n="92"/>datam: nec virgo meruit verbum incarnari per gratiam
+            <lb ed="#S" n="93"/>minorem. Patet maior. quia ex hoc quod deus dedit animae
+            <lb ed="#S" n="94"/>sui filii plenitudinem gratiae: non tenebatur ei ad
+            am<lb ed="#S" n="95" break="no"/>pliora scilicet ad gratiam vnionis: nisi sola
+            digna<lb ed="#S" n="96" break="no"/>tione dei ita misericorditer disponentis.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1599">
+            ¶
+            Secun<lb ed="#S" n="97" break="no"/>da conclusio. quod etiam stante illo scilicet quod deus vellet
+            in<lb ed="#S" n="98" break="no"/>carnari: beata virgo non meruit suis bonis de
+            <lb ed="#S" n="99"/>condigno: vt esset mater dei. Patet ex dictis in
+            di<lb ed="#S" n="100" break="no"/>cta quaestione. xviii. secundi libri. quia
+            quan<lb ed="#S" n="101" break="no"/>to plura habuit merita: tanto amplior fuit
+            <lb ed="#S" n="102"/>debitrix deo. et ergo tanto minus debuit ei deus
+            pro<lb ed="#S" n="103" break="no"/>meritis: quantum est ex parte ipsius
+            operan<lb ed="#S" n="104" break="no"/>tis et merentis. et ergo non debuit ei deus vt
+            eli<pb ed="#S" n="379-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>geret eam in filii sui matrem. et ergo hoc de
+            con<lb ed="#S" n="2" break="no"/>digno suis meritis a deo non promeruit.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1625">
+            ¶
+            Ter<lb ed="#S" n="3" break="no"/>cia propositio. Probabiliter potest dici quod in
+            or<lb ed="#S" n="4" break="no"/>dine ad diuinam acceptationem beata virgo
+            me<lb ed="#S" n="5" break="no"/>ruerit digne vt esset mater dei. supposito quod
+            <lb ed="#S" n="6"/>deus vellet incarnari. Probatur sic. In ordine
+            <lb ed="#S" n="7"/>ad diuinam acceptationem tantum est meritum
+            <lb ed="#S" n="8"/>quantum deus ipsum acceptat. Sed deus
+            acce<lb ed="#S" n="9" break="no"/>ptauit intantum meritum virginis vt eligeret eam
+            <lb ed="#S" n="10"/>dignam. immo et faceret eam dignam vt esset mater
+            <lb ed="#S" n="11"/>filii sui. ergo etc. Tenet consequentia. et maior est
+            ma<lb ed="#S" n="12" break="no"/>nifesta. quia cum omne meritum sit meritum
+            prin<lb ed="#S" n="13" break="no"/>cipaliter ex acceptatione diuina: in ordine ad
+            <lb ed="#S" n="14"/>illam quodlibet est tantum quantum deus
+            represen<lb ed="#S" n="15" break="no"/>tat ipsum dignum. Minor manifesta est quia
+            di<lb ed="#S" n="16" break="no"/>citur Luce primo. quod respexit humilitatem
+            ancil<lb ed="#S" n="17" break="no"/>lae. et quod ex hoc beatam eam dicent omnes genera
+            <lb ed="#S" n="18"/>tiones. ergo humilitatem appraeciatus est deus.
+            <lb ed="#S" n="19"/>et tantam: vt eam dignam faceret et reputaret esse
+            <lb ed="#S" n="20"/>matrem filii sui.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1667">
+            ¶ Quarta conclusio. Stante qod
+            <lb ed="#S" n="21"/>deus pater suum voluerit filium incarnari: tunc
+            <lb ed="#S" n="22"/>beata virgo meruit de congruo vt per eam fieret:
+            <lb ed="#S" n="23"/>primo quia christi incarnatio fuerat sua maxima
+            <lb ed="#S" n="24"/>humiliatio: cum his que incarnationem
+            co<lb ed="#S" n="25" break="no"/>mitata sunt. et ergo decuit illam fieri per
+            humil<lb ed="#S" n="26" break="no"/>limam virginem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1684">
+            ¶ Item. quia ianua mortis
+            hu<lb ed="#S" n="27" break="no"/>mani generis fuerat superbia virginis primae.
+            <lb ed="#S" n="28"/>etiam ergo decuit: vt ianua vitae esset humili
+            <lb ed="#S" n="29"/>tas virginis. vt cura fieret per ea quae sunt
+            con<lb ed="#S" n="30" break="no"/>traria morbo. Modo inter omnes homines post
+            <lb ed="#S" n="31"/>christum virgo beata fuit humillima. Quod patet.
+            <lb ed="#S" n="32"/>quia nunquam super omnes caelicolas ascendisset
+            ni<lb ed="#S" n="33" break="no"/>si mentis humilitate prius sub omnibus descendis
+            <lb ed="#S" n="34"/>set. eo quod via ad ascensum sit humilitas. qui
+            <lb ed="#S" n="35"/>enim humiliauerit se sicut paruulus iste: ille
+            ma<lb ed="#S" n="36" break="no"/>ior est in regno caelorum? vt habetur Batthaei. x
+            <lb ed="#S" n="37"/>viii
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1710">
+            ¶ Secundo. quia fuit plena charitate. et
+            <lb ed="#S" n="38"/>decuit vt illa esset mater Episti: qui ex charitate
+            <lb ed="#S" n="39"/>ad humanum genus venit
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1717">
+            ¶ Tercio. quia castis
+            <lb ed="#S" n="40"/>sima erat. et decens fuit: quod cum ille incarnari
+            vo<lb ed="#S" n="41" break="no"/>luerit: in cuius conspectu astra non sunt munda:
+            <lb ed="#S" n="42"/>vt castissimam haberet matrem
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1726">
+            ¶ Forte dicetur
+            <lb ed="#S" n="43"/>quod si ex merito virginis iam non erat ex gratia.
+            <lb ed="#S" n="44"/>quia si ex merito non est gratia. ad Romanos. iii
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1733">
+            <lb ed="#S" n="45"/>¶ Respondetur primo. quod (vt dictum est in
+            conclu<lb ed="#S" n="46" break="no"/>sione prima) virgo incarnationem filii dei
+            eti<lb ed="#S" n="47" break="no"/>am de congruo non meruit. sed illa inaestima
+            <lb ed="#S" n="48"/>bilis dignationis ex sola gratia erat. et omnis
+            me<lb ed="#S" n="49" break="no"/>riti principium fuit.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1746">
+            ¶ Secundo dicitur. quod meritum
+            con<lb ed="#S" n="50" break="no"/>grui non repugnet gratiae. quia quod deus
+            gra<lb ed="#S" n="51" break="no"/>tis dat: et non de condigno: dat congruenter
+            dispo<lb ed="#S" n="52" break="no"/>nentibus se. Per hoc patet quid dicendum sit ad
+            <lb ed="#S" n="53"/>rationes motas in principio dubii. Nam prima
+            ar<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>guit et probat. quod digna fuerit. sed de congruo.
+            <lb ed="#S" n="55"/>Ita intelligit ecclesia in suo cantu. et est pro
+            <lb ed="#S" n="56"/>quarta conclusione. Uel vult quod digna
+            fue<lb ed="#S" n="57" break="no"/>rit dignatione diuinae acceptationis eius
+            me<lb ed="#S" n="58" break="no"/>ritum ad tantum accepetantis. et sic erit pro
+            ter<lb ed="#S" n="59" break="no"/>cia conclusione. Ratio post oppositum arguit
+            <lb ed="#S" n="60"/>pro prima conclusione. quia absolute non meruit
+            <lb ed="#S" n="61"/>christi incarnationem. Haec positio videtur esse pro
+            <lb ed="#S" n="62"/>maiori parte de mente beati Thomae. in scripto
+            <lb ed="#S" n="63"/>tercii. quaestione vltima. articulo. i. in solutione
+            <lb ed="#S" n="64"/>sextae rationis.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1783">
+            ¶ Ad secundum dubium cum quaeritur
+            <lb ed="#S" n="65"/>vtrum conceptio et generatio christi aliqualiter
+            na<lb ed="#S" n="66" break="no"/>turalis possit dici? Est prima propositio. quod
+            conce<lb ed="#S" n="67" break="no"/>ptio christi et eius incarnatio: est quo ad aliquid
+            <lb ed="#S" n="68"/>naturalis. Probatur. quia quo ad adminstra
+            <lb ed="#S" n="69"/>tionem materiae primo fuit naturalis. quia
+            na<lb ed="#S" n="70" break="no"/>turale est virgini: quod ea administrante materiam:
+            <lb ed="#S" n="71"/>potuerit ei filius generari.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1801">
+            ¶ Secundo quo
+            <lb ed="#S" n="72"/>ad locum quo conceptus est. quia in vtero virginis
+            si<lb ed="#S" n="73" break="no"/>cut alii homines in proportionali loco concipiuntur
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1808">
+            <lb ed="#S" n="74"/>¶ Terco quo ad tempus augmentationis in
+            vte<lb ed="#S" n="75" break="no"/>ro. quia nouem mensibus in viero fuit sicut a.
+            <lb ed="#S" n="76"/>lii communes homines: computando tamen
+            in<lb ed="#S" n="77" break="no"/>aliis tempus praecedens animationem faetus.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1819">
+            <lb ed="#S" n="78"/>¶ Quarto. quo ad modum generationis
+            pas<lb ed="#S" n="79" break="no"/>siuum. fuit enim naturale materiae sic organiza
+            <lb ed="#S" n="80"/>ri et disponi: praesente agente: disponente
+            suf<lb ed="#S" n="81" break="no"/>ficienter.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1830">
+            ¶ Et quinto quo ad naturalia aug
+            <lb ed="#S" n="82"/>menta in vtero. quia naturale est: quod anima
+            fae<lb ed="#S" n="83" break="no"/>tus introducta corpori. de sanguine matris
+            nu<lb ed="#S" n="84" break="no"/>triat ipsum faetum. et ad debitam
+            maturita<lb ed="#S" n="85" break="no"/>tem et quantitatem deducat secluso
+            impedimen<lb ed="#S" n="86" break="no"/>to.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1843">
+            ¶ Secunda conclusio. Christi conceptio et
+            ge<lb ed="#S" n="87" break="no"/>neratio: quo ad multa fuit supnaturalis.
+            <lb ed="#S" n="88"/>Et primo patet hoc quo ad non concursum se
+            <lb ed="#S" n="89"/>minis paterni. quod generaliter in aliis
+            ho<lb ed="#S" n="90" break="no"/>minibus qui nascuntur ex vtero mulieris
+            concur<lb ed="#S" n="91" break="no"/>rit. et ex sanguine materno faetum facit et
+            pro<lb ed="#S" n="92" break="no"/>ducit. Et ergo primo est supernaturalis: ex
+            defe<lb ed="#S" n="93" break="no"/>ctu agentis naturaliter concurrere debentis
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1862">
+            ¶
+            Se<lb ed="#S" n="94" break="no"/>cundo. ex concursu immediato supernaturaliter
+            pro<lb ed="#S" n="95" break="no"/>ducentis scilicet spiritus sancti. vel totius trinitatis. quia
+            <lb ed="#S" n="96"/>cum in naturali generatione communi disponat deus
+            ma<lb ed="#S" n="97" break="no"/>teriam pro receptione animae: mediante alio
+            a<lb ed="#S" n="98" break="no"/>gente: concurrente semine. scilicet paterno. Hic
+            <lb ed="#S" n="99"/>immediate hoc agit sine illo.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1878">
+            ¶ Tercio est
+            super<lb ed="#S" n="100" break="no"/>naturalis: quo ad festinationem organizatio
+            <lb ed="#S" n="101"/>nis subito factae. quia in primo instanti
+            con<lb ed="#S" n="102" break="no"/>sensus virginis fuit creata anima rationalis. et in
+            <lb ed="#S" n="103"/>eodem formatum corpus cum omnibus menbris et
+            <lb ed="#S" n="104"/>omnibus lineamentis: et in eodem haec a verbo
+            <lb ed="#S" n="105"/>coassumpta. Talis autem non potest fieri communi
+            cursu<lb ed="#S" n="106" break="no"/>naturali. eo quod nec semen in instanti
+            organi<pb ed="#S" n="380-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>sare sufficit: nec in primo instanti acceptionis
+            <lb ed="#S" n="2"/>seminis: anima communi cursu sibi vniri sufficit
+            pro<lb ed="#S" n="3" break="no"/>pter ineptam adhuc seminis praeparationem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1904">
+            <lb ed="#S" n="4"/>¶ Ex quo patet quarta supnaturalitas. quia
+            <lb ed="#S" n="5"/>cum in communiter natis cor primo viuat: et vitam
+            <lb ed="#S" n="6"/>aliis influat. hic non vixit prius tempore. quia
+            <lb ed="#S" n="7"/>omnia membra simul viuere caeperunt
+            instanta<lb ed="#S" n="8" break="no"/>nee.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1917">
+            ¶ Quinto etiam supernaturalis
+            fuitconsequen<lb ed="#S" n="9" break="no"/>ter ex parte continuationis vitae in vtero. quia solus
+            <lb ed="#S" n="10"/>christus in vtero materno vixit. ix. mensibus. et
+            vi<lb ed="#S" n="11" break="no"/>uus. ix. mensibus in vtero gestatus. quod in
+            <lb ed="#S" n="12"/>aliis non est sic. quia esto quod a tempore conceptionis
+            <lb ed="#S" n="13"/>matris communiter nouem menses sint: tamen primis
+            <lb ed="#S" n="14"/>sex septimanis embrio non viuit. quia non
+            <lb ed="#S" n="15"/>dum materia seminalis ad vitam debite
+            praepa<lb ed="#S" n="16" break="no"/>rata est.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1937">
+            ¶ Sexto fuit supernaturalis quo ad
+            <lb ed="#S" n="17"/>modum portationis matris. Quia vt dicit
+            be<lb ed="#S" n="18" break="no"/>atus Bernardus. Uirgo fuit sine labore
+            era<lb ed="#S" n="19" break="no"/>uida: et sine tedio. quod in aliis non est.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1946">
+            ¶
+            Se<lb ed="#S" n="20" break="no"/>ptimo fuit generatio supernaturalis quo ad
+            <lb ed="#S" n="21"/>partum. quia exiuit christus vterum clausum
+            prae<lb ed="#S" n="22" break="no"/>dictum ab Ezechiele. xliiii. Porta haec
+            clau<lb ed="#S" n="23" break="no"/>sa erit: et non aperietur etc. Hoc in aliis non est.
+            <lb ed="#S" n="24"/>Propter quod de sola ea cantat acclesia. Post
+            <lb ed="#S" n="25"/>partum virgo inuiolata permansisti
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1963">
+            ¶ Quae duae
+            <lb ed="#S" n="26"/>conclusiones possunt probari auctoritate
+            bea<lb ed="#S" n="27" break="no"/>ti Ambrosii libro suo de conceptu verbi
+            dicen<lb ed="#S" n="28" break="no"/>tis. In hoc mysterio et secundum naturam. inueni
+            <lb ed="#S" n="29"/>es: et super naturam. Si enim consideramus illum
+            <lb ed="#S" n="30"/>conceptum ex parte materiae quam mater ministrat
+            <lb ed="#S" n="31"/>tunc est naturalis. Si autem ipsum consideramus
+            <lb ed="#S" n="32"/>ex parte virtutis actiuae: quae penitus fuit
+            super<lb ed="#S" n="33" break="no"/>naturalis. tunc ille conceptus est supernaturalis
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1983">
+            <lb ed="#S" n="34"/>¶ Tercia conclusio. quod ille conceptus esst
+            simpli<lb ed="#S" n="35" break="no"/>citer supernaturalis. Apparet primo. quia ex
+            <lb ed="#S" n="36"/>parte virtutis actiue est supernaturalis. Modo
+            ma<lb ed="#S" n="37" break="no"/>gis res sumit sibi nomen ex parte agentis quam pas
+            <lb ed="#S" n="38"/>n. et magis est secundum agens iudicanda quam secundum
+            pas<lb ed="#S" n="39" break="no"/>sum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e1999">
+            ¶ Secundo. quia si esset naturalis:
+            opor<lb ed="#S" n="40" break="no"/>teret quod secundum omnes circumstantias esset
+            natu<lb ed="#S" n="41" break="no"/>ralis. Quicquid enim exorbitat a potentia
+            na<lb ed="#S" n="42" break="no"/>turaein vna: hoc non debet dici naturale. cum
+            to<lb ed="#S" n="43" break="no"/>ta natura hoc taliter non sufficeret producere.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2010">
+            <lb ed="#S" n="44"/>¶ Rones factae ad dubium. prima arguit pro
+            pri<lb ed="#S" n="45" break="no"/>ma conclusione. secunda pro secunda.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2017">
+            ¶ Tercio
+            dubita<lb ed="#S" n="46" break="no"/>batur. vtrum virgo esset mater domini nostri naturalis. est prima
+            <lb ed="#S" n="47"/>conclusio haec. quod virgo beata fuerit vera mater
+            ho<lb ed="#S" n="48" break="no"/>minis christi. Probatur. quia in secundo articulo dictum est
+            <lb ed="#S" n="49"/>et declaratum. quod virgo Maria omne illud praestite
+            <lb ed="#S" n="50"/>rit christo quod aliae matres suis filiis. ergo conclusio
+            <lb ed="#S" n="51"/>vera. Consequentia nota est. et antecedens
+            declara<lb ed="#S" n="52" break="no"/>tum est
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2035">
+            ¶ Unde non est credendum: quod solum materiam
+            prae<lb ed="#S" n="53" break="no"/>ftiterit: sed praescitam in vtero tenuit: et factum
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>christum hominem suis sanguinibus vsque ad
+            ma<lb ed="#S" n="55" break="no"/>turitatem in vtero nutnuit. et tempore consueto
+            <lb ed="#S" n="56"/>peperit. vnde vera eius mater dici debuit.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2049">
+            ¶ Sed
+            <lb ed="#S" n="57"/>contra dices tu. Ad esse veram matrem
+            requi<lb ed="#S" n="58" break="no"/>ritur concursus seminis materni ad
+            generatio<lb ed="#S" n="59" break="no"/>nem faetus. quod in virgine non creditur factum
+            <lb ed="#S" n="60"/>cum dicat Damascenus. quod ex purissimis
+            san<lb ed="#S" n="61" break="no"/>guinibus virginis formatum est corpus: non
+            semi<lb ed="#S" n="62" break="no"/>naliter: sed virtute diuina.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2065">
+            ¶ Secundo. si virgo
+            <lb ed="#S" n="63"/>esset mater christi hominis: tunc spiritus sanctus esset eius
+            pa<lb ed="#S" n="64" break="no"/>ter. Sed hoc non est verum. igitur nec antecedens est
+            <lb ed="#S" n="65"/>verum. Consequentia vltima nota. Et minor patet
+            <lb ed="#S" n="66"/>per magistrum in litera dicentem. quod christus non sit filius
+            spiritus<lb ed="#S" n="67" break="no"/>sancti. Et prima consequentia probatur. quia non minus
+            <lb ed="#S" n="68"/>fecit spiritus sanctus: quae pertinent ad virtutem patris:
+            <lb ed="#S" n="69"/>quam virgo ea quae sunt matris. Si ergo virgo a suo
+            <lb ed="#S" n="70"/>ministerio vocabitur mater. quare spiritus sanctus
+            <lb ed="#S" n="71"/>a suo non vocabitur pater?
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2087">
+            ¶ Tercio. quia persona
+            <lb ed="#S" n="72"/>christi non potuit esse filius virginis. ergo nec virgo
+            <lb ed="#S" n="73"/>fuit eius mater. Tenct consequentia per locum a
+            relati<lb ed="#S" n="74" break="no"/>ue oppositis. Et antecedens patet. quia persona christi est
+            <lb ed="#S" n="75"/>aeterna: cum sit filius dei. Modo talis personae virgo
+            ne<lb ed="#S" n="76" break="no"/>quit esse mater cum ipsa virgo sit ex tempore. filius
+            au<lb ed="#S" n="77" break="no"/>tem non praecedit suam matrem. Immo non videtur
+            <lb ed="#S" n="78"/>quod aeternum aliquid sumat a temporali.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2105">
+            ¶
+            Responde<lb ed="#S" n="79" break="no"/>tur ad primam. quod illa opinio medicorum quod semen
+            <lb ed="#S" n="80"/>matris sit de necessitate generationis est contra philosophos.
+            <lb ed="#S" n="81"/>quia sanguis maternus depuratus sussicit.
+            <lb ed="#S" n="82"/>et ideo fundatur ratio in falso fundamento. nec
+            il<lb ed="#S" n="83" break="no"/>lam materiam plus ad praesens extendam: propter
+            im<lb ed="#S" n="84" break="no"/>pudica verba: quae necesse esset scribi: magis
+            <lb ed="#S" n="85"/>apta taceri. Unde Commenter. ii. collectorii. et
+            <lb ed="#S" n="86"/>philosophus in libro de generatione animalium: illius
+            opi<lb ed="#S" n="87" break="no"/>nionis manifeste contrarium determinant.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2127">
+            ¶ Ad
+            se<lb ed="#S" n="88" break="no"/>cundam dicitur. quod beata Maria omnia exhibuit invr
+            <lb ed="#S" n="89"/>bi incarnatione: quae se tenent ex parte matris sed spiritus
+            <lb ed="#S" n="90"/>sanctus licet sine proportione perfectius fecerit ea quae
+            spe<lb ed="#S" n="91" break="no"/>ctant ad semen patris. tamen in illa factione non
+            <lb ed="#S" n="92"/>habuit omnes condiciones patris. vnde pater dici non
+            <lb ed="#S" n="93"/>potest: sed factor operis vel incarnationis: sicut
+            <lb ed="#S" n="94"/>etiam tota trinitas.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2145">
+            ¶ Quod autem hoc sit
+            bene<lb ed="#S" n="95" break="no"/>dictum: patet. quia ad hoc quod aliquis sit pater
+            ali<lb ed="#S" n="96" break="no"/>cuius secundum humanitatem: hae condiciones exiguntur.
+            <lb ed="#S" n="97"/>Primo quod semen emittendo illo actiue ad eius
+            <lb ed="#S" n="98"/>generationem faciat. Patris enim est ministrare
+            <lb ed="#S" n="99"/>semen: et matris materia. vt dicitur. xv. de anima
+            <lb ed="#S" n="100"/>libus. Non enim sicalor patris in suis intestinis lum
+            <lb ed="#S" n="101"/>bricum vel vermen generet: non ex hoc est eius
+            <lb ed="#S" n="102"/>pater: sed magis factor. vel saltem alis eius causa
+            <lb ed="#S" n="103"/>efficiens.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2168">
+            ¶ Secundo. quod talis emissio seminis fiat
+            <lb ed="#S" n="104"/>naturae via: non arte magica. Unde licet dae
+            <lb ed="#S" n="105"/>mon accepta faeminae forma semen viri
+            reci<lb ed="#S" n="106" break="no"/>peret. deinde illud accepta viri forma vtero
+            <pb ed="#S" n="380-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>mulieris infundendo filium produceret. non tamn
+            <lb ed="#S" n="2"/>esset illius filii pater. quia semen non naturali via
+            pro<lb ed="#S" n="3" break="no"/>pagatur ab eo. vt sicut magi Pharaonis: licet
+            <lb ed="#S" n="4"/>serpentes magice facerent per occulta daemonum
+            <lb ed="#S" n="5"/>figmenta: semina comportantia. non tamen patres
+            <lb ed="#S" n="6"/>erant serpentum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2194">
+            ¶ Et tercio quod producat illo
+            semi<lb ed="#S" n="7" break="no"/>ne sibi simile in natura in specie spilissima: vel saltem
+            <lb ed="#S" n="8"/>ei propinqua: vt asinus asinum: vel mulum ex equa
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2201">
+            <lb ed="#S" n="9"/>¶ Nullum autem istorum conuenit spiritui sancto respectu
+            <lb ed="#S" n="10"/>hominis christi. vnde nec eius pater potest dici proprie. sed
+            fa<lb ed="#S" n="11" break="no"/>ctor vel productor. quia non via naturae
+            emissio<lb ed="#S" n="12" break="no"/>nis seminis genuit christum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2212">
+            ¶ Uerum est. quod potest voca
+            <lb ed="#S" n="13"/>ri pater omnium hominum: aequoce et improprie. Iuxta
+            il<lb ed="#S" n="14" break="no"/>lud metrum. Ac summum regem vocat ipsa
+            crea<lb ed="#S" n="15" break="no"/>tio patrem. Et Deuterr. xxxii. dicitur cuilibet
+            ho<lb ed="#S" n="16" break="no"/>min. Nunquid non ipse est pater tuus: qui posse
+            <lb ed="#S" n="17"/>dit te: et fecit et creauit te?
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2225">
+            ¶ Ad terciam negetur
+            <lb ed="#S" n="18"/>antecedens. immo persona christi est filius virginis
+            <lb ed="#S" n="19"/>quia est verus homo. et secundum humanitatem illam est
+            ve<lb ed="#S" n="20" break="no"/>rus filius virginis. Nam ad secundam christi
+            ge<lb ed="#S" n="21" break="no"/>nerationem: qua christus genitus est homo: fecit
+            be<lb ed="#S" n="22" break="no"/>ata virgo quicquid facere debuit vera mater. Et
+            <lb ed="#S" n="23"/>consequenter conceditur. quod personae aeternae virgo est mater. non
+            <lb ed="#S" n="24"/>secundum naturam secundum quam est aeterna. sed secundum naturam
+            <lb ed="#S" n="25"/>secundum quam factus est homo ex tempore.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2245">
+            ¶ Tercio: quod non est in
+            <lb ed="#S" n="26"/>conueniens. quod filius in quo sunt duae naturaesicut in
+            <lb ed="#S" n="27"/>christo homine secundum vnam earum praecedat suam matrem. et
+            ta<lb ed="#S" n="28" break="no"/>lis filius sit priorgeneratione suae matris. immo
+            <lb ed="#S" n="29"/>deus et dominus et rector suae matris. haec
+            catholi<lb ed="#S" n="30" break="no"/>co patent.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2259">
+            ¶ Et quarto. quod aeternum bene potest
+            ali<lb ed="#S" n="31" break="no"/>quid sibi assumere a temporali. scilicet naturam
+            hu<lb ed="#S" n="32" break="no"/>manam: vel humanam carnem in vnitatem sui
+            <lb ed="#S" n="33"/>suppositi.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2268">
+            ¶ Correlarium. Falsum est et haereticum
+            <lb ed="#S" n="34"/>christum habuisse phantasticam carnem: et virginem
+            <lb ed="#S" n="35"/>Mariam non mulierem fuisse: sed angelum.
+            pa<lb ed="#S" n="36" break="no"/>tet ex conclusione. quia tunc ipsa esset vera mater
+            <lb ed="#S" n="37"/>christi hominis. immo christus non esset homo
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2279">
+            <lb ed="#S" n="38"/>¶ Secundum. Nec verum est: christum sccum
+            <lb ed="#S" n="39"/>carnem caelestem adduxisse: sicut dicit alia
+            hae<lb ed="#S" n="40" break="no"/>resis. Patet. quia sic virgo non esset eius
+            ma<lb ed="#S" n="41" break="no"/>ter.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2290">
+            ¶ Ad rationem motam in dubio: patet quod
+            <lb ed="#S" n="42"/>supponat falsum. scilicet quod virgo mater solum
+            <lb ed="#S" n="43"/>ministrabat materiam. immo ministrabat
+            ma<lb ed="#S" n="44" break="no"/>teriam: et fecit omnia quae pertinent ad
+            natura<lb ed="#S" n="45" break="no"/>lem matrem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2301">
+            ¶ Ad quartum dubium est ista con¬.
+            <lb ed="#S" n="46"/>clusio responsalis. Uirgo beata vere est
+            ma<lb ed="#S" n="47" break="no"/>ter dei: et genitrix dei. patet per Damascenum
+            li<lb ed="#S" n="48" break="no"/>bro tercio. ca. xii. dicentem. Theothocon: id
+            <lb ed="#S" n="49"/>est dei genitricem: principaliter et vere sanctam
+            <lb ed="#S" n="50"/>Mariam praedicamus virginem. Sequitur. Eam
+            <lb ed="#S" n="51"/>iuste et vere Theotocon. id est dei genitricem
+            <lb ed="#S" n="52"/>nominamus. hoc enim nomen vniuersum
+            my<lb ed="#S" n="53" break="no"/>sterium incarnationis constituit.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2321">
+            ¶ Secundo pro
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>probatur ratione. quia quicquid vere
+            praedica<lb ed="#S" n="55" break="no"/>tur de homine christo: vere praedicatur de filio dei
+            <lb ed="#S" n="56"/>ratione communicationis idiomatum. et econtrario
+            <lb ed="#S" n="57"/>Modo de christo homine praedicatur esse filium
+            <lb ed="#S" n="58"/>virginis. et esse genitum ex virgine. ergo etiam de
+            <lb ed="#S" n="59"/>filio dei praedicatur vere: esse filium virginis et
+            ge<lb ed="#S" n="60" break="no"/>nitum ex virgine.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2342">
+            ¶ Erunt ergo hae verae.
+            Fili<lb ed="#S" n="61" break="no"/>us dei est filius virginis. Filius dei est genitus ex
+            <lb ed="#S" n="62"/>virgine. ergo etiam verum erit. quod virgo est geni
+            <lb ed="#S" n="63"/>trix filii dei. quod virgo est mater dei.
+            Consequen<lb ed="#S" n="64" break="no"/>tiae notae sunt. Et maior patet. quia sicut ille
+            <lb ed="#S" n="65"/>homo dicitur passus. crucifixus. sic et filius dei
+            <lb ed="#S" n="66"/>Et minor patet per conclusionem praecedentem.
+            <lb ed="#S" n="67"/>Cum enim ipsa sit vera mater christi: christus est
+            <lb ed="#S" n="68"/>vere filius virginis.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2362">
+            ¶ Sed dicetur. quod
+            Dama<lb ed="#S" n="69" break="no"/>scenus libro. iii. ca. xii. dicit. Christitocon id est
+            <lb ed="#S" n="70"/>Tpristi genitricem: non dicimus virginem. ergo si
+            <lb ed="#S" n="71"/>christus est deus: non videtur. quod debeamus eam
+            dice<lb ed="#S" n="72" break="no"/>re dei genitricem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2373">
+            ¶ Secundo. quia beata
+            vir<lb ed="#S" n="73" break="no"/>go non est mater: nisi secundum quod est
+            consubstantia<lb ed="#S" n="74" break="no"/>lis proli. sed non est consubstantialis ei secundum
+            natu<lb ed="#S" n="75" break="no"/>ram diuinam. ergo non debet dici mater dei.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2382">
+            <lb ed="#S" n="76"/>¶ Et confirmatur. quia aeque bene deus pater est
+            <lb ed="#S" n="77"/>pater christi hominis secundum deitatem: sicut virgo
+            ma<lb ed="#S" n="78" break="no"/>terem eius mater secundum humanitatem. Sed
+            de<lb ed="#S" n="79" break="no"/>us pater propter assumptionem humanitatis
+            <lb ed="#S" n="80"/>a filio non didtur esse hominis genitor. ergo nec
+            <lb ed="#S" n="81"/>mater propter illam debet dici dei genitrit.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2398">
+            <lb ed="#S" n="82"/>¶ Tercio. quia deus est nomen commune tribus
+            per<lb ed="#S" n="83" break="no"/>sonis. ergo si est dei genitrix: est trium personarum
+            <lb ed="#S" n="84"/>vel trinitatis genitrix. quod nonconceditu
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2407">
+            ¶
+            Re<lb ed="#S" n="85" break="no"/>spondetur. praemisso illo. quod propter propinquitatem
+            <lb ed="#S" n="86"/>humanitatis christi et maternitatis virginis:
+            <lb ed="#S" n="87"/>vix error contingit circa vnum: quin simul sit
+            er<lb ed="#S" n="88" break="no"/>ror circa reliquum. Unde (vt dicit Damasce
+            <lb ed="#S" n="89"/>nusquia Nestorius circa humanitatem
+            <lb ed="#S" n="90"/>christi errabat. asserendo aliam personam esse
+            hu<lb ed="#S" n="91" break="no"/>manitatis et diuinitatis in christo: oportebat
+            <lb ed="#S" n="92"/>eum circa maternitatem virginis errare.
+            dicen<lb ed="#S" n="93" break="no"/>do. quod non esset mater dei: sed solum hominis
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2430">
+            <lb ed="#S" n="94"/>¶ Alii timuerunt eam dicere matrem dei. ne
+            ma<lb ed="#S" n="95" break="no"/>ter crederetur trinitatis. quod non oportebat
+            <lb ed="#S" n="96"/>vereri. cum possit esse mater vnius personae:
+            quamn<lb ed="#S" n="97" break="no"/>uis non alterius. Hoc enim nomen deus. quam
+            <lb ed="#S" n="98"/>uis sit commune tribus: potest tamen pro qua
+            <lb ed="#S" n="99"/>libet. supponere personarum diuisim. quod sic
+            di<lb ed="#S" n="100" break="no"/>catur vere. Beata virgo est nater christi
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2448">
+            ¶ Et
+            <lb ed="#S" n="101"/>ad Damascenum. quod non voluerit istam
+            nega<lb ed="#S" n="102" break="no"/>re. Maria est christit hocon vel christi
+            geni<lb ed="#S" n="103" break="no"/>trix. quasi falsam. Sed quia Nestorius
+            hae<lb ed="#S" n="104" break="no"/>reticus sub illo venenum suae haeresis velabat
+            <lb ed="#S" n="105"/>volens dicere. quod ipsa esset mater hominis
+            <lb ed="#S" n="106"/>Christi. et non dei. quia dixit humanitater:
+            <pb ed="#S" n="381-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>in christo esse christum et personam.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2470">
+            ¶ Ad secundam
+            <lb ed="#S" n="2"/>concesso antecedente toto negetur consequentia. quia
+            <lb ed="#S" n="3"/>licet non sit mater dei secundum eam naturam quae est
+            <lb ed="#S" n="4"/>deus. quia tamen est mater eiusdem personae secundum eam
+            <lb ed="#S" n="5"/>naturam qua est homo. propter communicationem
+            <lb ed="#S" n="6"/>idiomatum dicitur mater dei.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2483">
+            ¶ Item propter
+            he<lb ed="#S" n="7" break="no"/>reticorum confusionem. ne credatur alia persona in
+            <lb ed="#S" n="8"/>christo esse hominis: et alia filii dei.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2490">
+            ¶ Tertio
+            pro<lb ed="#S" n="9" break="no"/>pter maiorem incarnationis expressionem. si enim
+            <lb ed="#S" n="10"/>ex ea verbum est caro factum ipsa est mater
+            <lb ed="#S" n="11"/>verbi.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2499">
+            ¶ Et quarto. propter sanctissimae
+            virgi<lb ed="#S" n="12" break="no"/>nis honorificationem. quae omnes haereses eua
+            <lb ed="#S" n="13"/>cuauit. est enim consequentia a quid ad simpliciter.
+            ar<lb ed="#S" n="14" break="no"/>guendo. non est mater dei secundum naturam diuinam
+            <lb ed="#S" n="15"/>ergo non est mater dei. cum dei filii non solum
+            <lb ed="#S" n="16"/>sit natura diuina: sed etiam humana.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2513">
+            ¶ Ad
+            <lb ed="#S" n="17"/>confirmationem dicitur. quod possit vere dici. deus
+            <lb ed="#S" n="18"/>pater est genitor christi hominis. vel est genitor
+            <lb ed="#S" n="19"/>hominis: propter communicationem. sed modus
+            loquen<lb ed="#S" n="20" break="no"/>di inconsuetus est. eo quod non sit pietatis fidei
+            <lb ed="#S" n="21"/>expressiuus. sicut dicere: quod virgo est genitrix
+            <lb ed="#S" n="22"/>dei. vel mater dei. Haec est solio
+            Bonauen<lb ed="#S" n="23" break="no"/>turs dis. iiii. q. iii. arti. iii. in solutione ad
+            terti<lb ed="#S" n="24" break="no"/>um argumentum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2533">
+            ¶ Aliter etiam posset dici quod
+            <lb ed="#S" n="25"/>non est per omnia simile. quia virgo generando
+            homi<lb ed="#S" n="26" break="no"/>nem generauit deum. quia ille quem genuit: erat
+            <lb ed="#S" n="27"/>tunc cum eum genuit deus. non sic est de deo
+            <lb ed="#S" n="28"/>patre. genuit enim filium quando non erat homo. quaa
+            <lb ed="#S" n="29"/>ab eterno genuit eum.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2546">
+            ¶ Ad tertiam rationem. quod
+            <lb ed="#S" n="30"/>consequentia non valet. quia in simili non sequitur. homo est
+            <lb ed="#S" n="31"/>nomen commune omnibus hominibus. ergo genitor
+            <lb ed="#S" n="32"/>hominis est genitor omnium hominum. Sicut
+            <lb ed="#S" n="33"/>enim homo vnum quemque hominum significat. sic
+            <lb ed="#S" n="34"/>et li deus supponit indrespenter pro qualibet
+            <lb ed="#S" n="35"/>persona diuisim: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2562">
+            ¶ Ad rationem
+            mo<lb ed="#S" n="36" break="no"/>tam in pede dubii: patet. quod creatura potest
+            ge<lb ed="#S" n="37" break="no"/>nerare creatorem. licet non secundum naturam secundum quam
+            <lb ed="#S" n="38"/>est creator. potest tamen hoc bene secundum eam
+            natu<lb ed="#S" n="39" break="no"/>ram quam assumit. Hoc de quarto dubio. Et
+            <lb ed="#S" n="40"/>toto tertio arti.
+            <lb ed="#S" n="41"/>His premissis
+            re<lb ed="#S" n="42" break="no"/>spodetr ad rationes principales.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2580">
+            ¶ Ad primam
+            <lb ed="#S" n="43"/>negetur antecedens. et ad probationem dicitur. quod illa
+            <lb ed="#S" n="44"/>glosa loquitur de merito large accepto. scilicet
+            pro<lb ed="#S" n="45" break="no"/>ut animi praeparatio vocatur meritum. vel etiam
+            <lb ed="#S" n="46"/>prout acceleratio incarnationis vocatur
+            meri<lb ed="#S" n="47" break="no"/>tum. quia deuotio paterunm meruit: vt aceseleraretur
+            <lb ed="#S" n="48"/>hoc opus nostrae salutis: sicut dictum erat in
+            <lb ed="#S" n="49"/>quarta conclusione primi arti.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2598">
+            ¶ Ad secundam. quod
+            par<lb ed="#S" n="50" break="no"/>tes in iudicio merentur sententiam. quando alicui
+            ea<lb ed="#S" n="51" break="no"/>ium debetur ante iudicium. Sic autem non fuit de
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>lucarnatione saluatoris. quae non fuit proprie
+            <lb ed="#S" n="53"/>debita humano generi. sed misericordissime
+            <lb ed="#S" n="54"/>promissa prius et tunc soluta. propheta autem
+            <lb ed="#S" n="55"/>dicens quod secundum iudicium dei patris sustinuimus
+            <lb ed="#S" n="56"/>loquitur secundum iudicium non fundatum super merita
+            <lb ed="#S" n="57"/>et super promissione dei patris. et ideo non est ad
+            <lb ed="#S" n="58"/>praesens.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2623">
+            ¶ Ad tertiam potest primo dici. quod patres
+            <lb ed="#S" n="59"/>non merebantur vitam aeternam de condigno.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2628">
+            <lb ed="#S" n="60"/>¶ Secundo quod dato quod sic. quando tamen aliquid est
+            <lb ed="#S" n="61"/>annexum termino: sic quod sine illo potest haberi
+            <lb ed="#S" n="62"/>terminus. non oportet quod illud quod
+            mere<lb ed="#S" n="63" break="no"/>tur terminum mereatur illud annexum.
+            Uerbi<lb ed="#S" n="64" break="no"/>gratia. Cliens in bello fortiter se habens
+            me<lb ed="#S" n="65" break="no"/>retur militari. non tamen oportet quod ex hoc filius
+            re<lb ed="#S" n="66" break="no"/>gis se vestiat cum illo eadem veste. sed
+            sufi<lb ed="#S" n="67" break="no"/>cit concessio termini sine tali excellentia
+            an<lb ed="#S" n="68" break="no"/>nexa.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2650">
+            ¶ Ita in proposito sufficiebat quod etiam si
+            <lb ed="#S" n="69"/>meruissent vitam aeternam: et quod illa fuisset eis
+            as<lb ed="#S" n="70" break="no"/>signata. Hoc tamen potuit fieri per alium
+            mo<lb ed="#S" n="71" break="no"/>dum quam quod christus se vestiret suorum militum
+            ve<lb ed="#S" n="72" break="no"/>stimento qui filius est aeterni regis. Sed quae
+            <lb ed="#S" n="73"/>meretur aliquem terminum: meretur omnia sine
+            qui<lb ed="#S" n="74" break="no"/>bus non potest haberi ille terminus. quae videret
+            ne<lb ed="#S" n="75" break="no"/>cessaria sunt ad terminum. vt qui militiam
+            me<lb ed="#S" n="76" break="no"/>retur: calcaria etiam aurea meretur. quia solito
+            mo<lb ed="#S" n="77" break="no"/>re seu quodam modo in vsu consueto sunt
+            indi<lb ed="#S" n="78" break="no"/>cium necessarium: ita qui meretur vitam aeternam
+            me<lb ed="#S" n="79" break="no"/>retur visi onem et fruitionem dei. Qod autem hoc
+            ex<lb ed="#S" n="80" break="no"/>cellentissimum medium interuenit: vt
+            diuini<lb ed="#S" n="81" break="no"/>tas se infunderet humanitati: fuit liberali
+            <lb ed="#S" n="82"/>tatis dei. et non meriti humani. sed omne
+            huma<lb ed="#S" n="83" break="no"/>num meritum immense excedens.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2685">
+            ¶ Ad quartam
+            po<lb ed="#S" n="84" break="no"/>test dici. quod illa glosa loquitur: vel quantum ad
+            <lb ed="#S" n="85"/>animorum praeparationem per ea quae merito
+            exige<lb ed="#S" n="86" break="no"/>bantur ad missionem filii dei. vel etiam quantum ad
+            <lb ed="#S" n="87"/>missionis accelerationem. videlicet vt sit sensus
+            <lb ed="#S" n="88"/>glosae. Ego mittam filium propter miseriam inopum
+            <lb ed="#S" n="89"/>et gemitum pauperum. id est. quia gemitus. ostendit
+            <lb ed="#S" n="90"/>animos eorum esse praeparatos. vel citius
+            mit<lb ed="#S" n="91" break="no"/>tam propter huiusmodi merita.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2705">
+            ¶ Ad quintam posset
+            <lb ed="#S" n="92"/>vno modo negari minor. loquendo de condigno
+            <lb ed="#S" n="93"/>quia dictum est in. q. xviii. secundi. quod nullus mereatur
+            <lb ed="#S" n="94"/>suam beatitudinem de condigno. Sed quia arguit
+            <lb ed="#S" n="95"/>sufficere meritum congrui: potest secundo modo dici quod
+            <lb ed="#S" n="96"/>aliquem mereri beatitudinem de congruo potest
+            intel<lb ed="#S" n="97" break="no"/>ligi dupliciter.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2721">
+            ¶ Uno modo ad terminum quem
+            con<lb ed="#S" n="98" break="no"/>sequetur supposito merito verbi incarnati: sic
+            <lb ed="#S" n="99"/>conceditur. quod de congruo ex merito verbi
+            incarna<lb ed="#S" n="100" break="no"/>ti possitmereri beatitudinem: non ex suo merito
+            <lb ed="#S" n="101"/>proprie: sed ex merito verbi. Et sic negetur quod
+            <lb ed="#S" n="102"/>magis sit mereri beatitudinem scilicet quo ad
+            ter<lb ed="#S" n="103" break="no"/>minum: quam mereri incarnationem verbi. quia
+            <lb ed="#S" n="104"/>licet cuilibet sit melior sua beatitudo vel visio
+            <pb ed="#S" n="381-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>beatifica: vt Petro vel Paulo: quam eim esset in
+            <lb ed="#S" n="2"/>carnatioverbi. simpliciter tamen incarnatio verbi esset
+            <lb ed="#S" n="3"/>melior. quia est bonum totius generis humani.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2751">
+            <lb ed="#S" n="4"/>¶ Secundo etiam. Quia aufer meritum verbi: non
+            <lb ed="#S" n="5"/>merebitur beatitudinem. et ergo meritum verbi est
+            <lb ed="#S" n="6"/>radix totius meriti. talcum autem radiccm
+            pro<lb ed="#S" n="7" break="no"/>meruisse maius esset: quam ea supposita mere
+            <lb ed="#S" n="8"/>ri beatitudinem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2764">
+            ¶ Alio modo aliquis potest
+            in<lb ed="#S" n="9" break="no"/>telligi mereri suam beatitudinem. quia meretur
+            ter<lb ed="#S" n="10" break="no"/>minum et omnia media quibus deus disponit
+            <lb ed="#S" n="11"/>dare beatitudinem. Et quia incarnatio verbi
+            <lb ed="#S" n="12"/>est principale medium quo pater di: posuit
+            ho<lb ed="#S" n="13" break="no"/>mines beatificare: maius esset sic mereri
+            beati<lb ed="#S" n="14" break="no"/>tudinem quam verbi mncamationem. Nam verbi
+            <lb ed="#S" n="15"/>incarnatio esset in beatitudine inclusa: eo quod
+            <lb ed="#S" n="16"/>est medium: vt dictum est Sic autem nullus etiam
+            <lb ed="#S" n="17"/>de congruo meretur beatitudinem. sed solum primo
+            <lb ed="#S" n="18"/>modo quo ad terminum: supposita verbi
+            in<lb ed="#S" n="19" break="no"/>carnatione et eius merito.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2790">
+            ¶ Ad hoc autem
+            <lb ed="#S" n="20"/>quod assumitur: quod verbi incarnatio ess
+            pro<lb ed="#S" n="21" break="no"/>pter beatitudinem. Dicitur quod primaria intentione
+            <lb ed="#S" n="22"/>non est propter beaintudinem Petri vel Pauli vel
+            <lb ed="#S" n="23"/>alicuius singularium. sed propter totius generis
+            <lb ed="#S" n="24"/>humani exaltationcum et reparationem.
+            Secun<lb ed="#S" n="25" break="no"/>daria autem intentione potest dici fuisse propter
+            Pe<lb ed="#S" n="26" break="no"/>tri vel Pauli beatitudinem. Modo non oportet
+            <lb ed="#S" n="27"/>quod illud propter quod est aliquid secundaria
+            inten<lb ed="#S" n="28" break="no"/>tione sit melius ipso. quia anima sensitiua
+            secun<lb ed="#S" n="29" break="no"/>daria intentione est propter sensationem. sicutom
+            <lb ed="#S" n="30"/>ne habens opus est gratia sui operis: vt habetur ii. de
+            cae<lb ed="#S" n="31" break="no"/>lo et mundo. melior tamen est anima sua sen satione
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2819">
+            <lb ed="#S" n="32"/>¶ Ad sertam. quod nisi fuisset reuelatum et promissum
+            <lb ed="#S" n="33"/>verbum dei mittendum in camen: nullus sanctorum
+            <lb ed="#S" n="34"/>praesumpsisset petere filii dei missionem in carnem
+            <lb ed="#S" n="35"/>sed bene poruissent pensse dei misericordiam
+            <lb ed="#S" n="36"/>et sic peccatorum remissionem etc.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2832">
+            ¶ Secundo. quod post
+            <lb ed="#S" n="37"/>quam fuit reuelatum petere vt descenderet: est
+            pe<lb ed="#S" n="38" break="no"/>tere accelerationem: et pie. quia hoc meruerunt sci
+            <lb ed="#S" n="39"/>vt dicit Bonauem.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2841">
+            ¶ Per hoc ad formam.
+            con<lb ed="#S" n="40" break="no"/>ceditur maior. et absolute negetur minor. quia
+            <lb ed="#S" n="41"/>si absolute petiuissent sine reuelatione: non
+            vi<lb ed="#S" n="42" break="no"/>detur quod fuisset petitum pie. Ut si quas peteret
+            <lb ed="#S" n="43"/>vt daret deus animae suae beatitudinem: vltra quam
+            <lb ed="#S" n="44"/>merito correspondebit suae charitati non esset
+            pie<lb ed="#S" n="45" break="no"/>petitum. quia contra iusticiam dei ordinatam. Ul si
+            pe<lb ed="#S" n="46" break="no"/>teret tanto beatitudinis gradu sublimari: sicut
+            <lb ed="#S" n="47"/>sublimatus est petrus vel paulus. ex qua tntum suo
+            <lb ed="#S" n="48"/>merito non respondet: non pic peteret. Et ergo sanctorum
+            <lb ed="#S" n="49"/>petitio qua petebant missionem filii in carnem:
+            <lb ed="#S" n="50"/>non fuit absoluta pro illo superineffabili bono
+            <lb ed="#S" n="51"/>sed fuit quasi condicionata: et supponens
+            mis<lb ed="#S" n="52" break="no"/>sionem dei qua reuelauit deus et ro misit
+            mitte<lb ed="#S" n="53" break="no"/>re et dare filium. et sic erat pia. Ac si dicerent
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>sancti patres. exquo spndendo promisistite
+            <lb ed="#S" n="55"/>ipsum dare nobis: vtinam dirum peres caelos et
+            <lb ed="#S" n="56"/>descenderes. aliter enim nisi illa conditione
+            stan<lb ed="#S" n="57" break="no"/>te: videtur quod petitio non fuisset debite circum
+            stan<lb ed="#S" n="58" break="no"/>cionata. et sic non pia.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2888">
+            ¶ Ad septimam. quod
+            bea<lb ed="#S" n="59" break="no"/>ta virgo non meruit incarnationem verbi
+            sim<lb ed="#S" n="60" break="no"/>pliciter: nec de congruo. Sed meruit de
+            con<lb ed="#S" n="61" break="no"/>gruo: ex quo deus radicem totius meriti posuit
+            <lb ed="#S" n="62"/>in filio suo tunc incarnando: ex firma fide
+            <lb ed="#S" n="63"/>quam de hoc habuit: humilitate: castitate:
+            cha<lb ed="#S" n="64" break="no"/>ritate super caeteras mulieres: vt per eam et ex
+            <lb ed="#S" n="65"/>ea nasceretur. Meruit itaque: non incarnationem
+            <lb ed="#S" n="66"/>immo ex fide illius totum meritum habuit. sed
+            <lb ed="#S" n="67"/>meruit se esse christi et filii dei genitricem.
+            <lb ed="#S" n="68"/>quam deus ex immensa liberalitate sua dedit. et
+            <lb ed="#S" n="69"/>de hoc notat ecclesia: quando cantat quod meruit
+            <lb ed="#S" n="70"/>portare regem omnium.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2917">
+            ¶ Deinde respondetur ad
+            ra<lb ed="#S" n="71" break="no"/>tiones factas ad quaesitum: Prae supposito quad
+            <lb ed="#S" n="72"/>mater christi coegerit ad generationem sui filum
+            <lb ed="#S" n="73"/>spiritui sancto. eis modis quibus aliae matres
+            <lb ed="#S" n="74"/>coagunt ad generationem suorum filiorum. Et illae
+            <lb ed="#S" n="75"/>actiones declaratae sunt satis in articulo. ii
+            <lb ed="#S" n="76"/>concedendo id quod dicitur in ratione prima.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2933">
+            ¶ Ad
+            <lb ed="#S" n="77"/>auctoritatem Damasce. dictum est in. ii. arti. scilicet quod
+            <lb ed="#S" n="78"/>intelligat per vim generatiuam.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2940">
+            ¶ Ad secundam.
+            <lb ed="#S" n="79"/>conceditur quod virgo coegerit materiam
+            ministran<lb ed="#S" n="80" break="no"/>do et praeparando omni modo quo aliae matres
+            <lb ed="#S" n="81"/>coagunt ad suorum filiorum generationcum. sua enim
+            <lb ed="#S" n="82"/>digestione sanguis in ea genitus est: et
+            puri<lb ed="#S" n="83" break="no"/>ficatus ab aliis humoribus et ministratus
+            <lb ed="#S" n="84"/>et alia perfecta sunt: quae in conceptione pueri
+            <lb ed="#S" n="85"/>spectant ad matrcum. et nihil plus arguit
+            ra<lb ed="#S" n="86" break="no"/>tio. Haec autem quae spectant ad scmodo patris:
+            <lb ed="#S" n="87"/>marer non fecit: sed spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2962">
+            ¶ Ad tertiam
+            <lb ed="#S" n="88"/>conceditur quod Maria aegerit suo modo sicut ad
+            ma<lb ed="#S" n="89" break="no"/>trem pertinet. non enim lolum generat pater: sed
+            <lb ed="#S" n="90"/>etiam mater: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2971">
+            ¶ Ad rationes pro
+            sup<lb ed="#S" n="91" break="no"/>posito. conceduntur respondendo. quia proprie nec de
+            con<lb ed="#S" n="92" break="no"/>digno nec de congruo meruit humanum
+            ge<lb ed="#S" n="93" break="no"/>nus plenitudinem deitatis mitti in carnem
+            <lb ed="#S" n="94"/>nisi large loquendo. scilicet praeparationem animorum vocando
+            <lb ed="#S" n="95"/>meritum: vel accelerationcm promissi. vt
+            supra<lb ed="#S" n="96" break="no"/>dictum est ad rationem. a.
+          </p>
+          <p xml:id="mdiqss-b2atly-d1e2988">
+            ¶ Ad rationes contra quaes
+            <lb ed="#S" n="97"/>tum dicitur quod illae auctoritates omnes non plus velint
+            ni<lb ed="#S" n="98" break="no"/>si quod virgo in generatione sui filii benedicti
+            ni<lb ed="#S" n="99" break="no"/>hil horum fecerit quae spectant ad patercu: vel ad
+            <lb ed="#S" n="100"/>semen patris in generatione. sed omnia illa fecit
+            spi<lb ed="#S" n="101" break="no"/>ritussanctus. Et ergo sicut pater seminando suum
+            <lb ed="#S" n="102"/>filium generat: sic spiritus sanctus siue trinitas in
+            <lb ed="#S" n="103"/>vtero virginis de purissimis sanguinihus
+            <lb ed="#S" n="104"/>filium hominem fecerat. Unde nec
+            trini<lb ed="#S" n="105" break="no"/>tas: nec spiritus sanctus dici debet pater christi
+            <lb ed="#S" n="106"/>sed factor. virgo autem dbet dici maten
+            <pb ed="#S" n="382-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quae omnia ad hoc fecerat quae spectant ad
+            <lb ed="#S" n="2"/>matrem. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

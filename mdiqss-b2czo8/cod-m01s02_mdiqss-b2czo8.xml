@@ -1,0 +1,2525 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Quaestio 8</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Quaestio 8</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="394-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2czo8"><!-- l3q8 -->
+        <head xml:id="mdiqss-b2czo8-Hd1e101">Quaestio 8</head>
+        <head xml:id="mdiqss-b2czo8-Hd1e103" type="question-title">Utrum sicut Christo homini debetur latria, sic Christus secundum quod homo sit persona</head>
+        <p xml:id="mdiqss-b2czo8-d1e106">
+          <lb ed="#S" n="91"/>OCtauo
+          queri<lb ed="#S" n="92" break="no"/>tur circa dist. ix. et. x. Utrum
+          si<lb ed="#S" n="93" break="no"/>cut christo homini debetur
+          la<lb ed="#S" n="94" break="no"/>tria: sic christus secundum quod homo sit persona?
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e117">
+          ¶ Quae
+          <lb ed="#S" n="95"/>quaesito vnum supponit. scilicet quod christo secundum quod
+          <lb ed="#S" n="96"/>homo debeatur latria. et hoc respicit dis. ix.
+          <lb ed="#S" n="97"/>et aliud querit. scilicet vtrum secundum quod homo sit
+          per<lb ed="#S" n="98" break="no"/>sona. et hoc respicit decimam.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e128">
+          ¶ Contra
+          suppo<lb ed="#S" n="99" break="no"/>situm arguitur sic. quia si sic: tunc christus secundum
+          <lb ed="#S" n="100"/>quod homo esset adorandus latria. vel ergo
+          <lb ed="#S" n="101"/>hoc esset prout li inquantum se tenet
+          specificati<lb ed="#S" n="102" break="no"/>ue vel reduplicatiue. nullo modorum. igitur etc.
+          Ma<lb ed="#S" n="103" break="no"/>ior patet sufficienti diuisione Minor declaratur
+          <lb ed="#S" n="104"/>primo. non prout tenetur reduplicatue. quia sie
+          <pb ed="#S" n="394-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>omnis homo esset adorandus latria. eo quod
+          <lb ed="#S" n="2"/>reduplicatio reduplicat de omni.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e153">
+          ¶ Nec etiam
+          <lb ed="#S" n="3"/>specificatiue. quia sic li inquantum specificat
+          ratio<lb ed="#S" n="4" break="no"/>nem secundum quam christus dicitur homo. scilicet humanitatem
+          <lb ed="#S" n="5"/>exprimit. Et ideo dicere. christus secundum quod homo:
+          <lb ed="#S" n="6"/>est dicere. christus sub ea ratione qua in eo est
+          hu<lb ed="#S" n="7" break="no"/>manitas: est adorandus latria. et illud
+          fal<lb ed="#S" n="8" break="no"/>sum est. non enim debetur latria christo sub
+          rati<lb ed="#S" n="9" break="no"/>one humanitatis: sed magis sub tione
+          di<lb ed="#S" n="10" break="no"/>uinitatis. quare patet tota minor et falsitas
+          <lb ed="#S" n="11"/>consequentis. Consequentia tamen tenet. quia videtur idem
+          <lb ed="#S" n="12"/>esse dicere. christo homini debentur latria. et
+          dice<lb ed="#S" n="13" break="no"/>re. christo secundum quod homo debetur latria.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e179">
+          ¶ Secundo sic.
+          <lb ed="#S" n="14"/>humanitati non debetur latria. ergo nec christo
+          ho<lb ed="#S" n="15" break="no"/>mini. consequentiartenere videtur. quia quod debetur
+          chri<lb ed="#S" n="16" break="no"/>sto homini. videtur deberi eidem sub ratione
+          hu<lb ed="#S" n="17" break="no"/>manitatis. Antecedens patet per glo. super illud
+          <lb ed="#S" n="18"/>Luce. iiii. Deominum deum tuum adorabis: et illi
+          so<lb ed="#S" n="19" break="no"/>li seruies. Dicit glo. de seruitute cultus lar
+          <lb ed="#S" n="20"/>trie. ergo soli deo latria est exhibenda. ergo non
+          hu<lb ed="#S" n="21" break="no"/>mannitati christi.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e199">
+          ¶ Item glosa sup illud
+          psal<lb ed="#S" n="22" break="no"/>mistae: Adorate scabellum pedum eius. dicit:
+          <lb ed="#S" n="23"/>Caro christi non est adoranda illa adoratione
+          <lb ed="#S" n="24"/>latriae: quae soli deo debetur. sed illa dulia: quae
+          <lb ed="#S" n="25"/>dignior est.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e210">
+          ¶ Secundo sic. nulla pura
+          creatu<lb ed="#S" n="26" break="no"/>ra est adoranda adoratione latriae. sed
+          natu<lb ed="#S" n="27" break="no"/>ra humana in christo est pura creatura. igitur.
+          <lb ed="#S" n="28"/>Maior patet per beatum Augusti. x. de ciui. dei. quia
+          <lb ed="#S" n="29"/>latria est cultus debitus soli creatori.
+          Mi<lb ed="#S" n="30" break="no"/>nor nota est. quia quantuncunque eleuata est
+          hu<lb ed="#S" n="31" break="no"/>manitas christi: adhuc non exit limites
+          crea<lb ed="#S" n="32" break="no"/>turae.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e228">
+          ¶ Tertio. quia supremus honor non esst
+          <lb ed="#S" n="33"/>exhibendus inferiori. sed latria est
+          supre<lb ed="#S" n="34" break="no"/>mus honor. cum sit attestatio supremi
+          domi<lb ed="#S" n="35" break="no"/>nii. sed humanitas christi est inferior deo. cum
+          <lb ed="#S" n="36"/>dicat de se Ioh. xiiii. Pater maior me est.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e239">
+          <lb ed="#S" n="37"/>¶ Tertio principaliter sic. quia cui conuenit ado
+          <lb ed="#S" n="38"/>rare: non debetur latria. sed christo secundum quod homo
+          con<lb ed="#S" n="39" break="no"/>uenit adorare. ergo ei secundum quod homo non debetur
+          <lb ed="#S" n="40"/>latria. Maior patet. quia cui conuenit ado
+          <lb ed="#S" n="41"/>rare: hoc habet aliquid supra se quod adorat.
+          <lb ed="#S" n="42"/>Et minor patet ex pluribus locis euangelii.
+          <lb ed="#S" n="43"/>vbi christus orauit ad patrem: et non nisi secundum quod
+          ho<lb ed="#S" n="44" break="no"/>mo.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e260">
+          ¶ Secundo loco arguitur pro quaesito. scilicet quod
+          <lb ed="#S" n="45"/>christus secundum quod homo sit persona. nam omnes
+          exponen<lb ed="#S" n="46" break="no"/>tes illius sunt verae. ergo et ipsa. consequentia nota est. quia
+          <lb ed="#S" n="47"/>de exponentibus ad expositam est bona consequentia.
+          <lb ed="#S" n="48"/>Antecedens patet. quia hae sunt eius exponentes
+          iu<lb ed="#S" n="49" break="no"/>xta logicam. Christus est persona: et christus est
+          <lb ed="#S" n="50"/>homo. et omnis homo est persona. et si aliquid est
+          ho<lb ed="#S" n="51" break="no"/>mo: illud est persona. quae omnes sunt verae.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e278">
+          <lb ed="#S" n="52"/>¶ Secundo sic. christus secundum quod homo: est
+          rationabi<lb ed="#S" n="53" break="no"/>lis naturae indiuiduam substantia. ergo secundum quod homo est pet
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>sona. consequentia tenet per definitionem persone. quam
+          <lb ed="#S" n="55"/>ponit Boecius in libro de natura et persona.
+          <lb ed="#S" n="56"/>Antecedens est notum de se.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e294">
+          ¶ Tertio demonstrando christum
+          <lb ed="#S" n="57"/>arguitur sic. hoc est persona. et hoc est christus secundum quod homo.
+          <lb ed="#S" n="58"/>ergo christus secundum quod homo est persona. discursus est expost
+          <lb ed="#S" n="59"/>torius. et praemissae sunt verae. ergo conclusio. quod
+          ma<lb ed="#S" n="60" break="no"/>ior sit vera: patet per magistrum in litera. sed minor
+          pa<lb ed="#S" n="61" break="no"/>tet. quia hoc est filius dei: qui est christus secundum quod
+          ho<lb ed="#S" n="62" break="no"/>mo. quia secundum quod homo vnctus est: siue
+          Messi<lb ed="#S" n="63" break="no"/>as.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e312">
+          ¶ Quarto. quia christus secundum quod iste bomo est
+          perso<lb ed="#S" n="64" break="no"/>na. ergo secundum quod homo est persona. consequentia nota ess
+          <lb ed="#S" n="65"/>quia christus non secundum aliud est homo. quam secundum quod est
+          <lb ed="#S" n="66"/>iste homo. Item quia arguitur ab inferiori ad
+          <lb ed="#S" n="67"/>superius. Antecedens patet. quia li iste est
+          prono<lb ed="#S" n="68" break="no"/>men: cuius proprium est pro nomine poni proprio. scilicet
+          per<lb ed="#S" n="69" break="no"/>sone: et certam significare personam.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e328">
+          ¶ Quinto
+          <lb ed="#S" n="70"/>quia perfectior est vnio secundum quam verbum vnitur
+          <lb ed="#S" n="71"/>naturae assumptae. quam vnio secundum quam
+          trini<lb ed="#S" n="72" break="no"/>tas vnitur animae iustae. sed vnio per gratiam cum
+          <lb ed="#S" n="73"/>homine iusto: non tollit esse personam ab homin
+          <lb ed="#S" n="74"/>ne iusto. etgo nec vnio secundum quam verbum
+          <lb ed="#S" n="75"/>vnitur naturae assumpraetae: tollit ab ea
+          digni<lb ed="#S" n="76" break="no"/>tatem personae. patet maior. quia dicit
+          Augusti<lb ed="#S" n="77" break="no"/>nus: quod in rebus quae ex temupere sunt: non est
+          ma<lb ed="#S" n="78" break="no"/>ior gratia: quam ea qua factum est: vt deus sit
+          ho<lb ed="#S" n="79" break="no"/>mo: et homo deus. Minor nota est.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e352">
+          ¶ Sex
+          <lb ed="#S" n="80"/>to. humanitas addita deitati: nihil
+          digni<lb ed="#S" n="81" break="no"/>tatis ab ea toslit: quae tamen ex ea dicitur
+          hu<lb ed="#S" n="82" break="no"/>manata. ergo multo minus diuina
+          addi<lb ed="#S" n="83" break="no"/>ta humane. aliquid ab ea tollit: cum
+          hu<lb ed="#S" n="84" break="no"/>mana in hoc sit exaltata. sed manifestum
+          <lb ed="#S" n="85"/>est: quod christus secundum quod deus est persona. ergo etiam
+          <lb ed="#S" n="86"/>secundum quod homo est persona.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e371">
+          ¶ Septimo. si
+          ver<lb ed="#S" n="87" break="no"/>bum dimitteret humanitatem: runc ille
+          ho<lb ed="#S" n="88" break="no"/>mo qui dicitur iesus secundum quod homo: esset
+          per<lb ed="#S" n="89" break="no"/>sona: sed nihil sibi accresceret ex hoc quod
+          <lb ed="#S" n="90"/>dimitteretur. ergo etiam nunc secundum quod homo
+          <lb ed="#S" n="91"/>est persona.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e384">
+          ¶ Octauo. quia christus secundum quod
+          <lb ed="#S" n="92"/>homo est persona humana. erg persona. tenet
+          <lb ed="#S" n="93"/>consequentia ab inferiori ad superius. Antecedens
+          vi<lb ed="#S" n="94" break="no"/>detur notum. quia omne indiuiduum speciei
+          hir<lb ed="#S" n="95" break="no"/>manae est persona humana. modo christus est
+          in<lb ed="#S" n="96" break="no"/>diuiduum speciei humanae: cum sit verus
+          ho<lb ed="#S" n="97" break="no"/>mo.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e400">
+          ¶ Sed pro supposito est Damascenus
+          <lb ed="#S" n="98"/>capitulo. lii. vt allegat magister ca. ii. dist.
+          <lb ed="#S" n="99"/>ix. sic inquiens. Duae sunt naturae christi. ratione
+          <lb ed="#S" n="100"/>et modo differentes vnitae verbo secundum
+          hypo<lb ed="#S" n="101" break="no"/>stasim. Unus igitur christus est dus perfectus et homo
+          perfe<lb ed="#S" n="102" break="no"/>ctus. quem adoramus cum patre et spiritusancto: vna
+          <lb ed="#S" n="103"/>adoratione cum incontaminata carne eius.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e416">
+          ¶ Sed
+          <lb ed="#S" n="104"/>contra quaesitum arguitur sic. nihil conuenit christo secundum quod homo
+          <lb ed="#S" n="105"/>quod non sit assumptum vel consumptum. modo secundum
+          nul<lb ed="#S" n="106" break="no"/>lumtalem est persona. igitur. patet maior dese.
+          <pb ed="#S" n="395-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>Et patet minor. quia deus non assumpsit
+          perso<lb ed="#S" n="2" break="no"/>nam: vt dictum est per magistrum dis. v.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e434">
+          ¶ Secundo
+          <lb ed="#S" n="3"/>quia vt arguit magister in litera dist. x. ca. primo. si
+          <lb ed="#S" n="4"/>secundum quod homo est persona. vel est persona tertia
+          <lb ed="#S" n="5"/>in diuinitate: vel alia. non potest dici quod alia
+          <lb ed="#S" n="6"/>cum non sint ibi quattuor personae: vt dicit
+          <lb ed="#S" n="7"/>Damasce. ergo secundum quod homo erit persona tertia in
+          <lb ed="#S" n="8"/>trinitate. ergo secundum quod homo erit homo.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e450">
+          ¶
+          Ter<lb ed="#S" n="9" break="no"/>tio cum christus non sit nisi vna persona. vel
+          il<lb ed="#S" n="10" break="no"/>la est secundum quod deus. et si sic: tunc non secundum quod
+          ho<lb ed="#S" n="11" break="no"/>mo. vel illa est secundum quod homo. quod non
+          po<lb ed="#S" n="12" break="no"/>test dici. cum personalitas debeat sumi a
+          prin<lb ed="#S" n="13" break="no"/>cipaliori. quale non est humanitas: quam
+          <lb ed="#S" n="14"/>exprimit li homo.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e467">
+          ¶ Quarto. quia si secundum quod
+          ho<lb ed="#S" n="15" break="no"/>mo est persona tunc non ab eterno fuit
+          perso<lb ed="#S" n="16" break="no"/>na. probatio consequentiae. quia non ab aeterno
+          fu<lb ed="#S" n="17" break="no"/>it hoio. vel ergo erit alia ratio personalitatis.
+          <lb ed="#S" n="18"/>vel non fuit persona ante assumptionem
+          ho<lb ed="#S" n="19" break="no"/>minis.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e480">
+          ¶ In hac questione primo videndum
+          <lb ed="#S" n="20"/>est quid sit latria. et quomodo differat a
+          du<lb ed="#S" n="21" break="no"/>lia et aliis huiusmodi. an sit virtus: et qua
+          <lb ed="#S" n="22"/>lis.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e489">
+          ¶ Secundo de supposito. Utrum christo
+          homi<lb ed="#S" n="23" break="no"/>n debeatur honor talis.
+        </p>
+        <p xml:id="mdiqss-b2czo8-d1e494">
+          ¶ Tertio de
+          quesi<lb ed="#S" n="24" break="no"/>to: cuius materia est logicalis.
+        </p>
+        <div xml:id="mdiqss-b2czo8-Dd1e499">
+          <head xml:id="mdiqss-b2czo8-Hd1e501">Articulus 1</head>
+          <head xml:id="mdiqss-b2czo8-Hd1e503" type="question-title">Quid sit latria et quomodo differat a dulia et an sit virtus</head>
+          <p xml:id="mdiqss-b2czo8-d1e506">
+            <lb ed="#S" n="25"/>Quantum ad primum
+            <lb ed="#S" n="26"/>est sciendum quod latria capitur dupliciter. Uno
+            <lb ed="#S" n="27"/>modo pro actu. et sic est cultus: quo
+            immedia<lb ed="#S" n="28" break="no"/>te quis colitur et honoratur: cum professione
+            <lb ed="#S" n="29"/>summi in illo dominii.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e519">
+            ¶ Potest enim dici
+            <lb ed="#S" n="30"/>honor exhibitus alicui vt supremo domino.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e524">
+            <lb ed="#S" n="31"/>¶ Unde Augustinus. x. de ciui. dei cap. primo
+            <lb ed="#S" n="32"/>dicit: quod latria secundum consuetudinem qua locuti
+            <lb ed="#S" n="33"/>sunt: qui condiderunt diuina eloquia: semper
+            <lb ed="#S" n="34"/>ea seruitus dicitur: quae ad colendum deum pertinet.
+            <lb ed="#S" n="35"/>si ergo hec professio fiat vero deo: latria est.
+            <lb ed="#S" n="36"/>Si antem fiat alicui: quod non est deus:
+            <lb ed="#S" n="37"/>considerato secundum se.. idolatria est. quasi
+            cul<lb ed="#S" n="38" break="no"/>tus supremo deo impendendus impensus
+            <lb ed="#S" n="39"/>idolo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e547">
+            ¶ Et est duplex huiusmodi cultus.
+            <lb ed="#S" n="40"/>Interior. scilicet electio mentis: qua honorat
+            <lb ed="#S" n="41"/>deum: summum profitendo in eo dominium.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e554">
+            <lb ed="#S" n="42"/>¶ Et exterior. scilicet actus: quo huiusmodi
+            do<lb ed="#S" n="43" break="no"/>minium in deo ostendimus: et eum exterius
+            <lb ed="#S" n="44"/>colimus: vt summum dominum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e563">
+            ¶ Secundo
+            mo<lb ed="#S" n="45" break="no"/>do latria sumitur pro habitu bono inclinante
+            <lb ed="#S" n="46"/>hominem: vt huiusmiuododi actus faciat
+            confor<lb ed="#S" n="47" break="no"/>miter recte rationi.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e572">
+            ¶ Dulia est seruitus
+            debi<lb ed="#S" n="48" break="no"/>ta: vel exhibita creaturae in signum alicuius
+            <lb ed="#S" n="49"/>excellentiae. Unde Augustinus loco quo
+            su<lb ed="#S" n="50" break="no"/>pra inquit. seruitus secundum quam praecipit apostolis:
+            <lb ed="#S" n="51"/>seruos subditos esse dominis suis. alio modo
+            vo<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>catur dulia.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e586">
+            ¶ Et haec diuiditur in duliam et
+            hy<lb ed="#S" n="53" break="no"/>perduliam. dulia prout opponitur hyperdulie:
+            <lb ed="#S" n="54"/>diceretur seruitus communis reuerentialis: nata
+            <lb ed="#S" n="55"/>communiter fieri creaturis rationali bus in sigum
+            <lb ed="#S" n="56"/>excellentiae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e597">
+            ¶ Sed hyperdulia: id est
+            supe<lb ed="#S" n="57" break="no"/>rior dulia: est seruitus excellentiam
+            expri<lb ed="#S" n="58" break="no"/>mens singularem in illo cui exhibetur. secundum quem
+            <lb ed="#S" n="59"/>modum inter homines praehonorantur papa:
+            <lb ed="#S" n="60"/>imperator et reges. Certum est enim: quod his
+            <lb ed="#S" n="61"/>ratione officiorum sibi commissorum sub deo:
+            <lb ed="#S" n="62"/>debetur honor excellens: et seruitus exprimens
+            <lb ed="#S" n="63"/><sic>aexcellentiam</sic> sui status in quo sunt:
+            domi<lb ed="#S" n="64" break="no"/>no disponente. sic dicit magister: quod secundum
+            pri<lb ed="#S" n="65" break="no"/>mam opinionem quam recitat dist. ix. capstulo
+            <lb ed="#S" n="66"/>primo. debetur humanitati iesu
+            hyperdu<lb ed="#S" n="67" break="no"/>lia. quia est suprema iuter omnes creaturas:
+            <lb ed="#S" n="68"/>quantum ad gratuita.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e628">
+            ¶ Tunc
+            rationabili<lb ed="#S" n="69" break="no"/>ter dubitatur. vtrum latria sit virtus: secundo
+            <lb ed="#S" n="70"/>vtrum dulia sit virtus? tertio vtrum sint vna
+            vir<lb ed="#S" n="71" break="no"/>tus. vel distinctae vel plures?
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e637">
+            ¶ Ad primam
+            <lb ed="#S" n="72"/>questionem manifestum est: quod si latria sumi
+            <lb ed="#S" n="73"/>rur pro cultu interiori vel exteriori: quod non est
+            <lb ed="#S" n="74"/>virtus: sed magis actus. Actus autem
+            di<lb ed="#S" n="75" break="no"/>stinguitur contra virtutem. cum omnis virtus
+            <lb ed="#S" n="76"/>debeat esse habitus. eo quod virtus est species
+            ha<lb ed="#S" n="77" break="no"/>bitus: vt in praedicamentis habetur. Actus autem
+            <lb ed="#S" n="78"/>non est proprie habitus. eo quod habitus in somno
+            <lb ed="#S" n="79"/>manet: actus uansit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e657">
+            ¶ Secundo quod sumendo
+            <lb ed="#S" n="80"/>latriam pro habitu promptificante potentiam
+            <lb ed="#S" n="81"/>ad debitam seruitutem et honorem summi
+            do<lb ed="#S" n="82" break="no"/>minii expressiuum deo exhibendum vt
+            di<lb ed="#S" n="83" break="no"/>ctat recta ratio. sic latria est virtus. quia
+            om<lb ed="#S" n="84" break="no"/>nis habitus acquisitus laudabilis: est virtus.
+            <lb ed="#S" n="85"/>modo latria est habitus laudabilis et
+            acquisi<lb ed="#S" n="86" break="no"/>tus. ergo est virtus. consequentia nota est. et maior similiter.
+            <lb ed="#S" n="87"/>quia quid aliud esset virtus. talis enim est bona
+            quali<lb ed="#S" n="88" break="no"/>tas mentis qua recte viuitur: et quae nullus male
+            <lb ed="#S" n="89"/>vtitur. et ex consequenti virtus. iuxta determinationem
+            <lb ed="#S" n="90"/>magistri libro. ii. dist. xxvii. ca. primo. Minor
+            <lb ed="#S" n="91"/>nota est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e686">
+            ¶ Tertia conclusio. eodem modo dulia
+            pro<lb ed="#S" n="92" break="no"/>actu non est virtus: sed pro habitu promptificante
+            <lb ed="#S" n="93"/>potentiam ad debite exhibendam reuerentiam
+            crea<lb ed="#S" n="94" break="no"/>turae rationali. sic est virtus. prima pars patet: vt prima
+            <lb ed="#S" n="95"/>conclusio. secunda patet: vt conclusio secunda.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e697">
+            ¶ Pro tertia.
+            <lb ed="#S" n="96"/>dubitatione. an sint eadem virtus vel distinctae:
+            <lb ed="#S" n="97"/>videndum est. vtrum latria sit virtus generalis vl
+            <lb ed="#S" n="98"/>specialis. Et si specialis. vtrum moralis velr theologi
+            <lb ed="#S" n="99"/>ca. Et si moralis: an cardinalis vel alia.
+            <lb ed="#S" n="100"/>Et sicardinalis: vtrum sit iusticia vel alia.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e710">
+            <lb ed="#S" n="101"/>¶ De primo dicit Bonauenthura
+            probabi<lb ed="#S" n="102" break="no"/>liter satis dist. ix. q. ii. articulo. ii. quod latria
+            di<lb ed="#S" n="103" break="no"/>cit habitum in cultum dei tendentuem. modo hoc
+            <lb ed="#S" n="104"/>contingit tripliciter: secundum quod habitus
+            triplici<pb ed="#S" n="395-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ter in cultum dei tendere potest. Uno enim
+            mo<lb ed="#S" n="2" break="no"/>do dicitur habitus in dei cultum tendere
+            large<lb ed="#S" n="3" break="no"/>vel communiter. quia actum suum ordinat in
+            <lb ed="#S" n="4"/>deum tanquam in finem. seu magis proprie. quia
+            <lb ed="#S" n="5"/>de natura illius habitus est: quod omnes actus
+            <lb ed="#S" n="6"/>ordinat in deum tanquam in finem. Et sic latria
+            <lb ed="#S" n="7"/>communiter dicta diceretur habitus: ordinans
+            <lb ed="#S" n="8"/>actum suum in deum tanquam in finem. Et isto
+            mo<lb ed="#S" n="9" break="no"/>do omnis virtus posset dici latria: eo quod
+            om<lb ed="#S" n="10" break="no"/>nis virtutis in suo actu finis est deus. eo quod
+            <lb ed="#S" n="11"/>ordinatur in bonum finale beatificum: quod
+            <lb ed="#S" n="12"/>est deus.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e750">
+            ¶ Secundo modo habitus ordinat
+            <lb ed="#S" n="13"/>actum suum in deum vt in finem: et in
+            obie<lb ed="#S" n="14" break="no"/>ctum immediatum: vt fides: spes: charitas.
+            <lb ed="#S" n="15"/>Et sic posset dici quod latria esset virtus
+            ordi<lb ed="#S" n="16" break="no"/>nans actum suum in deum: vt in finem et in
+            <lb ed="#S" n="17"/>obiectum immediatum. quo modo omnis
+            vir<lb ed="#S" n="18" break="no"/>tus theologica esset latria. et sic latria
+            sume<lb ed="#S" n="19" break="no"/>retur proprie.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e768">
+            ¶ Tertio modo dicitur habitus
+            <lb ed="#S" n="20"/>in dei cultum tendere magis proprie. quia est
+            ha<lb ed="#S" n="21" break="no"/>bitus tendens in deum tanquam in obiectum
+            <lb ed="#S" n="22"/>cui supremus honor exhibendus est in signum
+            <lb ed="#S" n="23"/>immutabilis et supremi domin ii. Et sic
+            vir<lb ed="#S" n="24" break="no"/>tutes theologicae non dicerentur latria. quia
+            <lb ed="#S" n="25"/>non feruntur in deum sub ratione supremi
+            ho<lb ed="#S" n="26" break="no"/>norabilis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e786">
+            ¶ Exhoc patet: quid dicendum
+            <lb ed="#S" n="27"/>sit ad primam partem dubii. nam si latria
+            com<lb ed="#S" n="28" break="no"/>muniter sumatur: omnis virtus moralis siue
+            <lb ed="#S" n="29"/>theologiea potest dici latria. Ita dicit
+            ma<lb ed="#S" n="30" break="no"/>gister Thomas de Argentina circa istam
+            <lb ed="#S" n="31"/>distinctionem. quaestione vnica. articulo primo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e799">
+            <lb ed="#S" n="32"/>¶ Secundo quod si sumatur proprie: non omnis virtus
+            <lb ed="#S" n="33"/>est latria. quia non temperantia nec aliae
+            virtu<lb ed="#S" n="34" break="no"/>tes quae non habent deum pro obiecto.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e808">
+            ¶
+            Ter<lb ed="#S" n="35" break="no"/>tio quod si sumatur latria magis proprie et specialis
+            <lb ed="#S" n="36"/>sime: sic est specialis virtus. Ratio. quia
+            ha<lb ed="#S" n="37" break="no"/>bet speciase obiectum. scilicet deum: inquantum ei
+            de<lb ed="#S" n="38" break="no"/>betur honor expressiuus supremi et perfecti
+            <lb ed="#S" n="39"/>dominii. hoc autem non habent caeterae
+            virtu<lb ed="#S" n="40" break="no"/>tes: nssi inquantum latriam includunt.
+            <lb ed="#S" n="41"/>Sed ad secundam questionem est conclusio
+            respon<lb ed="#S" n="42" break="no"/>salis: quod quamuis latriam communiter vel proprie
+            capien<lb ed="#S" n="43" break="no"/>do: omnis virtus theologica possit vocari
+            <lb ed="#S" n="44"/>latria. tamen capiendo latriam magis proprie
+            <lb ed="#S" n="45"/>sic est virtus moralis et non theologica.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e834">
+            <lb ed="#S" n="46"/>¶ Prima pars patet. quia omnis virtus theologi
+            <lb ed="#S" n="47"/>ca est virtus habens deum pro fine et
+            immedi<lb ed="#S" n="48" break="no"/>ato obiecto. est ergo latria illo modo latriam
+            <lb ed="#S" n="49"/>sumendo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e846">
+            ¶ Secund a pars declaratur sic. quia prout
+            <lb ed="#S" n="50"/>est habitus habens deum pro obiecto cui debetur
+            <lb ed="#S" n="51"/>supremus honor: est habitus qui fit in nobis
+            <lb ed="#S" n="52"/>ex more. ergo est virtus moralis. consequentia tenet per
+            <lb ed="#S" n="53"/>philosophum. ii. aethicorum dicentem. moralis ex morem
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>fit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e862">
+            ¶ Antecedens patet. quia ex frequenti
+            electio<lb ed="#S" n="55" break="no"/>ne qua quis aeligitdeum honorare supremo
+            <lb ed="#S" n="56"/>honore. scilicet non vlterius in aliquid aliud
+            ordi<lb ed="#S" n="57" break="no"/>nando. sed ibi quiescendo in deo fit in nobis
+            <lb ed="#S" n="58"/>quidem habitus promptificans nos ad
+            hu<lb ed="#S" n="59" break="no"/>iusmodi electiones conformiter rectae rationi
+            <lb ed="#S" n="60"/>producendas: prout quilibet in se poterit
+            expe<lb ed="#S" n="61" break="no"/>riri.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e880">
+            ¶ Secundo probatur sic. Omnis habitus
+            electi<lb ed="#S" n="62" break="no"/>uus immediate rationis existens: iuxta
+            deter<lb ed="#S" n="63" break="no"/>minationem sapientis est virtus moralis. Sed
+            <lb ed="#S" n="64"/>latria magis proprie dicta est huiusmodi. igitur etc.
+            <lb ed="#S" n="65"/>Maior patet ex definitione virtutis moralis:
+            <lb ed="#S" n="66"/>secundo aethicorum. ca. vi. Et minor patet. quia in
+            cul<lb ed="#S" n="67" break="no"/>tum dei posset homo vitiose excedere. scilicet
+            se<lb ed="#S" n="68" break="no"/>ipsum nimis extenuando: et irrationabiliter.
+            con<lb ed="#S" n="69" break="no"/>tra quod dicit apostolus ad Roma. xii.
+            Rati<lb ed="#S" n="70" break="no"/>onabile obsequium vestrum. Et Psalmista.
+            <lb ed="#S" n="71"/>ePsallite dominio in cvthara: sed chordis
+            exten<lb ed="#S" n="72" break="no"/>sis vt audiantur: non vt frangantur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e906">
+            ¶ Item
+            vi<lb ed="#S" n="73" break="no"/>ciose deficere: scilicet nimis remisse se habendo.
+            <lb ed="#S" n="74"/>quorum primum est iniustum in plus. quia
+            <lb ed="#S" n="75"/>plus de suo deo tribuit quam rectum dictamen
+            ra<lb ed="#S" n="76" break="no"/>tionis dictat. quia tantum facit quod <sic>saeruitium</sic> deo
+            de<lb ed="#S" n="77" break="no"/>bitum debito tempore: scilicet suae vitae
+            continuan<lb ed="#S" n="78" break="no"/>dum adimplere non sufficit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e924">
+            ¶ Secundum est in
+            <lb ed="#S" n="79"/>iuffum in minus.. quia minus deo seruit quam
+            re<lb ed="#S" n="80" break="no"/>ctae rationis ordo requirit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e931">
+            ¶ Inter haec vti
+            <lb ed="#S" n="81"/>que est medium laudabile. scilicet quo quis
+            rati<lb ed="#S" n="82" break="no"/>onabile obsequium deo exhiberet. Et habitus
+            <lb ed="#S" n="83"/>ad hoc medium inclinans et determinans
+            vo<lb ed="#S" n="84" break="no"/>catur latria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e943">
+            ¶ Unde Tullius qui gentilis
+            <lb ed="#S" n="85"/>erat. quod greci vocant latriam eusebiam:
+            <lb ed="#S" n="86"/>id est bonam seruitutem. vel theosebiam: id
+            <lb ed="#S" n="87"/>est dei seruitutem vocat religionem. et nos
+            la<lb ed="#S" n="88" break="no"/>tini hodie latriam religionem vel pietatem
+            <lb ed="#S" n="89"/>appellamus.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e956">
+            ¶ Sed contra dicetur. quia
+            la<lb ed="#S" n="90" break="no"/>tria est charitas. ergo non est moralis: sed
+            theo<lb ed="#S" n="91" break="no"/>logica. consequentia teuet. et antecedens est vt
+            vide<lb ed="#S" n="92" break="no"/>tur beati Augustini. x. de ciuitate dei. ca. iiii.
+            <lb ed="#S" n="93"/>dicentis: Sacrificamus deo hostiam
+            humi<lb ed="#S" n="94" break="no"/>litatis et laudis in ara cordis igne feruidae
+            <lb ed="#S" n="95"/>charitatis. Et subdit. Haec est dei cultus. haec
+            <lb ed="#S" n="96"/>vera religio. haec recta pietas. et tantum deo
+            debi<lb ed="#S" n="97" break="no"/>ta seruitus. modo manifestum est quod igne feruidae
+            <lb ed="#S" n="98"/>charitatis elicere actum: videtur esse actus
+            cha<lb ed="#S" n="99" break="no"/>ritatis. ergo si illa est vera religio: vera seruitus dei.
+            <lb ed="#S" n="100"/>latria pro cultu erit actus charitatis. et sic
+            habi<lb ed="#S" n="101" break="no"/>tus latriae erit habitus charitatis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e985">
+            ¶
+            Confirma<lb ed="#S" n="102" break="no"/>tur dicto beati Augti. xiiii. de tri. dicentis: sapientia
+            <lb ed="#S" n="103"/>vera est verus ac precipuus cultus dei. qug
+            <lb ed="#S" n="104"/>vno nomine graece theophania appellatur.
+            <lb ed="#S" n="105"/>quod nomen nostri pietatem dixerunt.
+            <lb ed="#S" n="106"/>cum pietas apud graecos theosebia
+            nuncu<pb ed="#S" n="396-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>petur. modo. e. de ci. dei dicit Augustinus.
+            <lb ed="#S" n="2"/>quod latria non est aliud quam theosebia. si ergo
+            <lb ed="#S" n="3"/>sapientia sit theosebia: et theosebia
+            sapien<lb ed="#S" n="4" break="no"/>tia. Latria non erit aliud quam sapientia. et sic non
+            <lb ed="#S" n="5"/>erit virtus moralis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1011">
+            ¶ Secundo. quia omnis virtus
+            cu<lb ed="#S" n="6" break="no"/>ius obiectum est deus: est theologica. sed latriae
+            <lb ed="#S" n="7"/>obiectum est deus. ergo. Et maior patet. quia in hoc
+            vi<lb ed="#S" n="8" break="no"/>dentur differre a moralibus. quia ipsae immediate
+            <lb ed="#S" n="9"/>habent deum pro obiecto. morales non.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1022">
+            ¶ Tertio.
+            <lb ed="#S" n="10"/>quia ille virtutes sunt eadem virtus. quarum
+            insepa<lb ed="#S" n="11" break="no"/>rabiliter est idem actus. modo charitatis et latriae
+            in<lb ed="#S" n="12" break="no"/>separabiliter videtur esse idem actus in homine in
+            <lb ed="#S" n="13"/>charitate existente. igitur. patet maior de se. quia
+            <lb ed="#S" n="14"/>habitus distinguuntur per actus. Et minor patet: quia
+            <lb ed="#S" n="15"/>oratio quae fit a charitate ad deum vel genuflexio
+            <lb ed="#S" n="16"/>etiam fit alatria. vel est latria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1040">
+            ¶ Pro
+            soluti<lb ed="#S" n="17" break="no"/>one istorum est sciendum. Quod in omni opere
+            virtu<lb ed="#S" n="18" break="no"/>tis moralis: si debeat esse meritorium: requiritur
+            <lb ed="#S" n="19"/>concursus fidei. sine qua impossibile est
+            pla<lb ed="#S" n="20" break="no"/>cere deo. ad Haebre. iiii.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1052">
+            ¶ Secundo requiritur
+            con<lb ed="#S" n="21" break="no"/>cursus charitatis. sine qua caterae virtutes et
+            <lb ed="#S" n="22"/>eorum actus ad meritum vitae nihil prosunt. vt
+            <lb ed="#S" n="23"/>habetur i. ad Corint. xiii:
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1061">
+            ¶ Non tamen est
+            creden<lb ed="#S" n="24" break="no"/>dum: quod omnis virtutis moralis actus sit actus
+            <lb ed="#S" n="25"/>proprius charitatis. cuius actus est deum super
+            <lb ed="#S" n="26"/>omnia diligere mediante habitu infuso
+            gra<lb ed="#S" n="27" break="no"/>tum faciente.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1072">
+            ¶ Dicuntur tamen actus
+            omni<lb ed="#S" n="28" break="no"/>um virtutum in homine in charitate
+            existen<lb ed="#S" n="29" break="no"/>te fieri ex charitate. non vt ipsa promptificet
+            <lb ed="#S" n="30"/>potentiam ad commensurate agendum. hoc enim
+            <lb ed="#S" n="31"/>non est eius: sed habitus proprius hoc facit: vt
+            <lb ed="#S" n="32"/>circa delectabilia est temperantia. circa tristia et
+            <lb ed="#S" n="33"/>dolorosa corpori fortitudo. Et ita in aliis.
+            <lb ed="#S" n="34"/>sed quia cum ea fiunt. et ipsa ordinantur opera ad
+            <lb ed="#S" n="35"/>recum finem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1092">
+            ¶ Est enim charitas mater
+            virtu<lb ed="#S" n="36" break="no"/>tum: quae filias in suis operibus alias scilicet
+            vir<lb ed="#S" n="37" break="no"/>tutes actu dilectionis dei stremnue adiuuat:
+            <lb ed="#S" n="38"/>et in deum eas dirigens: super finem luminis
+            <lb ed="#S" n="39"/>naturalis eleuat. sicut de ea dicit apostolus
+            pri<lb ed="#S" n="40" break="no"/>mae ad Corinth. xiii. Charitas omnia
+            suf<lb ed="#S" n="41" break="no"/>fert. scilicet dolorosa inflicta corpori: sed per
+            fili<lb ed="#S" n="42" break="no"/>am fortitudinis. famem autem per filiam
+            tempe<lb ed="#S" n="43" break="no"/>rantiae. Sequitur. omnia credit: sed supple per
+            <lb ed="#S" n="44"/>filiam fidei. Sequitur. Omnia sperat. per quid. scilicet
+            <lb ed="#S" n="45"/>per suam filiam: quae spes vocatur. Sequitur.
+            Om<lb ed="#S" n="46" break="no"/>nia sustinet. scilicet insipientes: cum tamen faciat
+            <lb ed="#S" n="47"/>sapientem: sed hoc per mansuetudinem. Et sic
+            <lb ed="#S" n="48"/>in aliis eius effectibus qui aliis vritutibus
+            pro<lb ed="#S" n="49" break="no"/>prii sunt: sed charitati attribuuntur quando
+            <lb ed="#S" n="50"/>per eam fiunt. vt sint meritoria: et ad finem
+            su<lb ed="#S" n="51" break="no"/>pernaturalem proprie ordinata:
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1129">
+            ¶ Per hoc
+            re<lb ed="#S" n="52" break="no"/>spondetur ad rationes factas.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1134">
+            ¶ Ad primam.
+            ne<lb ed="#S" n="53" break="no"/>gando antecedens. scilicet quod est charitas. immo in in
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>fidelibus potest esse latria. vt in corelio ante
+            <lb ed="#S" n="55"/>aduentum petri. Actuum. x. cum ora tiones
+            <lb ed="#S" n="56"/>suae fuerint exauditae: angelo referente.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1148">
+            ¶
+            Im<lb ed="#S" n="57" break="no"/>mo hodie apud multos non baptizatos:
+            <lb ed="#S" n="58"/>qui immediate orationes suas dirigunt
+            <lb ed="#S" n="59"/>ad deum: licet non meritorie vitae aeterne.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1157">
+            <lb ed="#S" n="60"/>¶ Ita etiam in haereticis: quni suo modo
+            o<lb ed="#S" n="61" break="no"/>pera sua referunt in deum quasi supremum
+            <lb ed="#S" n="62"/>scilicet ibi quaescendo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1166">
+            ¶ Ita in fidelibus
+            ex<lb ed="#S" n="63" break="no"/>tra charitatem existentibus certum est: quod
+            la<lb ed="#S" n="64" break="no"/>tria est. et quod opera sua scilicet orationes et
+            sacri<lb ed="#S" n="65" break="no"/>ficia ordinant in deum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1175">
+            ¶ Ad auctoritatem
+            <lb ed="#S" n="66"/>beati Augustini dicitur: quod verum dicat quod a
+            la<lb ed="#S" n="67" break="no"/>tria sacrificium fit in anima. cum anima seipsam
+            <lb ed="#S" n="68"/>et omnia sua onffe rt ex dilectione charitatis
+            <lb ed="#S" n="69"/>deo vt supremo domino.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1186">
+            ¶ Tamen actus
+            di<lb ed="#S" n="70" break="no"/>lectionis: est actus charitatis concurrentis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1191">
+            ¶ Sed
+            <lb ed="#S" n="71"/>actus oblationis qua anima dicit. Ego
+            of<lb ed="#S" n="72" break="no"/>fero meipsam: omnia vota mea interiora: et
+            <lb ed="#S" n="73"/>omina opera exteriora et bona quae possideo
+            <lb ed="#S" n="74"/>tuae voluntati domine deus. Ille actus est
+            <lb ed="#S" n="75"/>actus virtutis latriae: et distinctus contra
+            <lb ed="#S" n="76"/>actum formalem charitatis. <sic>sinae</sic> quo tamen
+            <lb ed="#S" n="77"/>actu vel habitu concurrente: non esset
+            me<lb ed="#S" n="78" break="no"/>ritorius. Et de illo actu sic facto dicit: quod sit
+            <lb ed="#S" n="79"/>cultus dei: quod sit vera religio: recta pietas. quia
+            <lb ed="#S" n="80"/>actus ille est cultus dei. scilicet latrie: est recta
+            re<lb ed="#S" n="81" break="no"/>ligio effectualis: et recta pietas in effectu.
+            <lb ed="#S" n="82"/>quando sic fit scilicet concurrente igne feruide
+            <lb ed="#S" n="83"/>charitatis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1225">
+            ¶ Non tamen est eadem electio
+            <lb ed="#S" n="84"/>quae est huius sacrificii procedens a latria: et
+            <lb ed="#S" n="85"/>dilectio actualis vel habitualis. quae
+            actua<lb ed="#S" n="86" break="no"/>lis est actus charitatis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1234">
+            ¶ Ad
+            confirmati<lb ed="#S" n="87" break="no"/>onem patet: quod illa locutio Augustini: qua
+            <lb ed="#S" n="88"/>dicit: Sapientia vera est. verus ac
+            precipu<lb ed="#S" n="89" break="no"/>us cultus dei. <sic>aet</sic> consimiles sunt causales. vt
+            <lb ed="#S" n="90"/>sit sensus. A sapientia vera scilicet a
+            sapida<lb ed="#S" n="91" break="no"/>scientia de diuinis: id est a charitate
+            fide<lb ed="#S" n="92" break="no"/>li fit verus cultus dei. scilicet non vt eius actus
+            <lb ed="#S" n="93"/>proprius qui sunt. credere quo ad scientiam.
+            <lb ed="#S" n="94"/>et diligere quo ad charitatem. sed vt latriae.
+            <lb ed="#S" n="95"/>qui tunc est fructuosus ad vitam fructus.
+            <lb ed="#S" n="96"/>quando fit cum recta fide et vera
+            charita<lb ed="#S" n="97" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1263">
+            ¶ Ad secundam. quod illa maior est nimis
+            lar<lb ed="#S" n="98" break="no"/>ga et negetur. quia sapientie naturalis
+            obie<lb ed="#S" n="99" break="no"/>ctum est deus. secundo etiam sacrae theologiae
+            ob<lb ed="#S" n="100" break="no"/>iectum est deus. Non tamen dicuntur istem
+            vir<lb ed="#S" n="101" break="no"/>tutes theologice: sed fides: spes et charitas
+            <lb ed="#S" n="102"/>infusae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1276">
+            ¶ Ita iusticiae circa diuina obiectum
+            <lb ed="#S" n="103"/>est deus. non tamen est theologica.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1281">
+            ¶ Et ad
+            <lb ed="#S" n="104"/>probationem negetur: quod theologicae in hoc
+            <lb ed="#S" n="105"/>differunta moralibus. sed quia earum proprium
+            <lb ed="#S" n="106"/>obiectum est deus. Et sunt infusae: nec natae
+            <pb ed="#S" n="396-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>haberi nisi per infusionem. <sic>moralaes</sic> autem que
+            fi<lb ed="#S" n="2" break="no"/>unt ex more.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1301">
+            ¶ Ad tertiam negetur minor. Ad
+            <lb ed="#S" n="3"/>probationem: quod actus charitatis formalis est
+            in<lb ed="#S" n="4" break="no"/>terior dilectio. Electiones autem quibus anima
+            in<lb ed="#S" n="5" break="no"/>terius eligit deum honorare: professione supremi
+            <lb ed="#S" n="6"/>dominii in ipso sunt actus latriae. Et effectus
+            <lb ed="#S" n="7"/>exteriores consequentes: vt dictum est. quamuis
+            di<lb ed="#S" n="8" break="no"/>cuntur esse actus charitatis inquantum ab ea
+            <lb ed="#S" n="9"/>fiunt meritorii. formaliter tamen non sunt
+            <lb ed="#S" n="10"/>eius. Hoc de secundo dubio.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1322">
+            ¶ Sed pro tertia
+            <lb ed="#S" n="11"/>dubitatione an sit cardinalis vel non? Est
+            <lb ed="#S" n="12"/>prima propositio haec. latria prout est habitus
+            par<lb ed="#S" n="13" break="no"/>tinct ad iusticiam particularem. probatur sic.
+            om<lb ed="#S" n="14" break="no"/>nis habitus qui est ad alterum: inclinatiuus ad
+            <lb ed="#S" n="15"/>aequale pertinet ad iusticiam particularem. sed
+            la<lb ed="#S" n="16" break="no"/>tria est huiusmodi. igitur. Patet maior. Iusticia est
+            <lb ed="#S" n="17"/>virtus ad alterum: qua homines iusta. scilicet
+            aequa<lb ed="#S" n="18" break="no"/>lia volunt: et iuffa faciunt. vt habetur. quinto
+            <lb ed="#S" n="19"/>aethicorum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1344">
+            ¶ Minor patet. quia latria est habitus
+            <lb ed="#S" n="20"/>inclinans ad supremo domino reddendum
+            aequae<lb ed="#S" n="21" break="no"/>le: inquantum est homin possibile.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1351">
+            ¶ Fortem
+            di<lb ed="#S" n="22" break="no"/>cetur. quod nulla sit aequalitas dei et hominis.
+            er<lb ed="#S" n="23" break="no"/>go latria non inclinat ad dandum deo
+            aequa<lb ed="#S" n="24" break="no"/>le. consequentia nota est. et antecedens patet per philosophum. viii.
+            aethi<lb ed="#S" n="25" break="no"/>corum. ca. xi. dicentem magistris: diis: parentibus
+            <lb ed="#S" n="26"/>ad condignum scilicet aequalitatis nullus
+            retribu<lb ed="#S" n="27" break="no"/>et vnquam
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1367">
+            ¶ Secundo sic. quia non est iusticia secundum
+            <lb ed="#S" n="28"/>philosophum iuter dominum et seruum. mododeus est dominus noster. ergo
+            <lb ed="#S" n="29"/>latria non potest esse pars iusticiae: quae est
+            cul<lb ed="#S" n="30" break="no"/>tus ad deum. Patet maior quinto aethicorum. quia
+            iu<lb ed="#S" n="31" break="no"/>sticia requirit quandam aequalitatem personarum
+            <lb ed="#S" n="32"/>inter quas est. modo nulla est aequalitas inter
+            <lb ed="#S" n="33"/>deum et hominem. minor nota est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1383">
+            ¶ Tertio quia si
+            <lb ed="#S" n="34"/>sic. hoc est. quia per eam homo reddit debitum deo.
+            <lb ed="#S" n="35"/>modo hoc est impossibile. igitur etc. Patet maior
+            <lb ed="#S" n="36"/>quia non alio modo potest esse pars iusticiae. Et
+            mi<lb ed="#S" n="37" break="no"/>nor patet per dicta in libro. ii. quia ille non soluit:
+            <lb ed="#S" n="38"/>qui quanto plus tribuit: tanto plus debet.
+            mo<lb ed="#S" n="39" break="no"/>do quanto plus quis seruit deo: tanto maior
+            de<lb ed="#S" n="40" break="no"/>bitor efficitur. ergo non est possibile quod deo solua
+            <lb ed="#S" n="41"/>mus debitum. patet maior de se. Et patet minor.
+            <lb ed="#S" n="42"/>quia quanto quis plus deo seruit: tanto
+            maio<lb ed="#S" n="43" break="no"/>rem gratiam et plura bona a deo accipit. quia quod
+            <lb ed="#S" n="44"/>deo seruit: hoc a deo recipit. et quanto plus a
+            <lb ed="#S" n="45"/>deo recipit: tanto magis beneficiatus est. ergo
+            <lb ed="#S" n="46"/>tanto maior fit debitor dei.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1414">
+            ¶ Ad primum
+            dici<lb ed="#S" n="47" break="no"/>tur: quod nulla es aequalitas dei ad hominem
+            sim<lb ed="#S" n="48" break="no"/>pliciter. tamen est quaedam aequalitas: quam deus
+            <lb ed="#S" n="49"/>exigit ab homine. puta vt tantum deo seruiat:
+            <lb ed="#S" n="50"/>quantum congrue potest iuxta statum suum: et eum
+            <lb ed="#S" n="51"/>omnibus praeferat: etiam seipso. scilicet vt mente
+            spon<lb ed="#S" n="52" break="no"/>tanea seipsum et sua offerat diuinae
+            dispositi<lb ed="#S" n="53" break="no"/>om: tanquam ei cuius est supremum et vilre dominium.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>Unde quidam. Christe tuos: tua te gratis
+            <lb ed="#S" n="55"/>suscepimus a te. Ergo meos: mea: me iuste
+            <lb ed="#S" n="56"/>nunc exigis a mae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1441">
+            ¶ Per hoc ad formam.
+            con<lb ed="#S" n="57" break="no"/>ceditur quod latria non inclinet ad dandum ae
+            qua<lb ed="#S" n="58" break="no"/>le receptis simpliciter. sed inclinat vt aequale det
+            <lb ed="#S" n="59"/>iuxta possibilitatem retribuentis. scilicet vt deum
+            <lb ed="#S" n="60"/>omnium dominum confitens: deo tantum tribuat: quin
+            <lb ed="#S" n="61"/>tum congrue potest iuxta suum statum. quia deus non
+            <lb ed="#S" n="62"/>exigit ab homine plus quam potest.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1457">
+            ¶ Ad secundam: quod
+            <lb ed="#S" n="63"/>iusticia est inter dominum et seruum. Iustum enim
+            do<lb ed="#S" n="64" break="no"/>minatiuum est inter eos: quo tenetur ille seruo
+            proui<lb ed="#S" n="65" break="no"/>dere de necessariis: et instruere de agendis.
+            <lb ed="#S" n="66"/>Et seruus mandatis domini obedire: et fideliter ea
+            <lb ed="#S" n="67"/>pro viribus adimplere.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1470">
+            ¶ Sed philosophus voluit:
+            <lb ed="#S" n="68"/>quod inter eos non est iusticia posita: inquantum
+            <lb ed="#S" n="69"/>dominus et seruus. quia illa iusticia est inter dues:
+            <lb ed="#S" n="70"/>inquantum in libertate ciuili iudicantur
+            aequa<lb ed="#S" n="71" break="no"/>les. quod domino non conuenit respectu serui sui.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1481">
+            <lb ed="#S" n="72"/>¶ Ad propositum. licet deus nullo iure proprie
+            <lb ed="#S" n="73"/>obligetur homin. sed gratis et misericorditer
+            <lb ed="#S" n="74"/>omnia ministrat: tamen homo proreceptis
+            obliga<lb ed="#S" n="75" break="no"/>tur deo ad supremum cultum iuxta suum posse
+            <lb ed="#S" n="76"/>ad humiliationem: obedientiam et gratiarumactio
+            <lb ed="#S" n="77"/>nem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1497">
+            ¶ Ad tertiam. conceditur maior. debitum est
+            <lb ed="#S" n="78"/>enim vt presbyter legat horas: vt omnis dicat
+            <lb ed="#S" n="79"/>deo de receptis gratias. consequenter negetur minor. Et
+            <lb ed="#S" n="80"/>ad probationem dicitur: quod in solutione diuina
+            il<lb ed="#S" n="81" break="no"/>la maior est falsa. quia cum deo soluere non
+            possi<lb ed="#S" n="82" break="no"/>mus nisi de suo sequitur quod soluimus. sed quia
+            sol<lb ed="#S" n="83" break="no"/>uendo recipimus: ampliores efficimur
+            debi<lb ed="#S" n="84" break="no"/>tores. sufficit tamen quod tantum faciamus: quantum de
+            <lb ed="#S" n="85"/>congruo possumus.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1517">
+            ¶ Secunda conclusio. Latria
+            per<lb ed="#S" n="86" break="no"/>tinet ad iusticiam distributiuam aliqui modo.
+            <lb ed="#S" n="87"/>Patet. quia iusticia distributiua est: quae magis
+            <lb ed="#S" n="88"/>merito: maiora redduntur bona. Modo
+            la<lb ed="#S" n="89" break="no"/>latria deo vt supremo domino: supsnus datur
+            <lb ed="#S" n="90"/>cultus.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1531">
+            ¶ Tertia conclusio. Latria est suprema
+            <lb ed="#S" n="91"/>pars iusticiae distributiuae. patet. quia inter partes
+            <lb ed="#S" n="92"/>iusticiae: est respectu nobilissimi obiecti. scilicet
+            <lb ed="#S" n="93"/>vt supremo dominio seruitus summa praebeatur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1540">
+            <lb ed="#S" n="94"/>¶ Quarta conclusio. Latria est virtus
+            cardina<lb ed="#S" n="95" break="no"/>lis. sequitur ex praecedente. quia iusticia est virtus
+            <lb ed="#S" n="96"/>cardinalis. modo latria est <sic>supraema</sic> pars iusti
+            <lb ed="#S" n="97"/>ciae. ergo etc. Hoc de tertia.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1553">
+            ¶ Nunc redeundo
+            <lb ed="#S" n="98"/>ad tertiam dubitationem a principio motam
+            <lb ed="#S" n="99"/>vtrum sit eadem virtus quae dulia? Est prima
+            propo<lb ed="#S" n="100" break="no"/>sitio: quod dulia est etiam pars iusticiae distributi.
+            <lb ed="#S" n="101"/>uae. patet. quia ea singulis creaturis
+            excellenti<lb ed="#S" n="102" break="no"/>bus datur veneratio debita.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1566">
+            ¶ Secunda. quod
+            la<lb ed="#S" n="103" break="no"/>tria et dulia differunt in connotato. patet. quia
+            la<lb ed="#S" n="104" break="no"/>tria connotat seruitutem debitam supremo domi.
+            <lb ed="#S" n="105"/>no. dulia debitam creaturis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1575">
+            ¶ Tertia
+            conclu<lb ed="#S" n="106" break="no"/>sio. videtur mihi probabilis realiter eadem virti
+            <pb ed="#S" n="397-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>moralis: est latria et dulia: vtrumque sumendo
+            <lb ed="#S" n="2"/>pr habitu. probatur sic: vnius hominis iusti: non est nisi
+            <lb ed="#S" n="3"/>vna iusticia. sed in homine iusto latria et dulia et
+            <lb ed="#S" n="4"/>quelibet cearum est iusticia. igitur in vno
+            ho<lb ed="#S" n="5" break="no"/>mine: idem est latria et dusia.
+            consequen<lb ed="#S" n="6" break="no"/>tia tenet et maior videtur nota de se. quia si
+            <lb ed="#S" n="7"/>essent in re plures iusticie vnius hominis
+            <lb ed="#S" n="8"/>dirigentes eum ad dandum singulis quae sua sunt
+            <lb ed="#S" n="9"/>tunc cum quaelibet earum sit virtus cardinalis essent
+            <lb ed="#S" n="10"/>plures virtutes cardinales quam quattuor: quod
+            <lb ed="#S" n="11"/>falsum est: et minor est dicta prius.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1608">
+            ¶ Secundo sic.
+            <lb ed="#S" n="12"/>quia minus differunt latria et dulia quam iusticia
+            <lb ed="#S" n="13"/>punitiua et praemiatiua: sed illa sunt eadem virtus
+            <lb ed="#S" n="14"/>igitur: patet maior: quia latria et dulia sunt partes
+            <lb ed="#S" n="15"/>iusticie praemiatiue vt dictum est: modo minus
+            viden<lb ed="#S" n="16" break="no"/>tur differre partes iusticie premiatiue quam iusti
+            <lb ed="#S" n="17"/>cia praemiatiua et punitiua. Minor patet: quia
+            <lb ed="#S" n="18"/>eiusdem moris est praemiare bonum et punire malum
+            <lb ed="#S" n="19"/>sicut eiusdem moris est: adaequate auferre
+            ab<lb ed="#S" n="20" break="no"/>iniustificante quod habet plus et addere
+            iniu<lb ed="#S" n="21" break="no"/>stificato quod habet minus cum primum sit
+            iniu<lb ed="#S" n="22" break="no"/>stifieantem aliquo modo punire: et secundum sit iniu
+            <lb ed="#S" n="23"/>stificatum aliquo modo praemiare dando ei quae sua
+            <lb ed="#S" n="24"/>sunt.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1640">
+            ¶ Tercio. iusticia particularis est vna
+            vir<lb ed="#S" n="25" break="no"/>tus in eadem anima omnium quae ab ea iuste
+            dispo<lb ed="#S" n="26" break="no"/>nuntur sed tam latria quam dulia sunt in re quidam
+            <lb ed="#S" n="27"/>habitus iusticie: expresse tamen cum commotione certorum
+            <lb ed="#S" n="28"/>actuum suorum: ergo sunt in re vna virtus: patet minor.
+            <lb ed="#S" n="29"/>ex dictis. sed maior declaratur: quia cum sit vna
+            <lb ed="#S" n="30"/>fides omnium credendorum et vna charitas omnium
+            <lb ed="#S" n="31"/>diligendorum: quare non esset vna iusticia omnium
+            <lb ed="#S" n="32"/>iustorum. hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2czo8-Dd1e1661">
+          <head xml:id="mdiqss-b2czo8-Hd1e1663">Articulus 2</head>
+          <head xml:id="mdiqss-b2czo8-Hd1e1665" type="question-title">Utrum Christo homini debeatur latria</head>
+          <p xml:id="mdiqss-b2czo8-d1e1668">
+            <lb ed="#S" n="33"/>Quantum ad
+            secun<lb ed="#S" n="34" break="no"/>dum articulum videndum est e d supposito scilicet vtrum
+            <lb ed="#S" n="35"/>christo homdi debeatur latria? Ubi primo
+            ma<lb ed="#S" n="36" break="no"/>nifestum est quod ei qui est christus homo debetur latria
+            <lb ed="#S" n="37"/>scilicet filio dei qui est deus: sed principaliter est
+            dubi<lb ed="#S" n="38" break="no"/>tatio: vtrum humanitati christi debeatur
+            la<lb ed="#S" n="39" break="no"/>tria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1686">
+            ¶ Secundo est notandum quod de isto magister reci.
+            <lb ed="#S" n="40"/>tat duas opiniones aliquo modo contrarias
+            <lb ed="#S" n="41"/>dis. ix.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1693">
+            ¶ Prima est quod christi caro vel anima non
+            <lb ed="#S" n="42"/>latria sit adoranda sed hyeperdulia: motiuum
+            <lb ed="#S" n="43"/>istorum est quia est pura creatura.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1701">
+            ¶ Secunda opinio.
+            <lb ed="#S" n="44"/>dicit quod sit adoranda latria non tamen proprie sed
+            pro<lb ed="#S" n="45" break="no"/>pter verbum cuius est scabellum: et ad hanc
+            magi<lb ed="#S" n="46" break="no"/>ster adducit auctoritatem Damasce. et post
+            <lb ed="#S" n="47"/>auctoritatem Augustini libro de verbis domini
+            <lb ed="#S" n="48"/>omelis. Id. Tertio auctoritate eiusdem
+            Augu<lb ed="#S" n="49" break="no"/>stini super pte. condundu. videantur in littera.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1717">
+            ¶ Pro
+            <lb ed="#S" n="50"/>quarum operinionum concordantia est prima
+            conclu<lb ed="#S" n="51" break="no"/>sio. Adorando prsionam christi adoratur simil omne
+            <lb ed="#S" n="52"/>quod est de substantia christi: patet. quia qui
+            hono<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>rat regem: honorat simul omne quod est de
+            substan<lb ed="#S" n="54" break="no"/>tia regis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1731">
+            ¶ Correlarium Adorans personam
+            chri<lb ed="#S" n="55" break="no"/>sti adorat humanitatem christi. patet: quia
+            humani<lb ed="#S" n="56" break="no"/>tas christi est de substantia christi eoquod sine ea non
+            <lb ed="#S" n="57"/>esset christus: est enim natura humana christi.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1740">
+            ¶ Secundum
+            <lb ed="#S" n="58"/>Adorans latria personam christi simil adorat
+            la<lb ed="#S" n="59" break="no"/>tria humanitatem christi patet quia adorat omne quod
+            <lb ed="#S" n="60"/>est de substantia christi latria modo.
+            humani<lb ed="#S" n="61" break="no"/>tas est de substantia christi: vt dictum est. igitur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1751">
+            <lb ed="#S" n="62"/>¶ Tercium correlarium. Humanitas christi
+            ado<lb ed="#S" n="63" break="no"/>randa est latria. patet. quia christus est latria adoram
+            <lb ed="#S" n="64"/>dus. modo adorans christum adorat omne quod est
+            <lb ed="#S" n="65"/>de substantia christi. ergo adorat humanitatem
+            <lb ed="#S" n="66"/>christi latria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1764">
+            ¶ Secunda conclusio. Si
+            huma<lb ed="#S" n="67" break="no"/>nitas christi consideretur vt adoranda cum
+            supposi<lb ed="#S" n="68" break="no"/>to cui est vnita: adoranda est latria. patet. quaa
+            <lb ed="#S" n="69"/>supposito debetur latria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1774">
+            ¶ Et ita loqui videtur
+            <lb ed="#S" n="70"/>Dan. li. iii. c. viii. Unus christus est deus
+            perfe<lb ed="#S" n="71" break="no"/>ctus et homo perfectus. quem adoramus cum patre et
+            <lb ed="#S" n="72"/>spiritu: vna adoratione cum incontaminata
+            <lb ed="#S" n="73"/>carne eius non inadorabilem carnem dicentes
+            <lb ed="#S" n="74"/>adoratur enim in vna verbi persona.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1787">
+            ¶ Et beatus
+            <lb ed="#S" n="75"/>Aug. de verbs domini omeli. . dicit. Ego
+            do<lb ed="#S" n="76" break="no"/>minicam carnem: immo perfectam in christo
+            humanita<lb ed="#S" n="77" break="no"/>tem adoro. ideo quod a deitate suscepta et deitati
+            <lb ed="#S" n="78"/>vnita est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1798">
+            ¶ Tercia conclusio. Si quas se verte
+            <lb ed="#S" n="79"/>rit ad adorandam humanitatem christi secundum se
+            con<lb ed="#S" n="80" break="no"/>sideratam. sic quod ad eam immediate orationem
+            di<lb ed="#S" n="81" break="no"/>rigeret: et non ad personam verbi. si latria eam
+            a<lb ed="#S" n="82" break="no"/>doraret: peccaret. patet. quia illa non est deus. et
+            <lb ed="#S" n="83"/>ergo non est in ea vniumsale dominium. vnde et ei
+            <lb ed="#S" n="84"/>supremus cultus vt sic non debet exhiberi.
+            im<lb ed="#S" n="85" break="no"/>mo nec licet eam eo cultu: sic secundum se
+            considera<lb ed="#S" n="86" break="no"/>tam honorari.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1818">
+            ¶ Confirmatur sic. Non prolus licet
+            <lb ed="#S" n="87"/>illi humanitati: anime vel corpori subiecto anime
+            <lb ed="#S" n="88"/>exhiberi cultum supremi dominu expressiuum quam
+            <lb ed="#S" n="89"/>dicere ad eam vel aliquod eorum. deus meus
+            iu<lb ed="#S" n="90" break="no"/>ua me. Modo manifestum est quod nullo modo
+            li<lb ed="#S" n="91" break="no"/>cet dici humanitati nec anime nec etiam
+            <lb ed="#S" n="92"/>carni. deus meus iuua me. cum nihil eorum sit
+            de<lb ed="#S" n="93" break="no"/>us. ergo. patet maior. quia cultus ille non minus
+            expri<lb ed="#S" n="94" break="no"/>mit deitatem quam vox minor declarata est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1838">
+            ¶
+            Pri<lb ed="#S" n="95" break="no"/>mam conclusionem (vt estimo)voluit opinio secunda. et
+            <lb ed="#S" n="96"/>terciam voluit prima.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1845">
+            ¶ Qo autem tercia
+            conclu<lb ed="#S" n="97" break="no"/>sio vera sit: patet per aucoritem beati Aug. in
+            di<lb ed="#S" n="98" break="no"/>cta omelis. rud. dicentis. Denique si hominem
+            sepera<lb ed="#S" n="99" break="no"/>ueris a deo: illi nunquam quasi deo credo nec
+            pr<lb ed="#S" n="100" break="no"/>uio.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1857">
+            ¶ Uelut siquis purpuram vel diadema
+            <lb ed="#S" n="101"/>regale iacens inueniat: nunquid eam conabitur
+            a<lb ed="#S" n="102" break="no"/>dorare? Cum vero ea rex fuerit indutus:
+            pericu<lb ed="#S" n="103" break="no"/>lum mortis incurrit si ea cum rege quis
+            adora<lb ed="#S" n="104" break="no"/>re contempserit. Uidetur itaque velle. quod si quis
+            <lb ed="#S" n="105"/>christum latria honorat: siml honorat
+            chri<pb ed="#S" n="397-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>sti humanitatem: animam: et carnem. qui autem
+            <lb ed="#S" n="2"/>seorsum humanitatem vel eius partem honora
+            <lb ed="#S" n="3"/>re voluerit: non latriam: sed hyperduliam
+            exhibe<lb ed="#S" n="4" break="no"/>bit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1881">
+            ¶ Quarta conclusio. Uidetur mihi fuisse
+            de<lb ed="#S" n="5" break="no"/>mente Augusti. scilicet quod si quis adorauerit
+            cor<lb ed="#S" n="6" break="no"/>pus dominicum vt coniunctum verbo latria: non
+            pec<lb ed="#S" n="7" break="no"/>cat. patet ex auctoritate superius. non enim
+            diri<lb ed="#S" n="8" break="no"/>gitur oratio ad ipsum solum. sed ad verbum pariter
+            <lb ed="#S" n="9"/>cui est vnitum. sicut si quis signum crucis latria
+            <lb ed="#S" n="10"/>honorat non peccat. vt statim dicetur. quia non
+            <lb ed="#S" n="11"/>refertur latria ad ipsum. sed ad signatum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1899">
+            ¶ Tunc
+            <lb ed="#S" n="12"/>sunt dubia. Primum. Utrum cultus latriae sit
+            <lb ed="#S" n="13"/>exhibendus cruci christi? Secundum. vtrum
+            imagini<lb ed="#S" n="14" break="no"/>christi? Tertium. vtrum matri christi?
+            Quar<lb ed="#S" n="15" break="no"/>tum. vtrum eius membro? Et quintum. vtrum
+            pos<lb ed="#S" n="16" break="no"/>sit exhiberi eius aduersario sine peccato:
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1912">
+            ¶ aAd
+            <lb ed="#S" n="17"/>primum dicendum. quod crux in quae christus pependit potest
+            <lb ed="#S" n="18"/>considerari dupliciter. Uno modo inquantum signum.
+            <lb ed="#S" n="19"/>Secundo sed se.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1921">
+            ¶ Prima igitur propositio. Crux
+            <lb ed="#S" n="20"/>christi inquantum signum rei adorandae quasi
+            medi<lb ed="#S" n="21" break="no"/>um dirigens in rem adorandam est
+            adoran<lb ed="#S" n="22" break="no"/>da adoratione latriae. patet. quia ita facit ecclesia:
+            <lb ed="#S" n="23"/>cantans. Q crux aue spes vnica. Sequitur.
+            Au<lb ed="#S" n="24" break="no"/>ge piis iusticiam: reisque dona veniam. Hec
+            au<lb ed="#S" n="25" break="no"/>tem tria non conueniunt nisi deo. ergo haec est latria
+            <lb ed="#S" n="26"/>quam ecclesia impendit cruci vt est signum.
+            De<lb ed="#S" n="27" break="no"/>hoc Dama. ait libro. iiii. c. iii. Non adoramus
+            <lb ed="#S" n="28"/>crucem: sed typum id est figuram.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1943">
+            ¶ Secunda propositio
+            <lb ed="#S" n="29"/>Illa crux in quae pepedit christus considerata secundum se
+            <lb ed="#S" n="30"/>non est latria adoranda. sed more venerabili
+            <lb ed="#S" n="31"/>um et summarum reliquiarum veneranda.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1953">
+            ¶
+            Pri<lb ed="#S" n="32" break="no"/>ma pars patet. quia est pura creatura. ergo ex parte
+            <lb ed="#S" n="33"/>sui non est veneranda latria. nec ex coniuncti
+            <lb ed="#S" n="34"/>one cum deitate. cum non sit assumpta.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1962">
+            ¶ Sed
+            <lb ed="#S" n="35"/>secunda pars (quod secundum se sit veneratione digna
+            more<lb ed="#S" n="36" break="no"/>summarum reliquiarum) patet quia secundum se
+            considera<lb ed="#S" n="37" break="no"/>ta est contactu dominici corporis consecrata. et inun
+            <lb ed="#S" n="38"/>datione sancti eius sanguinis infusa et persusa.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1973">
+            <lb ed="#S" n="39"/>¶ Unde Damasce. li. iiii. c. iii. de sanctitis
+            imagi<lb ed="#S" n="40" break="no"/>nibus dicit. Ipisum quidem praeciosum signum crug
+            <lb ed="#S" n="41"/>venerabile: in quo seipsum pro nobis christus
+            <lb ed="#S" n="42"/>obtulit: vt sanctificatum tactu corporis et
+            sangui<lb ed="#S" n="43" break="no"/>nis decenter est adorandum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e1986">
+            ¶ Omnibus enim
+            mi<lb ed="#S" n="44" break="no"/>racluosior praeciosa eius crux. per nullum cnum
+            ali<lb ed="#S" n="45" break="no"/>ud mors euacuata est: primi parentis
+            pecca<lb ed="#S" n="46" break="no"/>tum solutum est: infeinus depredatus est:
+            resur<lb ed="#S" n="47" break="no"/>rectio donata est: virtus nobis ad
+            contemnenda<lb ed="#S" n="48" break="no"/>praesentia et ipsam mortem tributa est: porte
+            pa<lb ed="#S" n="49" break="no"/>radisi aparte sunt.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2002">
+            ¶ Tercia conclusio. quod
+            alie<lb ed="#S" n="50" break="no"/>cruces de quaecunque sint materia: non sunt
+            vene<lb ed="#S" n="51" break="no"/>randae: nisi vt signa. scilicet adoratione latriae.
+            pa<lb ed="#S" n="52" break="no"/>tet. quia in se nihil habent venerabile. sed solum
+            <lb ed="#S" n="53"/>vt signa sunt crucifixi. Unde Dan. vbi supra.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>Adoramus signum sancte crucis. et si facta est
+            <lb ed="#S" n="55"/>ex alia materia: supple quam erat crux christi: non
+            <lb ed="#S" n="56"/>materiam honorantes. absit: sed typum vt christi
+            <lb ed="#S" n="57"/>symbolum id est notam.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2024">
+            ¶ Forte dices. Si crux
+            a<lb ed="#S" n="58" break="no"/>doratur vt signum: eo quod christus in eo vel
+            simi<lb ed="#S" n="59" break="no"/>li signo est passus: quare non caelum quod est sedes
+            <lb ed="#S" n="60"/>eius?
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2034">
+            ¶ Secundo. Quia nulla ortio videtur
+            debe<lb ed="#S" n="61" break="no"/>re fieri ad crucem. eo quod neminem potest exaudire.
+            <lb ed="#S" n="62"/>eius autem qui congrue adoratur: est exaudire
+            oran<lb ed="#S" n="63" break="no"/>tem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2043">
+            ¶ Respondetur ad primam. quod non sit simile de caelo
+            <lb ed="#S" n="64"/>reriesentante christum secundum generalem modum sicut
+            cae<lb ed="#S" n="65" break="no"/>terae res. et de cruce repraesentante eum specialiter:
+            pro<lb ed="#S" n="66" break="no"/>ut redemptor est. quia sic est speciale memoriale
+            <lb ed="#S" n="67"/>dominice passionis
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2054">
+            ¶ Ad secundam. quod crucis
+            ado<lb ed="#S" n="68" break="no"/>ratio est oratio ad deum: cuius crux est signum: et
+            e<lb ed="#S" n="69" break="no"/>ius est exaudire.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2061">
+            ¶ Secundo. quod crux illa in qua
+            <lb ed="#S" n="70"/>pependit christus veneratur: non in testimonium
+            <lb ed="#S" n="71"/>virtutis theologice: aut moralis. quia illam non
+            <lb ed="#S" n="72"/>habet. vt vicet sic veneretur sicut venerantur
+            crea<lb ed="#S" n="73" break="no"/>turae rationales: nec vt audiat vel exaudiat.
+            <lb ed="#S" n="74"/>cum aures non habeat. sed sicut sacramenta que
+            <lb ed="#S" n="75"/>sunt signa gratiae: sic veneratur crux. quia in
+            san<lb ed="#S" n="76" break="no"/>guine christi consecrata est in honorem eius
+            <lb ed="#S" n="77"/>qui eam consecrauit: et nos in ea redemit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2081">
+            ¶ Ad
+            <lb ed="#S" n="78"/>dubium secundum est conclusio prima. quod si imagochri
+            <lb ed="#S" n="79"/>sti consideretur vt est quaedam res in se: nen est ado
+            <lb ed="#S" n="80"/>randa. patet. quia nihil habet in se quod est venera
+            <lb ed="#S" n="81"/>tione vel adoratione dignum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2092">
+            ¶ Secunda. quod
+            rati<lb ed="#S" n="82" break="no"/>onabiliter ecclesia imagines permittit. patet. primo
+            <lb ed="#S" n="83"/>propter simplicium instructionem. quia literis non
+            <lb ed="#S" n="84"/>instruuntur simpliciter.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2102">
+            ¶ Secundo propter deuotionis
+            <lb ed="#S" n="85"/>excitationem. quia videns christi imaginem: ad
+            memo<lb ed="#S" n="86" break="no"/>riam reuocat eius sanctissimam passionem. et magei
+            <lb ed="#S" n="87"/>sibi infigitur. quia fortius recipitur quod videtur quam quod
+            <lb ed="#S" n="88"/>auditur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2113">
+            ¶ Et tercio. propter memoriae
+            commen<lb ed="#S" n="89" break="no"/>dationem. quia commnendantur memoriae nostrae pro
+            no<lb ed="#S" n="90" break="no"/>bis christi facta: sua imagine inspecta. Unde
+            <lb ed="#S" n="91"/>Dan. li. a. c. d. sic dicit ad propositum illud.
+            Or<lb ed="#S" n="92" break="no"/>non omnes nouerunt literas: neque lectioni omnes vacant
+            <lb ed="#S" n="93"/>patres excogitauerunt: velut quosdam triumphos in
+            <lb ed="#S" n="94"/>imaginibus haec describere: ad meliorem
+            memori<lb ed="#S" n="95" break="no"/>am.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2131">
+            ¶ Tercia conclusio. quod imago christi prout signum
+            <lb ed="#S" n="96"/>adoranda est latria. patet. quia sic ea ratione adoratur
+            <lb ed="#S" n="97"/>quae signatum. modo christus quia deus est: latria adoram
+            <lb ed="#S" n="98"/>dus est. igitur. Ad hanc mentem loquitur beatus
+            Au<lb ed="#S" n="99" break="no"/>gu. li. x. de doc. christiana sub his verbis. Qui
+            ope<lb ed="#S" n="100" break="no"/>ratur aut veneratur vtile signum diuinitus iustitu
+            <lb ed="#S" n="101"/>tum: eius vim significationemque intendit. non hoc
+            <lb ed="#S" n="102"/>veneratur quod videt et transit. sed illud potius quo
+            <lb ed="#S" n="103"/>talia cuncta referenda sunt. ergo idem est cultus
+            ima<lb ed="#S" n="104" break="no"/>ginis chriristi vt est signum: quam christi. ergo latria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2153">
+            <lb ed="#S" n="105"/>¶ Et Damascenus libro. a. c 3. Honor
+            ima<lb ed="#S" n="106" break="no"/>ginis refertur ad prototypum. hoc est ad
+            p<pb ed="#S" n="398-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>mum figuratum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2164">
+            ¶ Sed instabis. quia praestantior
+            <lb ed="#S" n="2"/>est imago viua quam sculpta vel picta. modo
+            ho<lb ed="#S" n="3" break="no"/>mo qui est imago viua dei: non adoratur
+            la<lb ed="#S" n="4" break="no"/>tria. ergo etc.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2173">
+            ¶ Secundo. quia Exod. xx. praecipitur ne
+            <lb ed="#S" n="5"/>fiat sculptile vel imago.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2179">
+            ¶ Tercio. quia Dann
+            <lb ed="#S" n="6"/>cap. de imaginibus dicit. Dagnae
+            impieta<lb ed="#S" n="7" break="no"/>tis et insipientiae figurari quod diuinitatis est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2186">
+            <lb ed="#S" n="8"/>¶ Quarto. quia cerimoniae veteris testanen
+            <lb ed="#S" n="9"/>ti cessant in nouo. ergo a fortiori imagines.
+            pro<lb ed="#S" n="10" break="no"/>batio consequentiae. quia magis sunt fugiendae ido
+            <lb ed="#S" n="11"/>latriae quam cerimoniae. antecedens notum est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2197">
+            ¶ Quinto
+            <lb ed="#S" n="12"/>Quia imagines tam lex noua quam vetus
+            dete<lb ed="#S" n="13" break="no"/>statur. ergo non sunt licitae. consequentia nota est. et antecedens
+            eti<lb ed="#S" n="14" break="no"/>am. quia in veteri prohibentur Exo. xx. et in
+            pluri<lb ed="#S" n="15" break="no"/>bus aliis locis. in nouo prohibentur Apoci. xix
+            <lb ed="#S" n="16"/>qui non adorauerunt imaginem bestiae. et aptus
+            <lb ed="#S" n="17"/>im pluribus epstols suis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2213">
+            ¶ Et confirmatur. quia possunt
+            <lb ed="#S" n="18"/>esse occasio erroris. vt in simplicibus talia in
+            <lb ed="#S" n="19"/>se et non vt signa pro deo colentibus.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2220">
+            ¶ Ad ista.
+            <lb ed="#S" n="20"/>Respondetur ad primam. quod homo habeat aliquid
+            vene<lb ed="#S" n="21" break="no"/>rablle in se. et ergo honor ei exhibitus magis
+            <lb ed="#S" n="22"/>videtur ei impendi quam signato. imagines autem
+            <lb ed="#S" n="23"/>sculptae vel depictae nihil habent in se venerabi
+            <lb ed="#S" n="24"/>le. et ideo impenditur eis latria pro signato: non
+            pro<lb ed="#S" n="25" break="no"/>seipsis. imagini autem viuae vt homini: non
+            impen<lb ed="#S" n="26" break="no"/>ditur. ne illud creatum excellens quod est in ipsis:
+            <lb ed="#S" n="27"/>pro deo coli putetur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2240">
+            ¶ Ad secundam. quod ante
+            chri<lb ed="#S" n="28" break="no"/>sti incarnationem prohibitae sunt imagines. quia
+            <lb ed="#S" n="29"/>diuinitas quae mextensa est: nulla imagine
+            pro<lb ed="#S" n="30" break="no"/>prie expresibilis est. secus postquam verbum caro
+            <lb ed="#S" n="31"/>factum est. quia tunc humanitas quia extensa
+            depin<lb ed="#S" n="32" break="no"/>gibilis facta est
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2254">
+            ¶ Secundo. quia gentes eo
+            tepo<lb ed="#S" n="33" break="no"/>re habebant imagines. et iudei valde
+            proni<lb ed="#S" n="34" break="no"/>fuerant ad idolatriam. ideo prohibitae fuerunt ad
+            <lb ed="#S" n="35"/>idolatriae fugam.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2263">
+            ¶ Tercio. quia crediderunt quod
+            <lb ed="#S" n="36"/>in imaginibus vi constellationis sub quae fiebant
+            <lb ed="#S" n="37"/>esse aliquid numinis. vnde quia fortitudo fidei
+            <lb ed="#S" n="38"/>christianae haec elisit: nunc non prohibentur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2272">
+            ¶ Ad ter
+            <lb ed="#S" n="39"/>ciam. quod Dan. detestatur picturam diuinirattur
+            <lb ed="#S" n="40"/>quae figuris non est expressibilis. non autem
+            huma<lb ed="#S" n="41" break="no"/>nitatis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2281">
+            ¶ Ad quartam. quod cerimoniae sunt
+            pro<lb ed="#S" n="42" break="no"/>hibitae. quia erant figurae christi venturi: quae iam
+            ve<lb ed="#S" n="43" break="no"/>nit. et ideo cum subest iam veritas: phibentur figurae
+            <lb ed="#S" n="44"/>ideo negetur consequentia. quod fortius imagines. Ad
+            pro<lb ed="#S" n="45" break="no"/>bationem conceditur quod idolatriae sint magis
+            vi<lb ed="#S" n="46" break="no"/>tandae cerimoniis. nec imagines adorare vt
+            <lb ed="#S" n="47"/>signa est idolatrarae. sed est latriam deo vel
+            du<lb ed="#S" n="48" break="no"/>liam sanctis exhibere.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2299">
+            ¶ Ad quintam. quod licet in
+            <lb ed="#S" n="49"/>canone bibliae non sit approbatio imaginis
+            <lb ed="#S" n="50"/>tamen creditur ab apostolis habuisse ortum.
+            <lb ed="#S" n="51"/>multa enim fecerunt quae non scripseruent.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2308">
+            ¶
+            Be<lb ed="#S" n="52" break="no"/>atus tamen Augustinus narrat duo pro
+            ima<lb ed="#S" n="53" break="no"/>ginum confirmatione. Unum quodominus noster Ba
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>garo regi suam imaginem vesti impressam
+            trans<lb ed="#S" n="55" break="no"/>misit. Cum enim perictor ab eo missus vt
+            ima<lb ed="#S" n="56" break="no"/>ginem chisti sibi depingeret. et eam obfrequem
+            <lb ed="#S" n="57"/>tes diuinas scintillationes faciei depingere
+            <lb ed="#S" n="58"/>non valeret: legitur dominus faciem suam vesti
+            impres<lb ed="#S" n="59" break="no"/>sisse. et regi transmisisse.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2331">
+            ¶ Item legimus sanctum
+            <lb ed="#S" n="60"/>Lucam imaginem domini depinxisse: et matris
+            e<lb ed="#S" n="61" break="no"/>ius.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2338">
+            ¶ Ad confirmationem. quod de per se non sunt
+            cau<lb ed="#S" n="62" break="no"/>sa erroris. sed forte per nimiam simplicitatem
+            inspi<lb ed="#S" n="63" break="no"/>cientis. quod diuino nutu contingit. Et hoc ita
+            e<lb ed="#S" n="64" break="no"/>tiam potest scriptura sata: minus debite autem
+            <lb ed="#S" n="65"/>intellecta. quae tamen non propterea est abolenda: sic
+            <lb ed="#S" n="66"/>et nec imagines prohibendae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2351">
+            ¶ Ad tercium
+            <lb ed="#S" n="67"/>dubium respondetur quod virgini Mariae non est
+            exhi<lb ed="#S" n="68" break="no"/>bendus cultus latriae. Ratio est. quia non est ei
+            de<lb ed="#S" n="69" break="no"/>bitus: considerando eam secundum se. cum sit pura
+            crea<lb ed="#S" n="70" break="no"/>tura. nec etiam ratione coniunctionis cum diuina
+            per<lb ed="#S" n="71" break="no"/>sona: cum non sit assumpta ad vnitatem
+            <lb ed="#S" n="72"/>suppositi diuini.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2367">
+            ¶ Secundo dicitur. quod ei post
+            hu<lb ed="#S" n="73" break="no"/>manitatem christi est hyperdulia exhibenda id est supra
+            <lb ed="#S" n="74"/>ma dulia. patet. quia nomen super omnesalias
+            crea<lb ed="#S" n="75" break="no"/>turas accaepit. scilicet quod est mater dei. quod nomen
+            <lb ed="#S" n="76"/>speciali praerogatiuam omnes celestes ciues veneram
+            <lb ed="#S" n="77"/>tur. et est proprium ei.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2380">
+            ¶ Sumitur autem
+            nomen<lb ed="#S" n="78" break="no"/>hyperduliae exglosa primo Re. d. vbi fit
+            men<lb ed="#S" n="79" break="no"/>tio de dulia maiore et dulia minore.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2387">
+            ¶ Sed
+            <lb ed="#S" n="80"/>forte dices. quod Dama. c. de imaginibus dicit
+            <lb ed="#S" n="81"/>quod honor qui est ad ipsam: ad eum qui est ex
+            <lb ed="#S" n="82"/>ipsa incarnatus reducitur. ergo sicut christi est la.
+            <lb ed="#S" n="83"/>tria: sic etiam eius inquantum ad christum refertur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2399">
+            <lb ed="#S" n="84"/>¶ Respondetur quod honor matris refertur ad filium
+            <lb ed="#S" n="85"/>tanquam ad finem: non tanquam ad obiectum
+            immedia<lb ed="#S" n="86" break="no"/>tum. sicut christus adoratur in sua imagine. Et ergo
+            <lb ed="#S" n="87"/>talis adorationis obiectum est virgo mater: et
+            <lb ed="#S" n="88"/>non filius. licet honorado matrem simil honore
+            <lb ed="#S" n="89"/>tur filius tanquam finis in quem refertur maternus
+            <lb ed="#S" n="90"/>honor. Est ergo ei exhibenda dulia: non
+            la<lb ed="#S" n="91" break="no"/>tria. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2419">
+            ¶ Ad quartam dubitationem
+            <lb ed="#S" n="92"/>Utrum menbro christi sit exhibenda latria?ur
+            <lb ed="#S" n="93"/>Respondetur quod de menbris christi loqui possumus
+            du<lb ed="#S" n="94" break="no"/>pliciter. quia se membra corporis christi veri. Et ster
+            mem<lb ed="#S" n="95" break="no"/>bra corporis mystici. scilicet homines in charitate
+            <lb ed="#S" n="96"/>existentes: quie sunt viua membra ecclesiae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2432">
+            ¶ Tunc
+            <lb ed="#S" n="97"/>est prima conclusio. quod de membrs corporis christi
+            <lb ed="#S" n="98"/>veri per omnia est dicum sicut de bumanitate christi
+            <lb ed="#S" n="99"/>talia enim adorantur latria: inquantum sunt vnita
+            <lb ed="#S" n="100"/>diuinitati. Si autem manus vel oculus sumeretur
+            <lb ed="#S" n="101"/>pro corpore. vel anima informante. vel pro
+            compo<lb ed="#S" n="102" break="no"/>sito partiali ex anima et corpore assumpto
+            se<lb ed="#S" n="103" break="no"/>orsum considerato. quia vt sic non est deus: si sic
+            <lb ed="#S" n="104"/>seorsum quis et um adorare veller: duliam
+            <lb ed="#S" n="105"/>non latriam impendere deberet. vnde et latriam
+            <lb ed="#S" n="106"/>vt sic impendere non liceret.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2456">
+            ¶ Secunda conclusio.
+            <pb ed="#S" n="398-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Membra corporis christimystici non sunt
+            <lb ed="#S" n="2"/>adoranda latria. patet. cum sint purae
+            cre<lb ed="#S" n="3" break="no"/>aturae non assumptae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2469">
+            ¶ Forte dicetur. quod
+            ange<lb ed="#S" n="4" break="no"/>lus est adorandus latria. ergo et christi
+            mem<lb ed="#S" n="5" break="no"/>bra. probatur consequentia. quia membra christi mystica erunt
+            <lb ed="#S" n="6"/>sicut angeli. Matthei. xix. Et antecedens patet. quaa
+            <lb ed="#S" n="7"/>Ben. xviii. Abraam tres vidit et vnum ado
+            <lb ed="#S" n="8"/>rauit. Et dicit beatus Augusti. quod erant tres
+            <lb ed="#S" n="9"/>angeli. et cum in illis adorauerit vnum deum
+            <lb ed="#S" n="10"/>patet quod latriam exhibuit angelo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2487">
+            ¶ Idem patet
+            <lb ed="#S" n="11"/>de beato Iohamne qui voluit adorare angelum.
+            <lb ed="#S" n="12"/>Apocie. vlti. modo si latria habetur propositum. cum
+            <lb ed="#S" n="13"/>Iohannes in hoc non peccauerit. si dulia: cum
+            <lb ed="#S" n="14"/>angelis debeatur dulia: non debebat prohiberi.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2499">
+            <lb ed="#S" n="15"/>¶ Secundo. quia quodlibet membrum corporis
+            chri<lb ed="#S" n="16" break="no"/>sti mystici est templum spiritus sancti. cum itaque
+            ado<lb ed="#S" n="17" break="no"/>randus sit deus in templo sancto suo: quare
+            <lb ed="#S" n="18"/>non in anima iusti hominis? Maior patet per
+            apo<lb ed="#S" n="19" break="no"/>stolum primae ad Corinth. iii. Et minor patet per
+            <lb ed="#S" n="20"/>illud persalis. Adorabo ad templum sanctum tuum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2515">
+            <lb ed="#S" n="21"/>¶ Tercio. quia corpus christi verum refertur ad
+            cor<lb ed="#S" n="22" break="no"/>pus mysticum: tanquam signum ad signatum. modo
+            <lb ed="#S" n="23"/>signatum est maius signo. ergo corpus mysticn
+            <lb ed="#S" n="24"/>non est minus corpore christi vero. hoc autem
+            <lb ed="#S" n="25"/>latria est adorandum. vt dictum est. ergo et
+            my<lb ed="#S" n="26" break="no"/>sticum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2531">
+            ¶ Quarto. qui honorat oratione caput
+            <lb ed="#S" n="27"/>regis similiter honorat alia membra. ergo cum christus
+            <lb ed="#S" n="28"/>sit caput ecclesiae: ead ratione quae honoratur
+            viden<lb ed="#S" n="29" break="no"/>tur honorare membra.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2540">
+            ¶ Respondetur ad primam:
+            ne<lb ed="#S" n="30" break="no"/>gando antecedens. Ad probationem dicitur. quod Abraam
+            <lb ed="#S" n="31"/>illos sciuit lesse angelos: et trinitatem
+            ipsi<lb ed="#S" n="32" break="no"/>signantes. Et quia angelos dulia honorauit
+            <lb ed="#S" n="33"/>inquantum trinitatis signum: deum vnum latria
+            <lb ed="#S" n="34"/>ad quem exprimendum missi fuerat: adorauit
+            <lb ed="#S" n="35"/>membra autem christi et si imago trinitatis sunt
+            <lb ed="#S" n="36"/>non tamen ad specialiter eam representandam
+            insti<lb ed="#S" n="37" break="no"/>tuta sunt. ideo eis non est latria exhibenda
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2560">
+            <lb ed="#S" n="38"/>¶ Ad illud Apoc. dicitur. quod Iohannes voluerit
+            <lb ed="#S" n="39"/>adorare angelum dulia. quod tamen angelus
+            pro<lb ed="#S" n="40" break="no"/>hibuit. Primo ob dignitatem Iohannis: quae
+            <lb ed="#S" n="41"/>multis angelis maior fuit saltem in gloria
+            fu<lb ed="#S" n="42" break="no"/>turus. Secundo ob vitare errorem: ne
+            simpli<lb ed="#S" n="43" break="no"/>ces Iohannem angelum crederent coluisse
+            la<lb ed="#S" n="44" break="no"/>tria: et sic creaturas latria adorandas. Et
+            <lb ed="#S" n="45"/>tercio. propter exaltationem humanae naturae in
+            <lb ed="#S" n="46"/>christo super naturam angelicam. Ob hoc enim
+            <lb ed="#S" n="47"/>vt dicit beatus Gregorius. quamuis in
+            vete<lb ed="#S" n="48" break="no"/>ri testamento paterentur se adorari hyperdulia
+            <lb ed="#S" n="49"/>tamen post glificationem humanitatis
+            christi<lb ed="#S" n="50" break="no"/>non patiuntur sibi illam naturam subiici: quam
+            vi<lb ed="#S" n="51" break="no"/>dent ad dexteram patris in dei filio leuari
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2593">
+            <lb ed="#S" n="52"/>¶ Ad secundam: quod deus est adorandus in
+            tem<lb ed="#S" n="53" break="no"/>plo suo sibi consecrato. eo quod hoc non habet
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>aliquid venerabile in se: preter illud quod in
+            <lb ed="#S" n="55"/>eo colitur. Secus est de templo animae fidelis:
+            <lb ed="#S" n="56"/>quae aliquid venerabile in se habet. Unde
+            <lb ed="#S" n="57"/>non latria: sed dulia est ei exhibenda. Cuius
+            <lb ed="#S" n="58"/>rationem nota. vidclet ne honorans eam latria ido
+            <lb ed="#S" n="59"/>latriam committere videatur. et ne vanitate
+            cre<lb ed="#S" n="60" break="no"/>atura extolletur. Et ad hoc singulariter facit. quod
+            <lb ed="#S" n="61"/>in oblationibus et orationibus latriae saepe sunt
+            ver<lb ed="#S" n="62" break="no"/>ba ad solum deum spectantia. quae templo spiritua
+            <lb ed="#S" n="63"/>li nullo modo debent dici. ne asseratur deus
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2625">
+            ¶ Ad
+            <lb ed="#S" n="64"/>terciam. quod aliqua referuntur ad inuicem ordinatio
+            <lb ed="#S" n="65"/>ne congruitatis et debitae subordinationis. et sic
+            <lb ed="#S" n="66"/>corpus christi mysticum refertur ad corpus christi
+            ve<lb ed="#S" n="67" break="no"/>rum prout est diuinitati vnitum. Sicut etiam
+            cor<lb ed="#S" n="68" break="no"/>pus puri hominis ad suum caput. et sicut
+            infe<lb ed="#S" n="69" break="no"/>rius ad suum superius. et ordinatum in finem in
+            <lb ed="#S" n="70"/>suum finem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2643">
+            ¶ Alia referuntur ad inuicem ex
+            si<lb ed="#S" n="71" break="no"/>gnificatione voluntaria instituta ad
+            deuo<lb ed="#S" n="72" break="no"/>tionem prouocatiua per modum signi et signati.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2650">
+            <lb ed="#S" n="73"/>¶ Sic corpus christi verum inquantum sub
+            specie<lb ed="#S" n="74" break="no"/>bus sacramenti est contentum: de quo omnes
+            <lb ed="#S" n="75"/>fideles debent spiritualiter manducare. eo quod
+            conse<lb ed="#S" n="76" break="no"/>cratum est ex his: quae prius multa in vnum
+            pa<lb ed="#S" n="77" break="no"/>nem redacta sunt: est signum corporis christi
+            my<lb ed="#S" n="78" break="no"/>ftici et vnionis quae debet esse in ecclesia. scilicet in
+            <lb ed="#S" n="79"/>corpore christi mystico. Et hoc non ordine sub
+            <lb ed="#S" n="80"/>ordinationis. sed diuinae institutionis ad
+            de<lb ed="#S" n="81" break="no"/>uotionem pietatem et vnionem inducentis. Et in
+            <lb ed="#S" n="82"/>talibus saepe signum est superius signato. sicut
+            chri<lb ed="#S" n="83" break="no"/>sti actio nostra instructio. sed superior
+            actioni<lb ed="#S" n="84" break="no"/>bus nostris exemplum humilitatis christi quae
+            <lb ed="#S" n="85"/>suprema est humilitas: nostrae humilitatis. et
+            <lb ed="#S" n="86"/>ita in aliis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2683">
+            ¶ Ad quartum. quod hoc sit verum
+            <lb ed="#S" n="87"/>vbi caput et membra sunt eadem persona vnita.
+            <lb ed="#S" n="88"/>Sed sirex haberet latera quae membra
+            voca<lb ed="#S" n="89" break="no"/>rentur sibi non vnita in persona: manifestum
+            <lb ed="#S" n="90"/>est quod non oportet honorantem caput regis simtur
+            <lb ed="#S" n="91"/>honorare sic latera diuisa. scilicet consulares
+            la<lb ed="#S" n="92" break="no"/>terales. Bodo in christo caput est diuinae
+            <lb ed="#S" n="93"/>personae vnitum. propter quam vnionem pariter cum
+            <lb ed="#S" n="94"/>deo latria adoratur. Memnbra autem ecclesiae non
+            <lb ed="#S" n="95"/>sunt in vnitatem personae deo vnita. et ideo
+            ra<lb ed="#S" n="96" break="no"/>tio non procedit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2707">
+            ¶ Ad quintum dubium. Utrum
+            <lb ed="#S" n="97"/>cultus latriae possit sine peccato exhiberi
+            adum<lb ed="#S" n="98" break="no"/>sario christi? Et videtur primo quod sic. quia si quis
+            <lb ed="#S" n="99"/>honoraret aliquem non regem: indutum
+            tamen<lb ed="#S" n="100" break="no"/>veste regia. et propter regem. non peccaret
+            cri<lb ed="#S" n="101" break="no"/>mine lese maiestatis. scilicet honores regios
+            <lb ed="#S" n="102"/>alteri exhibendo. immo totus honor
+            vide<lb ed="#S" n="103" break="no"/>tur redundare in regem. ergo si angelus
+            sa<lb ed="#S" n="104" break="no"/>thanae se transformaret in effigiem christi:
+            <lb ed="#S" n="105"/>adorans eum propter christum et vt christum
+            <lb ed="#S" n="106"/>non videretur peccare. consequentia tenet a
+            si<pb ed="#S" n="399-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>mli. Et antecedens videturnotum. immo
+            <lb ed="#S" n="2"/>videtur quod rex honorem alicui sic exhibitum
+            <lb ed="#S" n="3"/>haberet gratum et honorantem de beniuolentia
+            <lb ed="#S" n="4"/>commendatum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2742">
+            ¶ Secundo. quia ponamus quod ado
+            <lb ed="#S" n="5"/>rans faciat omnem diligentiam quam possit. et
+            <lb ed="#S" n="6"/>non possit apprehendere illusionem. tunc non
+            vi<lb ed="#S" n="7" break="no"/>detur peccare. igitur latria poterit sine peccato
+            sa<lb ed="#S" n="8" break="no"/>thanae exhiberi. probatur antecedens. quia ignorantia
+            <lb ed="#S" n="9"/>facti excusat. Item videtur ignorantiam
+            inuin<lb ed="#S" n="10" break="no"/>cibilem habere.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2759">
+            ¶ Tertio quia contrhens matrimonium cum
+            <lb ed="#S" n="11"/>petro credens eum esse paulum: habetur pro non
+            <lb ed="#S" n="12"/>consentiente et non contrahente. vt dicitur in. a. libro de
+            <lb ed="#S" n="13"/>cre. quod error personae dirimit et impedit
+            matri<lb ed="#S" n="14" break="no"/>monium. ergo etiam adorans sathanam credens eum
+            <lb ed="#S" n="15"/>esse christum: habetur pro non adorante ergo non
+            pec<lb ed="#S" n="16" break="no"/>cat.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2775">
+            ¶ Quarto. Quia illum videtur quis
+            ado<lb ed="#S" n="17" break="no"/>rare ad quem est fides et intentio orantis.
+            <lb ed="#S" n="18"/>sed in hoc casu fides orantis est ad christum:
+            si<lb ed="#S" n="19" break="no"/>militer et intentio. ergo in hoc casu adorat christum.
+            <lb ed="#S" n="20"/>n ergo non peccat.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2786">
+            ¶ Sed in contrarium est. quod ido
+            <lb ed="#S" n="21"/>latra quamuis credat idolum esse deum:
+            commit<lb ed="#S" n="22" break="no"/>tit idolatriam. et ergo quamuis adorans
+            daemo<lb ed="#S" n="23" break="no"/>nem crederet esse deum: non excusaretur ab idola
+            <lb ed="#S" n="24"/>tria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2797">
+            ¶ Item dicit vna decretalis. quod malus
+            sa<lb ed="#S" n="25" break="no"/>cerdos non consecrans: sed simulans se consecrare
+            <lb ed="#S" n="26"/>plus peccat quam si consecraret. quia facit populum
+            <lb ed="#S" n="27"/>idolatrare. ergo pplus videtur fieri idolatra
+            <lb ed="#S" n="28"/>vd idolatrare ex omissione sacerdotis. qui vti
+            <lb ed="#S" n="29"/>que habet maiorem ignominiam: quam iste in isto
+            ca<lb ed="#S" n="30" break="no"/>su. ergo iste etiam committit ignominiam.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2813">
+            ¶
+            Pro<lb ed="#S" n="31" break="no"/>isto dubio est sciendum. quod sicut a principio
+            an<lb ed="#S" n="32" break="no"/>gelus sathanae deo aequari voluit: vt habetur
+            <lb ed="#S" n="33"/>Isaye i4. et in . dictum est: ita eiectus de
+            cae<lb ed="#S" n="34" break="no"/>lo semp honores diuinos sibi voluit
+            exhi<lb ed="#S" n="35" break="no"/>beri. et ob hoc se transformat in angelum
+            lu<lb ed="#S" n="36" break="no"/>cis. vt habetur. ii. ad Corinth. xi.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2829">
+            ¶
+            Secun<lb ed="#S" n="37" break="no"/>do aduertendum est. quod cum latria sit honor
+            so<lb ed="#S" n="38" break="no"/>li deo debitus: summe cauendum est ne
+            exhi<lb ed="#S" n="39" break="no"/>heatur creaturae. Est enim hoc imponere
+            coro<lb ed="#S" n="40" break="no"/>nam deitatis. scilicet proprium deo: seruo et creaturae
+            <lb ed="#S" n="41"/>et ex consequenti quantum est ex parte facientis:
+            consti<lb ed="#S" n="42" break="no"/>tuere alium deum: vel saltem opere ad minus
+            con<lb ed="#S" n="43" break="no"/>fiteri. quod est crimen lesae maiestatis diuine.
+            <lb ed="#S" n="44"/>Unde dominus per prophetam dicit. SGliam meam
+            al<lb ed="#S" n="45" break="no"/>teri non dabo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2852">
+            ¶ Tercio notandum est quod ne cito
+            <lb ed="#S" n="46"/>talibus apparitionibus credamus: triplex nobis
+            <lb ed="#S" n="47"/>datum est defensorium.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2859">
+            ¶ Primum est sacrae
+            scri<lb ed="#S" n="48" break="no"/>pturae dicentis. multos venturos nomine christi
+            <lb ed="#S" n="49"/>mendaciter. quod que angelus sathanae se
+            transfor<lb ed="#S" n="50" break="no"/>mat in angelum lucis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2868">
+            ¶ Secundum est
+            commo<lb ed="#S" n="51" break="no"/>dum internae orationis recurrentis ad deum vera
+            <lb ed="#S" n="52"/>citer. supplicando vt cor illuminet: et ab
+            illu<lb ed="#S" n="53" break="no"/>sionibus assecuret.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2877">
+            ¶ Tercium. supensio
+            creduli<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tatis suae. non enim det homo statim talibus
+            appa<lb ed="#S" n="55" break="no"/>ritionibus credere. sed suspendere: reputando se
+            <lb ed="#S" n="56"/>indignum visitatione christi: vel angeli boni.
+            <lb ed="#S" n="57"/>pro vita praesenti. Non enim debet homo omni
+            spiri<lb ed="#S" n="58" break="no"/>tui credere: sed probare spiritus: an ex deo sint.
+            <lb ed="#S" n="59"/>Credere enim cito talibus: leuitatis est. et sepe
+            <lb ed="#S" n="60"/>tales sunt spiritus elatione inflati: quae dignos
+            <lb ed="#S" n="61"/>se putant dei corporali visitatione: siue bonorum
+            <lb ed="#S" n="62"/>spirituum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2900">
+            ¶ Unde huiusmodi apparitiones sunt
+            po<lb ed="#S" n="63" break="no"/>tius formidandae quam affectandae propter
+            pericu<lb ed="#S" n="64" break="no"/>lum deceprtionis et consequentis elationis. Legitur enim
+            <lb ed="#S" n="65"/>de quodam sancto patre qui diabolo sibi in
+            spe<lb ed="#S" n="66" break="no"/>cie christi apparenti legitur respondisse: se nolle
+            vi<lb ed="#S" n="67" break="no"/>dere christum in hac vita: oclios recludendo. vnde
+            <lb ed="#S" n="68"/>diabolus humilitate confusus recessit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2916">
+            ¶
+            quar<lb ed="#S" n="69" break="no"/>to est aduertendum. quod cultus qui rei sensatae
+            <lb ed="#S" n="70"/>principaliter impenditur: aliquo modo fertur in ipsam.
+            <lb ed="#S" n="71"/>eo quod per modum prospecti actualiter honoratur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2926">
+            <lb ed="#S" n="72"/>¶ Ex hoc sequi videntur hae propositiones.
+            Pri<lb ed="#S" n="73" break="no"/>ma quod qui simplcter siue cathegoricae latriam
+            ex<lb ed="#S" n="74" break="no"/>hibet sathanae: nulla ignorantia excusatur
+            quaen<lb ed="#S" n="75" break="no"/>committat idolatriam patet. quia per precedens
+            no<lb ed="#S" n="76" break="no"/>tabile honorem dei: praesenti sathanae vt huic
+            <lb ed="#S" n="77"/>simpliciter impendit. ergo dicta remedia
+            preter<lb ed="#S" n="78" break="no"/>mittit. ergo ignorantia inuincibilis non existit
+            <lb ed="#S" n="79"/>ergo nec excusatur ab idolatria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2946">
+            ¶ Secunda. quod
+            <lb ed="#S" n="80"/>si condicionaliter solum ei latriam impenderet:
+            con<lb ed="#S" n="81" break="no"/>dicione habituali solum. puta quod sibi statuis
+            <lb ed="#S" n="82"/>set quod cuicumque sensibili latriam impenderet. hoc
+            in<lb ed="#S" n="83" break="no"/>tenderet semper sub condicione. scilicet si et inquantum
+            <lb ed="#S" n="84"/>deus existeret: adhuc idolatriam committeret
+            <lb ed="#S" n="85"/>Patet. quia vbi est res occurrens insolita: illa non
+            <lb ed="#S" n="86"/>est pro deo adoranda: etiam condicione gerali et
+            <lb ed="#S" n="87"/>habituali praesupposita: si et inquantum deus est.
+            ni<lb ed="#S" n="88" break="no"/>si condicio actualiter exprimatur. modo talis
+            appa<lb ed="#S" n="89" break="no"/>ritio est insolita. ergo non sufficienter
+            excu<lb ed="#S" n="90" break="no"/>sat conditio habitualis. patet maior. quia vt dictum
+            <lb ed="#S" n="91"/>est in secundo notabili: cum deus sit insensibilis
+            <lb ed="#S" n="92"/>secundum se. et quod apparet: sensibiliter apparet. sum
+            <lb ed="#S" n="93"/>me cauendum est ne honor perfecti et summi
+            do<lb ed="#S" n="94" break="no"/>minii illi ascribatur: qui foli deo est debitus. et ergo
+            <lb ed="#S" n="95"/>ad sufficientem excusationem non sufficit huiusmodi
+            <lb ed="#S" n="96"/>habitualis conditio.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e2985">
+            ¶ Secus est si
+            huius<lb ed="#S" n="97" break="no"/>modi apparitio esset ecclesiae et christifidelibus
+            so<lb ed="#S" n="98" break="no"/>lita. sicut est in sacramento eucharistiae: quod
+            <lb ed="#S" n="99"/>latria honoratur ex condicione habituali. scilicet
+            <lb ed="#S" n="100"/>sirite sit consecratio facta. Nec oportet etiam
+            a<lb ed="#S" n="101" break="no"/>ctu voce exprimere vel mente cogitare. Im
+            <lb ed="#S" n="102"/>mo sufficit ad vitandum periculum in
+            ha<lb ed="#S" n="103" break="no"/>bitu eam habere. scilicet non intendere adorare
+            <lb ed="#S" n="104"/>nisi hostiam consecratam debite et rite. quia
+            <lb ed="#S" n="105"/>hoc est solitum: et generaliter in ecclesia
+            insti<lb ed="#S" n="106" break="no"/>tutum. sed istud non. Et illud est quod
+            com<pb ed="#S" n="399-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>muniter precipitur adorari ab ecclesia: rite
+            con<lb ed="#S" n="2" break="no"/>secratione facta. et ideo pauci vel nulli christiani
+            <lb ed="#S" n="3"/>in hoc peccant. habitualem condicionem semper in se
+            ha<lb ed="#S" n="4" break="no"/>bentes. Et si dicatur. quod decretalis dicat. quod
+            sacer<lb ed="#S" n="5" break="no"/>dos non conficiens facit populum idolatrare.
+            In<lb ed="#S" n="6" break="no"/>telligitur quod quantum est in eo. quia ostendit per
+            mo<lb ed="#S" n="7" break="no"/>dum corporis christi panem: que non est corpus ipsius
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3027">
+            <lb ed="#S" n="8"/>¶ Tercia propositio. quod si actuali expressione
+            con<lb ed="#S" n="9" break="no"/>dicionis orationem fundat ad angelum
+            tenebra<lb ed="#S" n="10" break="no"/>rum sic transformatum in angelum lucis: sic
+            di<lb ed="#S" n="11" break="no"/>cendo. si tu es christus: adoro te. et non aliter. vel
+            <lb ed="#S" n="12"/>si tu es deus: adoro et non aliter. sic faciendo
+            <lb ed="#S" n="13"/>non peccat. Patet. quia tam vox quam electio quem etiam
+            <lb ed="#S" n="14"/>intentio est ad verum: et seclusiua sathane.
+            <lb ed="#S" n="15"/>quia dicitur bene. et non aliter. Unde talis non
+            hono<lb ed="#S" n="16" break="no"/>rat id quod apparet. sed christum solum ad quem
+            du<lb ed="#S" n="17" break="no"/>cit eum sua intentio: et expressio condicionis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3051">
+            ¶ Ad
+            <lb ed="#S" n="18"/>rationes. Ad primam negetur maior: respectu
+            ca<lb ed="#S" n="19" break="no"/>sus praesentis. quia honorans in talibus inconsue
+            <lb ed="#S" n="20"/>tis tenetur sibi prouidere: ne honores soli regi
+            <lb ed="#S" n="21"/>debitos mimo exhibeat. Et praesertim hic vbi
+            <lb ed="#S" n="22"/>scriptura christianum vult esse cautum: propter
+            <lb ed="#S" n="23"/>seductiones demonum et expressa remedia
+            pri<lb ed="#S" n="24" break="no"/>us enumerata. Ad probationem antecedentis. quod rex
+            <lb ed="#S" n="25"/>non haberet illum gratum quo mimo vel ribaldo
+            <lb ed="#S" n="26"/>quem vestiri permisisset vestibus regalibus:
+            regi<lb ed="#S" n="27" break="no"/>os impenderet honores. sed magister
+            indiscre<lb ed="#S" n="28" break="no"/>tum et insipientem iudicaret. praesertim si
+            expres<lb ed="#S" n="29" break="no"/>sum esset in curia regis: quod tales quandoque sic
+            in<lb ed="#S" n="30" break="no"/>duuntur: et prohibitum esset ne regali honore
+            <lb ed="#S" n="31"/>honorarentur sicut est in sacra scriptura
+            expres<lb ed="#S" n="32" break="no"/>sum: et prohibitum de daemonis transfiguratione
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3086">
+            <lb ed="#S" n="33"/>¶ Ad secundam. quod ibi ignorantia non excusat
+            ab<lb ed="#S" n="34" break="no"/>idolatria. quia esto quod nulla condicione possit
+            <lb ed="#S" n="35"/>cognoscere. tenetur tamen non credere et nullatenus
+            <lb ed="#S" n="36"/>adorare cat hegorice. Iuxta doctrinam
+            chri<lb ed="#S" n="37" break="no"/>sti Matthei. 24. Si quos vobis dixerit.
+            ec<lb ed="#S" n="38" break="no"/>ce hic est christus: vel illic: nolite credere.
+            <lb ed="#S" n="39"/>Subditur causa. Surgent enim pseudo christi
+            <lb ed="#S" n="40"/>et pseudo prophete: dabunt signa magna
+            <lb ed="#S" n="41"/>et prodigia: ita vt in errorem inducantur: si
+            fie<lb ed="#S" n="42" break="no"/>ri potest: etiam electi. Ad probationem
+            <lb ed="#S" n="43"/>respondetur. quod licet hoc sit facti quo ad
+            ma<lb ed="#S" n="44" break="no"/>chinationem demonis. tamen est affectata
+            rati<lb ed="#S" n="45" break="no"/>one prohibitionis. quia christus prohibuit ne
+            <lb ed="#S" n="46"/>talibus credatur. sicut patet per scripturam
+            alle<lb ed="#S" n="47" break="no"/>gatam.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3122">
+            ¶ Ad terciam conceditur antecedens. et negetur consequentia
+            <lb ed="#S" n="48"/>quia non est simile. eo quod scriptura prohibet
+            a<lb ed="#S" n="49" break="no"/>dorationem: dando remedium: quo christianus
+            <lb ed="#S" n="50"/>tenetur vti. nullum autem dat remedium contra
+            dece<lb ed="#S" n="51" break="no"/>ptionem illam: quae potest esse in persona.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3133">
+            ¶
+            Se<lb ed="#S" n="52" break="no"/>cundo. quod licet habetur pro non consentiente.
+            nihi<lb ed="#S" n="53" break="no"/>lominus deceptus est. que deceptio ibi
+            igno<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>rantia inuincibili excusat. sic quod non est culpa
+            <lb ed="#S" n="55"/>sed paena. haec autem deceptio est culpa. eo quod
+            <lb ed="#S" n="56"/>de remedio prouidit scriptura: quo iste non est
+            <lb ed="#S" n="57"/>vsus. sed se in idolatriam praecipitauit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3150">
+            ¶ Ad
+            quar<lb ed="#S" n="58" break="no"/>tam. quod licet in hoc casu intentio et fides sit ad
+            <lb ed="#S" n="59"/>christum. tamen quia actu honor latrie impenditur
+            si<lb ed="#S" n="60" break="no"/>ne expressa condicione illi viso vel audito
+            re<lb ed="#S" n="61" break="no"/>mediisque scripturae praetermissis: et vtique illi
+            sen<lb ed="#S" n="62" break="no"/>sato aliquo modo ex actu intentionis dirigentis
+            <lb ed="#S" n="63"/>cultum in ipsum: honor impenditur nisi condicio
+            <lb ed="#S" n="64"/>sensibiliter exprimatur: sicut latria exhibetur
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3168">
+            ¶ Hoc
+            <lb ed="#S" n="65"/>de dubiis. quamuis adhuc merito dubitetur
+            <lb ed="#S" n="66"/>Utrum omnibus motibus corporalibus quibus deo
+            <lb ed="#S" n="67"/>exhibetur latria: possit etiam creaturis exhiberi
+            <lb ed="#S" n="68"/>dulia. Ad quod respondet beatus Augustinus. x de ciui.
+            <lb ed="#S" n="69"/>dei. c. xli. in his verbis. Multa de cultu
+            diui<lb ed="#S" n="70" break="no"/>no vsurpata sunt: quae honoribus deferuntur
+            <lb ed="#S" n="71"/>humanis. siue humilitate nimia. siue
+            adu<lb ed="#S" n="72" break="no"/>latione pestifera. Aliquis tamen actus est que
+            nul<lb ed="#S" n="73" break="no"/>lo modo potest exhiberi per duliam: sub quaecunque ratione
+            <lb ed="#S" n="74"/>cuiusmodi est sacrificii oblatio. Sicut enim
+            <lb ed="#S" n="75"/>in omni repub. obseruatur quod summus rector aliquo
+            si<lb ed="#S" n="76" break="no"/>gno singulari honoratur quo si quis alium
+            <lb ed="#S" n="77"/>honoraret: incurreret crimen lesae maiestatis.
+            <lb ed="#S" n="78"/>sic oblatione sacrificii tanquam singulari signo
+            <lb ed="#S" n="79"/>honorandus est solus deus: tamquam creature
+            vniuer<lb ed="#S" n="80" break="no"/>sae institutor et summus rector.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3205">
+            ¶ Ecce igitur.
+            <lb ed="#S" n="81"/>quod quamuis alii cultus exteriores quibus deo
+            <lb ed="#S" n="82"/>latria exhibetur iuxta consuetudinem patriarum
+            <lb ed="#S" n="83"/>diuersarum possint impendi hominibus. sacrifi
+            <lb ed="#S" n="84"/>ciii tamen oblatio soli deo debetur. Hoc de
+            <lb ed="#S" n="85"/>toto. ii. articulo
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2czo8-Dd1e3220">
+          <head xml:id="mdiqss-b2czo8-Hd1e3222">Articulus 3</head>
+          <head xml:id="mdiqss-b2czo8-Hd1e3224" type="question-title">Utrum Christus secundum quod homo sit persona</head>
+          <p xml:id="mdiqss-b2czo8-d1e3227">
+            <lb ed="#S" n="86"/>Quantum ad tertium
+            <lb ed="#S" n="87"/>articulum videndum est de quaesito. Cuius
+            ma<lb ed="#S" n="88" break="no"/>teria est logicalis. scilicet vtrum christus secundum quod
+            ho<lb ed="#S" n="89" break="no"/>mo sit persona: Ubi primo videbitur de
+            multipli<lb ed="#S" n="90" break="no"/>ci sensu dictae propositionis. Secundo de
+            verita<lb ed="#S" n="91" break="no"/>te et falsitatem quaestionis. Et tercio de causa
+            <lb ed="#S" n="92"/>omnimode suae reiectionis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3245">
+            ¶ Quantum ad
+            pri<lb ed="#S" n="93" break="no"/>mum breuiter expediendo me. quia materia
+            lo<lb ed="#S" n="94" break="no"/>gicalis est: quamuis interponatur: vt veritas
+            ta<lb ed="#S" n="95" break="no"/>lium propositionum melius cognoscatur: est
+            scien<lb ed="#S" n="96" break="no"/>dum. quod inquantum homo in quaesito potest se
+            te<lb ed="#S" n="97" break="no"/>neri specificatiue vel reduplicatiue. Ex
+            vtro<lb ed="#S" n="98" break="no"/>que modo adhuc dupliciter. quia vel cadit et
+            construi<lb ed="#S" n="99" break="no"/>tur cum subiecto.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3263">
+            ¶ Et sic dicitur propositio de
+            spe<lb ed="#S" n="100" break="no"/>cificato vel reduplicato subiecto. Uel cadit
+            <lb ed="#S" n="101"/>super praedicatum et si specificatiue teneatur: tunc
+            <lb ed="#S" n="102"/>specificat rationem secundum quam praedicatum inest
+            sub<lb ed="#S" n="103" break="no"/>iecto. et hoc quandoque simpliciter quandoque cum
+            di<lb ed="#S" n="104" break="no"/>uisione.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3277">
+            ¶ Et tunc non oportet valere consequentiam:
+            <pb ed="#S" n="400-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>a propositione sumpta cum specificatione
+            prae<lb ed="#S" n="2" break="no"/>dicati ad ipsam siinpliciter. vt non sequitur
+            <lb ed="#S" n="3"/>christus secundum naturam humanam est creatura.
+            er<lb ed="#S" n="4" break="no"/>go christus est creatura. christus secundum quod
+            ho<lb ed="#S" n="5" break="no"/>mo est minor patre. ergo christus est minor
+            pa<lb ed="#S" n="6" break="no"/>tre. deus odit luciferum secum quod peccator. ergo odit
+            <lb ed="#S" n="7"/>luciferum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3299">
+            ¶ Patet quod huiusmodi consequentiae non valeant
+            <lb ed="#S" n="8"/>quamuis antecedentia sint catholica. Cum enim
+            de<lb ed="#S" n="9" break="no"/>us odiat iniquitatem: vt habetur Iudith.x. c.
+            <lb ed="#S" n="10"/>odit luciferum inquantum est peccatr.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3308">
+            ¶ Quod autem
+            <lb ed="#S" n="11"/>eum simpliciter non odiat: patet. quia perseuerare non
+            <lb ed="#S" n="12"/>posset nisi a deo conseruatus. nihil enim odit
+            <lb ed="#S" n="13"/>qeus eorum quae fecit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3317">
+            ¶ Si vero cadit super
+            prae<lb ed="#S" n="14" break="no"/>dicatum et teneatur reduplicatiue. vel tenetur
+            <lb ed="#S" n="15"/>ratione concomitantiae. vel ratione causae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3324">
+            ¶ Et
+            si<lb ed="#S" n="16" break="no"/>ue sic siue sic: quaelibet talis aequalent copula
+            <lb ed="#S" n="17"/>tiue quadrimenbri. in quibus duobus menbris
+            <lb ed="#S" n="18"/>principale praedicatum et dictio super quae reduplica
+            <lb ed="#S" n="19"/>e tio cadit: dicuntur de principali subiecto.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3335">
+            ¶ In
+            <lb ed="#S" n="20"/>terdio principale praedicatum enunciatur
+            vnium<lb ed="#S" n="21" break="no"/>saliter de dictione super quam cadit
+            reduplica<lb ed="#S" n="22" break="no"/>a tio.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3345">
+            ¶ Sed vbi significat concomitantiam
+            <lb ed="#S" n="23"/>quarta exponens est condicionalis. in cuius
+            ante<lb ed="#S" n="24" break="no"/>cedente terminus super quem cadit
+            redupli<lb ed="#S" n="25" break="no"/>catio: dicitur de hoc nomine aliquid. et in
+            consequen<lb ed="#S" n="26" break="no"/>rte pincpale praedicatum dicitur de eodem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3356">
+            ¶ Ubi
+            <lb ed="#S" n="27"/>vero significat causam vel reduplicat
+            cau<lb ed="#S" n="28" break="no"/>sam. quarta est causalis: eodem modo
+            forma<lb ed="#S" n="29" break="no"/>ta.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3365">
+            ¶ Exemplum. hec: christus inonanrum homo est
+            per<lb ed="#S" n="30" break="no"/>sona. In concomitantia exponitur sic. christus
+            <lb ed="#S" n="31"/>est persona. christus est homno. et omnis homo est
+            <lb ed="#S" n="32"/>persona: et si aliquid est homo hoc est persona
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3374">
+            <lb ed="#S" n="33"/>¶ Si causam dicat. tunc primae tres
+            expo<lb ed="#S" n="34" break="no"/>netes suut eaedem. sed quarta est causalis:
+            <lb ed="#S" n="35"/>vbi inconcomitantia est condicionalis. vnde et
+            <lb ed="#S" n="36"/>quarta scilicet formatur sic. quia aliquid est homo: ideo
+            <lb ed="#S" n="37"/>est persona. et intelligitur vniuersaliter. scilicet quod
+            <lb ed="#S" n="38"/>in omni homine ratio personalitatis et
+            cau<lb ed="#S" n="39" break="no"/>sa est humanitas.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3392">
+            ¶ Si vero li inquantum
+            ho<lb ed="#S" n="40" break="no"/>mo construitur cum suoniecto: tunc exponitur
+            <lb ed="#S" n="41"/>sic aliquid quod est christus inquantum est
+            <lb ed="#S" n="42"/>homo est persona. ita quod hoc totum aliquid
+            <lb ed="#S" n="43"/>inquantum est christus tenet se a parte subiecti. et
+            so<lb ed="#S" n="44" break="no"/>lum li homo a parte predicati. Et si
+            speci<lb ed="#S" n="45" break="no"/>ficatiue vocatur de specificato subiecto. et
+            inclu<lb ed="#S" n="46" break="no"/>dit vnam specificatam: scilicet vbi specificatio
+            ad<lb ed="#S" n="47" break="no"/>ditur ad praedicatum
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3412">
+            ¶ Unde ad veritatem
+            hu<lb ed="#S" n="48" break="no"/>ius. aliquid quod est christus: inquantum est homo est
+            <lb ed="#S" n="49"/>persona specificatiue requiritur veritas huius
+            <lb ed="#S" n="50"/>demonstrato illo pro quo haec verificatu. hoc
+            <lb ed="#S" n="51"/>est christus inquantum est homo vl sub ea ratione quae est
+            <lb ed="#S" n="52"/>homo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3426">
+            ¶ Eodem modo si li inquantum cadat super
+            sub<lb ed="#S" n="53" break="no"/>iectum reduplicando ipsum: vocatur propositio de
+            redu<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>plicato subiecto. et requiritur veritas alterius
+            pro<lb ed="#S" n="55" break="no"/>positionis reduplicatiue. in qua de nomine
+            illi<lb ed="#S" n="56" break="no"/>us pro quo propositio verificatur principale
+            sub<lb ed="#S" n="57" break="no"/>iectum causa reduplicatione eiusdem dictionis
+            veri<lb ed="#S" n="58" break="no"/>ficetur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3443">
+            ¶ Ut si haec prout est de reduplicato
+            <lb ed="#S" n="59"/>subiecto sit vera. aliquid quod est christus inquam
+            <lb ed="#S" n="60"/>tum homo est persona: requiritur. quod aliquo
+            demon<lb ed="#S" n="61" break="no"/>strato haec sit vera. hoc est christus inquantum homo
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3452">
+            <lb ed="#S" n="62"/>¶ Ex qua distinctione patet: quod haec propositio.
+            <lb ed="#S" n="63"/>christus inquantum homo est persona: quintuplicem
+            <lb ed="#S" n="64"/>habet sensum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3461">
+            ¶ Primus est: prout est de
+            re<lb ed="#S" n="65" break="no"/>duplicato subiecto. et est iste. quod ille qui est christus
+            <lb ed="#S" n="66"/>inquantum est homo est persona. Et est falsus. quia
+            <lb ed="#S" n="67"/>subiectum pro nullo supponit. nihil quippe est
+            <lb ed="#S" n="68"/>christus inquantum est homo: reduplicatime
+            lo<lb ed="#S" n="69" break="no"/>quendo. esset enim rercia exponens falsa. scilicet omnis
+            <lb ed="#S" n="70"/>homo est christus. dictum est enim: quod propositio de
+            re<lb ed="#S" n="71" break="no"/>duplicato subiecto includit vnam reduplica
+            <lb ed="#S" n="72"/>tiuam.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3481">
+            ¶ Secundus sensus est. prout li inquantum
+            <lb ed="#S" n="73"/>facit propositionem de specificato subiecto. Et est
+            <lb ed="#S" n="74"/>sensus. quod de illo qui vocatur christus: sub ea ratione quae
+            <lb ed="#S" n="75"/>est homo: dicatur. ille est persona. Et hume
+            <lb ed="#S" n="76"/>modum credo. quod magister vocat modum vni
+            <lb ed="#S" n="77"/>tatis. Dicit enim in capstuolio primo dis. x. quod li secundum
+            <lb ed="#S" n="78"/>quandoque significat vnitatem. Et quasi iste est
+            sen<lb ed="#S" n="79" break="no"/>sus. christus secundum quod homo id est christus qui est
+            ho<lb ed="#S" n="80" break="no"/>mo: est persona. Et hic sensus verus est.
+            Ie<lb ed="#S" n="81" break="no"/>sus enim est persona: et est christus secundum eam rationem:
+            <lb ed="#S" n="82"/>qua est homo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3505">
+            ¶ Si vero li secundum quod constuatur
+            <lb ed="#S" n="83"/>cum predicato: et teneatur specificatiue. est
+            sen<lb ed="#S" n="84" break="no"/>sus. quod christus secundum eam rationem secundum quam est homo:
+            <lb ed="#S" n="85"/>est persona id est quod humanitas est ratio secundum quam
+            <lb ed="#S" n="86"/>christus est persona. Et est sensus falsus. quaa
+            <lb ed="#S" n="87"/>christus est persona. ratione diuinitatis et proprie
+            <lb ed="#S" n="88"/>tatis aeternae. non ratione filiationis. Et hunc
+            mo<lb ed="#S" n="89" break="no"/>dum videtur magister intellexisse. cum in eodem. c. dicit.
+            <lb ed="#S" n="90"/>quod quandoque significat condicionem vel proprietatem et
+            ratio<lb ed="#S" n="91" break="no"/>nem secundum quam praedicatum inest subiecto.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3528">
+            ¶ Si vero
+            <lb ed="#S" n="92"/>li inquantum construitur cum praedicato. et facit propositionem
+            re<lb ed="#S" n="93" break="no"/>duplicatiuam ratione causae: est quartus sensus. et est
+            <lb ed="#S" n="94"/>iste vidiet. quod christus est persona: et quod est homo: et quod omnis
+            <lb ed="#S" n="95"/>homo est persona. et quod quia christus est homo: quod ideo
+            <lb ed="#S" n="96"/>est persona. Et sicen sensus falsus: propter quartam
+            <lb ed="#S" n="97"/>exponentem falsam. non enim est esse hominem casa christo
+            <lb ed="#S" n="98"/>essendi personam: cum etiam erat persona priusquam esset
+            <lb ed="#S" n="99"/>homo. Et hunc sensum exprimit eodem. c. magister. cum
+            <lb ed="#S" n="100"/>dicit. quod quandoque significat causam.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3550">
+            ¶ Si vero
+            te<lb ed="#S" n="101" break="no"/>netur reduplicatiue ratione concomitantiae. est
+            qui<lb ed="#S" n="102" break="no"/>tus sensus iste. christus est persona. et est homo: et
+            <lb ed="#S" n="103"/>omnis homo est persona: si aliquid est homo
+            <lb ed="#S" n="104"/>et illud est persona. et est sensus de visermondis
+            <lb ed="#S" n="105"/>verus. eo quod omnes partes illius copulati
+            <lb ed="#S" n="106"/>ue sunt verae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3566">
+            ¶ Potest etiam li secundum quod
+            te<pb ed="#S" n="400-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>neri: prout faciat propositionem vniuersalem
+            <lb ed="#S" n="2"/>posterioristicam de secundum quod ipsum. de quo habetur
+            <lb ed="#S" n="3"/>primo posteriorum. c. 4. et sic secundum
+            Linconien<lb ed="#S" n="4" break="no"/>sem significaret immediationem. et secundum alios
+            <lb ed="#S" n="5"/>expositores significaret conuertibilitatem
+            <lb ed="#S" n="6"/>principalis praedicati cum termino super quem
+            ca<lb ed="#S" n="7" break="no"/>dinputa vel quod haec. Omnis homo est persona
+            <lb ed="#S" n="8"/>est immediata secundum Linconiensem. Uel quod est
+            <lb ed="#S" n="9"/>de terminis conuertibilibus: secundum expositores
+            <lb ed="#S" n="10"/>communes. sed in communi locutione raro its stricte
+            <lb ed="#S" n="11"/>tenemus li. secundum quod. et ideo illos dimitto: quam
+            <lb ed="#S" n="12"/>uis primus sensus esset verus. Haec enim videtur
+            <lb ed="#S" n="13"/>esse immediata. omnis homo est persona. et
+            secun<lb ed="#S" n="14" break="no"/>dus falsus. quia haec non est de terminis
+            con<lb ed="#S" n="15" break="no"/>uertibilibus. Omnis homo est persona. Hoc de
+            <lb ed="#S" n="16"/>primo. scilicet de multiplicitate sensus quaestionis
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3605">
+            <lb ed="#S" n="17"/>¶ Quo ad secundum: patet quid dicendum sit ex primo
+            <lb ed="#S" n="18"/>Est enim conclusio prima. Haec propositio. christus
+            <lb ed="#S" n="19"/>secundum quod homo est persona: est vera in secundo
+            <lb ed="#S" n="20"/>et in quinto sensu. patet ex dictis in secundo
+            no<lb ed="#S" n="21" break="no"/>tabili partis praecedentis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3618">
+            ¶ Secunda conclusio. quod
+            <lb ed="#S" n="22"/>eadem propositio est falsa in primo tercio et
+            <lb ed="#S" n="23"/>quarto sensu. patet ex eodem. quia hoc ibidem
+            <lb ed="#S" n="24"/>dictum est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3627">
+            ¶ Tercia conclusio. quod ipsa est falsa in
+            <lb ed="#S" n="25"/>sensu magis consueto et vsitato. patet. quia sensus
+            <lb ed="#S" n="26"/>specificatiuus praedicati vel reduplicationis
+            cau<lb ed="#S" n="27" break="no"/>sae in talibus est magis consuetus et vsitatus. et
+            <lb ed="#S" n="28"/>illi sunt ambo falsi. vt in tercia parte et
+            quar<lb ed="#S" n="29" break="no"/>ta praecedentis notabilis dictum est. nec enim est
+            <lb ed="#S" n="30"/>humanitas vel esse hominem christo ratio essendi
+            <lb ed="#S" n="31"/>personam. nec etiam causa. Hoc de secunda parte
+            <lb ed="#S" n="32"/>huius articuli.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3648">
+            ¶ Restat videre quare
+            simplici<lb ed="#S" n="33" break="no"/>ter ipsa reiiciatur. et quare non distinguatur.
+            Respon<lb ed="#S" n="34" break="no"/>detur quod ideo. quia sensus eius magis vsitati
+            <lb ed="#S" n="35"/>falsi sunt. vt dicit tercia propositio partis
+            praece<lb ed="#S" n="36" break="no"/>dentis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3659">
+            ¶ Secundo. quia posset in simplicibus
+            es<lb ed="#S" n="37" break="no"/>se causa erroris: qui difficile talia
+            distingue<lb ed="#S" n="38" break="no"/>re possunt.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3666">
+            ¶ Tercio. quia videtur sonare ad vnam
+            o<lb ed="#S" n="39" break="no"/>pinionem damnatam. scilicet quod humanitas
+            chri<lb ed="#S" n="40" break="no"/>sti sit per sona. modo in scientia pietatis qualis est
+            the<lb ed="#S" n="41" break="no"/>ologia: huiusmodi latentiae quibus falsitas est
+            ad<lb ed="#S" n="42" break="no"/>mixta: vel simplicibus occasio possunt esse
+            erro<lb ed="#S" n="43" break="no"/>ris: rationabiliter reiiciuntur. nihil tamen prohibet eam
+            <lb ed="#S" n="44"/>sic distingui coram doctis. et sub sensibus veris
+            <lb ed="#S" n="45"/>dicere eam veram.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3684">
+            ¶ Ex eadem distinctione sequitur
+            <lb ed="#S" n="46"/>correlarie. quod haec in omni sensu est falsa. christus
+            <lb ed="#S" n="47"/>secundum quod homo est deus. quia primus est falsus:
+            ea<lb ed="#S" n="48" break="no"/>dem ratione qua praecedens. et tercius et quartus
+            simi<lb ed="#S" n="49" break="no"/>liter. Quintus vero est falsus. quia condicio
+            <lb ed="#S" n="50"/>nalis est falsa. si aliquid est homo: illud est
+            de<lb ed="#S" n="51" break="no"/>us. Uel etiam tercia exponens. scilicet omnis homo
+            <lb ed="#S" n="52"/>est deus. Solus autem secundus sensus prout est
+            <lb ed="#S" n="53"/>de specificato subiecto: est verus. scilicet hic.
+            Il<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>le qui est christus homo: est deus. vel hic. ille est
+            <lb ed="#S" n="55"/>deus qui est christus sub ea ratione quae homo. quia
+            <lb ed="#S" n="56"/>filius dei est deus. et ipse est christus sub ea ratione quae
+            <lb ed="#S" n="57"/>homo. siue clarius. ipse est deus: qui est christus sub ea
+            <lb ed="#S" n="58"/>ratione qua homo. ergo ille qui est christus: sub ea ratione
+            <lb ed="#S" n="59"/>qua homo est deus. et tenetur li secundum quod homo a
+            per<lb ed="#S" n="60" break="no"/>te subiecti specificatiue. Hoc de tercio ar.
+            <lb ed="#S" n="61"/>Ad rationes
+            princi<lb ed="#S" n="62" break="no"/>pales.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3725">
+            ¶ Ad primam contr suppositum
+            responde<lb ed="#S" n="63" break="no"/>tur. negando hanc consequentiam. christo hromodi debetur
+            <lb ed="#S" n="64"/>latria. ergo christo secundum quod homo debetur latria.
+            <lb ed="#S" n="65"/>tales enim consequentie non valent. multa enim
+            <lb ed="#S" n="66"/>sibiinuicem conueniunt quae ne c sibi insunt
+            speci<lb ed="#S" n="67" break="no"/>ficatiue nec reduplicatiue. sicut non sequitur.
+            <lb ed="#S" n="68"/>socrates albus currit. ergo socrates secundum quod est
+            al<lb ed="#S" n="69" break="no"/>buscurrit. nec enim specificatiue nec
+            redupli<lb ed="#S" n="70" break="no"/>catiue est consequentis verum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3745">
+            ¶ Sed de consequente vtrum
+            ve<lb ed="#S" n="71" break="no"/>rum sit potest videri ex tercio articulo iam lecto.
+            <lb ed="#S" n="72"/>si enim sit sensus. quod ratione humanitatis debeatur
+            <lb ed="#S" n="73"/>latria: falsum est. Et ergo specificatiue prout
+            li<lb ed="#S" n="74" break="no"/>secundum quod refertur ad praedicatum: est falsa. Etiam est
+            fal<lb ed="#S" n="75" break="no"/>sa reduplicatiue tam ratione causae quam ratione
+            <lb ed="#S" n="76"/>concomitantiae. sicut patet per exponentes. quarum
+            <lb ed="#S" n="77"/>tercia et quarta sunt falsae. Uerum si sit de
+            speci<lb ed="#S" n="78" break="no"/>ficato subiecto vera est. quia illi quae est christus secundum
+            <lb ed="#S" n="79"/>quod est hom scilicet filio dei debetur latria. Ad probatio
+            <lb ed="#S" n="80"/>nem consequentiae. patet quod non est idem dicere christo
+            ho<lb ed="#S" n="81" break="no"/>mini: et christo secundum quod homo. quia prima dicit nudam
+            <lb ed="#S" n="82"/>inexistentiam christi in homine vel hominis in christo
+            <lb ed="#S" n="83"/>scilicet verificationem praedicati de subiecto. secunda quae
+            <lb ed="#S" n="84"/>infertur addit super inhaesionem specificationem vel
+            re<lb ed="#S" n="85" break="no"/>duplicationem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3781">
+            ¶ Ad secundam negetur antecedens et
+            con<lb ed="#S" n="86" break="no"/>sequentia. quia inquantum est coniuncta verbo:
+            ado<lb ed="#S" n="87" break="no"/>ratur persona filii cum immaculata eius carne
+            la<lb ed="#S" n="88" break="no"/>tria. Ad probationem antecedetum. conceditur quod latria
+            so<lb ed="#S" n="89" break="no"/>lus deus est ado: andus secundum se. sed secundario et ratione
+            <lb ed="#S" n="90"/>vnionis adoratur vna ratione cum deo natura
+            as<lb ed="#S" n="91" break="no"/>sumpta. sicut purpura qua rex est indutus:
+            <lb ed="#S" n="92"/>similium rege. Primario ergo et de se debetur latria christo
+            <lb ed="#S" n="93"/>deo. et secundario et ratione vnionis exhibetur
+            humani<lb ed="#S" n="94" break="no"/>tati inquantum est vnita diuinitati et
+            si<lb ed="#S" n="95" break="no"/>mul cum verbo adoratur. Consequentia
+            e<lb ed="#S" n="96" break="no"/>tiam non valet. quia christo homini
+            debe<lb ed="#S" n="97" break="no"/>tur summum imperium. et non ratione
+            humani<lb ed="#S" n="98" break="no"/>tatis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3812">
+            ¶ Secundo potest dici. quod quamuis
+            <lb ed="#S" n="99"/>latria sit cultus soli deo debitus. non tamen
+            <lb ed="#S" n="100"/>propter hoc excluditur humanitas: exquo
+            si<lb ed="#S" n="101" break="no"/>mul est assumpta in persona filii dei. ideo
+            la<lb ed="#S" n="102" break="no"/>tria quae exhibetur personae christi: simul
+            ex<lb ed="#S" n="103" break="no"/>hibetur suae humanitati.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3825">
+            ¶ Ad secundam
+            <lb ed="#S" n="104"/>probationem. ad glosam super pesal. Ado
+            <lb ed="#S" n="105"/>rate scabellum pedum eius. etc. dicitur.
+            <pb ed="#S" n="401-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quod glosa loquitur de humanitate considerata
+            <lb ed="#S" n="2"/>secundum se: sicut in secunda conclusione secundi
+            ar<lb ed="#S" n="3" break="no"/>ticuli dictum est. cum quo tamen stat quod simul
+            <lb ed="#S" n="4"/>cum verbo adoretur et honoretur latria.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3845">
+            ¶ Ad
+            <lb ed="#S" n="5"/>terciam probationem. conceditur quod nulla pura
+            cre<lb ed="#S" n="6" break="no"/>atura considerata secundum se adoranda sit
+            la<lb ed="#S" n="7" break="no"/>tria. sed non est inconueniens. quod prout est vni
+            <lb ed="#S" n="8"/>ta verbo simul adoretur eadem ratione qua verbum.
+            <lb ed="#S" n="9"/>quia honor est verbi: non creaturae secundum se. et
+            <lb ed="#S" n="10"/>nihil plus vult auctoritas beati Augustini
+            <lb ed="#S" n="11"/>in. x. de ciuitate dei.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3863">
+            ¶ Ad aliam probationem
+            <lb ed="#S" n="12"/>sicut ad precedentem. quod supremus honor non
+            <lb ed="#S" n="13"/>est exhibendus purae creaturae secundum se: vel
+            se<lb ed="#S" n="14" break="no"/>orsum a diuinitate. sed propter coniuncta est
+            <lb ed="#S" n="15"/>diuinitati et simul cum ea honoratur: non est in
+            <lb ed="#S" n="16"/>conueniens quod supremus honor vna cum
+            <lb ed="#S" n="17"/>deo sibi exhibeatur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3879">
+            ¶ Pari passu respondetur
+            <lb ed="#S" n="18"/>ad terciam rationem principalem. quod ei cui conuenit
+            <lb ed="#S" n="19"/>secundum se adorare: eidem secundum se non debetur latria
+            <lb ed="#S" n="20"/>sed non est inconueniens quod ei cui secundum se
+            conue<lb ed="#S" n="21" break="no"/>nit adorare. vt vnitum est deitati: simul cum
+            <lb ed="#S" n="22"/>deitate eidem latria praebeatur.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3893">
+            ¶ Ad
+            ratio<lb ed="#S" n="23" break="no"/>.nes quae facte fuerunt pro quaesito. Ad
+            pri<lb ed="#S" n="24" break="no"/>mam. quod probauit quae situm esse verum in sensu
+            <lb ed="#S" n="25"/>reduplicatiuo: tenendo li secundum quod: ratione
+            conco<lb ed="#S" n="26" break="no"/>mitantiae vel habitus. id est. consequentis. Et
+            <lb ed="#S" n="27"/>hoc est dictum quod sic sit vera in tercio articulo.
+            <lb ed="#S" n="28"/>Sed quare non concedatur est dictum in tercia per
+            <lb ed="#S" n="29"/>te eiusdem.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3911">
+            ¶ Ad secundam respondet magister in
+            lit<lb ed="#S" n="30" break="no"/>tera. quod consequentia non est bona. nam etiam
+            <lb ed="#S" n="31"/>anima intellectiua est naturae rationalis
+            indiui<lb ed="#S" n="32" break="no"/>dua substantia. quae non est persona. Et ergo
+            opor<lb ed="#S" n="33" break="no"/>teret addi plus: quod scilicet non innitatur alteri
+            sup<lb ed="#S" n="34" break="no"/>positanti. quod de humanitate christi non est
+            <lb ed="#S" n="35"/>verum. christus enim secundum humanitatem
+            inni<lb ed="#S" n="36" break="no"/>titur supposito diuino.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3929">
+            ¶ Uel aliter.
+            tenen<lb ed="#S" n="37" break="no"/>do indiuiduam substantiam vt in primo dictum
+            <lb ed="#S" n="38"/>est: pro substantia suppositali incommunicabili
+            <lb ed="#S" n="39"/>negetur antecedens. Nam christus secundum quod
+            ho<lb ed="#S" n="40" break="no"/>mo. id est. secundum humanitatem non est substantia
+            <lb ed="#S" n="41"/>suppositalis. sed a verbo dei suppositata.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3942">
+            <lb ed="#S" n="42"/>¶ Ad terciam. quod illa probat quesitum esse
+            ve<lb ed="#S" n="43" break="no"/>rum in secundo sensu posito in tercio
+            articu<lb ed="#S" n="44" break="no"/>lo. scilicet prout est propo sitio de specificato
+            <lb ed="#S" n="45"/>subiecto. et de hoc dictum fuit. quod in eo sensu
+            <lb ed="#S" n="46"/>esset vera.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3955">
+            ¶ Ad quartam dicitur. quod consequentia
+            <lb ed="#S" n="47"/>non est formaliter bona. quia ab inferiori ad
+            <lb ed="#S" n="48"/>superius cum reduplicatione vel
+            specificati<lb ed="#S" n="49" break="no"/>one non oportet consequentiam valere. vt non
+            <lb ed="#S" n="50"/>sequitur. Socrates inquantum homo est
+            risibi<lb ed="#S" n="51" break="no"/>lis. ergo inquantum animal est risibile. nec
+            spe<lb ed="#S" n="52" break="no"/>cificatiue: sicut non sequitur. paries est
+            disgre<lb ed="#S" n="53" break="no"/>Eatiuus visus ecundum quod albus. ergo secundum quod qualis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3973">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>¶ Ad antecedens dicitur. quod recte in eisdem
+            sen<lb ed="#S" n="55" break="no"/>sibus est verum vel falsum sicut
+            principa<lb ed="#S" n="56" break="no"/>le quaesitum. Unde haec neganda venit.
+            chri<lb ed="#S" n="57" break="no"/>stus secundum quod iste homo est persona. prout est
+            spe<lb ed="#S" n="58" break="no"/>cificatina respectu personalitatis: vel
+            redu<lb ed="#S" n="59" break="no"/>plicatiua via causae. quia iste homo non est
+            <lb ed="#S" n="60"/>ratio vel haec humanitas. nec etiam causa
+            qua<lb ed="#S" n="61" break="no"/>re iste homo est persona: vt notum est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e3996">
+            ¶ Ad
+            <lb ed="#S" n="62"/>probationem antecedentis. conceditur quod li iste
+            <lb ed="#S" n="63"/>homo supponat pro persona. sed non
+            pro<lb ed="#S" n="64" break="no"/>pterea sequitur: quod propositio sit vera. quia
+            plu<lb ed="#S" n="65" break="no"/>ra alia requiruntur: vt dictum est: ad veritatem
+            <lb ed="#S" n="66"/>reduplicatiuorum et specificatiuarum
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4009">
+            ¶ Ad
+            quin<lb ed="#S" n="67" break="no"/>tam dicitur quod vnio per gratiam non est vnio
+            <lb ed="#S" n="68"/>naturarum. sed voluntaria vnio secundum
+            conformi<lb ed="#S" n="69" break="no"/>tatem voluntatis cum deo. modo uon est
+            <lb ed="#S" n="70"/>necesse. quod si inhabitando animam iusti
+            chri<lb ed="#S" n="71" break="no"/>stus facit sibi eam eonformen in voluntate.
+            <lb ed="#S" n="72"/>quia sic facit illam velle sicut vult eam vel
+            <lb ed="#S" n="73"/>le. quod propter hoc eam assumat a personali
+            <lb ed="#S" n="74"/>dignitate personae proprie in vnitatem
+            per<lb ed="#S" n="75" break="no"/>sone suae. sed si naturam personae suae personae
+            vni<lb ed="#S" n="76" break="no"/>at: tunc necessario sequitur: vt propriam
+            perso<lb ed="#S" n="77" break="no"/>nalitatem eius tollat. non enim manens
+            per<lb ed="#S" n="78" break="no"/>sona suae naturae propriae: erit vnio
+            natura<lb ed="#S" n="79" break="no"/>rum in vnitate personae.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4040">
+            ¶ Per hoc ad
+            for<lb ed="#S" n="80" break="no"/>mam rationis conceditur maior. quod videlicet maior est
+            <lb ed="#S" n="81"/>vnio hypostatica facta in christo cum
+            na<lb ed="#S" n="82" break="no"/>tura humana: quam trinitatis communiter est
+            <lb ed="#S" n="83"/>cum anima iusta. Et conceditur minor quod sola vnio
+            <lb ed="#S" n="84"/>per gratiam non tollit dignitatem personae ab eo
+            <lb ed="#S" n="85"/>cui trinitas sic vnitur. Et negetur consequentia
+            <lb ed="#S" n="86"/>ergo vnio hypostatica non tollet. Immo
+            <lb ed="#S" n="87"/>quia maior est: quia vnionem in vna persona
+            in<lb ed="#S" n="88" break="no"/>cludit. ideo tollit personalitatem propriam
+            natu<lb ed="#S" n="89" break="no"/>rae assumptae. nec hoc est ei imperfectionis. cum
+            <lb ed="#S" n="90"/>in hoc summum cum deo gradum habeat creatae
+            <lb ed="#S" n="91"/>vnionis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4069">
+            ¶ Ad sextam. conceditur totum antecedens. quod quam
+            <lb ed="#S" n="92"/>uis deitas sit humanata ex hac vnione.
+            ui<lb ed="#S" n="93" break="no"/>hiltamen tollit ab ea humanitas. Conceditur etiam
+            <lb ed="#S" n="94"/>consequentis de vi secuiusmodis quod diuina nihiltollit ab
+            hu<lb ed="#S" n="95" break="no"/>mana. quia humana natura christi nunquam fuit
+            per<lb ed="#S" n="96" break="no"/>sona. sed in sua formatione assumpta in vnei
+            <lb ed="#S" n="97"/>tatem personae verbi dei. Conceditur etiam tercium. quod
+            <lb ed="#S" n="98"/>christus secundum quod deus est persona. et negetur consequentia: quae in
+            <lb ed="#S" n="99"/>fertur. ergo secundum quod homo est persona.
+            nun<lb ed="#S" n="100" break="no"/>quam enim humanitas christi fuit persona
+            <lb ed="#S" n="101"/>sicut tamen est ab aeterno persona filim
+            assu<lb ed="#S" n="102" break="no"/>mens: semper itaque fuit persona.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4095">
+            ¶ Sed
+            <lb ed="#S" n="103"/>fortasse mens arguentis est. quod cum perfecta
+            <lb ed="#S" n="104"/>sit humana natura per illam
+            assumpti<lb ed="#S" n="105" break="no"/>onem. et sibi derelicta esset persona. ideo
+            <lb ed="#S" n="106"/>per assumptionem hoc non debet
+            ipse<pb ed="#S" n="401-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>perdere.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4111">
+            ¶ Secundo. cum aequaliter
+            vtran<lb ed="#S" n="2" break="no"/>que naturam habeat christus: quare plus secundum quod
+            <lb ed="#S" n="3"/>deus: est persona: quam secundum quod homo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4119">
+            ¶
+            Responde<lb ed="#S" n="4" break="no"/>tur facile ad primam. quod quamuis natura humana
+            <lb ed="#S" n="5"/>sibi dimissa esset persona: quod sibi
+            assum<lb ed="#S" n="6" break="no"/>ptae non conuenit. tamen multo nobilius esse
+            re<lb ed="#S" n="7" break="no"/>cipit. scilicet quod homo quem constituit: simul deus
+            exi<lb ed="#S" n="8" break="no"/>stit. esset enim per se homo temporalis et omnimode seruus
+            <lb ed="#S" n="9"/>nunc autem dat esse homini: qui est persona aeterna.
+            <lb ed="#S" n="10"/>et qui omnium dominus existit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4137">
+            ¶ Non ergo sibi aliquid
+            <lb ed="#S" n="11"/>perit. sed temporale quod sibi secundum naturam
+            propri<lb ed="#S" n="12" break="no"/>am conueniret sibi derelictam in diuinam personam
+            <lb ed="#S" n="13"/>vi vnionis transit. dat enim filio dei esse
+            homi<lb ed="#S" n="14" break="no"/>nem. et ergo homine tpraali quem sibi derelicta
+            consti<lb ed="#S" n="15" break="no"/>tuerer: infinite constituit nobiliorem in quo
+            su<lb ed="#S" n="16" break="no"/>per modum exaltata fuit.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4153">
+            ¶ Cum enim omnis
+            crea<lb ed="#S" n="17" break="no"/>tura et praesertim rationalis aliquam vnionem cum
+            <lb ed="#S" n="18"/>deo et ad deum quaerat. non est maior vnio
+            pos<lb ed="#S" n="19" break="no"/>sibilis creaturae cum deo quam hypostatica. vnde
+            si<lb ed="#S" n="20" break="no"/>ne proportione super alias creaturas in hoc est
+            <lb ed="#S" n="21"/>exaltata.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4166">
+            ¶ Additur etiam. quod esse personam
+            absolu<lb ed="#S" n="22" break="no"/>tam nihil dicit perfectionis super naturam: nec in
+            increa<lb ed="#S" n="23" break="no"/>tis nec in creaturis.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4173">
+            ¶ Ad secundam. quod non est
+            si<lb ed="#S" n="24" break="no"/>mile. quia quamuis christus aequaliter ambas
+            habe<lb ed="#S" n="25" break="no"/>at naturas. tamen diuinam habet per naturam
+            hu<lb ed="#S" n="26" break="no"/>manam: per gratiam et per modum aduenientis. Unde
+            <lb ed="#S" n="27"/>aliquo modo vergit ad naturam accidentis. eo
+            <lb ed="#S" n="28"/>quod supposito verbi potest adesse suppositaliter et
+            <lb ed="#S" n="29"/>abesse. vnde tota subsistentia remanet et residet
+            <lb ed="#S" n="30"/>in persona diuina: que desuppositari non potest
+            <lb ed="#S" n="31"/>quae ex gratia hoc praestitit humanae nature. vt
+            <lb ed="#S" n="32"/>eam de temporali personalitati in aeternam et de
+            serui<lb ed="#S" n="33" break="no"/>litate in dominationem suae aeternitatis reciperet
+            <lb ed="#S" n="34"/>Unde secundum quod deus debet esse persona. quia secundum dei
+            <lb ed="#S" n="35"/>tatem est in eo tota personae subsistentia. secundum
+            huma<lb ed="#S" n="36" break="no"/>nitatem autem est ex gratia concessa humanae
+            natu<lb ed="#S" n="37" break="no"/>rae suppositatio diuina.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4206">
+            ¶ Ad septimam
+            con<lb ed="#S" n="38" break="no"/>ceditur quod humanitas dimissa esset homo temporalis:
+            <lb ed="#S" n="39"/>et pura creatura. non autem esset ille homo qui est
+            <lb ed="#S" n="40"/>filius dei. Et conceditur. quod ille homo vocaretur.
+            <lb ed="#S" n="41"/>et quod esset persona. conceditur etiam quod nihil sibi
+            ac<lb ed="#S" n="42" break="no"/>cresceret ex dimissione. sed alio modo quam nunc
+            sub<lb ed="#S" n="43" break="no"/>sisteret. scilicet tunc in proprio supposito ratione
+            cu<lb ed="#S" n="44" break="no"/>iustunc est persona. nunc autem est in supposito
+            <lb ed="#S" n="45"/>diuino. ratione cuius nunc non est persona. tota enim
+            <lb ed="#S" n="46"/>ipsius personalitas nunc residet in persona
+            di<lb ed="#S" n="47" break="no"/>uina. et non in natura humana.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4231">
+            ¶ Ad octauam
+            <lb ed="#S" n="48"/>conceditur quod christus secundum quod homo est persona
+            huma<lb ed="#S" n="49" break="no"/>na. capiendo humanum pro humanato id est pro
+            per<lb ed="#S" n="50" break="no"/>sona humanata. vel etiam quod secundum quod homo est
+            per<lb ed="#S" n="51" break="no"/>sona subsistens in natura humana
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4242">
+            ¶ Sed non
+            <lb ed="#S" n="52"/>sequitur. ergo secundum quod homo est persona. quia hoc est
+            <lb ed="#S" n="53"/>arguere a secundum quid ad simpliciter. siem si diceretur. secundu
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>albedinem est homo albus. ergo secundum albedinem en
+            <lb ed="#S" n="55"/>homo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4255">
+            ¶ Ad probationem consequentie. quia
+            argu<lb ed="#S" n="56" break="no"/>itur ab inferiori ad superius. dicitur quod proprie
+            <lb ed="#S" n="57"/>non sit verum. sed a parte in modo ad
+            su<lb ed="#S" n="58" break="no"/>um totum cum dictione reduplicatiua vel
+            spe<lb ed="#S" n="59" break="no"/>cificatiua rationis. Et talem consequentiam non oportet
+            <lb ed="#S" n="60"/>valere. vt in tercio articulo dictum est. licet enim
+            <lb ed="#S" n="61"/>sequatur. homo est albus. ergo homo est. tamen speci
+            <lb ed="#S" n="62"/>ficatione addita non oportet quod sequatur. quia alia
+            <lb ed="#S" n="63"/>est ratio albi. alia hominis. secundum albedinem enim
+            <lb ed="#S" n="64"/>aliquis est homo albus secundum quam nullus est homo
+            <lb ed="#S" n="65"/>Ita in proposito. licet enim sequatur bene persona
+            <lb ed="#S" n="66"/>humana est. ergo persona est. tamen addendo
+            specificati<lb ed="#S" n="67" break="no"/>onem vel reduplicationem non omt consequentiam valere. eo
+            <lb ed="#S" n="68"/>quod alia est ratio secundum quam aliquid dicitur humanum. et
+            <lb ed="#S" n="69"/>alia secundum quam persona est in homine christo. vnde
+            <lb ed="#S" n="70"/>non sequitur. secundum quod homo est persona humana
+            <lb ed="#S" n="71"/>ergo secundum quod homo est persona.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4292">
+            ¶ Ad rationem pst
+            <lb ed="#S" n="72"/>oppositum quae fit pro supposito dicitur. quod Dama.
+            <lb ed="#S" n="73"/>vult. quod humanitati exhibetur latria simil cum
+            dei<lb ed="#S" n="74" break="no"/>tate: cui est coniuncta. et hoc est pro dictis in
+            se<lb ed="#S" n="75" break="no"/>cundo articulo. hoc enim manifeste sonat
+            di<lb ed="#S" n="76" break="no"/>ctum Dama. et nihil plus.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4305">
+            ¶ Ad rationes quae
+            fi<lb ed="#S" n="77" break="no"/>unt contra quesitum. quia dictum est quod quaesitum sit
+            <lb ed="#S" n="78"/>verum in sensu reduplicatiuo
+            concomitan<lb ed="#S" n="79" break="no"/>tiae. licet tamen simpliciter non debeat concedi. nec etiam
+            <lb ed="#S" n="80"/>eo debeamus vti vt vero. propter periculum
+            sim<lb ed="#S" n="81" break="no"/>plicium.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4318">
+            ¶ Respondetur ad primam. Nihil conuenit
+            si<lb ed="#S" n="82" break="no"/>bi sedcunum quod homo: quod non est assumptum vel
+            co<lb ed="#S" n="83" break="no"/>assumptum. ista de vi sermododis potest negari
+            <lb ed="#S" n="84"/>quia si de praedicatis secundum se sit sermo. patet quod
+            praedi<lb ed="#S" n="85" break="no"/>cata quae dicuntur de christo secundum quod homo: non sunt
+            <lb ed="#S" n="86"/>assumpta.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4332">
+            ¶ Si sit autem dere pro qua
+            sup<lb ed="#S" n="87" break="no"/>ponunt: patet iterum quod falsum est quod dicitur. quia christo
+            <lb ed="#S" n="88"/>secundum quod homo conuenit esse natum de virgine
+            pas<lb ed="#S" n="89" break="no"/>sum et mortuum: resurrexisse et ad caelos
+            a<lb ed="#S" n="90" break="no"/>scendisse. Modo haec omnia praedicata
+            sup<lb ed="#S" n="91" break="no"/>ponunt pro supposito diuino. quia
+            sup<lb ed="#S" n="92" break="no"/>positum est natum de virgine: est passum.
+            <lb ed="#S" n="93"/>etc. quia huiusmuoodi actiones vel etiam
+            passi<lb ed="#S" n="94" break="no"/>ones ascribuntur suppositis. Et ergo maior
+            <lb ed="#S" n="95"/>de vi sermonis est falsa.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4354">
+            ¶ Sed forte
+            poni<lb ed="#S" n="96" break="no"/>tur ad istum sensum. quod nibum conueniat
+            si<lb ed="#S" n="97" break="no"/>bi secundum quod homo: quod sibi non conuenit
+            ra<lb ed="#S" n="98" break="no"/>tione assumptionis. et sic illa propositio
+            spe<lb ed="#S" n="99" break="no"/>cificatiue accipiendo li secundum quod: vera est. et
+            <lb ed="#S" n="100"/>ideo etiam sic conceditur specifcatiue.
+            chri<lb ed="#S" n="101" break="no"/>stus secundum quod homo. id est. sub ea ratione qua est
+            <lb ed="#S" n="102"/>homo: non est persona. quia ratio hominis
+            <lb ed="#S" n="103"/>in christo scilicet humanitatis non est in eo
+            <lb ed="#S" n="104"/>ratio personalitatis. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4376">
+            ¶ Sed
+            <lb ed="#S" n="105"/>reduplicatiue est etiam vera: prout li: secundum
+            <lb ed="#S" n="106"/>quod: dicit causam. Et ideo christus
+            secundu<pb ed="#S" n="402-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>quod homo non est persona. quia humanitas christi
+            <lb ed="#S" n="2"/>non est causa vt sit persona. vt dictum est in
+            ter<lb ed="#S" n="3" break="no"/>cio articulo.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4392">
+            ¶ Sed prout li secundum quod: dicit
+            con<lb ed="#S" n="4" break="no"/>comitantiam: non est verum. quod omne quod competit
+            <lb ed="#S" n="5"/>christo secuedm quod homo: conueniat ei ratione
+            assum<lb ed="#S" n="6" break="no"/>ptionis. hoc enim est dicere. quod nihil sequitur
+            <lb ed="#S" n="7"/>ad christum esse hominem quod non conuenit christo
+            rati<lb ed="#S" n="8" break="no"/>one assumptionis. et certum est quod hoc non est
+            ve<lb ed="#S" n="9" break="no"/>rum. quia praedicata communia filio dei et homini
+            <lb ed="#S" n="10"/>quae necessario sequunter ad vtrumque:
+            conueni<lb ed="#S" n="11" break="no"/>enter christo secundum quod homo per concomitantiam: quae tamen
+            <lb ed="#S" n="12"/>non conueniunt ei ratione vnionis. sequitur enim bene
+            <lb ed="#S" n="13"/>per concomitantiam. christus est homo: ergo est persona. vel
+            <lb ed="#S" n="14"/>ergo est aliquid vel substantia: quae tamen praedicata non
+            con<lb ed="#S" n="15" break="no"/>ueniunt christo ratione assumptionis. equaliter enim
+            con<lb ed="#S" n="16" break="no"/>uenirent ei. etiam si non assumpsisset
+            humani<lb ed="#S" n="17" break="no"/>tatem. vt notum est.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4425">
+            ¶ Ad secundam. scilicet ad
+            ratio<lb ed="#S" n="18" break="no"/>nem magistri. si christus secundum quod homo est persona. vel est
+            <lb ed="#S" n="19"/>persona tercia in trinitate: vel alia. recte sicut
+            <lb ed="#S" n="20"/>ad praecedentem. sepdnu. quod prout li scum quod specificat
+            ratio<lb ed="#S" n="21" break="no"/>nem vel dicit causam personae. ratio probat quod
+            <lb ed="#S" n="22"/>thrists secundum quod homo non est persona.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4438">
+            ¶ Sed si li secundum
+            <lb ed="#S" n="23"/>quod dicat vel reduplicet concomitantiam: tunc
+            <lb ed="#S" n="24"/>est sensus qua si diceretur. si ad christum esse hominem
+            <lb ed="#S" n="25"/>sequitur vel concomitatur: vel habitum siue proximum
+            <lb ed="#S" n="26"/>sit ipsum esse personam. vel ergo sequitur ipsum esse
+            <lb ed="#S" n="27"/>personam tercia in trinitate: vel aliam. et si
+            conse<lb ed="#S" n="28" break="no"/>quens est de praedicato disiuncto concedenda est
+            con<lb ed="#S" n="29" break="no"/>sequentia et consequentes. vnde per concomitantiam
+            conceden<lb ed="#S" n="30" break="no"/>dum est quod christus secundum quod homo est persona fercia in
+            <lb ed="#S" n="31"/>diuinis vel alia. quia omnis homo est persona ter
+            <lb ed="#S" n="32"/>cia in diuinis: vel alia. et si aliquid est homo
+            <lb ed="#S" n="33"/>illud est persona tercia in diuinis vel alia.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4465">
+            <lb ed="#S" n="34"/>¶ Sed si consequens illud sit disiunctiua propositio.
+            <lb ed="#S" n="35"/>si secundum quod homo est persona: vel ergo secundum quod homo est
+            <lb ed="#S" n="36"/>persona tercia in diuinis. vel secundum quod homo est
+            per<lb ed="#S" n="37" break="no"/>sona alia. tunc argumentum non valet per
+            conco<lb ed="#S" n="38" break="no"/>mitantiam. sicut si diceretur. si ad christum vel ad
+            a<lb ed="#S" n="39" break="no"/>liquid esse hominem sequitur ipsum esse personam. ergo
+            se<lb ed="#S" n="40" break="no"/>quitur ad aliquid esse personam: esse personam terciam
+            <lb ed="#S" n="41"/>in diuinis: vel ad eam sequitur esse aliam
+            per<lb ed="#S" n="42" break="no"/>sonam. et manifestum est quod tale argumentum non
+            <lb ed="#S" n="43"/>valet. quia stat bene quod superius sequatur
+            vnium<lb ed="#S" n="44" break="no"/>saliter ad aliquid. cuius tamen nulla pars diuisiua
+            <lb ed="#S" n="45"/>sequitur ad idem vniuersaliter. vt in exemplo. sicut
+            <lb ed="#S" n="46"/>omne gressibile in quantum sensitiuum est animal. sed
+            <lb ed="#S" n="47"/>non oportet quod esse gressibile inquantum sensitiuum
+            <lb ed="#S" n="48"/>sit animal rationale propter bruta. nec etiam quod omne
+            <lb ed="#S" n="49"/>gressibile inquantum sensitiuum sit animal
+            ir<lb ed="#S" n="50" break="no"/>rationale propter homines. sic similiter
+            om<lb ed="#S" n="51" break="no"/>nem hominem sequitur esse terciam personam in
+            di<lb ed="#S" n="52" break="no"/>uinis vel aliam disiuuctim. Sed non ad
+            <lb ed="#S" n="53"/>omnem hominen sequitur esse terciam personam
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>in diuinis. nec etiam ad omnem hom inem
+            se<lb ed="#S" n="55" break="no"/>quitur esse aliam personam quam terciam in diuinis
+            <lb ed="#S" n="56"/>propter hominem christum.
+          </p>
+          <p xml:id="mdiqss-b2czo8-d1e4520">
+            ¶ Ad terciam
+            dici<lb ed="#S" n="57" break="no"/>tur quod christus in illa persona secundum quod deus et
+            spe<lb ed="#S" n="58" break="no"/>cificatiue non est illa persona secundum quod homo. sed per
+            <lb ed="#S" n="59"/>concomitantiam bene sequiter. christus est
+            ho<lb ed="#S" n="60" break="no"/>mo. ergo est persona. et ergo bene stat quod
+            chri<lb ed="#S" n="61" break="no"/>stus sub ea ratione qua deus est persona. quoad que
+            ra<lb ed="#S" n="62" break="no"/>tio secundum quam est persona est proprietas filialis et
+            <lb ed="#S" n="63"/>natura diuina. et cum hoc quod secundum quod homo est
+            <lb ed="#S" n="64"/>persona per concomitantiam. quia esse personam sequi
+            <lb ed="#S" n="65"/>tur omnem hominem. Haec sunt logicalia pro parte:
+            <lb ed="#S" n="66"/>et multum acuta. quae ideo interserui: vt sciretur
+            <lb ed="#S" n="67"/>quomodo haec in sensu reduplicatiuo
+            concomitan<lb ed="#S" n="68" break="no"/>tiae posset defendi. christus secundum quod homo est
+            per<lb ed="#S" n="69" break="no"/>sona. et quomodo rationes contra eam non concludant. sunt
+            <lb ed="#S" n="70"/>etiam satis acuta propter latentiam verborum.
+            <lb ed="#S" n="71"/>Hoc de questione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

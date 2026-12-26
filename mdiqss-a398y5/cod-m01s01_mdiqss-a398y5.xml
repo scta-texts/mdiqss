@@ -1,0 +1,965 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 22</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 22</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="90-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a398y5"><!-- l1q22 -->
+        <head xml:id="mdiqss-a398y5-Hd1e101">Quaestio 22</head>
+        <head xml:id="mdiqss-a398y5-Hd1e103" type="question-title">Utrum aequalitas divinarum personarum in una essentia inferat quod una earum sit in alia</head>
+        <p xml:id="mdiqss-a398y5-d1e106">
+          <lb ed="#S" n="24"/>UIcesimose<lb ed="#S" n="25" break="no"/>cundo quaeritur circa dist.
+          decimam<lb ed="#S" n="26" break="no"/>nonam. vtrum aequalitas
+          diuina<lb ed="#S" n="27" break="no"/>rum personarum in vna essentia inferat: quod vna
+          ea<lb ed="#S" n="28" break="no"/>rum sit in alia? Quae questio vnum
+          suppo<lb ed="#S" n="29" break="no"/>nit: quod scilicet sit equalitas personarum in vna
+          es<lb ed="#S" n="30" break="no"/>sentia? Secundo quaerit: vtrum haec aequalitas
+          <lb ed="#S" n="31"/>inferat vnam personarum esse in alia.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e126">
+          ¶ Contra
+          <lb ed="#S" n="32"/>suppositum arguitur sic. Ubi non est quantitas ibi
+          <lb ed="#S" n="33"/>nec est aequalitas. cum aequalitas sit
+          conuenien<lb ed="#S" n="34" break="no"/>tia aliquorum in quantitate. Modo in diuinis
+          <lb ed="#S" n="35"/>non est quantitas. igitur. Patet minor. quia
+          quan<lb ed="#S" n="36" break="no"/>titas siue continua siue discreta repugnat
+          <lb ed="#S" n="37"/>summae simplicitati quae est in diuinis. vt
+          di<lb ed="#S" n="38" break="no"/>ctum est di. viii.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e144">
+          ¶ Secundo. Ubicunque est aequali
+          <lb ed="#S" n="39"/>tas: ibi est diuisibilitas. Modo in diumins non
+          <lb ed="#S" n="40"/>est diuisibilitas: igitur. Patet maior. quia aequale
+          <lb ed="#S" n="41"/>per ablationem potest fieri inaequale. patet minor de se. et
+          <lb ed="#S" n="42"/>xii. metaph. et. viii. philosopvysi. primus motor est
+          omni<lb ed="#S" n="43" break="no"/>no indiuisibilis.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e158">
+          ¶ Tercio. omne aequale est
+          fi<lb ed="#S" n="44" break="no"/>nitum. Nihil autem in deo est finitum. igitur. Patet
+          ma<lb ed="#S" n="45" break="no"/>ior. quia aequalia commensurabilia sunt: quod est
+          pro<lb ed="#S" n="46" break="no"/>prium finitorum. Mensura enim necessario est
+          fini<lb ed="#S" n="47" break="no"/>ta. alis enim esset incognita. Patet minor. quia
+          <lb ed="#S" n="48"/>si deus vel aliquid ipsius esset finitum: iam maius
+          <lb ed="#S" n="49"/>deo cogitari posset. quia imaginatio omne
+          fini<lb ed="#S" n="50" break="no"/>tum transcendere potest.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e176">
+          ¶ Quarto. vbi non est
+          diuer<lb ed="#S" n="51" break="no"/>sitas: ibi non est aequalitas. Modo in diuinis non
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>est diuersitas. igitur. Patet maior: quia aequale eter
+          <lb ed="#S" n="53"/>relatiuum diuersitatis. nihil enim dicitur aequale
+          si<lb ed="#S" n="54" break="no"/>bi. Patet minor. quia in diuinis est summa vnitas
+          <lb ed="#S" n="55"/>et ista videtur excludere omnem diuersitatem
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e192">
+          ¶
+          Qui<lb ed="#S" n="56" break="no"/>to. Si in diuinis esset aequalitas personarum
+          <lb ed="#S" n="57"/>in essentia. haec esset summa. vel non summa
+          <lb ed="#S" n="58"/>nullo modorum. ergo. Patet maior
+          sufficien<lb ed="#S" n="59" break="no"/>ti diuisione. Probatur minor. Primo: non potest
+          <lb ed="#S" n="60"/>dici quod sit summa. quia summa aequalitas
+          repu<lb ed="#S" n="61" break="no"/>gnat perfectioni: iuxta illud Aug. in li. lxxxiii. q.
+          <lb ed="#S" n="62"/>dicentis. Si essent omnia aequalia non omnia essent
+          perfe<lb ed="#S" n="63" break="no"/>cta. modo in deo non aliquodo est repugnans perfectioni.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e212">
+          <lb ed="#S" n="64"/>¶ Confirmatur. Quia videtur quod summa aequalitas
+          <lb ed="#S" n="65"/>requirat aequalitatem tam in continua quam in
+          dis<lb ed="#S" n="66" break="no"/>creta quanturitate. Modo in deo non est aequalitas
+          <lb ed="#S" n="67"/>secundum discretam quantitatem. cum in eo sit trinitas
+          <lb ed="#S" n="68"/>quae est imparitas.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e225">
+          ¶ Iterum confirmatur haec
+          <lb ed="#S" n="69"/>pars. Quia pater non est aequalis filio. igitur
+          <lb ed="#S" n="70"/>non est summa aequalitas. Tenet consequentia. quia
+          <lb ed="#S" n="71"/>summa aequalitas requirit aequalitatem
+          ambo<lb ed="#S" n="72" break="no"/>rum extremorum. Antecedens patet per Chrysostomum
+          <lb ed="#S" n="73"/>super illud apstoi ad Heb. ie. Qui cum sit
+          splen<lb ed="#S" n="74" break="no"/>dor etc. dicentem. Filius est aequalis patri: non pater
+          <lb ed="#S" n="75"/>filio. Et idem videtur velle beatus Aug. i. li. de
+          do<lb ed="#S" n="76" break="no"/>ctri. christi. dicens. In patre est vnitas. in filio
+          aequa<lb ed="#S" n="77" break="no"/>litas. ergo non videtur velle quod pater sit aequalis
+          fi<lb ed="#S" n="78" break="no"/>lio.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e249">
+          ¶ Sed nec potest dici quod diuina aequalitas non
+          <lb ed="#S" n="79"/>sit summa. cum ipsa omnem inaequalitantem
+          exclu<lb ed="#S" n="80" break="no"/>dat. scilicet temporis. magnitudinis et potestatis. vt dicit
+          be<lb ed="#S" n="81" break="no"/>atus Augt. in li. de fi. ad Pe. et magister assumit
+          <lb ed="#S" n="82"/>in siotera.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e261">
+          ¶ Item quia ipsa est prima: ideo talis
+          de<lb ed="#S" n="83" break="no"/>bet esse summa.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e266">
+          ¶ Et tercio. Quia in ea vnum
+          <lb ed="#S" n="84"/>aequatur vni: et vnum pluribus. et quodlibet omnibus
+          <lb ed="#S" n="85"/>Dodo imaginatio non capit maiorem aequalitatem
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e273">
+          <lb ed="#S" n="86"/>¶ Secundo arguitur contra quaesitum. quod scilicet haec aequalitas
+          <lb ed="#S" n="87"/>non inferat vnam personarum esse in alia. Quia
+          <lb ed="#S" n="88"/>vnam personam esse in alia est falsum. ago hoc
+          <lb ed="#S" n="89"/>non sequitur ex aequalitate diuinarum personarum
+          <lb ed="#S" n="90"/>Consequentia nota est. quia ex vero non sequit
+          <lb ed="#S" n="91"/>falsum. ii. priorum. Probatur antecedens. quia in
+          quocun<lb ed="#S" n="92" break="no"/>quod est pater in eo est paternitas. Sed in filio non est
+          paterni<lb ed="#S" n="93" break="no"/>tas. igitur etc. Patet maior. quia pater nequit esse absque
+          <lb ed="#S" n="94"/>sua proprietate qua constituitur in esse. Minor patet. quia
+          <lb ed="#S" n="95"/>in quocumque est paternitas illud est pater. Cum ergo filius non
+          <lb ed="#S" n="96"/>sit pater: in eo non erit paternitas.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e299">
+          ¶
+          Secun<lb ed="#S" n="97" break="no"/>do sic. In quocumque est prater in eodem est omne
+          il<lb ed="#S" n="98" break="no"/>lud quod in patre. Sed in filio est pater. ergo in filio est
+          <lb ed="#S" n="99"/>omne illud quod est in patre. Sed filius est in patre.
+          <lb ed="#S" n="100"/>ergo filius est in seipso. Hoc consequens est falsum
+          <lb ed="#S" n="101"/>et consequentia bona. ergo aliquod antecedentis seu
+          <lb ed="#S" n="102"/>aliqua pars eius est falsa. Sed non prima. quia
+          il<lb ed="#S" n="103" break="no"/>la est communis animi conceptio.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e317">
+          ¶ Etiam
+          si<lb ed="#S" n="104" break="no"/>cut omne quod praedicatur de aliquo excedenter vel
+          con<pb ed="#S" n="90-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>uertibilite. Predieatur etiam de omni eo quod sub eo
+          <lb ed="#S" n="2"/>fuerit: quare vtique videtur: quod quicquid est in
+          ali<lb ed="#S" n="3" break="no"/>quo: secum in eodem ponat omne quod in ipso est
+          <lb ed="#S" n="4"/>quod inest. maxime si sit in eo secundum totum.
+          er<lb ed="#S" n="5" break="no"/>go oportet quod falsum sit quod in filio sit pater. vel
+          <lb ed="#S" n="6"/>quod filius sit in patre.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e337">
+          ¶ Tercio. Si punctus
+          <lb ed="#S" n="7"/>ad imaginationem indiuisibilis poneretur in
+          <lb ed="#S" n="8"/>alio puncto: non maneret distinctus ab eo in
+          <lb ed="#S" n="9"/>quo ponitur. ergo cum personae diuinae magis
+          sim<lb ed="#S" n="10" break="no"/>plices sint quam priuncta si in seinuicem sint: non
+          vi<lb ed="#S" n="11" break="no"/>detur quod maneant distinctae.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e351">
+          ¶ Quarto. si filius
+          <lb ed="#S" n="12"/>est in patre: vel hoc est secundum relationem. et hoc non
+          <lb ed="#S" n="13"/>quia beatus Aug. dixit: vt in litera. quod propter
+          vni<lb ed="#S" n="14" break="no"/>tatem naturae pater est in filio et spiritu sancto.
+          Natu<lb ed="#S" n="15" break="no"/>ra autem dicit substantiam: vel hoc est secundum substantiam:
+          <lb ed="#S" n="16"/>et si sic: sequitur quod sit in seipso. Nam quae secundum substantiam
+          <lb ed="#S" n="17"/>attribuuntur personis: sunt omnibus tribus personis
+          <lb ed="#S" n="18"/>communia. igitur si secundum substantiam sit in patre: etiam
+          <lb ed="#S" n="19"/>erit in se.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e371">
+          ¶ Quinto. vel filius est secundum eandem
+          habi<lb ed="#S" n="20" break="no"/>tudinem in patre: secundum quam pater est in ipso. et si sic
+          <lb ed="#S" n="21"/>cum sit in patre vt in principio: etiam pater esset in eo
+          <lb ed="#S" n="22"/>vt in principio. et sic filius esset principium patris.
+          <lb ed="#S" n="23"/>quod non est verum.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e382">
+          ¶ Uel secundum aliam habitudinem est
+          <lb ed="#S" n="24"/>pater in filio quam filius in patere. quod si sic:
+          aequoca<lb ed="#S" n="25" break="no"/>tio erit: dicendo. pater est in filio. et filius est in
+          <lb ed="#S" n="26"/>patre: secundum diuersos modos inessendi. sicut
+          <lb ed="#S" n="27"/>alio modo species est in genere quam genus in specie.
+          <lb ed="#S" n="28"/>Hoc autem non videtur fuisse de mente doctorum. Unde
+          <lb ed="#S" n="29"/>magister et beatus Augst. videntur velle: quod secundum eundem
+          <lb ed="#S" n="30"/>modum circumincessionis personae sint in
+          seinui<lb ed="#S" n="31" break="no"/>cem. Et confirmatur. Quia queratur: quo modo
+          essen<lb ed="#S" n="32" break="no"/>di in sit vna persona sit alia. et non videbitur qua
+          <lb ed="#S" n="33"/>modo conuenienter dici possit: sumendo omnes
+          no<lb ed="#S" n="34" break="no"/>uemmodos positos in. iiii. physicorum.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e408">
+          ¶ Sexto
+          <lb ed="#S" n="35"/>Si essent duae essentiae diuinae: vna non posset esse
+          <lb ed="#S" n="36"/>in alia propter spiritualitatem. ergo nec persona in
+          per<lb ed="#S" n="37" break="no"/>sona. Tenet consequentia. quia non minus
+          spiritua<lb ed="#S" n="38" break="no"/>les sunp personae quam essentiae. Et antecedens patet.
+          <lb ed="#S" n="39"/>quia summe spirituales essent. ergo vna esset illabens
+          <lb ed="#S" n="40"/>et alia illapsa.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e424">
+          ¶ Septimo. Similius sit in
+          <lb ed="#S" n="41"/>patre: vel ergo contingenter vel necessario. Non
+          <lb ed="#S" n="42"/>primum. quia sic posset non esse in patre. quare vt sic
+          <lb ed="#S" n="43"/>numquam esset in patre. cum in diuinis non differat esse
+          a<lb ed="#S" n="44" break="no"/>posse. Nec secundum. quia sic filius praesupponeret
+          ali<lb ed="#S" n="45" break="no"/>am personam ad sui esse in qua esset. et sic non
+          ma<lb ed="#S" n="46" break="no"/>xime per se esset. quia quod aliam personam in qua
+          <lb ed="#S" n="47"/>sit: supponit vt sit: non videtur quod per se sit.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e442">
+          ¶
+          Se<lb ed="#S" n="48" break="no"/>cundo principaliter arguitur sic. Summa aequali
+          <lb ed="#S" n="49"/>tas non minus esset si personae ad imaginationem
+          <lb ed="#S" n="50"/>non essent in seinuicem. ergo negatiua pars quaesiti est
+          <lb ed="#S" n="51"/>vera. Consequentia nota. et antecedens patet. quia
+          bi<lb ed="#S" n="52" break="no"/>cubicum non est minus aequale bicubico si extra
+          <lb ed="#S" n="53"/>ipsum sit. quam si ad imaginationem ipsum penetra
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>ret sicut in lacte dulcedo penetrat albedinem
+          <lb ed="#S" n="55"/>ergo videtur quod aequalitas personarum non inferat
+          <lb ed="#S" n="56"/>eas esse in seinuicem.
+        </p>
+        <p xml:id="mdiqss-a398y5-d1e467">
+          ¶ In oppositum vtriusque est
+          <lb ed="#S" n="57"/>magister di. praesent scilicet quod aequales sint. vt patet in ca.
+          <lb ed="#S" n="58"/>i. et hoc in ca. ii. deducit per auctoritates
+          san<lb ed="#S" n="59" break="no"/>ctorum. et consequenter in sequentibus vsque ad ca.
+          quin<lb ed="#S" n="60" break="no"/>tum. Et tunc in ca. v. dicit: quod inde est quod pater
+          <lb ed="#S" n="61"/>dicitur esse in filio. innuens quod circumnincessio
+          perso<lb ed="#S" n="62" break="no"/>narum ex aequalitate infertur. ad quod deducit
+          di<lb ed="#S" n="63" break="no"/>uersorum sanctorum auctoritates.
+          <lb ed="#S" n="64"/>In hac questione
+          <lb ed="#S" n="65"/>erunt tres articuli. Primus videbit de
+          supposi<lb ed="#S" n="66" break="no"/>to. Secundus de quaesito. et tercius mouebit
+          du<lb ed="#S" n="67" break="no"/>bia: ea quoque soluendo.
+        </p>
+        <div xml:id="mdiqss-a398y5-Dd1e493">
+          <head xml:id="mdiqss-a398y5-Hd1e495">Articulus 1</head>
+          <p xml:id="mdiqss-a398y5-d1e497">
+            ¶ Quo ad primum est
+            sci<lb ed="#S" n="68" break="no"/>endum. quod proprium quantitatis est secundum eam aequale vel
+            <lb ed="#S" n="69"/>inaequale dici. sicut habetur a philosopho in
+            praedicamen<lb ed="#S" n="70" break="no"/>tis. Unde aequalitas est conuenientia in
+            quantita<lb ed="#S" n="71" break="no"/>te. inaequalitas est disconuenientia in
+            quantita<lb ed="#S" n="72" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e510">
+            ¶ Secundo est notandum. quod haec aequalitas vel
+            <lb ed="#S" n="73"/>inaequalitas quandoque attenditur peenens durationem
+            <lb ed="#S" n="74"/>et vocatur inaequalitas originis temporis vel
+            du<lb ed="#S" n="75" break="no"/>rationis. quomodo maius dicitur quod est antiquius.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e519">
+            <lb ed="#S" n="76"/>¶ Secundo modo attenditur penes intrinsecam extensi
+            <lb ed="#S" n="77"/>onem. vel etiam discretionem rei. quomodo mnius
+            di<lb ed="#S" n="78" break="no"/>citur quod extensius est. vel etiam in numeris quod
+            <lb ed="#S" n="79"/>multiplicius est. et vocatur inaequalitas
+            magni<lb ed="#S" n="80" break="no"/>tudiuis. extendendo tamen nomen magnitudinis vt
+            <lb ed="#S" n="81"/>etiam attribuatur multitudini. Dicitur enim etiam
+            <lb ed="#S" n="82"/>multitudo magua vel parua.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e537">
+            ¶ Et tercio modo
+            <lb ed="#S" n="83"/>attenditur penes effectus in quos res potest. et sic
+            in<lb ed="#S" n="84" break="no"/>aequale alteri dicitur: quod in maiorem effectum potest.
+            <lb ed="#S" n="85"/>Et illa vocatur inaequalitas virtutis.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e547">
+            ¶ Hae
+            er<lb ed="#S" n="86" break="no"/>go triplices quanturitates in corporalibus reperiuntur
+            <lb ed="#S" n="87"/>sed datur communis magnitudinis et virtutis. secundum
+            <lb ed="#S" n="88"/>quae corpora dicuntur aequalia vel inaequalia. et
+            <lb ed="#S" n="89"/>hoc vel i omnibus vei in aliquibus seum aliquo isto
+            <lb ed="#S" n="90"/>rum. Et omnem modum quantitatis corporalis et aequi
+            <lb ed="#S" n="91"/>litatis vel inaequalitatis: ad aliquem dictorum
+            <lb ed="#S" n="92"/>modorum inuenimus reduci.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e565">
+            ¶ Tercio est nota
+            <lb ed="#S" n="93"/>dum. quod quantitas talis qualis est in corpalibus in
+            <lb ed="#S" n="94"/>diuinis non reperitur: propter diuinorum perfectionem et
+            <lb ed="#S" n="95"/>simplicitatem. sed metaphorice in diuinis loco
+            <lb ed="#S" n="96"/>quantitatis durationis inuenitur aeternitas: quae
+            <lb ed="#S" n="97"/>omnem durationem comprehendit.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e578">
+            ¶ Toco quantitats
+            <lb ed="#S" n="98"/>quae est extensio vel multitudo: inuenitur in
+            diui<lb ed="#S" n="99" break="no"/>nis magnitudo bonitatis et virtutis. Et loco
+            <lb ed="#S" n="100"/>quantitatis quae est virtutis: vel quae datur
+            incorpera<lb ed="#S" n="101" break="no"/>libus: in ordine ad producibilem ersectum est in diuinis
+            <lb ed="#S" n="102"/>magnitudo potentiae. Et sic metaphorice
+            quan<lb ed="#S" n="103" break="no"/>titas spiritualibus attribuitur cilice suae durationis:
+            vir<lb ed="#S" n="104" break="no"/>tutm et potentiae. Unde beatus Augsti. in li
+            <pb ed="#S" n="91-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Pe. ca. ii. exprimens modum quantitatis et
+            aequa<lb ed="#S" n="2" break="no"/>litatis in spualibus dicit. ideo personas esse
+            <lb ed="#S" n="3"/>aequales. quia nulla earum aliam aut praecedit
+            aeter<lb ed="#S" n="4" break="no"/>nitate: aut excedit magnitudine
+            intelligen<lb ed="#S" n="5" break="no"/>tiae: virtute siue bonitate. aut superat
+            potesta<lb ed="#S" n="6" break="no"/>tem.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e613">
+            ¶ Quarto est notandum. quod sufficientia dictorum
+            <lb ed="#S" n="7"/>trium penes quae attenditur aequalitas vel inaequalitas
+            sin<lb ed="#S" n="8" break="no"/>gulorum: siue corporaliu proprie siue spiritualium:
+            <lb ed="#S" n="9"/>transsumptiue potest sic sumi. Quia omne quod est
+            <lb ed="#S" n="10"/>potest considerari in ordine ad suam originem.
+            <lb ed="#S" n="11"/>Et sic vnum dicitur maius alio duratione: quia
+            <lb ed="#S" n="12"/>eius origo inceptionis fuit prior si incepit.
+            <lb ed="#S" n="13"/>vel si non incepit: prius et maius est duratione
+            <lb ed="#S" n="14"/>his quae iuceperunt. vt aeternum temperalibus.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e633">
+            <lb ed="#S" n="15"/>¶ Secundo potest considerari in ordine ad se. et
+            <lb ed="#S" n="16"/>sic vnum dicitur alio maius: quia est extensius: in
+            <lb ed="#S" n="17"/>corporalibus et in spiritualibus: quod est
+            maio<lb ed="#S" n="18" break="no"/>ris virtutis seu bonitatis. prout bonitas dicit
+            <lb ed="#S" n="19"/>omne illud: ex quo intrinsece vna res
+            maio<lb ed="#S" n="20" break="no"/>ris valoris est quam alia. sic magister in dist.
+            prae<lb ed="#S" n="21" break="no"/>senti. ca. ii. auctoritate beati Aug. probat in
+            <lb ed="#S" n="22"/>diuinis aequalitatem magnitudinis per
+            aequali<lb ed="#S" n="23" break="no"/>tatem virtutis. ex. vii. de trini. ca. ii. vbi Augus.
+            <lb ed="#S" n="24"/>dicit Eadem magnitudo eius quae virtus. et
+            ea<lb ed="#S" n="25" break="no"/>dem essentia quae magnitudo.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e659">
+            ¶ Tercio modo
+            <lb ed="#S" n="26"/>potest res considerari in ordine ad effectum quomodo
+            <lb ed="#S" n="27"/>maius dicitur: quod potest maiorem effectum
+            produ<lb ed="#S" n="28" break="no"/>cere: quod scilicet est potentius.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e669">
+            ¶ Quinto est notandum. quod
+            <lb ed="#S" n="29"/>in diuinis omnium trium personarum est vna aeternitas:
+            <lb ed="#S" n="30"/>vna bonitas et vna potentia. patet quia haec omnia
+            <lb ed="#S" n="31"/>dicuntur aequaliter: sic quod inter ea non est
+            relati<lb ed="#S" n="32" break="no"/>onis oppositio. et sic omnia haec in deo idem
+            dicun<lb ed="#S" n="33" break="no"/>tur quod essentia. et ideo sicut essentia est vna
+            <lb ed="#S" n="34"/>ita et hec in deo non diuersa sunt: sed summe
+            <lb ed="#S" n="35"/>idem.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e687">
+            ¶ Quibus praemissis sit hec conclusio prima.
+            <lb ed="#S" n="36"/>Quamuis nulla persona diuina sitaequalis
+            al<lb ed="#S" n="37" break="no"/>teri tali aequalitate qualis est corporum dependentium
+            <lb ed="#S" n="38"/>conceditur tamen catholice aequalitas trium
+            perso<lb ed="#S" n="39" break="no"/>narum. Prima pars patet per tercium notabile. quia
+            pro<lb ed="#S" n="40" break="no"/>pter diuinae naturae aetemitatem et
+            simplicita<lb ed="#S" n="41" break="no"/>tem: quantitas corporalis et aequalitas sequens
+            il<lb ed="#S" n="42" break="no"/>lam non est in eis.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e705">
+            ¶ Si quaeras. nunquid sic in
+            <lb ed="#S" n="43"/>aequales dici possunt? Reodo quod possunt dici non aequales
+            <lb ed="#S" n="44"/>aequalitate corporalium. quia quantitatem molis
+            cor<lb ed="#S" n="45" break="no"/>paralis non habent. sed inaequales non debent
+            di<lb ed="#S" n="46" break="no"/>ci. ne credantur in quantitate corporali habere
+            dis<lb ed="#S" n="47" break="no"/>conuenientiam. quod vtique false putaretur. cum illam
+            <lb ed="#S" n="48"/>omnimode non habeant.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e721">
+            ¶ Credo etiam quod non
+            sim<lb ed="#S" n="49" break="no"/>pliciter sit concedendum personas diuinas non esse
+            <lb ed="#S" n="50"/>aequales. ne haereticis in modo loquendi
+            con<lb ed="#S" n="51" break="no"/>formemur. et etiam ne spiritualem aequalitatem quae
+            <lb ed="#S" n="52"/>in ipsis est secundum fidem catholicam obtinere
+            vi<lb ed="#S" n="53" break="no"/>deamur.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e734">
+            ¶ Secunda pars conclusionis patet per illud
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>symboli Athana aequalis pate etc.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e741">
+            ¶ Secundo quia
+            <lb ed="#S" n="55"/>spiritualis quantitas quae est aeternitas: bonitas et
+            <lb ed="#S" n="56"/>potentia: vt dictum est in tercio notabili: in deo
+            <lb ed="#S" n="57"/>maxime reperitur prout notum est. et haec est omnibus
+            <lb ed="#S" n="58"/>personis vna: vt dictum est in quinto notabili.
+            <lb ed="#S" n="59"/>ergo catholice conceduntur personae esse aequales.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e755">
+            <lb ed="#S" n="60"/>¶ Secunda conclusio. quod in deo est summa aequalitas
+            <lb ed="#S" n="61"/>trium personarum inter se in vna essentia. Probatur sic.
+            <lb ed="#S" n="62"/>Summa est aequalitas spiritualis: vbi plurium est omni
+            <lb ed="#S" n="63"/>no vna spiritualis immutabilis quantitas. ergo.
+            <lb ed="#S" n="64"/>Illa maior patet. quia cum aequalitas sit
+            conuenien<lb ed="#S" n="65" break="no"/>tia in quantitate: vt dictum est in primo
+            notabi<lb ed="#S" n="66" break="no"/>li. et non potest esse maior conuenientia quam eiusdem ad
+            <lb ed="#S" n="67"/>seipsum. praesertim cum sit immutabilis Minor
+            <lb ed="#S" n="68"/>patet. quia quantitas spiritualis saltem prima consistit in
+            <lb ed="#S" n="69"/>aeternitate: bonitate et potentiai: vt dictum est in
+            <lb ed="#S" n="70"/>tercio notabili. et haec in deo sunt omnibus
+            perso<lb ed="#S" n="71" break="no"/>nis vna essentia: vt dictum est in quinto notabili
+            <lb ed="#S" n="72"/>Et hoc est expresse textus Augusti. in li. de fi. ad
+            <lb ed="#S" n="73"/>Pe. ca. ii. dicentis. Ob hoc ergo tames vnum
+            dici<lb ed="#S" n="74" break="no"/>mus: et credimus deum. quia vna prorsus aeternitas
+            <lb ed="#S" n="75"/>vna immensitas. vna quantum ad magnitudinem:
+            <lb ed="#S" n="76"/>naturaliter trium est personarum diuintas.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e794">
+            ¶
+            Se<lb ed="#S" n="77" break="no"/>cundo potest probari ratione magistri. Quia ibi est sum
+            <lb ed="#S" n="78"/>ma equalitas vbi omnis ratio inaequalitatis
+            <lb ed="#S" n="79"/>est seclusa. Sed in diuinis personis exclusa est omnis
+            <lb ed="#S" n="80"/>ratio inaequalitatis. igitur. Maior patet de se.
+            Mi<lb ed="#S" n="81" break="no"/>nor probatur. quia omnis ratio inaequalitatis vel est
+            durati<lb ed="#S" n="82" break="no"/>onis: quae non est in diuinis. quia illarum personarum vna est
+            <lb ed="#S" n="83"/>aeternitas. Uel est bonitatis: et hoc non. quia earum
+            <lb ed="#S" n="84"/>est vna bonitas. Uel potestatis: quod iterum
+            <lb ed="#S" n="85"/>non: quia earum est vna immensa potestas. Haec
+            di<lb ed="#S" n="86" break="no"/>cta satis patent ex quarto et quinto noturabili
+            <lb ed="#S" n="87"/>bus. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a398y5-Dd1e821">
+          <head xml:id="mdiqss-a398y5-Hd1e823">Articulus 2</head>
+          <p xml:id="mdiqss-a398y5-d1e825">
+            <lb ed="#S" n="88"/>Uenio ad
+            secun<lb ed="#S" n="89" break="no"/>dum articulum. Pro quo est notandum: quod vnam
+            perso<lb ed="#S" n="90" break="no"/>nam esse in alia potest intelligi dupliciter. Uno modo
+            <lb ed="#S" n="91"/>intellectualiter et obiectiue: sicut obiectum
+            <lb ed="#S" n="92"/>cognitum in cognoscente. Alio modo realiter et
+            en<lb ed="#S" n="93" break="no"/>titatiue.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e841">
+            ¶ Quo praemisso sit haec conclusio
+            pri<lb ed="#S" n="94" break="no"/>ma. Quaelibet diuinarum personarum est in
+            quali<lb ed="#S" n="95" break="no"/>bet aliarum intellectualiter et obiectiue.
+            Pro<lb ed="#S" n="96" break="no"/>batur sic. quia omne cognitum est obiectiue in
+            cogno<lb ed="#S" n="97" break="no"/>scente: vel in se vel sua similitudine. Modo quaelibet
+            <lb ed="#S" n="98"/>diuinarum personarum est perfecte cognita a qualibet
+            <lb ed="#S" n="99"/>aliarum: et non per suam similitudinem sed per seipsam.
+            er<lb ed="#S" n="100" break="no"/>go quaelibet est sic in qualibet sic. Patet maior
+            <lb ed="#S" n="101"/>de se: et per philsophumm. iii. de anima. quia res non
+            cogno<lb ed="#S" n="102" break="no"/>Icitur nisi aliquo modo sit in cognoscente.
+            Pa<lb ed="#S" n="103" break="no"/>tet minor quo ad primam partem per illud Mat
+            <lb ed="#S" n="104"/>i. Nemo nouit patrem nisi filius etc. Sed
+            <pb ed="#S" n="91-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quo ad secundam. quod non per similitudinem vna persona
+            <lb ed="#S" n="2"/>aliam cognoscat: manifestum est. quia cognitio per
+            si<lb ed="#S" n="3" break="no"/>militudinem receptionem alterius a cognito
+            inclu<lb ed="#S" n="4" break="no"/>dit. quae in diuinis esse nequit. cum ibi sit summa
+            sim<lb ed="#S" n="5" break="no"/>plicitas. Item similitudo non perfectissime
+            represen<lb ed="#S" n="6" break="no"/>taret rem sicut res seipsam.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e885">
+            ¶ Secunda
+            con<lb ed="#S" n="7" break="no"/>clusio. Per viam circuminsessionis qualibet
+            diui<lb ed="#S" n="8" break="no"/>na persona est realiter et entitatiue in
+            quali<lb ed="#S" n="9" break="no"/>bet diuina persona. Probatur per illud
+            saluato<lb ed="#S" n="10" break="no"/>ris Iohannis. riiii. Non credis quia ego in
+            pa<lb ed="#S" n="11" break="no"/>tre et pater in me est. Et magister ad hoc in
+            <lb ed="#S" n="12"/>littera plures adducit sanctorum
+            auctorita<lb ed="#S" n="13" break="no"/>tes.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e903">
+            ¶ Secundo arguitur sic. Ubicumque est vnitas
+            <lb ed="#S" n="14"/>perfecta essentiae cum vera suppositorum et
+            inconfu<lb ed="#S" n="15" break="no"/>pa distinctione: ibi per viam circuminsessionis
+            seu<lb ed="#S" n="16" break="no"/>circumincessionis est quodlibet suppositorum in
+            <lb ed="#S" n="17"/>quolibet realiter et entitatiue.. Sed hoc est in
+            di<lb ed="#S" n="18" break="no"/>uis et nusquam alibi. igitur. Patet maior. quia hoc est quad
+            <lb ed="#S" n="19"/>nominis circuminsessionis: quod essentia sit vna. et
+            <lb ed="#S" n="20"/>ipsius sint distincta supposita. vt sit simil summa
+            <lb ed="#S" n="21"/>vnitas et inconfusa distinctio. et vbi hoc fuerit
+            <lb ed="#S" n="22"/>ibidem oportet quodlibet suppositorum esse in alio. patet.
+            <lb ed="#S" n="23"/>quia cuiuslibet suppositi natura est in quolibet
+            <lb ed="#S" n="24"/>aliorum. Modo suppositum non desinit suam
+            natu<lb ed="#S" n="25" break="no"/>ram. ergo oportet etiam quod quodlibet suppositorum
+            <lb ed="#S" n="26"/>sit in quolibet aliorum. Minor nota est.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e935">
+            ¶ Tercia
+            con<lb ed="#S" n="27" break="no"/>clusio responsalis. Equalitas diuinarum
+            persona<lb ed="#S" n="28" break="no"/>rum in vna essentia: sufficienter infert quod vna earum
+            <lb ed="#S" n="29"/>sit in qualibet aliarum. Patet conclusio. quia aequalitas
+            <lb ed="#S" n="30"/>personarum ponit pluralitatem suppositorum. cum
+            <lb ed="#S" n="31"/>nihil sit aequale sibi. Nec eadem persona est
+            plu<lb ed="#S" n="32" break="no"/>res personae. Modo pluralitas suppositorum in
+            <lb ed="#S" n="33"/>vna essentia infert quodlidet eorum esse in quolibet
+            <lb ed="#S" n="34"/>eorundem. vt patuit ex deductione maioris
+            prae<lb ed="#S" n="35" break="no"/>cedentis. quodlibet enim suppositorum est in eo in quo
+            <lb ed="#S" n="36"/>est sua natura. Modo cum omnium vna sit natura
+            <lb ed="#S" n="37"/>ipsa est in omnibus. ergo etiam quodlibet eorum est in qua
+            <lb ed="#S" n="38"/>libet aliorum. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a398y5-Dd1e965">
+          <head xml:id="mdiqss-a398y5-Hd1e967">Articulus 3</head>
+          <p xml:id="mdiqss-a398y5-d1e969">
+            <lb ed="#S" n="39"/>Quantum ad
+            terci<lb ed="#S" n="40" break="no"/>nm articulum est dubium primum circa materiam
+            <lb ed="#S" n="41"/>primi articuli: quae res sit aeternitas: quae in
+            diui<lb ed="#S" n="42" break="no"/>nis vna excludit durationis inaequalitatem
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e980">
+            <lb ed="#S" n="43"/>¶ Et videtur quod non sit essentia siue deus. quia
+            be<lb ed="#S" n="44" break="no"/>atus Aug. dicit libro. lxxxiii. quaestionum. quod
+            de<lb ed="#S" n="45" break="no"/>us sit auctor aeternitatis. Et in lib. de causis
+            <lb ed="#S" n="46"/>dicitur. quod deus fit ante aeternitatem tanquam eius
+            cau<lb ed="#S" n="47" break="no"/>sa. Modo idem non est auctor sui: nec sui
+            cau<lb ed="#S" n="48" break="no"/>sa.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e996">
+            ¶ Secundum dubium. An reciproce sicut
+            <lb ed="#S" n="49"/>filius est aequalis patri: etiam pater sit ita aequa
+            <lb ed="#S" n="50"/>lis filio? Et videtur quod non. quia filius est a
+            pa<lb ed="#S" n="51" break="no"/>tre tanquam a principio. ergo pater non videtur er
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>esse equalis. Consequentia tenet per beatum
+            Dio<lb ed="#S" n="53" break="no"/>nysium de di. no. ca. ix. dicentem. quod in causa et causatis
+            <lb ed="#S" n="54"/>non recipimus conuersionem similitudinis et aequalitatis
+            <lb ed="#S" n="55"/>Modo licet pater non sit proprie caisa: quia
+            ta<lb ed="#S" n="56" break="no"/>men est principium filii: videtur eiusdem esse
+            ra<lb ed="#S" n="57" break="no"/>tio.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1020">
+            ¶ Tercium dubium quod est circa quaesitum.
+            <lb ed="#S" n="58"/>Quod sit principale medium ad probandum
+            <lb ed="#S" n="59"/>quod vna personarum sit in alia.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1028">
+            ¶ Ad primum istorum
+            <lb ed="#S" n="60"/>dubiorum respondendum noto: quod haec tria. scilicet
+            <lb ed="#S" n="61"/>tempus: aeuum: aeternitas signant durationem rei
+            <lb ed="#S" n="62"/>actu existentis. dicitur enim res durare: quando
+            fu<lb ed="#S" n="63" break="no"/>erit in actu: non quando simpliciter non est.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1039">
+            ¶
+            Se<lb ed="#S" n="64" break="no"/>cundo noto. quod rem esse actu contingit
+            dupli<lb ed="#S" n="65" break="no"/>citer. Uno modo actu incompleto et potentiae
+            per<lb ed="#S" n="66" break="no"/>mixto. ratione cuius in actum vlteriorem tendit: vt
+            <lb ed="#S" n="67"/>in suum complementum. qualis actus est
+            mo<lb ed="#S" n="68" break="no"/>tus: qui est actus imperfectus: vt dicitur. iii. physi.
+            <lb ed="#S" n="69"/>Alio modo dicitur aliquid esse in actu perfecto:
+            al<lb ed="#S" n="70" break="no"/>terius additionem non recipiens perfectionis. et hic est
+            <lb ed="#S" n="71"/>actus permanens.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1059">
+            ¶ Tercio noto. quod esse in actu
+            <lb ed="#S" n="72"/>sic completo et permanente contingit dupliciter
+            <lb ed="#S" n="73"/>Uno modo. quia sic esse actu est rei acquisitum
+            <lb ed="#S" n="74"/>ab alio: a quo ipsa res et eius esse dependet. Et
+            <lb ed="#S" n="75"/>tunc huiusmodi res respectu actus talis completi et
+            <lb ed="#S" n="76"/>permanentis habet ipsum ab alio: a quo ipsa et
+            <lb ed="#S" n="77"/>omnia sua dependent.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1075">
+            ¶ Uel esse actu sic
+            perma<lb ed="#S" n="78" break="no"/>nente et perfecto: conuenit rei ex quidditate
+            natu<lb ed="#S" n="79" break="no"/>rae suae: sine boc quod ab alio dependeat. et talis
+            so<lb ed="#S" n="80" break="no"/>li deo conuenit. cum solius dei esse actu sit inde
+            <lb ed="#S" n="81"/>pendens.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1086">
+            ¶ Quarto noto. quod prmus actus
+            mensu<lb ed="#S" n="82" break="no"/>ratur tempore: quod est numerus motus secundum prius et posterius
+            <lb ed="#S" n="83"/>inquantum enim in motu nata est esse discretio
+            pri<lb ed="#S" n="84" break="no"/>oris a posteriori: sic ipse motus denominatur
+            <lb ed="#S" n="85"/>tepus: ab eo quo ipse in suis partibus mensura
+            <lb ed="#S" n="86"/>tur. et quo noto asii motus sic mensurabiles
+            <lb ed="#S" n="87"/>sunt: et durationes temporales in quibus est
+            ad<lb ed="#S" n="88" break="no"/>mixtio potentiae: qua huiusmodi actus tendunt ad
+            <lb ed="#S" n="89"/>complementum.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1106">
+            ¶ Secundus actus qui est completus
+            <lb ed="#S" n="90"/>et est ab alio: vt actus est angelorum: mensuratur
+            <lb ed="#S" n="91"/>aeuo. quod habet principium: sed finem non habet. Tercius
+            <lb ed="#S" n="92"/>autem actus qui seper completus est: pro sua mensura
+            <lb ed="#S" n="93"/>habet aeternitatem. Est autem aeternitas descpritiue secundum
+            <lb ed="#S" n="94"/>Boecium: interminabilis vitae tota simul et
+            per<lb ed="#S" n="95" break="no"/>fecta possessio.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1123">
+            ¶ Et quia primus actus secundum
+            ve<lb ed="#S" n="96" break="no"/>ritatem habet princi pium et finem: ideo dicitur tempus
+            <lb ed="#S" n="97"/>et mensura eorum quae principium habent et finem. Nam
+            <lb ed="#S" n="98"/>et si caelum esset deo coaeternum in sua substantia: vt
+            Ari<lb ed="#S" n="99" break="no"/>sto. opinatus erat: licet errando. quia tamen in
+            perri<lb ed="#S" n="100" break="no"/>bus sui esse finem habet. vt moueri ipsius vno
+            <lb ed="#S" n="101"/>die: mense vel anno tempore mensuratur. Substantia
+            <lb ed="#S" n="102"/>tamen caeli tunc non nisi aeuo mensuraretur. eo quod
+            <lb ed="#S" n="103"/>vt sic esset semper quo ad eam in actu
+            comple<lb ed="#S" n="104" break="no"/>to.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1145">
+            ¶ Secundus actus: quia semper completus
+            <pb ed="#S" n="92-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ideo eius mensura non habet se per modum numeri
+            vel<lb ed="#S" n="2" break="no"/>successionis: sed per modum vnins: eo quod seper
+            eo<lb ed="#S" n="3" break="no"/>dem modo se habeat. et eius mensura dicitur aeuum
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1158">
+            <lb ed="#S" n="4"/>¶ Similiter et tercius qui semper est completus: et non
+            <lb ed="#S" n="5"/>ab alio mensuratur aeternitate. quae etiam se
+            <lb ed="#S" n="6"/>habet ad modum vnius. Et differtur ab euo.
+            <lb ed="#S" n="7"/>quia euum mensurat completum actum habente
+            prin<lb ed="#S" n="8" break="no"/>cipium. et qui quasi est mutabilis ex natura rei
+            <lb ed="#S" n="9"/>eo quod licet sine mutatione sit: tamen ex natura
+            <lb ed="#S" n="10"/>rei posset esse mutatio in ipso. In eternitate
+            <lb ed="#S" n="11"/>autem nulla potest esse mutatio. eo quod actus est in
+            <lb ed="#S" n="12"/>se completus: et non ab alio. Unde diffinitio
+            <lb ed="#S" n="13"/>aeternitatis supra posita ei non conuenit. quia eius
+            <lb ed="#S" n="14"/>non est perfecta possessio tota simul nisi quo ad
+            <lb ed="#S" n="15"/>actum. nam quo ad potentiam posset esse in
+            muta<lb ed="#S" n="16" break="no"/>tione. Dicitur tamen aeuum etiam aeternum per participatio
+            <lb ed="#S" n="17"/>nem ab alio.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1191">
+            ¶ Sed dubitatum fuit vt videtur:
+            <lb ed="#S" n="18"/>quae res sit haec aeternitas? Ad quod dicatur. quod sine
+            <lb ed="#S" n="19"/>dubio sit essentia diuina: inquatum ipsa
+            conside<lb ed="#S" n="20" break="no"/>ratur seu considerabilis est semper tota simul in actu
+            <lb ed="#S" n="21"/>perfectissime completo subsistere absque omni
+            passi<lb ed="#S" n="22" break="no"/>bili passione vel mutatione. et ideo aeterni ratio ad
+            <lb ed="#S" n="23"/>dit super rationem essentiae interminabilitatem vitae et
+            <lb ed="#S" n="24"/>sempiternam eius possessionem.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1209">
+            ¶ Ad motiuu in
+            <lb ed="#S" n="25"/>contrarium dicatur: quod beatus Aug. voluit quod deus esset
+            <lb ed="#S" n="26"/>actus aeternitatis participatae sicut aeui. et hoc est
+            <lb ed="#S" n="27"/>verum: quod etiam voluit auctor de causis. quod scilicet
+            <lb ed="#S" n="28"/>deus sit anted aeuum tanquam eius auctor.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1220">
+            ¶ Ad
+            se<lb ed="#S" n="29" break="no"/>cundum dubium dicatur. prout esse aequale dicit
+            con<lb ed="#S" n="30" break="no"/>uenientiam in quantitate praecise reciproce. sicut
+            fi<lb ed="#S" n="31" break="no"/>lius aequalis est patri: ita et pater aequalis est filio.
+            <lb ed="#S" n="32"/>prout paetet ex probatione conclusionis secundae articuli
+            pri<lb ed="#S" n="33" break="no"/>mi.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1234">
+            ¶ Sed quandoque esse aequale accipitur strictius:
+            <lb ed="#S" n="34"/>prout. scilicet ille dicatur aequalis alteri: quem alter
+            aequa<lb ed="#S" n="35" break="no"/>lem sibi produxit. puta in quo est conuenientia
+            <lb ed="#S" n="36"/>in quantitate abalio. et sic filius dicitur
+            aequa<lb ed="#S" n="37" break="no"/>lis patri: eo quod pater eum produxitaequalem. Pater
+            <lb ed="#S" n="38"/>autem non hoc modo dicitur aequalis filio. quia filius
+            <lb ed="#S" n="39"/>non produxit sibi patrem aequalem.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1250">
+            ¶ Sic
+            intelli<lb ed="#S" n="40" break="no"/>gitur Chryse. ad Hebtur. i. dicens. quod filius sit aequa
+            <lb ed="#S" n="41"/>lis patri: non pater filio. super illo verbo. Qui cum
+            <lb ed="#S" n="42"/>sit splendor gloriae eius.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1259">
+            ¶ Ad motiuum in
+            contra<lb ed="#S" n="43" break="no"/>rium. Auctoritas beati Dionysii non est ad
+            pro<lb ed="#S" n="44" break="no"/>positum. quia loquitur de illis vbi proprie est causa et
+            <lb ed="#S" n="45"/>causatum: in quibus effectus gerit similitudinem suae
+            <lb ed="#S" n="46"/>causae. Causa autem propter sui eminentiam non
+            di<lb ed="#S" n="47" break="no"/>citur gerere similitudinem sui effectus. Illud autem
+            <lb ed="#S" n="48"/>in diuinis non habet locum
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1275">
+            ¶ Ad tercium dubium
+            di<lb ed="#S" n="49" break="no"/>catur: sicut tactum est in probatione conclusionis responsa
+            <lb ed="#S" n="50"/>lis ad quaesitum. Quod medium sufficiens ad probamn
+            <lb ed="#S" n="51"/>dum personas diuinas esse in seinuicem: est plures
+            <lb ed="#S" n="52"/>esse personas in eadem natura. seu essentiae
+            vni<lb ed="#S" n="53" break="no"/>tas: et pluralitas suppositorum diuersis
+            rela<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tionibus in ea constitutorum. Nam cum in
+            qua<lb ed="#S" n="55" break="no"/>libet persona sit tota essentia: vel verius quae
+            <lb ed="#S" n="56"/>libet persona sit ipsa essentia. et quaelibet
+            per<lb ed="#S" n="57" break="no"/>sona est in illo in quo est sua essentia. eo quod
+            <lb ed="#S" n="58"/>non deserit suam naturam. Patet quod quaelibet
+            per<lb ed="#S" n="59" break="no"/>sonarum sit in alia: et non extra aliam. Hoc de
+            <lb ed="#S" n="60"/>tercio articulo.
+            <lb ed="#S" n="61"/>Ad rationes factas
+            <lb ed="#S" n="62"/>contra suppositum. Ad primam. licet in diuinis
+            <lb ed="#S" n="63"/>no sit quantitas corporalis: est tamen
+            proportiona<lb ed="#S" n="64" break="no"/>bile quantitati. puta aeternitas seu duratio
+            <lb ed="#S" n="65"/>bonitatis et virtutis. quod sufficit.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1316">
+            ¶ Ad
+            se<lb ed="#S" n="66" break="no"/>cundum per idem. licet aequalitas corporalis
+            di<lb ed="#S" n="67" break="no"/>uisibilitatem et pluralitatem partium importaue
+            <lb ed="#S" n="68"/>rit. non tamen de spirituali hoc oportet.
+            Loquen<lb ed="#S" n="69" break="no"/>do igitur de illa negetur maior. Ad
+            probati<lb ed="#S" n="70" break="no"/>onem dicatur. quod corporaliteraequale addendo vel
+            <lb ed="#S" n="71"/>auferendo potest fieri inaequale. sed in
+            spiri<lb ed="#S" n="72" break="no"/>tuali non oportet. quia forte naturae rei
+            ad<lb ed="#S" n="73" break="no"/>ditio vel ablatio repugnat. vt in duabus
+            <lb ed="#S" n="74"/>animabus intellettiuis. Et ita maxime est in
+            <lb ed="#S" n="75"/>diuinis: vbi nihil potest addi vel auferri.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1340">
+            <lb ed="#S" n="76"/>¶ Ad terciam. negetur maior: loquendo de
+            spiritua<lb ed="#S" n="77" break="no"/>li aequalitate. Ad probationem dicatur. quod non
+            <lb ed="#S" n="78"/>oportet aequalia spiritualia esse
+            commensurabi<lb ed="#S" n="79" break="no"/>lia. quia commensuratio aequalium finitorum
+            ve<lb ed="#S" n="80" break="no"/>nit ex eorum limitatione: quae in diuinis
+            lo<lb ed="#S" n="81" break="no"/>cum non habet. Sed personae diuinae quarum quae
+            <lb ed="#S" n="82"/>libet est bonum infinitum: sunt aequales rationem
+            <lb ed="#S" n="83"/>conuenientiae. eo quod sunt vna spiritualis quantitas
+            <lb ed="#S" n="84"/>essentialis: quae est eternitas durationis.
+            im<lb ed="#S" n="85" break="no"/>mensitas bonitatis: et infinitas potestatis.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1365">
+            <lb ed="#S" n="86"/>¶ Modo etiam si in corporalibus essent duo
+            sup<lb ed="#S" n="87" break="no"/>posita: per imaginationem eiusdem quantitatis
+            cor<lb ed="#S" n="88" break="no"/>poralis omnino in numero. necesse esset quod
+            aequa<lb ed="#S" n="89" break="no"/>lia dicerentur ratione conuenientiae in illa.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1376">
+            ¶ Sunt
+            <lb ed="#S" n="90"/>etiam aequales ratione priuationis. eo quod nulla earum
+            <lb ed="#S" n="91"/>excedit aliam. Ad illud autem quod dicir. ¬ra
+            <lb ed="#S" n="92"/>mensura debeat esse finita seu cognita. potest
+            <lb ed="#S" n="93"/>dici quod diuinae personae non sint mensurabiles:
+            <lb ed="#S" n="94"/>immo cognoscunt se esse immensas. et ideo non
+            <lb ed="#S" n="95"/>dicuntur aequales ratione commensurationis: vt
+            <lb ed="#S" n="96"/>dictum est.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1394">
+            ¶ Sed si modo praedicto dicatur: quod secundum
+            <lb ed="#S" n="97"/>philosophum et suum commentatorem. iii. physi. Infinitum
+            <lb ed="#S" n="98"/>non est aequale vel inaequale. Respn. quod philosophus loqui
+            <lb ed="#S" n="99"/>tur de infinitis diuersarum quantitatum: quae non pr
+            <lb ed="#S" n="100"/>prie comparari perossunt. Secus si duo
+            infini<lb ed="#S" n="101" break="no"/>ta haberent praecise eandem quantitatem in numero
+            <lb ed="#S" n="102"/>vt dictum est. Modo personae diuinae praecise habent
+            <lb ed="#S" n="103"/>eandem quantitatem spiritualem.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1412">
+            ¶ Ad quartam
+            <lb ed="#S" n="104"/>quod in his inferioribus ad aequalitatem requiritur
+            <pb ed="#S" n="92-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>diuersitas suppositorum et naturae. eo quod nomodo sint
+            <lb ed="#S" n="2"/>in vna natura diuersa supposita. Sed hoc
+            <lb ed="#S" n="3"/>est ratione limitationis naturae creatae.
+            Distin<lb ed="#S" n="4" break="no"/>ctio autem suppositorum in vnam natura
+            illimi<lb ed="#S" n="5" break="no"/>tata est perfectionis simpliciter. et ideo
+            aequa<lb ed="#S" n="6" break="no"/>litas in spiritualibus distinctionem requirit
+            sup<lb ed="#S" n="7" break="no"/>posito rum: non naturae. Diuersitas autem non est:
+            <lb ed="#S" n="8"/>vbi natura est vna.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1438">
+            ¶ Per hoc ad formam.
+            <lb ed="#S" n="9"/>negetur maior: loquendo de aequalitate spirituali.
+            <lb ed="#S" n="10"/>Ad probationem dicatur. quod ad saluandum
+            aequa<lb ed="#S" n="11" break="no"/>le esse relatiuum diuersitatis in diuinis:
+            suffi<lb ed="#S" n="12" break="no"/>cit distinctio personarum in eadem natura. quia
+            <lb ed="#S" n="13"/>hoc est perfectionis. diuersitas autem non requiri
+            <lb ed="#S" n="14"/>tur: nisi large loqueremur de diuersitate:
+            pro<lb ed="#S" n="15" break="no"/>ut includeret omnem distinctionem: etiam in
+            ea<lb ed="#S" n="16" break="no"/>dem natura.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1458">
+            ¶ Ad quintam. In diuinis est
+            <lb ed="#S" n="17"/>summa aequalitas: vt dictum est. Et ad
+            im<lb ed="#S" n="18" break="no"/>probationenm primam. negetur quod summe perfectioni
+            <lb ed="#S" n="19"/>repugnet aequalitas summa. Ad Augs. in li.
+            <lb ed="#S" n="20"/>lxxxiii. quaestionum. quod loquatur de perfectione
+            vni<lb ed="#S" n="21" break="no"/>uersi. Illud namque non esset perfectum si omnia eius
+            <lb ed="#S" n="22"/>entia essent aequalia. quare non erit ad
+            proposi<lb ed="#S" n="23" break="no"/>tum. oportet enim pro eius perfectione diuersas esse
+            <lb ed="#S" n="24"/>species inaequales.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1479">
+            ¶ Ad confirmationem. quod
+            <lb ed="#S" n="25"/>non sit summa aequalitas: nec in quantitate
+            <lb ed="#S" n="26"/>continua nec discreta. sed solum in diuinis
+            <lb ed="#S" n="27"/>personis eiusdem essentiae.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1488">
+            ¶ Nec valet
+            assum<lb ed="#S" n="28" break="no"/>ptum: ibi est imparitas: quae videtur esse
+            inae<lb ed="#S" n="29" break="no"/>qualitas. imparitas enim potest esse aequalitas
+            <lb ed="#S" n="30"/>non minus quam inaequalitas. et in personis
+            diui<lb ed="#S" n="31" break="no"/>nis est summa aequalitas: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1499">
+            ¶ Ad
+            <lb ed="#S" n="32"/>aliam confirmationem patet. quid sit dicendum per
+            so<lb ed="#S" n="33" break="no"/>lutionem secundi dubii est enim in ordine ad
+            aequi<lb ed="#S" n="34" break="no"/>parantiam quantitatis spiritualis pater aequalis
+            fi<lb ed="#S" n="35" break="no"/>lio. Sed Chryser. et Aug. et alii doctores:
+            di<lb ed="#S" n="36" break="no"/>centes patrem non esse aequalem: intelligunt hoc quo
+            <lb ed="#S" n="37"/>ad equiperantiam actus. est enim auctoritas in patre.
+            <lb ed="#S" n="38"/>produxit nempe filium sibi aequalem. et ideo dicitur
+            fi<lb ed="#S" n="39" break="no"/>lius per imitationem aequalis patri. non autem pater
+            fi<lb ed="#S" n="40" break="no"/>lio per imitationem. quia filius aequalitatem patris
+            <lb ed="#S" n="41"/>non produxit.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1523">
+            ¶ Ad rationes quae fiunt contra quaefitum.
+            <lb ed="#S" n="42"/>Ad primam negetur antecedens. Ad probationem.
+            paterni<lb ed="#S" n="43" break="no"/>tatem esse in filio potest intelligi dupliciter. vno modo
+            for<lb ed="#S" n="44" break="no"/>maliter sicut est in patre. et sicptenitas non est in
+            <lb ed="#S" n="45"/>filio: quia filius non est pater.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1534">
+            ¶ Alio modo intelligitur
+            <lb ed="#S" n="46"/>identice: quod scilicetilla eadem res quae est paternitas sit in
+            fi<lb ed="#S" n="47" break="no"/>lio. et hoc est verum. quia paternitas est in filio: si sit
+            <lb ed="#S" n="48"/>essentia quae est in filio. si pro quia. Et si persona
+            <lb ed="#S" n="49"/>patris adhuc sit in filio per viam
+            circumin<lb ed="#S" n="50" break="no"/>sessionis. Quando dicitur. In quocumque est
+            patr<lb ed="#S" n="51" break="no"/>nitas illud est pater. Rpno verum est in quocumque est
+            for<lb ed="#S" n="52" break="no"/>maliter.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1552">
+            ¶ Ad secundam probationem: negetur
+            <lb ed="#S" n="53"/>maior. sicut etiam haec est falsa. Omne quod est
+            si<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>mile Platoni est simile omni eo cui plato similis
+            <lb ed="#S" n="55"/>est. sic enim esset sibiipsi simile. Sed si specificaretur
+            <lb ed="#S" n="56"/>sic. In quocumque est pater: in eodem est omne quod
+            for<lb ed="#S" n="57" break="no"/>maliter est in patre. Sic autem non esset ad
+            propo<lb ed="#S" n="58" break="no"/>situm. quia filius non formaliter est in patre. vnde
+            <lb ed="#S" n="59"/>personae st in seinuicem per viam circuminsessionis. eo quod
+            <lb ed="#S" n="60"/>sint plures eiusdem essentiae: quae est in
+            quali<lb ed="#S" n="61" break="no"/>bet. Non autem oportet quod eo modo sit in seipsa: eo quod
+            <lb ed="#S" n="62"/>sic inesse praesupponit distinctionem respectu eius
+            <lb ed="#S" n="63"/>cui inest. Et ad probationem maioris dicatur: quod
+            <lb ed="#S" n="64"/>forte hoc sit simile de eo quod est in alio: vt
+            <lb ed="#S" n="65"/>locatum in loco. vel vt forma in subiecto. Sed
+            <lb ed="#S" n="66"/>quod per viam circuminsessionis inest: quia est
+            <lb ed="#S" n="67"/>eiusdem naturae cum alio cui inest: non sic se
+            ha<lb ed="#S" n="68" break="no"/>bet.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1591">
+            ¶ Ad terciam. conceditur antecedens. quia puncto
+            <lb ed="#S" n="69"/>rum distinctio sumitur ex diuerso situ in continuo.
+            <lb ed="#S" n="70"/>Secus est de personis diuinis. quia sine confusione
+            <lb ed="#S" n="71"/>in seinuicem sunt: quamuis maxime simplices.
+            <lb ed="#S" n="72"/>eo quod non penes situm extra seinuicem: sed per
+            proprie<lb ed="#S" n="73" break="no"/>tates personales distinguuntur. vnde profecto
+            al<lb ed="#S" n="74" break="no"/>bedo et dulcedo in lacte inconfusae sunt et
+            distin<lb ed="#S" n="75" break="no"/>ctae. et distincti habitus in anima: et duo lumina
+            <lb ed="#S" n="76"/>duorum lucidorum in eodem medio.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1611">
+            ¶ Ad
+            quar<lb ed="#S" n="77" break="no"/>tam. filium esse in patre per viam circuminsessionis
+            im<lb ed="#S" n="78" break="no"/>portat simul vnitatem naturae et pluralitatem
+            <lb ed="#S" n="79"/>personarum: vel diuersitatem relationis: sicut dictum
+            <lb ed="#S" n="80"/>fuit in solutione terciae dubitationis. Et
+            pro<lb ed="#S" n="81" break="no"/>pter hoc non sequitur: quod ergo sit in seipso. Non
+            <lb ed="#S" n="82"/>enim solum dicitur sic persona esse in alia ratione
+            vni<lb ed="#S" n="83" break="no"/>tatis naturae: sed etiam ratione distinctionis
+            perso<lb ed="#S" n="84" break="no"/>nalis vel relationis.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1631">
+            ¶ Ad quintam. Inquam
+            <lb ed="#S" n="85"/>tum personae sunt in seinuicem per viam
+            circumin<lb ed="#S" n="86" break="no"/>sessionis: sic secundum eandem habitudinem dicuntur
+            <lb ed="#S" n="87"/>esse in seinuicem. quia scilicet sunt eiusdem naturae
+            <lb ed="#S" n="88"/>distinctae personae. Et ad probationem dicatur. quod
+            fi<lb ed="#S" n="89" break="no"/>lium esse in paratre per viam circuminsessionis: non
+            <lb ed="#S" n="90"/>dicit eum esse in patre vt in principio.
+            im<lb ed="#S" n="91" break="no"/>mo eodem modo est in spiritu sancto. Sed hoc
+            <lb ed="#S" n="92"/>est eum esse eiusdem naturae cum patre: et
+            supposi<lb ed="#S" n="93" break="no"/>taliter distingui. ideoque est in omni eo in quo
+            <lb ed="#S" n="94"/>est illa natura. Et eodem modo est pater in
+            fi<lb ed="#S" n="95" break="no"/>lio. vt patet intuenti.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1657">
+            ¶ Ad confirmationem
+            <lb ed="#S" n="96"/>dicatur. quod in praesenti nullus est eorum modorum
+            es<lb ed="#S" n="97" break="no"/>sendi in Aristotelis. nunquam enim talem expressit:
+            <lb ed="#S" n="98"/>nescio si crediderit plures personas esse
+            eius<lb ed="#S" n="99" break="no"/>dem naturae. sed vocatur a doctoribus: modus
+            <lb ed="#S" n="100"/>essendi in per circuminsessionem.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1670">
+            ¶ Ad sextam.
+            <lb ed="#S" n="101"/>conceditur: si essent duae essentiae: quod vna non esset
+            <lb ed="#S" n="102"/>in alia nisi per illapsum. vel quando aliquo
+            <lb ed="#S" n="103"/>modo vna earum se haberet per modum
+            mate<lb ed="#S" n="104" break="no"/>riae respectu alterius. sed secus est de personis
+            <lb ed="#S" n="105"/>quae differunt: salua essentiae vnitate. quarum
+            <lb ed="#S" n="106"/>vtique vna est in alia. quia vnius essentia est
+            <pb ed="#S" n="93-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>essentia alterius. et sic est ibi: vbi sua essentia
+            <lb ed="#S" n="2"/>est absque quolibet illapsu.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1694">
+            ¶ Ad septimam.
+            qua<lb ed="#S" n="3" break="no"/>libet personarum diuinarum est necessario in alia.
+            <lb ed="#S" n="4"/>Conceditur etiam quod filius praesupponit patrem. hoc
+            <lb ed="#S" n="5"/>est: quod nequit esse sine patre. Et negetur
+            consequen<lb ed="#S" n="6" break="no"/>tia: quod ergo non maxime per se esset.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1706">
+            ¶ Tu dicis.
+            <lb ed="#S" n="7"/>quod aliam personam praesupponit: non est maxime per
+            <lb ed="#S" n="8"/>se. Conceditur: si praesupponat vt causam
+            efficien<lb ed="#S" n="9" break="no"/>tem vel materialem. Modo nulla persona
+            di<lb ed="#S" n="10" break="no"/>uina sic praesupponit aliam: cum sit deus qui
+            ni<lb ed="#S" n="11" break="no"/>hil habet prius: seu nullam causam efficientem
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1719">
+            ¶ Ad
+            <lb ed="#S" n="12"/>secundam rationem principalem negetur assumptum. quia ex
+            <lb ed="#S" n="13"/>hoc est summa aequalitas: quod distinctarum
+            perso<lb ed="#S" n="14" break="no"/>narum est omnimode eadem spiritualis
+            quanti<lb ed="#S" n="15" break="no"/>tas. quod esse non posset si extra seinuicem
+            es<lb ed="#S" n="16" break="no"/>sent. sic enim alia esset quantitas spiritualis Et ad
+            <lb ed="#S" n="17"/>probationemeius. quod bicubicum extra bicubicum non
+            <lb ed="#S" n="18"/>minus esset aequale ei quam si ipsum penetraret.
+            ve<lb ed="#S" n="19" break="no"/>rum est hoc. quia quamuis penetraret: adhuc tamen esset
+            <lb ed="#S" n="20"/>alia et alia quantitas vnius et alterius. Sed si
+            du<lb ed="#S" n="21" break="no"/>orum bicubicorum distinctorum esset vna quantitas
+            <lb ed="#S" n="22"/>qua amlo essent bicubica. magis aequalia essent
+            <lb ed="#S" n="23"/>quam si essent distinctae quantitates. magis enim essent
+            <lb ed="#S" n="24"/>in quantitate conuenientia. quia in vna quantitate
+            nu<lb ed="#S" n="25" break="no"/>mero conuenirent. si vero sint distinctae: conuenient
+            <lb ed="#S" n="26"/>solum in vna: specie.
+          </p>
+          <p xml:id="mdiqss-a398y5-d1e1754">
+            ¶ Raionnes seu auctoritates
+            <lb ed="#S" n="27"/>post oppositum sunt pro dictis
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

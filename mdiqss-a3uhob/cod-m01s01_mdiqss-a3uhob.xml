@@ -1,0 +1,855 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 46</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 46</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="194-r"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3uhob"><!-- l1q46 -->
+        <head xml:id="mdiqss-a3uhob-Hd1e101">Quaestio 46</head>
+        <head xml:id="mdiqss-a3uhob-Hd1e103" type="question-title">Utrum sicut Deo convenit mala permittere, ita ei possibile sit mala praecipere</head>
+        <p xml:id="mdiqss-a3uhob-d1e106">
+          <lb ed="#S" n="11"/>CIrca
+          distincti<lb ed="#S" n="12" break="no"/>one. xlvii. quaeritur. xlvi. vtrum sicut
+          <lb ed="#S" n="13"/>deo conuenit mala permittere: ita ei
+          <lb ed="#S" n="14"/>possibile sit mala praecipere.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e117">
+          ¶ Quae quaestio
+          sup<lb ed="#S" n="15" break="no"/>ponit quod deo conueniat mala permittere
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e122">
+          ¶
+          Con<lb ed="#S" n="16" break="no"/>tra quod arguitur sic. Permittere malum est
+          pec<lb ed="#S" n="17" break="no"/>care. ergo. Consequentia tenet. quia deus peccare non
+          <lb ed="#S" n="18"/>potest. Antecedens patet per illud ad Ronn. i.
+          Non<lb ed="#S" n="19" break="no"/>solum qui talia agunt sunt digni morte: sed quae
+          <lb ed="#S" n="20"/>consentiunt facientibus. Glo. Consentire est tace
+          <lb ed="#S" n="21"/>re cum possit arguere. ergo qui potest impedire et non
+          <lb ed="#S" n="22"/>impedit sed permittit: iuxta glo. facit malum.
+          <lb ed="#S" n="23"/>ergo permittere malum est peccare.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e143">
+          ¶ Secundo sic.
+          <lb ed="#S" n="24"/>Ad innocentem spectat omne malum cohibere si
+          <lb ed="#S" n="25"/>potest. sed deus est maxime innocens. ergo debet
+          ma<lb ed="#S" n="26" break="no"/>lum cohibere: non permittere. Consequentia tenet.
+          <lb ed="#S" n="27"/>Maior patet per beatum Aug. xix. de ci. dei. ca. xvi.
+          <lb ed="#S" n="28"/>dicentis. Ad innocentis officium pertinet non
+          so<lb ed="#S" n="29" break="no"/>lum nemin malum inferre: sed etiam a peccato
+          cohibe<lb ed="#S" n="30" break="no"/>re. Minor nota est.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e161">
+          ¶ Tercio sic. Sicut sum
+          <lb ed="#S" n="31"/>me bonum se habet ad malum: ita summe bene
+          <lb ed="#S" n="32"/>velle ad malum permittere cum potest impedire. sed
+          <lb ed="#S" n="33"/>summe bonum nihil admittit mali. ergo summe
+          <lb ed="#S" n="34"/>bene velle non permittit malum cum potest impedire
+          <lb ed="#S" n="35"/>Maior patet conueniente similitudine. quia sicut
+          sum<lb ed="#S" n="36" break="no"/>me bonum penitusexcludit malum: ita summe
+          <lb ed="#S" n="37"/>bene velle penitus excludit male velle si
+          pos<lb ed="#S" n="38" break="no"/>set impedire. Et minor nota est. ergo cum
+          de<lb ed="#S" n="39" break="no"/>us summe bene velit: nihil mali quod potest
+          <lb ed="#S" n="40"/>impedire permittere debet. Constat autem quod
+          de<lb ed="#S" n="41" break="no"/>us omne malum potest impedire. ergo etc.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e187">
+          ¶
+          Quar<lb ed="#S" n="42" break="no"/>to. si deus permitteret mala cum posset
+          impe<lb ed="#S" n="43" break="no"/>dire: liceret nobis. sed non licet nobis. ergone
+          <lb ed="#S" n="44"/>que deo. Patet maior. quia virtutes nostrae ideo
+          vir<lb ed="#S" n="45" break="no"/>tutes sunt. quia sunt imitatiuae voluntatis dei
+          <lb ed="#S" n="46"/>vnde christi actio qui verus deus erat)nostra
+          <lb ed="#S" n="47"/>erat instructio. Minor patet. quia zelus contra
+          <lb ed="#S" n="48"/>malos est virtutis. et praesertim principibus est inium
+          <lb ed="#S" n="49"/>ctum. Nam dicitur ad Ronn. xiii. Non sine
+          cau<lb ed="#S" n="50" break="no"/>sa gladium portat: sed in vindictam malorum
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e209">
+          <lb ed="#S" n="51"/>¶ Quinto. si permittere mala deo conueniret:
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>vel hoc esset ratione misecordie uel iusticiae.
+          nullo<lb ed="#S" n="53" break="no"/>modorum. ergo etc. Patet maior per illud pat. omnes
+          <lb ed="#S" n="54"/>viae domini misericordia et veritas. Patet minor. quia non est
+          <lb ed="#S" n="55"/>misericordiae permittere ut homines peccent Secundo
+          <lb ed="#S" n="56"/>etiam non est iusticiae. Iustus enim non meretur
+          pec<lb ed="#S" n="57" break="no"/>care.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e229">
+          ¶ Sexto. quod omne malum prohibet
+          nul<lb ed="#S" n="58" break="no"/>lum malum. debet permittere. Sed deus omne malum
+          <lb ed="#S" n="59"/>prohibet. ergo. Patet maior. quia quod omne malum
+          <lb ed="#S" n="60"/>prohibet. vult nullum eorum fieri: vel praecipeet aliqua
+          <lb ed="#S" n="61"/>liter qualiter fieri non vellet. Minor nota est per
+          <lb ed="#S" n="62"/>illud pate. Declina a malo et fac bonum.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e242">
+          ¶ Et
+          <lb ed="#S" n="63"/>confirmatur sic. quia quod omne malum prohibet videtur
+          <lb ed="#S" n="64"/>facerur quantum potest ne fiant mala. ergo non permittit
+          ma<lb ed="#S" n="65" break="no"/>la. consequentia tenet. quia est omnipotens et potest cohibere.
+          ante<lb ed="#S" n="66" break="no"/>cedens patet. quia ideo praecipit ne fiant.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e254">
+          ¶ Septimo.
+          ma<lb ed="#S" n="67" break="no"/>la deformant vniuersum. ergo. Consequentia tenet
+          <lb ed="#S" n="68"/>quia nullus bonus artifex in opere suo permitteret quod
+          <lb ed="#S" n="69"/>opus suum deformaret. Antecedens patet. quia vtique
+          <lb ed="#S" n="70"/>malum in opere ostendit defectum in artifice: vel in
+          <lb ed="#S" n="71"/>arte vel in voluntate. In arte: si melius facere
+          <lb ed="#S" n="72"/>nesciuit. In voluntate: si melius facere non
+          vo<lb ed="#S" n="73" break="no"/>luit.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e272">
+          ¶ Deinde arguitur pro quaesito primo sic. quia quae
+          <lb ed="#S" n="74"/>potest praecipere contra mandata decalogi: potest mala
+          <lb ed="#S" n="75"/>praecipere. Sed deus potest praecipere contra mandata
+          deca<lb ed="#S" n="76" break="no"/>logi. igitur etc. Patet maior. quia omnia illa mandata
+          <lb ed="#S" n="77"/>sunt bona: et in aequitate naturali fundata. et ideo
+          <lb ed="#S" n="78"/>contraria eorum sunt mala. Minor patet Exo. xii
+          <lb ed="#S" n="79"/>vbi praecipit facere furtum. scilicet recipere praeciosa de
+          aegi<lb ed="#S" n="80" break="no"/>ptiis: et secum deportare. Modo hoc erat contra
+          <lb ed="#S" n="81"/>praeceptum: dicens. Non furtum facies.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e292">
+          ¶ Item Oseae
+          <lb ed="#S" n="82"/>ist dixit. et praecepit accipi vxorem fornicariam.
+          <lb ed="#S" n="83"/>quod est contra mandatum: dicens. Non foricabe
+          <lb ed="#S" n="84"/>ris. Nec valeret si diceretur quod fiebat vxor. quia
+          <lb ed="#S" n="85"/>litera sequens dicit. et fac filios fornicationum.
+          <lb ed="#S" n="86"/>Modo si facta fuisset vxor: filii fuissent
+          legiti<lb ed="#S" n="87" break="no"/>mi et non fornicationum.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e308">
+          ¶ Et Hiero. videtur
+          in<lb ed="#S" n="88" break="no"/>telligi velle ad literam. Modo hoc est contra praeceptum
+          <lb ed="#S" n="89"/>decalogi illud. Non concupisces et non
+          fornica<lb ed="#S" n="90" break="no"/>beris.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e317">
+          ¶ Item praecepit Gen. xxii. Abraae vt
+          im<lb ed="#S" n="91" break="no"/>molaret filium suum vnigenitum: quem sciebat esse
+          <lb ed="#S" n="92"/>innocentem: contra legem praecipientem. Insontem non
+          <lb ed="#S" n="93"/>non condemnabis.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e326">
+          ¶ Secundo sic. Nullum est ita
+          <lb ed="#S" n="94"/>malum quin deo volente esset bonum. ergo quodlibet
+          <lb ed="#S" n="95"/>malum deus posset praecipere. Consequentia nota
+          <lb ed="#S" n="96"/>quia quodlibet quod potest esse bonum potest dus
+          <lb ed="#S" n="97"/>praecipere. Assumptum patet. quia nullum est ita malum
+          <lb ed="#S" n="98"/>quin deus posset actum sic factum iuxta illud
+          ma<lb ed="#S" n="99" break="no"/>lum acceptare ad vitam aeternam. quia hoc non
+          im<lb ed="#S" n="100" break="no"/>plicat. ergo esset bonum. quia hoc bonum est alicui
+          <lb ed="#S" n="101"/>quo salutem consequitur.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e347">
+          ¶ Tercio. quia qui est super
+          <lb ed="#S" n="102"/>legem potest in contrarium legis velle fieri et praecipere
+          <lb ed="#S" n="103"/>fieri. Sed deus est super legem. ergo potest in contrarium
+          <lb ed="#S" n="104"/>legs praecipere fieri. ergo cum lex sit sancta. ad
+          Ro.<pb ed="#S" n="194-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>vii. potest praecipere malum. Patet maior de se. quia
+          <lb ed="#S" n="2"/>anes super legem non esset. Patet minor. quia deus est
+          le<lb ed="#S" n="3" break="no"/>gistator vnde deus dedit legem tanquam superior eius
+          <lb ed="#S" n="4"/>exentens: vt habetur Exo. xx
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e367">
+          ¶ Quarto. quia deus potest
+          <lb ed="#S" n="5"/>praecipere ex non ente fieri ens. ergo potest praecipere
+          ma<lb ed="#S" n="6" break="no"/>la. Consequentia probatur. quia plus distat non ens
+          <lb ed="#S" n="7"/>ab ente quam donum a malo. Si ergo potest praecipere in
+          <lb ed="#S" n="8"/>plus distantibus: quare non potest in minus distam
+          <lb ed="#S" n="9"/>tibus. Minor patet in creatione. Sed pro
+          supposi<lb ed="#S" n="10" break="no"/>to est magister in litera dist. praesenti. et duabus praecedentibus
+          <lb ed="#S" n="11"/>dicens. et auctoritibus probans. quod deus potest mala
+          <lb ed="#S" n="12"/>permittere. et hoc dictum est in vltima conclusione
+          se<lb ed="#S" n="13" break="no"/>cundi articuli quaestionis praecedentis. et vtique
+          <lb ed="#S" n="14"/>mala sunt: et non possent esse nisi deo
+          permitten<lb ed="#S" n="15" break="no"/>te.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e393">
+          ¶ Sed in contrarium quaesiti arguitur sic.
+          De<lb ed="#S" n="16" break="no"/>us non potest velle mala culpae. ergo nec ea
+          praeci<lb ed="#S" n="17" break="no"/>pere. Consequentia tenet. quia praeceptum est signum
+          di<lb ed="#S" n="18" break="no"/>uinae voluntatis. et ergo quod nequit velle nequit
+          praeci<lb ed="#S" n="19" break="no"/>pere. Item si praeciperet et non vellet: iam esset deceptor
+          <lb ed="#S" n="20"/>quod deo nequit competere. Et patet consequentia. quia
+          <lb ed="#S" n="21"/>praeciperet quod tamen non vellet. Et antecedens patet. quia
+          <lb ed="#S" n="22"/>deus nequit esse causa peccati vel auctor eius: ut
+          di<lb ed="#S" n="23" break="no"/>ctum est dist. praecedente. ergo nec potest peccatum velle:
+          <lb ed="#S" n="24"/>et est contra rationem summi doni velle malum.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e415">
+          ¶
+          Se<lb ed="#S" n="25" break="no"/>cundo. quia si posset deus mala praecipere: aliquis
+          eo<lb ed="#S" n="26" break="no"/>dem actu simul posset mereri paenam et gloriam.
+          <lb ed="#S" n="27"/>quod implicat. Et patet consequentia. vt si deus
+          <lb ed="#S" n="28"/>praecepisset malum. et voluntas viatoris se
+          confor<lb ed="#S" n="29" break="no"/>maret illi praeceparto: et faceret malum: tunc quia
+          im<lb ed="#S" n="30" break="no"/>plet mandatum dei: meretur gloriam. et quia facit
+          ma<lb ed="#S" n="31" break="no"/>lum: de cuius ratione et natura est paena. quia nullum
+          ma<lb ed="#S" n="32" break="no"/>lum impunitum: iste mereretur in eodem actu paenam.
+        </p>
+        <p xml:id="mdiqss-a3uhob-d1e435">
+          <lb ed="#S" n="33"/>¶ Tercio. quia ad praecipre mala deum: sequi
+          vi<lb ed="#S" n="34" break="no"/>detur eum esse stultum vel impium. ergo hoc deus non
+          <lb ed="#S" n="35"/>potest. Consequentia nota est. et antecedens probatur. quia
+          <lb ed="#S" n="36"/>praecepe it bona contraria malis. vel ergo vult
+          homi<lb ed="#S" n="37" break="no"/>nes obligari ad vtriusque praecepti contrarii
+          obs<lb ed="#S" n="38" break="no"/>uationem: et tunc est impius. quia hoc est
+          impossibi<lb ed="#S" n="39" break="no"/>le. et sic vellet homines dannare sine causa. vel nollet
+          <lb ed="#S" n="40"/>vtrumque adimpleri. et tunc esset stultus. quia stultus est
+          <lb ed="#S" n="41"/>qui legem instituit quam non vult obseruari.
+          <lb ed="#S" n="42"/>In hac questione
+          <lb ed="#S" n="43"/>erunt duo articuli. Primus erit de supposito
+          <lb ed="#S" n="44"/>Secundus de quaesito.
+        </p>
+        <div xml:id="mdiqss-a3uhob-Dd1e464">
+          <head xml:id="mdiqss-a3uhob-Hd1e466">Articulus 1</head>
+          <p xml:id="mdiqss-a3uhob-d1e468">
+            ¶ Quo ad primum est
+            notan<lb ed="#S" n="45" break="no"/>dum. quod tota difficultas eius est de causa permissio
+            <lb ed="#S" n="46"/>nis malorum. quia prima facie se offert intellectui
+            <lb ed="#S" n="47"/>nostro. quod vniuersum videretur esse melius si solum
+            <lb ed="#S" n="48"/>essent boni: quam quod etiam sunt mali. Item si
+            om<lb ed="#S" n="49" break="no"/>nes venirent ad gloriam: quam quod innumerabiles
+            <lb ed="#S" n="50"/>svt sic loquar)s venient ad miseriam. et ob hoc
+            <lb ed="#S" n="51"/>videtur: aosinere malum fuerit detestabile apud
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>eum qui potuit prohibere.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e490">
+            ¶ Secundo est notandum. quod
+            <lb ed="#S" n="53"/>articulus et titulus quaestionis quo ad
+            sup<lb ed="#S" n="54" break="no"/>positum et quaesitum debent intelligi de malo
+            cul<lb ed="#S" n="55" break="no"/>pae: et non de malo paenae. quia (vt dictum est in
+            quae<lb ed="#S" n="56" break="no"/>stione praecedenti) non est dubium idem velle
+            volun<lb ed="#S" n="57" break="no"/>tate beneplaciti: malum paenae inflictae.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e503">
+            ¶
+            Qui<lb ed="#S" n="58" break="no"/>bus notatis sit prima suppositio. Congruum
+            <lb ed="#S" n="59"/>fuit et ad augmentum gloriae bonorum: quod non
+            ne<lb ed="#S" n="60" break="no"/>cessitate sed liberalitate arbitrii essent salui.
+            <lb ed="#S" n="61"/>Patet. quia hoc est laudabile: et ad augmentum
+            glo<lb ed="#S" n="62" break="no"/>riae accidentalis quo quis videtur coegisse et
+            con<lb ed="#S" n="63" break="no"/>causa fuisse suae salutis. Sed hoc est ex
+            liber<lb ed="#S" n="64" break="no"/>tate arbitrii qua potuit transgredi. igitur etc.
+            <lb ed="#S" n="65"/>Patet maior. quia fuisse impulsum necessitate ad
+            <lb ed="#S" n="66"/>salutem: non est ita laudabile: saltem accidentaliter
+            <lb ed="#S" n="67"/>sed aliquo modo militandi. et ex libertate
+            arbi<lb ed="#S" n="68" break="no"/>trii salutem attigisse.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e529">
+            ¶ Correlarie sequitur quod
+            con<lb ed="#S" n="69" break="no"/>gruum fuit: vt creaturae rationales producerentur
+            <lb ed="#S" n="70"/>liberae libertate arbitrii. patet ex suppositione. als
+            <lb ed="#S" n="71"/>non possent esse suae causa salutis. quia non
+            potuis<lb ed="#S" n="72" break="no"/>sent in contrarium.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e541">
+            ¶ Secunda suppositio.
+            Decu<lb ed="#S" n="73" break="no"/>it deum productas res regerem: vt sineret
+            quamli<lb ed="#S" n="74" break="no"/>bet earum suis viribus agi. et procedere potentias
+            <lb ed="#S" n="75"/>naturales suis impetibus. et potentias liberas
+            <lb ed="#S" n="76"/>sua libertate. Patet. quia als frustra vires daret
+            <lb ed="#S" n="77"/>nisi res accipientes illas eis agere permitteret
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e554">
+            <lb ed="#S" n="78"/>¶ Tercia suppositio. Decuit deum et
+            congrue<lb ed="#S" n="79" break="no"/>bat creaturae rationali dare occasionem exercitii
+            <lb ed="#S" n="80"/>Ptet. vt legiturime pugnando atque superando
+            re<lb ed="#S" n="81" break="no"/>ciperet coronam. Non enim coronabitur nisi qui
+            legiti<lb ed="#S" n="82" break="no"/>me certauerit. ii. ad Thinim. ii. quomodo certabit
+            <lb ed="#S" n="83"/>quis nisi cum aduersariis?
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e570">
+            ¶ Quarta
+            supposi<lb ed="#S" n="84" break="no"/>tio. Decuit et congruum fuit: vt vniuersum quo
+            <lb ed="#S" n="85"/>ad vtramque viam domini. scilicet tam in misecordia quam in
+            iusti<lb ed="#S" n="86" break="no"/>cia perfecte ostenderet suam causam. Patet. quia cum opus
+            <lb ed="#S" n="87"/>suum debeat repraesentare artificem: et perfectio operis
+            per<lb ed="#S" n="88" break="no"/>fectionem artificis: maxime decuit vt ipsum
+            cre<lb ed="#S" n="89" break="no"/>atoris maximum et clarissimum opus: etsi
+            perfe<lb ed="#S" n="90" break="no"/>ctionem eiuns ad plenum exprimere non sufficeret
+            <lb ed="#S" n="91"/>tamen saltem vtramque viam perfectionis suis viribus
+            indi<lb ed="#S" n="92" break="no"/>caret. misericordiam ne crudelis: et iusticiam ne in
+            <lb ed="#S" n="93"/>eis iniquus existimaretur.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e594">
+            ¶ Quinta
+            supposi<lb ed="#S" n="94" break="no"/>tio. quod etiam decuit omnipotentem deum opus quod
+            <lb ed="#S" n="95"/>ad certum finem produxerat: ad illum finem
+            perdu<lb ed="#S" n="96" break="no"/>cere: quantoque plures essent impeditores
+            om<lb ed="#S" n="97" break="no"/>nibus illis non obstantibus in consequendo quod
+            vole<lb ed="#S" n="98" break="no"/>bat gloriosius triumphare. merito enim
+            peruipen<lb ed="#S" n="99" break="no"/>ditur quod a fine volito per emulos impeditur
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e610">
+            ¶ Ex
+            <lb ed="#S" n="100"/>his supposinibus infertur conclusio responsalis ad suppo
+            si<lb ed="#S" n="101" break="no"/>tum. quod deo congruum fuit mala culpae permittere
+            pro<lb ed="#S" n="102" break="no"/>batur sic ex supposine secunda et prima. Congruum fui
+            <lb ed="#S" n="103"/>vt creatura rationalis esset libera: et sua vtendo
+            lib<lb ed="#S" n="104" break="no"/>tate a deo permissa. ergocongruum fuit mala
+            permit<pb ed="#S" n="195-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tere. Consequentia nota est. quia permittendo eam vti
+            <lb ed="#S" n="2"/>sua libertate: et abutendo ea: euenit malum
+            cul<lb ed="#S" n="3" break="no"/>pae. Antecedens. pro prima parte patet ex correlario primae
+            <lb ed="#S" n="4"/>suppositis. quia congruum fuint vt essent liberae libertam
+            <lb ed="#S" n="5"/>te arbitrii: vt suae salutis existerent coactores
+            <lb ed="#S" n="6"/>Et pro secunda parte est secunda supposi. quia als deus non per
+            <lb ed="#S" n="7"/>mitteret creaturam suis viribus vti. Unde
+            <sic>baea<lb ed="#S" n="8" break="no"/>tus</sic> Aug. vii. de ciui. dei dicit. Cum deus
+            debu<lb ed="#S" n="9" break="no"/>erit dare potentiam peccandi. scilicet ex libertate
+            ar<lb ed="#S" n="10" break="no"/>bitrii. vt dicit suppositio prima cum suo correlario
+            <lb ed="#S" n="11"/>sequitur. et debuerit regere: saluo ordine suae
+            con<lb ed="#S" n="12" break="no"/>dicionis si voluit peccare: debuit permittere.
+            <lb ed="#S" n="13"/>et si noluit peccare debuit conseruare.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e657">
+            ¶ Secundo
+            <lb ed="#S" n="14"/>sic. decuit deum permittere causam exercitantem
+            bo<lb ed="#S" n="15" break="no"/>nos: sed illa causa est ipsi mali suis criminibus.
+            <lb ed="#S" n="16"/>ergo decuit deum permittere malum. Patet consequentia. et
+            <lb ed="#S" n="17"/>maior est tercia suppositio. et minor patet. quia mali exer
+            <lb ed="#S" n="18"/>cent bonos suis persecutionibus et malis
+            exem<lb ed="#S" n="19" break="no"/>plis. odiunt enim bonos quos vident detestari
+            <lb ed="#S" n="20"/>ea quae ipsi finaliter quaerunt. Sic enim dicit apostolus
+            <lb ed="#S" n="21"/>ii. ad Thi. iii. ca. Oens cupientes pie viuere
+            <lb ed="#S" n="22"/>in christo persecutionem patientur in hoc saeclsio.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e680">
+            ¶ Et
+            <lb ed="#S" n="23"/>christus discipulis Ioanis. xv. Si de
+            mun<lb ed="#S" n="24" break="no"/>do essetis mundus quod suum est diligeret. nunc quia
+            <lb ed="#S" n="25"/>de mundo non estis: sed ego elegi vos de mundo
+            <lb ed="#S" n="26"/>propterea odit vos mundus. Ad hoc ergo deus
+            permit<lb ed="#S" n="27" break="no"/>tit malos et eorum crimina. vt exerceant bonos
+            <lb ed="#S" n="28"/>vita sua nefanda. Unde Aug. xi. de ci. dei
+            di<lb ed="#S" n="29" break="no"/>cit. Deus nullum faceret quem malum praesciret: nisi
+            <lb ed="#S" n="30"/>pariter nosceret quibus bonorum vsibus
+            accommo<lb ed="#S" n="31" break="no"/>daret. Et in libro de lapsu mundi dicit. quod
+            permi<lb ed="#S" n="32" break="no"/>sit plures esse malos: quia si pauci essent non
+            au<lb ed="#S" n="33" break="no"/>derent exercere bonos.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e706">
+            ¶ Tercio sic. decens est vt
+            <lb ed="#S" n="34"/>vniuersum ostendat deum iudicem et misericordem
+            <lb ed="#S" n="35"/>saluatorem. sed hoc esse non posset nisi malum per
+            <lb ed="#S" n="36"/>mitteret. igitur. Patet maior ex quarta suppositne
+            <lb ed="#S" n="37"/>Patet minor. quia si non permitteret malos: in quo
+            <lb ed="#S" n="38"/>appareret seueritas iusticiae omnibus faluatis
+            <lb ed="#S" n="39"/>vigore misercrdie? Item si solum esset malum: vbi esset
+            <lb ed="#S" n="40"/>misericordia debitae iusticiae pro peccatis condemnatis
+            <lb ed="#S" n="41"/>omnibus. et remanentibus in paena. Unde b. Augustin.
+            <lb ed="#S" n="42"/>xv. de ciui. dei. Si omnes remanerent in
+            paena<lb ed="#S" n="43" break="no"/>ter nullo appareret misericordis gratia
+            redimen<lb ed="#S" n="44" break="no"/>tis. Rursum si omnes transferrentur ad lucem in
+            <lb ed="#S" n="45"/>nullo appareret seueritas vltionis.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e735">
+            ¶
+            Quar<lb ed="#S" n="46" break="no"/>to arguitur sic. Decet et decuit deum illud
+            permitte<lb ed="#S" n="47" break="no"/>re: ex quo gloriosius finem quem in suis electis
+            in<lb ed="#S" n="48" break="no"/>tendebat: superatis impeditoribus in ipsis
+            produce<lb ed="#S" n="49" break="no"/>ret. sed hoc est malum culpae. ergo etc. Paet maior per
+            <lb ed="#S" n="50"/>supposioem quintam. Patet minor. quia culpa occasio
+            <lb ed="#S" n="51"/>fuit christo veniendi in carnem: qua factum est vt
+            hu<lb ed="#S" n="52" break="no"/>mana natura quam hostis bonitatis dei de
+            <lb ed="#S" n="53"/>traxerat ad infernum in deum assumpta est. et sis
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>vnita deitativt deus sit homod et homo deus:
+            ex<lb ed="#S" n="55" break="no"/>altata est super omnes choros angelorum. iuxta illud
+            <lb ed="#S" n="56"/>i. ad Mhi. i. ca. Fidelis sermo et omni
+            accepti<lb ed="#S" n="57" break="no"/>one dignus. quia christus iesus venit in hume
+            <lb ed="#S" n="58"/>mundum peccatores faluos facere. Ubi glo. et est
+            <lb ed="#S" n="59"/>b. Aug. Nulla ratio veniendi in carnem fuit christo
+            <lb ed="#S" n="60"/>dneno: nisi peccatores saluos facere. tolle
+            mor<lb ed="#S" n="61" break="no"/>bos. tolle vulnera: nulla causa erit medicinae.
+            vi<lb ed="#S" n="62" break="no"/>de quam glose superauerit daemonem volentem
+            impe<lb ed="#S" n="63" break="no"/>dire hominis salutem. et secum in inferis exulem
+            rema<lb ed="#S" n="64" break="no"/>nere: vt eum apud superos in deum
+            assume<lb ed="#S" n="65" break="no"/>ret: et daemonis iudicem constitueret: et dominum
+            <lb ed="#S" n="66"/>vniuersorum. iuxta illud Ioh. v. ca. Pater non
+            <lb ed="#S" n="67"/>iudicat quenquam: sed omne iudicium dedit filio.
+            <lb ed="#S" n="68"/>Et ideo clamat beatus Grego. in consecratione
+            <lb ed="#S" n="69"/>caerae pascalis. O necessarium Adae peccatum. quod
+            ta<lb ed="#S" n="70" break="no"/>lem ac tantum meruit habere redemptorem.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e794">
+            ¶
+            Se<lb ed="#S" n="71" break="no"/>cundo patet minor. quia ex dei misecordia ampliorem
+            <lb ed="#S" n="72"/>habebunt gloriam accidentalem vniuersaliter
+            electi<lb ed="#S" n="73" break="no"/>considerantes dei misericordiam. et illam ardentissi
+            <lb ed="#S" n="74"/>mam charitatem qua a criminibus sunt exuti: et
+            <lb ed="#S" n="75"/>illam amarissimam reproborum paenam a qua
+            mi<lb ed="#S" n="76" break="no"/>secunditer sunt erepti: eritque certanturibus tanto
+            am<lb ed="#S" n="77" break="no"/>plior corona: quam in statu fuisset innocentiae quaen
+            <lb ed="#S" n="78"/>to in hoc saeculo maior extitit pugna. et ergo
+            <lb ed="#S" n="79"/>quanto daemoo suggerendo voluit obesse: plus
+            <lb ed="#S" n="80"/>incomprehensibiliter ex illo casu deus noster voluint et
+            <lb ed="#S" n="81"/>fecit. quia potuit hominibus prodesse.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e820">
+            ¶ Correlarium.
+            <lb ed="#S" n="82"/>bonum fuit et est deum sinere siue permittere mala.
+            <lb ed="#S" n="83"/>Patet ex conclusione et rationibo suisi. quia ex eis tanta
+            <lb ed="#S" n="84"/>euenerunt bona. Hoc de primo articuso.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3uhob-Dd1e831">
+          <head xml:id="mdiqss-a3uhob-Hd1e833">Articulus 2</head>
+          <head xml:id="mdiqss-a3uhob-Hd1e835" type="question-title">Utrum Deus malum culpae possit praecipere</head>
+          <p xml:id="mdiqss-a3uhob-d1e838">
+            <lb ed="#S" n="85"/>Quo ad quesitum
+            <lb ed="#S" n="86"/>quaerendum est. an deus malum culpae possit
+            praeci<lb ed="#S" n="87" break="no"/>pere? Pro quo est primo notandum. quod deum
+            prae<lb ed="#S" n="88" break="no"/>pere malum culpae potest intelligi dupliciter. vno
+            <lb ed="#S" n="89"/>modo abstractiue. scilicet faeditatem vel
+            deordinatio<lb ed="#S" n="90" break="no"/>nem voluntatis. Alio modo concretiue: vt an
+            pos<lb ed="#S" n="91" break="no"/>sit praecipere actum qui est malum culpae
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e856">
+            ¶ Secundo est
+            <lb ed="#S" n="92"/>notandum. quod deum praecipere malum culpae secundo
+            <lb ed="#S" n="93"/>modo potest intelligi dupliciter. Uno modo quod deus
+            <lb ed="#S" n="94"/>praecipiat actum. et cum hoc velit eum manere
+            ma<lb ed="#S" n="95" break="no"/>lum respectu eius cui praecipitur. Alio modo quod actum
+            prae<lb ed="#S" n="96" break="no"/>cipiat. et malum ab actu dispensatione tollat: vt
+            <lb ed="#S" n="97"/>si praeciperet actum fornicationis fieri dispensando
+            <lb ed="#S" n="98"/>cum eo qui faceret: ne in hoc peccaret vel malum
+            <lb ed="#S" n="99"/>committeret.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e876">
+            ¶ Tercio est notandum. quod duplicia
+            <lb ed="#S" n="100"/>sunt praecepta. Quaedam sunt quae praecipiunt animae
+            re<lb ed="#S" n="101" break="no"/>ctum ordinem ad deum. vt crede in deum.
+            dilige<lb ed="#S" n="102" break="no"/>deum etc. quae si anima in se non haberet: deordina
+            <lb ed="#S" n="103"/>ta esset in se. talia sunt communiter tria praecepta
+            pri<lb ed="#S" n="104" break="no"/>mae tabulae. et propter hoc dicit b. Ber. in li. de
+            dispen<pb ed="#S" n="195-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>satione et praecepto. quod deus potest dispensare cum
+            praece<lb ed="#S" n="2" break="no"/>ptis secundae tabulae: sed non primae.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e897">
+            ¶ Alia sunt quae
+            <lb ed="#S" n="3"/>praecipiunt animae rectum ordinem in ordine ad
+            pro<lb ed="#S" n="4" break="no"/>ximnum. sicut non occides. et communiter praecepta
+            secun<lb ed="#S" n="5" break="no"/>dae tabulae quae prohibent actum exteriorem.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e906">
+            ¶
+            Quar<lb ed="#S" n="6" break="no"/>to est notandum. quod in praeceptis respicientibus proximum
+            <lb ed="#S" n="7"/>potest considerari vno modo actus qui prohibetur. aliomodo
+            <lb ed="#S" n="8"/>modus in ordine ad quem prohibetur.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e915">
+            ¶ Quibus
+            prae<lb ed="#S" n="9" break="no"/>missis videntur mihi hae propositiones
+            conceden<lb ed="#S" n="10" break="no"/>dae solum generaliter procedendo. quia in tercio sprialius
+            <lb ed="#S" n="11"/>de praecoptis fortassis ssi deus dederit) erit sermo
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e924">
+            <lb ed="#S" n="12"/>¶ Prima. deus non potest praecipoere malum culpae
+            ab<lb ed="#S" n="13" break="no"/>stractiue dictum. patet. quia illam deus non potest
+            face<lb ed="#S" n="14" break="no"/>re. ergo nec eam velle. ergo nec praecipere. Consequentiae
+            no<lb ed="#S" n="15" break="no"/>tae sunt. et antecedens patet. quia si deus eam posset facere de
+            <lb ed="#S" n="16"/>uns posset peccare.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e937">
+            ¶ Item quomodo faceret hoc quod
+            ni<lb ed="#S" n="17" break="no"/>hil entitatis habet. malum culpae nihil entitatis
+            <lb ed="#S" n="18"/>habet:
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e944">
+            ¶ Item quomodo summe bonum: cuique omne
+            bo<lb ed="#S" n="19" break="no"/>num placet: possit praecipere deordinationem suae
+            crea<lb ed="#S" n="20" break="no"/>turae et turpitudinem?
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e952">
+            ¶ Secunda conclusio est haec.
+            <lb ed="#S" n="21"/>Deus non potest praecipere malum quodcumque: sic quod
+            ma<lb ed="#S" n="22" break="no"/>neat malum. Patet. quia tunc posset obligari
+            crea<lb ed="#S" n="23" break="no"/>turam ad culpam: sic quodnecessitata esset ad culpam
+            <lb ed="#S" n="24"/>Falsitas consequentis patet. quia tunc esset aliquod
+            pecca<lb ed="#S" n="25" break="no"/>tum quod non esset voluntarium. Item creatura esset
+            <lb ed="#S" n="26"/>mala ex dei praecepto. cum tamen prius dictum sit et
+            ma<lb ed="#S" n="27" break="no"/>gister dicat ex verbis Aug. libro. lxxxiii.
+            quae<lb ed="#S" n="28" break="no"/>stionum. iii. q. quod deo auctore nihil fit deterius
+            <lb ed="#S" n="29"/>patet tamen consequentia. quia si deus praeciperet a socrati. et
+            <lb ed="#S" n="30"/>facere a manere malum: tunc si Socrates
+            fa<lb ed="#S" n="31" break="no"/>ceret a: peccaret. quia a manet malum. et si non
+            <lb ed="#S" n="32"/>faceret a peccaret. quia deo non obediret. modo
+            <lb ed="#S" n="33"/>creatura necessitatur ad facere vel non facere
+            <lb ed="#S" n="34"/>ergo ex dei praecepto esset necessitata ad
+            pecca<lb ed="#S" n="35" break="no"/>tum.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e987">
+            ¶ Tercia conclusio sequitur ex his duabus. quod
+            <lb ed="#S" n="36"/>deus nullum malum potest praecipere cum
+            inclusi<lb ed="#S" n="37" break="no"/>one illius passionis quae deordinat
+            volunta<lb ed="#S" n="38" break="no"/>tem. puta quod ex inuidia interficiat. vel quod ex
+            <lb ed="#S" n="39"/>auaricia rem accipiat alienam: seu quod
+            principa<lb ed="#S" n="40" break="no"/>liter ex libidine mulierem accedat. Patet. quia
+            <lb ed="#S" n="41"/>illi motus sunt essentialiter deordinatiui
+            vo<lb ed="#S" n="42" break="no"/>luntatis: sic quod eis stantibus voluntas semper
+            <lb ed="#S" n="43"/>peccat. Hodo deordinationem non potest
+            de<lb ed="#S" n="44" break="no"/>us praecipere: vt dicit conclusio prima.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1009">
+            ¶ Item cum
+            <lb ed="#S" n="45"/>his additis semper haec manent mala. quia
+            <lb ed="#S" n="46"/>indisponentia voluntatem ad proximum: et in se
+            <lb ed="#S" n="47"/>promptificantia ad malum: et reddentia eam
+            <lb ed="#S" n="48"/>inquinatam. tale autem non potest deus praecipee: vt
+            di<lb ed="#S" n="49" break="no"/>cit conclusio secunda.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1022">
+            ¶ Correlarium. Multa sunt
+            <lb ed="#S" n="50"/>prohibita secundae tabulae: super quibus deus non potest
+            dis<lb ed="#S" n="51" break="no"/>pensare. patet de non mentiendo: cum mentiri sit
+            essen<lb ed="#S" n="52" break="no"/>tialiter malum: vel de motibus voluntatis de
+            <lb ed="#S" n="53"/>ordinatiuis: quie semper indisponunt voluntatem
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>in qua sunt: sicut illa libido vel alia
+            consimi<lb ed="#S" n="55" break="no"/>lia.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1040">
+            ¶ Quarta conclusio. Deus non potest praecipere
+            op<lb ed="#S" n="56" break="no"/>positum malum praeceptis primae tabulae. quia cum
+            <lb ed="#S" n="57"/>illa disponaut voluntatem ad deum: vt fides
+            <lb ed="#S" n="58"/>spes etc. non velle pariurare. velle colere diem
+            <lb ed="#S" n="59"/>festum mente etc. si deus oppositum eorum
+            pos<lb ed="#S" n="60" break="no"/>set praecipere: posset etiam indispositionem
+            ani<lb ed="#S" n="61" break="no"/>mae praecipere. cuius contrarium dicit conclusio
+            <lb ed="#S" n="62"/>primna.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1058">
+            ¶ forte dicetur. nunquid potest praecipere vt in
+            <lb ed="#S" n="63"/>die dominica fiant labores graues etc. et hoc
+            vi<lb ed="#S" n="64" break="no"/>detur esse oppositum primae tabulae.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1066">
+            ¶ Dicitur quod
+            <lb ed="#S" n="65"/>non sit oppositum quando fieret ex dei praecepto
+            <lb ed="#S" n="66"/>vel etiam euidenti vel rationabili necessitate.
+            <lb ed="#S" n="67"/>Sed illud praeceptum. sanctifica sabbatum:
+            li<lb ed="#S" n="68" break="no"/>cet graues labores praecipiat ab illis non
+            fie<lb ed="#S" n="69" break="no"/>ri: quibus non sunt permissi: tamen hoc non est
+            principa<lb ed="#S" n="70" break="no"/>liter. fecerunt enim leuitae in antiqua lege
+            gra<lb ed="#S" n="71" break="no"/>ues labores etiam in sabbatis princ ipalissimis
+            <lb ed="#S" n="72"/>excoriatione animalium. et Machabei
+            defen<lb ed="#S" n="73" break="no"/>dendo se sabbato per bellum. nec violabant
+            sab<lb ed="#S" n="74" break="no"/>batum. sed principaliter praecipit illud mandatum:
+            <lb ed="#S" n="75"/>vt mens intenta sit domino: et eleuata ad deum
+            <lb ed="#S" n="76"/>illo die: inquantum opportunitas rei
+            permit<lb ed="#S" n="77" break="no"/>tit. et contra hoc non videtur dominus posse dispensare
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1097">
+            <lb ed="#S" n="78"/>¶ Quinta conclusio super multis praeceptesr secundae
+            tabu<lb ed="#S" n="79" break="no"/>lae quo ad electiones interiores: et actus
+            sequen<lb ed="#S" n="80" break="no"/>tes exteriores potuit deus dispensare: et eos
+            fieri<lb ed="#S" n="81" break="no"/>praecipere tollendo peccatum quod in eis esset: si deus
+            <lb ed="#S" n="82"/>non praeciperet. patet de accedendo vxorem sine hoc
+            <lb ed="#S" n="83"/>quod sumatur in matrimonium: et volendo hoc
+            fa<lb ed="#S" n="84" break="no"/>cere ex dei praecepto: potest deus praecipere. et si
+            fi<lb ed="#S" n="85" break="no"/>eret sine dispensatione: vel actus exterior non
+            <lb ed="#S" n="86"/>excusante ignorantia inuincibili: vel electio
+            <lb ed="#S" n="87"/>interior esset peccatum mortale: prout notum
+            <lb ed="#S" n="88"/>est. Eodem modo de actibus quibus aufertur
+            ali<lb ed="#S" n="89" break="no"/>cui res sua: vel quo interficeretur innocens ex
+            <lb ed="#S" n="90"/>dei mandato. quia ex peccato originali tenetur semel
+            <lb ed="#S" n="91"/>mori: quam mortem potest deus inducere quam
+            <lb ed="#S" n="92"/>do vult et per quem vult: etiam praecipiendo
+            <lb ed="#S" n="93"/>alicui. vt eam inferat ex eius mandato: sine
+            <lb ed="#S" n="94"/>hoc quod ille peccet: dispensando super praecepto
+            <lb ed="#S" n="95"/>insontem non condemnabis. vel non sis occisor.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1139">
+            <lb ed="#S" n="96"/>¶ Haec sunt generaliter probabiliter dieta de hac
+            <lb ed="#S" n="97"/>materia: nihil asserendo nisi inquantum rationes
+            con<lb ed="#S" n="98" break="no"/>cludunt: et inquantum doctrinae catholicae fuerit
+            con<lb ed="#S" n="99" break="no"/>forme.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1150">
+            ¶ Forte instabitur dicendo. numquid de
+            po<lb ed="#S" n="100" break="no"/>tentia absoluta deus posset voluntatem auaricia
+            <lb ed="#S" n="101"/>vel libidine infectam accipere in regnum vel ad gloriam
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1157">
+            <lb ed="#S" n="102"/>¶ Secundo vtrum omne quod deus praecipit velit fieri?:
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1162">
+            <lb ed="#S" n="103"/>¶ Ad primam. videtur mihi quod non. Unde Apoca.
+            <lb ed="#S" n="104"/>xxi. Nihil coinquinatum intrabit in regnum
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1170">
+            ¶ Et si
+            <lb ed="#S" n="105"/>dicatur quod loquatur de potentia ordinata: tunc arguitur
+            <lb ed="#S" n="106"/>sic. Implicat contradictionem quod aliquid sit
+            coinquena<pb ed="#S" n="196-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tum et beatu. ergo deus hoc nequit facere. probatur
+            assum<lb ed="#S" n="2" break="no"/>ptum. quia quicquid beatum est hoc deum super omnia diligit:
+            <lb ed="#S" n="3"/>etiam ex tota anima et tota mente. ergo beatitudo omnem
+            <lb ed="#S" n="4"/>maculam exdudit. Tenet consequentia. quia si est libido
+            <lb ed="#S" n="5"/>quae est ad alia: non diligitur deus ex tota anima
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1190">
+            <lb ed="#S" n="6"/>¶ Quamuis itaque potentia absoluta ad hoc sit
+            <lb ed="#S" n="7"/>vt omnem animam quantuncumque faedam: etiam iam
+            con<lb ed="#S" n="8" break="no"/>demnatam fortassis saluare possit: quamuis verum
+            <lb ed="#S" n="9"/>sit quod si fieret: non fuisset proprie condemnata.
+            <lb ed="#S" n="10"/>nihilominus non potest hoc vt simul saluam
+            fa<lb ed="#S" n="11" break="no"/>ciat: et coinquinatam permittat.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1206">
+            ¶ Ad secundam. quod
+            <lb ed="#S" n="12"/>deus multa praecipit: vt dictum est in quaestionibus
+            <lb ed="#S" n="13"/>praecedentibus: quae voluntate beneplaciti ab his
+            <lb ed="#S" n="14"/>quibus ea praecepit non vult fieri. Patet. quia cum
+            om<lb ed="#S" n="15" break="no"/>nibus dederit legem salutis: nullus adultus
+            dan<lb ed="#S" n="16" break="no"/>naretur. quod est contra dicta in primo arti.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1219">
+            ¶ Secunda
+            pro<lb ed="#S" n="17" break="no"/>positio. omnia bona quae praecipit diligit. et si fierent a
+            <lb ed="#S" n="18"/>quocumque fierent in hoc complacentiam haberet. quia
+            <lb ed="#S" n="19"/>sicut nouit scientia simplicis noticiae omne bonum
+            <lb ed="#S" n="20"/>possibile: etiam quod nunquam erit. ita etiam in eo
+            con<lb ed="#S" n="21" break="no"/>placeret si fieret.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1232">
+            ¶ Alii dicunt quod deus omne quod
+            <lb ed="#S" n="22"/>praecipit vult a quolibet eorum cui praecipit fieri
+            <lb ed="#S" n="23"/>voluntate antecedentis: sed non simpliciter.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1239">
+            ¶
+            Ter<lb ed="#S" n="24" break="no"/>cia propositio. Bne stat deum aliquid alicui particulari
+            <lb ed="#S" n="25"/>ter praecipere. quod tamen eo modo quo verba sonant
+            <lb ed="#S" n="26"/>et vult intelligi ab eo cui praecipitur: non vult ad
+            <lb ed="#S" n="27"/>impleri. Patet de imnmolatione Isaac: quam dominus
+            <lb ed="#S" n="28"/>noluit. quam tamen propositio iuxta verba expresserat: et
+            <lb ed="#S" n="29"/>quam Abraam voluit sic sumi.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1256">
+            ¶ Quarta propositio
+            <lb ed="#S" n="30"/>In talibus praeceptis particularibus deus id quod per ea
+            <lb ed="#S" n="31"/>intendit veliter voluntate beneplaciti vult fieri Patet
+            <lb ed="#S" n="32"/>quia alis non praeciperet: vt in praecepto facto abraae
+            <lb ed="#S" n="33"/>praedicto: fidem Abraae et obedientiam
+            manife<lb ed="#S" n="34" break="no"/>stari: et mystice christi immolationem figurari
+            <lb ed="#S" n="35"/>et ita in aliis. Hoc de secundo articulo.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1272">
+            ¶ Quibus
+            drae<lb ed="#S" n="36" break="no"/>missis respondetur ad rationes principales. Ad primam
+            <lb ed="#S" n="37"/>factam contra suppositum: negetur primum antecedens. et ad
+            proba<lb ed="#S" n="38" break="no"/>tionem dicitur. quod permittere malum contingit dupliciter.
+            <lb ed="#S" n="39"/>Uno modo non cohibendo manum nec anim.
+            ne<lb ed="#S" n="40" break="no"/>que in facto. neque in retributione. et de hoc loquitur
+            <lb ed="#S" n="41"/>glo. ad Ro. i. allegata.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1288">
+            ¶ Alio modo non
+            cohi<lb ed="#S" n="42" break="no"/>dendo et tamen puniendo transgressorem. et hoc modo deus
+            <lb ed="#S" n="43"/>permittit mala: ex quibus eliciendo maiora bona
+            <lb ed="#S" n="44"/>punit facientem: nisi seipsum puniat paenitendo.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1297">
+            <lb ed="#S" n="45"/>¶ Ad secundam. quod ad innocentem spectat malum
+            co<lb ed="#S" n="46" break="no"/>hibere per debitae paenae inflictionem: non per
+            volun<lb ed="#S" n="47" break="no"/>tatis coactionem. et hoc vult Aug. et ita etiam
+            <lb ed="#S" n="48"/>facit deus.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1308">
+            ¶ Ad terciam. quod sicut summe bonum
+            <lb ed="#S" n="49"/>non est commixtum malo: ita summe bene velle non
+            <lb ed="#S" n="50"/>debet aliquid malum permittere impuuitum: sed
+            si<lb ed="#S" n="51" break="no"/>cut cum summo bono esse stat libertas arbitrii.
+            <lb ed="#S" n="52"/>et electio mala in transgressoribus: ita etiam cum
+            sun<lb ed="#S" n="53" break="no"/>mo bono velle dei stat permissio actuum
+            malo<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>rum eum eorum debita punitione.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1325">
+            ¶ Ad quartam negetur
+            <lb ed="#S" n="55"/>maior. Ad probationem eius conceditur quod virtutes nostrae
+            <lb ed="#S" n="56"/>ideo virtutes. quia diuinae bonitatis sunt imitatiuae.
+            <lb ed="#S" n="57"/>conceditur etiam quod zelus es bonum in omnibus: saluo
+            ordi<lb ed="#S" n="58" break="no"/>ne iusticiae. et ita est in deo. quia iusticia vniuersi hoc
+            <lb ed="#S" n="59"/>exigit: vt libera voluntas non cohibeatur: sed
+            pro<lb ed="#S" n="60" break="no"/>libito suo agere permittatur. et ergo licet deus mala
+            per<lb ed="#S" n="61" break="no"/>mittat. non tamen nobis licent. quia ordo iusticiae
+            <lb ed="#S" n="62"/>hoc exigit: vt deus sinat. ve tamen illi qui peccat.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1346">
+            <lb ed="#S" n="63"/>¶ Ad quintam dicitur. quod permittere malum est opus
+            di<lb ed="#S" n="64" break="no"/>uinae iusticiae: non inquantum est secundum exigentiam
+            <lb ed="#S" n="65"/>meritorum. sed prout dicit condecentiam diuinae
+            <lb ed="#S" n="66"/>sapientiae et bonitatis: quam decet liberam
+            vo<lb ed="#S" n="67" break="no"/>luntatem non cogere: sed permittere libere
+            opera<lb ed="#S" n="68" break="no"/>ri.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1362">
+            ¶ Ad sextam negetur maior. quia non ideo prohibet
+            <lb ed="#S" n="69"/>quia vult ea non fieri: tunc enim non fierent. et sic
+            vo<lb ed="#S" n="70" break="no"/>luntatem liberam cohiberet. Et cum dicitur quod
+            praeci<lb ed="#S" n="71" break="no"/>peret aliqualiter qualiter fieri non vellet. Hoc
+            <lb ed="#S" n="72"/>potest concedi de voluntate beneplaciti dei: prout
+            di<lb ed="#S" n="73" break="no"/>cit determinationem vel dispositionem respectu
+            fu<lb ed="#S" n="74" break="no"/>turorum debentium euenire. respectu tamen omnium quae
+            prae<lb ed="#S" n="75" break="no"/>cipit alicui habet voluntatem simplicis
+            complacen<lb ed="#S" n="76" break="no"/>tiae. vel secundum alios voluntatem antecedentem: sic quod si
+            <lb ed="#S" n="77"/>talia fierent deo placerent cum non praecipiat nisi
+            bo<lb ed="#S" n="78" break="no"/>na.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1386">
+            ¶ Ad confirmationem negetur maior. quia deus non
+            <lb ed="#S" n="79"/>facit quantum potest ne fiant mala. quia tunc
+            nul<lb ed="#S" n="80" break="no"/>lum eorum fieret vt dictum est. Ad probationem
+            di<lb ed="#S" n="81" break="no"/>citur. quod non ideo praecepit vt nullum eorum fieri permit
+            <lb ed="#S" n="82"/>teret: sed ideo. vt boni scirent quid deberent fuge
+            <lb ed="#S" n="83"/>re. et mali contrafacientes iustae punitioni inex
+            <lb ed="#S" n="84"/>cusabiliter cernerentur subiacere.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1402">
+            ¶ Ad septimam
+            <lb ed="#S" n="85"/>negetur maior. Et ad probationem dicitur. quod malum in
+            <lb ed="#S" n="86"/>opere debite reformatum iusta punitione non
+            osten<lb ed="#S" n="87" break="no"/>dit defectum opificis: sed iusticiam punientis. sicut
+            <lb ed="#S" n="88"/>per misericordiam relaxatam clementiam relaxantis. et sic
+            <lb ed="#S" n="89"/>vniuersum perfectissimum suum exprimit conditorem
+            <lb ed="#S" n="90"/>vt dictum est. secus si malum sineret. inordinatum
+            <lb ed="#S" n="91"/>que dimitteret: tunc defectum artificis indicaret
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1420">
+            <lb ed="#S" n="92"/>¶ Ad rationes arguentes pro quaesito. Ad primam
+            conce<lb ed="#S" n="93" break="no"/>ditur quod deus potest praecipere contra mandata decalogi
+            il<lb ed="#S" n="94" break="no"/>la quae non includunt turpitudinem: nisi quia
+            prohi<lb ed="#S" n="95" break="no"/>bita: dispensando in illo casu. Sic praecaepit
+            iu<lb ed="#S" n="96" break="no"/>daeis spoliare aegxptum. dona aegxptiorum
+            transfe<lb ed="#S" n="97" break="no"/>redo ab aegyptiis in iudaeos: sunt enim omnia bona
+            <lb ed="#S" n="98"/>ipsius. de inordinata vero affectione non
+            dispensa<lb ed="#S" n="99" break="no"/>uit: sed vt ex suo praecepto aegyptios spoliarent.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1440">
+            <lb ed="#S" n="100"/>¶ Eodem modo cum Qsea dispensatum fuit vt conium
+            <lb ed="#S" n="101"/>geretur non suae. non ex libidinosa affectione
+            princi<lb ed="#S" n="102" break="no"/>paliter. sed dei praeceptum adimplendo. super
+            inordi<lb ed="#S" n="103" break="no"/>natione appetitus non dispensauit. quia illa in
+            prophe<lb ed="#S" n="104" break="no"/>ta uon fuit.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1454">
+            ¶ De Abraam dictum est in positione
+            <lb ed="#S" n="105"/>quod hoc potuit praecipe. quia ex originali obligatur
+            <lb ed="#S" n="106"/>quilibet semel mori.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1461">
+            ¶ Ad secundam negetur antecedens. quia
+            <pb ed="#S" n="196-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>multa sunt adeo mala quod deus ea non potest velle.
+            <lb ed="#S" n="2"/>quia nequeunt esse bona. vt omnis deordinatio animae
+            an<lb ed="#S" n="3" break="no"/>nexa malae electioni. Ad probationem dicitur quod deuns non
+            <lb ed="#S" n="4"/>potest actum ex deordinatione factum vt est sicut factus
+            ac<lb ed="#S" n="5" break="no"/>ceptare ad vitam: eo quod tunc faeditatem acceptaret
+            <lb ed="#S" n="6"/>quod summo bono repugnat.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1481">
+            ¶ Ad. iii. quod
+            quam<lb ed="#S" n="7" break="no"/>uis in his quae positiua sunt super legem deus sit: tamen in
+            <lb ed="#S" n="8"/>his quae ad dei honorem sunt: in contrarium non sufficit:
+            si<lb ed="#S" n="9" break="no"/>cut etiam non potest seipsum facere non summe
+            dili<lb ed="#S" n="10" break="no"/>gendum
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1492">
+            ¶ Similiter in his quae purae deformitates sunt
+            <lb ed="#S" n="11"/>per illas approbare nequit: quia actio mali non
+            exi<lb ed="#S" n="12" break="no"/>stit. sed in his quae mala sunt quia deus prohibuit: et ass
+            <lb ed="#S" n="13"/>non super legem. et quodlibet talium praecipore potest:
+            dispensan<lb ed="#S" n="14" break="no"/>do de eo ne sic factum sit malum.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1503">
+            ¶ Ad quartam
+            conce<lb ed="#S" n="15" break="no"/>ditur. quod deus possit facere ex non ente ens ad
+            bo<lb ed="#S" n="16" break="no"/>num intellectum: sed non potest facere quod sit simul ens
+            <lb ed="#S" n="17"/>et non ens. et ideo cum aliqua sint sic maliciae
+            inuo<lb ed="#S" n="18" break="no"/>luta quod nequeant esse bona: ideo talia non potest
+            praecipe<lb ed="#S" n="19" break="no"/>re: nec etiam velle: eo quod nequit esse malus. etiam ratio
+            <lb ed="#S" n="20"/>fundatur in falso fundamento: quod sit distantia inter
+            <lb ed="#S" n="21"/>ens et non ens: et hoc non est verum.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1521">
+            ¶ Ron post
+            op<lb ed="#S" n="22" break="no"/>positum pro supposito est pro dictis in primo articulo
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1527">
+            <lb ed="#S" n="23"/>¶ Ad rationes arguentes contra quaesitum. Ad primam quod est
+            <lb ed="#S" n="24"/>pro secunda conclusione secundi arti. quia non potest velle vel
+            <lb ed="#S" n="25"/>praecipere mala quod maneant mala. Per idem patet ad
+            <lb ed="#S" n="26"/>secundam. quia post quam deus dispensauit. et praecepit
+            ali<lb ed="#S" n="27" break="no"/>quem actum quie ante fuisset malus iam non est malus sed
+            <lb ed="#S" n="28"/>meritorius. et ergo eum sic faciendo vt praeceptus est non de
+            <lb ed="#S" n="29"/>meretur paenam.
+          </p>
+          <p xml:id="mdiqss-a3uhob-d1e1545">
+            ¶ Ad terciam. quod deus omne iilud quod
+            <lb ed="#S" n="30"/>praecipit: eo modo quo intelligit vult fieri
+            volunta<lb ed="#S" n="31" break="no"/>te signi. et quando de aliquo praecipit spiritiliter. cuius
+            contrari<lb ed="#S" n="32" break="no"/>um praecepeit generaliter: tunc quo ad hunc dispensat
+            <lb ed="#S" n="33"/>pro hoc tempore de generali mandato: sicut fecit cum
+            <lb ed="#S" n="34"/>Qsea. quod tamen vult quo ad alios obseruari. et sic
+            <lb ed="#S" n="35"/>nulli praecipit contraria: sed vni vnam partem. et aliis
+            <lb ed="#S" n="36"/>contrariam. vnde posunt ea quae praecipit singula ad
+            im<lb ed="#S" n="37" break="no"/>pleri. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,2843 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Quaestio 13</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Quaestio 13</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="438-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2jht5"><!-- l3q13 -->
+        <head xml:id="mdiqss-b2jht5-Hd1e101">Quaestio 13</head>
+        <head xml:id="mdiqss-b2jht5-Hd1e103" type="question-title">Utrum sicut in triduo utraque pars essentialis Christi hominis Verbo mansit unita, sic in eodem Christus fuerit vere homo sicut fuit in vita</head>
+        <p xml:id="mdiqss-b2jht5-d1e106">
+          <lb ed="#S" n="85"/>TErtiodeci<lb ed="#S" n="86" break="no"/>mo quaeritur circa distinctiones
+          <lb ed="#S" n="87"/>xxi. et. xxii. et vltimo circa
+          <lb ed="#S" n="88"/>passionem. Utrum sicut in
+          <lb ed="#S" n="89"/>triduo vtraque pars
+          essentia<lb ed="#S" n="90" break="no"/>lis christi hominis: verbo
+          <lb ed="#S" n="91"/>mansit vnita: sic in eodem christus fuerit
+          ve<lb ed="#S" n="92" break="no"/>re homo sicut fuit in vita. Quae questio
+          suppo<lb ed="#S" n="93" break="no"/>nit quod in triduo tam caro quam anima mansit
+          vni<lb ed="#S" n="94" break="no"/>ta verbo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e130">
+          ¶ Contra quod arguitur sic. Ana non
+          mau<lb ed="#S" n="95" break="no"/>sit vnita verbo. ergo etc. consequentia uota. antecedens probatur
+          pri<lb ed="#S" n="96" break="no"/>mo quia in natiuitate coniungebantur ea quae in morte
+          <lb ed="#S" n="97"/>seperabantur. quia hoc videtur esse officium mortis. modo
+          <lb ed="#S" n="98"/>deitas in natiuitate vuiebatur animae. ergo in morte
+          <lb ed="#S" n="99"/>ab ea seperabatur
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e143">
+          ¶ Secundo sic. quia si anima mansissed
+          <lb ed="#S" n="100"/>vnita: tunc verbum dei mansisset anima. consequentis est falsum
+          <lb ed="#S" n="101"/>et probatur consequentia ratione communicationis idiomatum. quia
+          <lb ed="#S" n="102"/>ab humauitate vnita dicebatur verbum homo. ergo si
+          <lb ed="#S" n="103"/>anima mansit vnita: mansisset verbum anima
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e155">
+          ¶
+          Tertop<lb ed="#S" n="104" break="no"/>batur antece. quia Io. x. dicitcpresi Ptatem haeo ponendi
+          <pb ed="#S" n="438-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>animam meam. vel ergo hoc intelligitur de verbo quod
+          <lb ed="#S" n="2"/>eam posuerit. et habetur propositum. vel de carne. et hoc
+          <lb ed="#S" n="3"/>non. quia caro cum sit materia: non habet vim
+          acti<lb ed="#S" n="4" break="no"/>uam. vel de anima secundum se. et hoc non. quia idem non
+          po<lb ed="#S" n="5" break="no"/>nit seipsum.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e175">
+          ¶ Secundo principaliter arguitur
+          <lb ed="#S" n="6"/>sic. In triduo deitas fuit separata a carne.
+          er<lb ed="#S" n="7" break="no"/>go etc. probatur antecedens primo. quia vniens
+          car<lb ed="#S" n="8" break="no"/>nem cum deitate: fuit a carne remotum. scilicet anima
+          <lb ed="#S" n="9"/>modo remoto vinculo vnitiuo: remouetur
+          <lb ed="#S" n="10"/>vnio. igitur etc. patet maior. quia alis christus non fuisset
+          <lb ed="#S" n="11"/>mortuus. patet minor per magistrum supra dis.
+          <lb ed="#S" n="12"/>secunda.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e193">
+          ¶ Secundo. quia priore ablato: aufertu
+          <lb ed="#S" n="13"/>posterius. modo prior est vnio carnis cum anima
+          <lb ed="#S" n="14"/>quam cum deitate. et illa fuit ablata. ergo etiam fuit
+          <lb ed="#S" n="15"/>ablata vnio carnis a deitate. patet maior
+          <lb ed="#S" n="16"/>de se. et minor quo ad primam partem patet. quia
+          <lb ed="#S" n="17"/>vnio carnis ad animam est naturalis. Unio
+          <lb ed="#S" n="18"/>ad verbum fuit gratuita. modo naturale
+          praece<lb ed="#S" n="19" break="no"/>dit gratuitum. Secunda pars patet. quia christus
+          fu<lb ed="#S" n="20" break="no"/>it vere mortuus.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e213">
+          ¶ Tertio. quia vel vnio carnis
+          <lb ed="#S" n="21"/>cum verbo fuisset terminata ad vnitatem
+          perso<lb ed="#S" n="22" break="no"/>nae. vel ad vnitatem naturae: nullo modorum
+          <lb ed="#S" n="23"/>potest dici. igitur etc. patet maior sufficienti
+          diui<lb ed="#S" n="24" break="no"/>sione. quia omnis vnio terminatur ad aliquid vnum
+          <lb ed="#S" n="25"/>probatur minor. primo non ad personam. quia tunc verbum
+          <lb ed="#S" n="26"/>fuisset persona carnis vel caro. quod non habet
+          <lb ed="#S" n="27"/>probabilitatem. nec secundum. quia natura carnis non
+          <lb ed="#S" n="28"/>est facta natura diuina.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e233">
+          ¶ Quarto. quia in
+          <lb ed="#S" n="29"/>triduo christus non mansit corpus. ergo nec mansit
+          cor<lb ed="#S" n="30" break="no"/>pori verbum vnitum. probatio consequentiae quia ex vnio
+          <lb ed="#S" n="31"/>ne cum corpore deberet denominari corpus: ratione
+          <lb ed="#S" n="32"/>communicationis idiomatum. Et antecedens patet
+          <lb ed="#S" n="33"/>quia non mansit animal. ergo nec corpus nisi diceretur:
+          <lb ed="#S" n="34"/>quod nouum corpus assumpsisset quam quod ante
+          habu<lb ed="#S" n="35" break="no"/>isset. ante enim non alio erat corpus quam eo quo
+          <lb ed="#S" n="36"/>erat animal.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e253">
+          ¶ Confirmatur. quia scilicet caro mansit
+          <lb ed="#S" n="37"/>vnita deitati. vel haec erat pure informis. et
+          <lb ed="#S" n="38"/>hoc non. quia sic materia prima staret sine
+          for<lb ed="#S" n="39" break="no"/>ma substantiali. et sic esset quid per se vnel in actu.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e263">
+          <lb ed="#S" n="40"/>¶ Uel fuisset formata forma substantiali: quae
+          <lb ed="#S" n="41"/>ante fuisset in christo cum anima intellectiua. Et hoc
+          <lb ed="#S" n="42"/>non. quia sic plures formae substantiales fuissent in
+          <lb ed="#S" n="43"/>christo. scilicet corporeitatis et anima intellectiua
+          <lb ed="#S" n="44"/>Et sic in christo fuissent quattuor distinctae substantiae
+          <lb ed="#S" n="45"/>scilicet diuinitas: forma corporeitatis: anima
+          in<lb ed="#S" n="46" break="no"/>tellectiua et corpus. quod falsum videtur. quia
+          <lb ed="#S" n="47"/>in christo communiter non ponuntur nisi tres fuisse
+          sub<lb ed="#S" n="48" break="no"/>stantiae.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e285">
+          ¶ Uel caro fuisset formata forma
+          <lb ed="#S" n="49"/>substantiali noua: sicut in morte aliorum
+          ho<lb ed="#S" n="50" break="no"/>minum scilicet forma cadaueris. et hoc non. quia cum
+          <lb ed="#S" n="51"/>caro fuisset adhuc assumpta: illa forma
+          fu<lb ed="#S" n="52" break="no"/>isset etiam assumpta. et sic cum christo resurgenti
+          il<lb ed="#S" n="53" break="no"/>la forma non manserit christus in triduo aliquid
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>assumpsisset quod postea dimisisset.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e303">
+          ¶ Quiu
+          <lb ed="#S" n="55"/>to. quia si sic: <sic>sequaeretur</sic> quod caro mansisset viua.
+          <lb ed="#S" n="56"/>falsitas patet. probatio consequentiae. quia quicquid est
+          vni<lb ed="#S" n="57" break="no"/>tum summae vitae: viuit per illam. modo caro
+          man<lb ed="#S" n="58" break="no"/>sisset vnita summae vitae. igitur etc. Patet maior
+          <lb ed="#S" n="59"/>quia si vita inferior potest viuificare: quare non
+          su<lb ed="#S" n="60" break="no"/>perior. patet minor per aduersarium.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e321">
+          ¶ Deinde
+          <lb ed="#S" n="61"/>quaestio quaerit? Utrum christus in triduo vere
+          fue<lb ed="#S" n="62" break="no"/>rit homo sicut fuit in vita. Quod probatur primo
+          <lb ed="#S" n="63"/>auctoritate magistri dis. xxii. ca. i. hoc manifeste
+          <lb ed="#S" n="64"/>dicentis sub his verbis. quod licet homo
+          mortu<lb ed="#S" n="65" break="no"/>us fuerat in morte: tamen erat deus homo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e334">
+          ¶ Et
+          <lb ed="#S" n="66"/>probatur sua ratione. quia illud vere erat homo quod
+          <lb ed="#S" n="67"/>habuit omnes partes humanae naturae sibi
+          vni<lb ed="#S" n="68" break="no"/>tas. sed christus in triduo habuit omnes partes
+          hu<lb ed="#S" n="69" break="no"/>manae naturae si bi vnitas. ergo etc. Patet maior
+          <lb ed="#S" n="70"/>quia caro et anima rationalis sunt homo: vt dicit
+          Atha<lb ed="#S" n="71" break="no"/>nasius. Patet minor per magistrum dis. xxi. et
+          <lb ed="#S" n="72"/>auctoritatibus quibus eam ibidem probat.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e352">
+          ¶ Secundo.
+          <lb ed="#S" n="73"/>quia dicit beatus Augustinus in primo lib. de tri.
+          <lb ed="#S" n="74"/>quod talis erat illa susceptio quae deum hominem
+          face<lb ed="#S" n="75" break="no"/>ret et hominem deum. ergo secundum hoc causa propter quam
+          <lb ed="#S" n="76"/>homo erat deus et deus homo: erat illa susceptio.
+          <lb ed="#S" n="77"/>Sed per triduum ipsa mansit. ergo homo mansit deus
+          <lb ed="#S" n="78"/>per triduum.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e369">
+          ¶ Tertio quia omne habens animam
+          huma<lb ed="#S" n="79" break="no"/>nam est homo. sed christus in triduo habuit animam
+          <lb ed="#S" n="80"/>humanam. ergo erat homo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e376">
+          ¶ Quarto. quia omnis
+          sub<lb ed="#S" n="81" break="no"/>stantia animata sensitiua rationalis est homo. sed de
+          <lb ed="#S" n="82"/>bum in triduo erat huiusmodi. patet maior per
+          defi<lb ed="#S" n="83" break="no"/>nitionem hominis. patet minor. quia verbum in triduo
+          <lb ed="#S" n="84"/>habebat animam rationalem sibi vnitam. ergo ab ea
+          <lb ed="#S" n="85"/>potuit dici substantia animata sensitiua rationali
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e389">
+          <lb ed="#S" n="86"/>¶ Quinto. quia tota personalitas hominis est ipsa
+          <lb ed="#S" n="87"/>anima: sed filius in triduo mansit cum anima sibi
+          vni<lb ed="#S" n="88" break="no"/>ta. ergo mansit homo. minor supponitur. Patet
+          <lb ed="#S" n="89"/>maior auctoritate venerabilis Hugonis
+          li<lb ed="#S" n="90" break="no"/>bro. ii. de sacra. parte prima. c. iiii. hoc dicentis. quod
+          <lb ed="#S" n="91"/>probat rationibus. Primo per definitionem personae.
+          <lb ed="#S" n="92"/>quam ponit Boecius in libro de natura et
+          per<lb ed="#S" n="93" break="no"/>sona. quae dicit quod persona est rationalis nature
+          <lb ed="#S" n="94"/>indiuidua substantia. modo sola anima in homine est
+          ratio<lb ed="#S" n="95" break="no"/>nalis naturae: et fubstntia indiuidua cum corpus
+          <lb ed="#S" n="96"/>sit diuisibile.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e415">
+          ¶ Secundo. quia homo dicitur corpus
+          <lb ed="#S" n="97"/>vt dicimus petrum sepeliri quia corpus suum sepeliter.
+          <lb ed="#S" n="98"/>Et multo magis hoc debet concedi de antima. vnde
+          <lb ed="#S" n="99"/>dicimus. sancte petre ora pro nobis.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e424">
+          ¶ Et hoc
+          po<lb ed="#S" n="100" break="no"/>test confirmari auctoritate philosophi. ix. ethi. dicentis. quod
+          <lb ed="#S" n="101"/>homo est maxime intellectus.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e431">
+          ¶ Sexto. quia
+          <lb ed="#S" n="102"/>dicit Linconiensis quod tota quidditas rei est
+          for<lb ed="#S" n="103" break="no"/>ma eius. cum ergo in verbo mansit forma sibi vnita:
+          <lb ed="#S" n="104"/>mansit in eo quidditas hominis. ergo homo. minor
+          sup<lb ed="#S" n="105" break="no"/>ponitur. et maior est Linconiensis. ii. posteriorum
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e443">
+          <lb ed="#S" n="106"/>¶ Et probatur quod corpus non sit de quadditate rei. a
+          <pb ed="#S" n="439-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>quidditas rei est perpetua et ingenerabilis et in
+          <lb ed="#S" n="2"/>corruptibilis: vt videtur philosophus velle. vii. meta
+          <lb ed="#S" n="3"/>physice. modo tale quid non est corpus quod
+          corrum<lb ed="#S" n="4" break="no"/>pitur. ergo corpus non est de quidditate.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e461">
+          ¶ Confirmatur.
+          <lb ed="#S" n="5"/>quia materia non est principium cognoscendi rem. ergo
+          <lb ed="#S" n="6"/>non est de eius quidditate. tenet consequentia. quia vt dicit
+          <lb ed="#S" n="7"/>philosophus. ii. metha. eadem sunt principia essendi et
+          <lb ed="#S" n="8"/>cognoscendi. in modo cognoscendi propter quid.
+          <lb ed="#S" n="9"/>antecedens patet per philosophum i. phisicorum. quia materia
+          <lb ed="#S" n="10"/>secundum se est ignora.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e477">
+          ¶ Item septimo. quia christus fuit
+          <lb ed="#S" n="11"/>sepultus. vel ergo ratione deitatis. et hoc non. quia non potest
+          in<lb ed="#S" n="12" break="no"/>cludi sepulchro. Ul ratione humanitatis. et
+          <lb ed="#S" n="13"/>habetu propositum quod christus tempore sepulture habuit
+          <lb ed="#S" n="14"/>humanitatem. ergo fuit homo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e488">
+          ¶ Octauo. christus in
+          tri<lb ed="#S" n="15" break="no"/>duo fuit christus ergo homo. consequentia tenet. quia arguitur
+          <lb ed="#S" n="16"/>ab inferiori ad superius. antecedens patet primo. quia in eo
+          <lb ed="#S" n="17"/>praedicatur idem de se: qua nulla est verior. vt dicit
+          <lb ed="#S" n="18"/>Boecius.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e499">
+          ¶ Secundo. quia articulus parisiensis
+          <lb ed="#S" n="19"/>dicit. quod haec est necessaria. homo est animal.
+          <lb ed="#S" n="20"/>multo fortius ista. christus est christus.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e506">
+          ¶
+          No<lb ed="#S" n="21" break="no"/>no. quia in triduo anima christi erat vnita suo corpori
+          <lb ed="#S" n="22"/>ergo consequentia tenet. quia hoc sufficit ad esse hominem. et
+          <lb ed="#S" n="23"/>antecedens patet. quia fuerunt vnita vni tertio. modo
+          <lb ed="#S" n="24"/>quaecumnque vniuntur vni tertio: etiam vniuntur inter se
+          <lb ed="#S" n="25"/>Minor est communis regula. et maior est non. quia
+          <lb ed="#S" n="26"/>vt dicetur: manserunt vnita verbo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e523">
+          ¶ Sed pro
+          sup<lb ed="#S" n="27" break="no"/>posito. quod tam anima quam corpus manserunt vnita
+          ver<lb ed="#S" n="28" break="no"/>bo. est magister dis xxi. c. vi. probans hoc per multas
+          <lb ed="#S" n="29"/>auctoritates sanctorum.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e532">
+          ¶ Prima est super illud
+          <lb ed="#S" n="30"/>Ioh. x. Ego pono animam meam. Et est
+          Augu<lb ed="#S" n="31" break="no"/>stini omelia. xlvii. super Ioh. dicentis. quod
+          poten<lb ed="#S" n="32" break="no"/>tia deitatis anima diuisa est a carne: sed neutrum
+          a<lb ed="#S" n="33" break="no"/>verbus dei.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e543">
+          ¶ Secunda est eiusdem ibidem. verbum
+          exqui<lb ed="#S" n="34" break="no"/>sustentat hominem et animam et carnem: numquam
+          depo<lb ed="#S" n="35" break="no"/>suit animam vt esset anima a verbo separata. sed
+          ca<lb ed="#S" n="36" break="no"/>ro posuitanimam quando expirauit sequitur mors. ergo
+          <lb ed="#S" n="37"/>ad tempus carnem et animam seperauit: sed neutrum a ver
+          <lb ed="#S" n="38"/>bodei.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e556">
+          ¶ Tertia est eius contra felicianum in
+          ex<lb ed="#S" n="39" break="no"/>positione fidei catholice. Christus in
+          sepul<lb ed="#S" n="40" break="no"/>chro camen suam commoriendo non deseruit sicut
+          <lb ed="#S" n="41"/>carnem suam in vtero virginis connascendo
+          forma<lb ed="#S" n="42" break="no"/>uit.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e567">
+          ¶ Quarta est Ambrosii li. iiii. de
+          spiritusan<lb ed="#S" n="43" break="no"/>cto ante medium dicentis. quod in emissione
+          spi<lb ed="#S" n="44" break="no"/>ritus verbum pendebat in cruce. ergo cum carne et
+          <lb ed="#S" n="45"/>omnia commouebat.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e576">
+          ¶ Sed contra quaesitum. quod christus
+          <lb ed="#S" n="46"/>in triduo non fuerat homo. probatur sic. quia omnis homo
+          <lb ed="#S" n="47"/>habet animam inherentem corpori. CHristus in
+          tri<lb ed="#S" n="48" break="no"/>duo non habuit animam inherentem corpori. ergo non
+          <lb ed="#S" n="49"/>erat homo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e588">
+          ¶ Patet maior. quia anima non dat
+          <lb ed="#S" n="50"/>esse hominis nisi quando est in corpore. patet minor. quia
+          <lb ed="#S" n="51"/>anima descendit ad lymbum et corpus remansit in se
+          <lb ed="#S" n="52"/>pulchro: vt dicit articulus in symbolo.
+        </p>
+        <p xml:id="mdiqss-b2jht5-d1e597">
+          ¶ Et
+          <lb ed="#S" n="53"/>confirmatur. quia homo mortuus non est homo.
+          Chri<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>stus in triduo fuit vere homo mortuus. ergo
+          <lb ed="#S" n="55"/>non erat homo. patet maior. quia mors hominis
+          de<lb ed="#S" n="56" break="no"/>mit ab eo esse hominem. patet minor per symbolum.
+          <lb ed="#S" n="57"/>In hac questione
+          <lb ed="#S" n="58"/>erunt duo articuli. Primus crit de
+          suppo<lb ed="#S" n="59" break="no"/>sito. Secundus de quaesito.
+        </p>
+        <div xml:id="mdiqss-b2jht5-Dd1e616">
+          <head xml:id="mdiqss-b2jht5-Hd1e618">Articulus 1</head>
+          <p xml:id="mdiqss-b2jht5-d1e620">
+            <lb ed="#S" n="60"/>Quantum ad
+            Pri<lb ed="#S" n="61" break="no"/>mum est prima conclusio. Anima christi in triduo
+            <lb ed="#S" n="62"/>mansit verbo vnita. probatur sic. quia si fuisset
+            se<lb ed="#S" n="63" break="no"/>parata hoc maxime esset quia hoc requireretur
+            <lb ed="#S" n="64"/>ad veram mortem christi hominis: sed propter hoc non
+            opor<lb ed="#S" n="65" break="no"/>tuit eam separari a deitate. ergo conclusio vera. consequentia
+            <lb ed="#S" n="66"/>tenet. et maior patet quia quare in morte fuisset
+            <lb ed="#S" n="67"/>plus separata quam in vita: nisi separatio eius a
+            dei<lb ed="#S" n="68" break="no"/>tate fuisset necessaria ad mortem christi? non enim
+            <lb ed="#S" n="69"/>videtur aliqua alia ratio. Et minor patet. quia
+            <lb ed="#S" n="70"/>ad mortem hominis sufficit separatio animae a carne
+            <lb ed="#S" n="71"/>nulla ratio est: quare a deitate. quia hoc est
+            imper<lb ed="#S" n="72" break="no"/>tinens morti hominis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e651">
+            ¶ Secundo. quia vuio
+            beati<lb ed="#S" n="73" break="no"/>fica est indissolubilis de lege ordinata. Et
+            <lb ed="#S" n="74"/>maior est vnio hypostatica quam beatifica. ergo
+            <lb ed="#S" n="75"/>consequentia tenet. et maior patet. quia si vnio
+            <lb ed="#S" n="76"/>beatifica posset dissolui: tunc beati non essent
+            <lb ed="#S" n="77"/>securi de sua beatitudine. et sic non essent
+            bea<lb ed="#S" n="78" break="no"/>ti. minor patet. quia dicit beatus Bernardus quod
+            <lb ed="#S" n="79"/>vnio hypostastica est maxima vnio post
+            vni<lb ed="#S" n="80" break="no"/>onem trinitatis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e671">
+            ¶ Tertio. quae deus dat: sine
+            cul<lb ed="#S" n="81" break="no"/>pa non aufert: sed dedit animae vt esset vnita
+            hy<lb ed="#S" n="82" break="no"/>postatice. ergo cum non peccauit: numquam illud ab ea
+            <lb ed="#S" n="83"/>abstulit. patet maior. quia dicitur ad Roma. ii quod
+            <lb ed="#S" n="84"/>sine penitentia sunt dona dei. minor supponitur
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e682">
+            <lb ed="#S" n="85"/>¶ Quarto. quia filius descendit ad inferna. ergo vel
+            <lb ed="#S" n="86"/>ratione animae. et si sic. habetur propositum. vel ratione
+            dei<lb ed="#S" n="87" break="no"/>tatis: quod omnino est impossibile: cum deitas
+            <lb ed="#S" n="88"/>vbique sit et moueri non possit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e694">
+            ¶ Secunda
+            conclu<lb ed="#S" n="89" break="no"/>sio. etiam corpus siue caro christi mansic in triduo
+            <lb ed="#S" n="90"/>vnitum vel vnita verbo. quae conclusio cum
+            praeceden<lb ed="#S" n="91" break="no"/>te patet per Damascenum li. iii. c. xxvii.
+            dicen<lb ed="#S" n="92" break="no"/>tem. Etiam si christus mortuus est vt homo et sata
+            <lb ed="#S" n="93"/>eius anima ab incontaminato diuisa est corpore:
+            <lb ed="#S" n="94"/>deitas tamen inseperabilis ab vtrisque permansit: ab
+            <lb ed="#S" n="95"/>anima dico et corpore.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e712">
+            ¶ Secundo. posset probari per
+            <lb ed="#S" n="96"/>tertiam rationem factam ad conclusionem praecedentem. quia
+            <lb ed="#S" n="97"/>cum corpus christi non peccauit: non debebat
+            perde<lb ed="#S" n="98" break="no"/>re hoc quod dei gratuito dono recaepit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e721">
+            ¶ Tertio.
+            <lb ed="#S" n="99"/>Christus siue filius dei in symbolo dicitur sepultus. et
+            <lb ed="#S" n="100"/>hoc non conuenit ei nisi ratione corporis vniti.
+            igi<lb ed="#S" n="101" break="no"/>tur patet minor. quia deitas sepeliri non potest. hoc
+            <lb ed="#S" n="102"/>etiam dicunt auctoritaes adductae pro ista parte in
+            ar<lb ed="#S" n="103" break="no"/>guendo pro supposito.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e734">
+            ¶ Tertria conclusio responsalis.
+            <pb ed="#S" n="439-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Utraque pars essentialis christi in triduo mansit
+            <lb ed="#S" n="2"/>vnita verbo. sequitur ex duabus conclusionibus
+            praece<lb ed="#S" n="3" break="no"/>dentibus.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e747">
+            ¶ Sed est dubium. Utrum in triduo
+            <lb ed="#S" n="4"/>haec fuerint vnita eadem vnione vel distinctis
+            <lb ed="#S" n="5"/>vnionibus? Quod eadem patet. quia vnione filii dei
+            <lb ed="#S" n="6"/>fuerunt ambo vnita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e756">
+            ¶ Secundo quia illa vnio
+            <lb ed="#S" n="7"/>videtur esse vnio cuius vnus est terminus. modo
+            <lb ed="#S" n="8"/>vtriusque vnionis vnus fuit terminus. scilicet persona
+            <lb ed="#S" n="9"/>filii dei.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e766">
+            ¶ Tertio. quia non fuit nisi vna
+            assum<lb ed="#S" n="10" break="no"/>ptio. ergo etiam non fuit nisi vna vnio. tenet
+            conse<lb ed="#S" n="11" break="no"/>quentia. quia per assumptionem facta est vnio. antecedens
+            <lb ed="#S" n="12"/>notum est. quia verbum assumpsit totam naturam
+            hu<lb ed="#S" n="13" break="no"/>manam vnica assumptione.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e777">
+            ¶ Sed videtur pro
+            op<lb ed="#S" n="14" break="no"/>posito quod fuerint duae vniones. quia cuilibet
+            <lb ed="#S" n="15"/>vnibili sua vnio correspondet. modo caro et anima
+            <lb ed="#S" n="16"/>sunt diuersa vnibilia et ambo deitati vnita.
+            <lb ed="#S" n="17"/>ergo diuersis vnionibus. patet consequentia. et maior
+            vi<lb ed="#S" n="18" break="no"/>detur de se nota. quomodo enim eadem vnione eidem tertio
+            <lb ed="#S" n="19"/>distincta vnibilia vnirentur? Minor nota est
+            <lb ed="#S" n="20"/>quia caro et anima sunt distincta vnibilia.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e795">
+            ¶ Et
+            <lb ed="#S" n="21"/>confirmatur. quia vniones distinctae loco et
+            termi<lb ed="#S" n="22" break="no"/>no distinguuntur. sed in triduo istae vniones
+            di<lb ed="#S" n="23" break="no"/>stincte fuerunt loco et termino. igitur consequentia et
+            ma<lb ed="#S" n="24" break="no"/>ior notae sunt. quomodo enim esset vna vnio ipsius a.
+            <lb ed="#S" n="25"/>cum b. in terra. et ipsius a. cum c. in caelo. Minor
+            <lb ed="#S" n="26"/>patet. quia in triduo fuit vnio carnis cum deitate in
+            <lb ed="#S" n="27"/>sepulchro: et vnio animae cum deitate in inferno.
+            <lb ed="#S" n="28"/>Constat autem haec esse diuersa loca: et etiam haec
+            <lb ed="#S" n="29"/>esse diuersa quae deitati erant vnita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e817">
+            ¶ Secundo
+            <lb ed="#S" n="30"/>inter quaecumque est ordo illa sunt plura: sed inter
+            <lb ed="#S" n="31"/>vnionem animae et carnis est ordo. ergo sequitur quod sint
+            <lb ed="#S" n="32"/>plura vel plures vniones. Maior nota est
+            <lb ed="#S" n="33"/>quia eiusdem ad seipsum nullus est ordo. et minor patet
+            <lb ed="#S" n="34"/>per magistrum dis. ii. dicentem. quod deitas per prius
+            vni<lb ed="#S" n="35" break="no"/>atur animae quam carni.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e833">
+            ¶ Tertio. quia non minus
+            vide<lb ed="#S" n="36" break="no"/>tur deitas vnita diuersis vnionibus animae et
+            car<lb ed="#S" n="37" break="no"/>ni: quam animam diuersis vnionibus vniri deitati
+            <lb ed="#S" n="38"/>et carni. sed anima diuersis vnionibus vnitur
+            deita<lb ed="#S" n="39" break="no"/>ti et carni. quia deitati hypostatice et carni
+            for<lb ed="#S" n="40" break="no"/>maliter. ergo etiam deitas diuersis vnionibus
+            vni<lb ed="#S" n="41" break="no"/>tur eisdem animae et carni. Patet maior vt
+            vide<lb ed="#S" n="42" break="no"/>tur. quia si anima quae partim spiritualis est: cum sit spiritus. et
+            <lb ed="#S" n="43"/>partim carnalis est cum sit forma carnis et opera
+            <lb ed="#S" n="44"/>plurima exercens in carne: vna vnione vtrique
+            <lb ed="#S" n="45"/>vniri nequeat. quanto minus diuinitas quae summe
+            spi<lb ed="#S" n="46" break="no"/>ritualis est vna vnione poterit vniri
+            spiri<lb ed="#S" n="47" break="no"/>tui qui spiritualis est. et carni quae corporalis sub
+            ma<lb ed="#S" n="48" break="no"/>gnitudine perseuerat. Respondetur quod de hac
+            vnio<lb ed="#S" n="49" break="no"/>ne ante dictum fuit in quaestione tertia. et ergo
+            suppo<lb ed="#S" n="50" break="no"/>sitis illis quae ibi dicebantur sit prima propositio.
+            <lb ed="#S" n="51"/>Sumendo vnionem pro actu quo fiebat
+            assum<lb ed="#S" n="52" break="no"/>ptio. scilicet pro vnitare. eadem in instanti
+            incarnati<lb ed="#S" n="53" break="no"/>onis fuit vnio ipsius animae et carnis cum deitate.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>patet. quia eadem assumptione assumpsit deus
+            to<lb ed="#S" n="55" break="no"/>tam humanitatem et ista assumptio fuit haec
+            <lb ed="#S" n="56"/>vnitio. igitur consequentia nota est. et antecedens patet. quia haec
+            <lb ed="#S" n="57"/>assumptio siue vnitio passiua fuit vel ipsa
+            <lb ed="#S" n="58"/>anima cuius assumptione simul assumpta est
+            ca<lb ed="#S" n="59" break="no"/>ro. vel fuit tota humanitas quae etiam erat vna.
+            <lb ed="#S" n="60"/>quia anima et caro fecerunt vnam humanitatem. et vt
+            <lb ed="#S" n="61"/>vnum assumpta sunt non vt distincta.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e894">
+            ¶
+            Se<lb ed="#S" n="62" break="no"/>cunda propositio. capiendo vnionem pro vnione
+            <lb ed="#S" n="63"/>actiua hanc vnionem faciente et non secundum se
+            termi<lb ed="#S" n="64" break="no"/>nante: adhuc fuit vna vnio actiua. patet. quia
+            <lb ed="#S" n="65"/>tota trinitas hanc fecit: et non terminauit: cum
+            <lb ed="#S" n="66"/>vnio siue assumptio non sit terminata ad
+            tri<lb ed="#S" n="67" break="no"/>nitatem sed ad personam filii.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e911">
+            ¶ Tertia propositio.
+            <lb ed="#S" n="68"/>Etiam eadem vnio est et fuit actiua
+            assumpti<lb ed="#S" n="69" break="no"/>onis animae et carnis et terminans eam. patet. quia haec
+            <lb ed="#S" n="70"/>fuit persona filii quae hanc vnionem fecit et
+            termina<lb ed="#S" n="71" break="no"/>uit. quia ad personam filii terminata est vt dictum est
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e922">
+            <lb ed="#S" n="72"/>¶ Quarta propositio. etiam in incarnatione fuit
+            <lb ed="#S" n="73"/>eadem vnio passiua carnis et animae. patet. quia haec
+            <lb ed="#S" n="74"/>fuit humanitas quae assumebatur quae fuit vna:
+            <lb ed="#S" n="75"/>vt dictum est in quaestione. iii. conclusione. v. secundae
+            par<lb ed="#S" n="76" break="no"/>tis secundi articuli.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e935">
+            ¶ Quinta propositio. Haec
+            <lb ed="#S" n="77"/>vnio passiua quamuis solum erat vna vnio: tamen
+            <lb ed="#S" n="78"/>aequiualenter erat duae vniones. patet. quia illa
+            <lb ed="#S" n="79"/>vnio quamuis vna in se: aequiualenter est duae: quae duae
+            <lb ed="#S" n="80"/>res essentialiter et <sic>speciae</sic> diuersae eidem tertio
+            <lb ed="#S" n="81"/>vniuntur. sed ita fuit de ista. ergo etc. consequentia tenet et
+            <lb ed="#S" n="82"/>maior nota est ex quid nominis. Sed minor patet.
+            <lb ed="#S" n="83"/>quia ea vnione passiua tam anima quam caro quae specie
+            <lb ed="#S" n="84"/>distincta sunt verbo dei vniebantur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e957">
+            ¶ Dicetur
+            for<lb ed="#S" n="85" break="no"/>te. quomodo anima et caro erant vna vnio passiua?
+            <lb ed="#S" n="86"/>Respondetur. quia ipsa erant vnum. scilicet vna
+            humani<lb ed="#S" n="87" break="no"/>tas vni et eidem vnita per assumptionem. scilicet
+            fi<lb ed="#S" n="88" break="no"/>lio dei cui non vniebantur per aliquod accidens
+            super<lb ed="#S" n="89" break="no"/>additum: vt in dicta quaestione probatum fuit sed
+            <lb ed="#S" n="90"/>per seipsa. Fuit enim earum vnio passiua cum verbo
+            <lb ed="#S" n="91"/>earum essentia.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e975">
+            ¶ Sexta propositio. Illa vnio
+            <lb ed="#S" n="92"/>passiua fuit etiam in potentia duae distinctae
+            <lb ed="#S" n="93"/>vniones non facientes aliquam vnionem tertiam
+            <lb ed="#S" n="94"/>vnam. probatur. quia non minus erant distinctae
+            vnio<lb ed="#S" n="95" break="no"/>nes quam distinctae res: quae non facientes vnum:
+            po<lb ed="#S" n="96" break="no"/>terant remanere vnitae. sed haec vnio erat in
+            po<lb ed="#S" n="97" break="no"/>tentia distinctae res: quae seorsum non facientes vnum
+            <lb ed="#S" n="98"/>manserunt vnitae. igitur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e993">
+            ¶ Patet maior ex eo quod
+            <lb ed="#S" n="99"/>in dicta quaestione probatum fuit. quod illa vnio non
+            <lb ed="#S" n="100"/>est aliquid distinctum a rebus vnitis. et ergo recte sicut
+            <lb ed="#S" n="101"/>erat in potentia distinctae res vnitae eidem et non
+            <lb ed="#S" n="102"/>facientes vnum sic erat distinctae vniones.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1005">
+            ¶ Et
+            <lb ed="#S" n="103"/>minor patet. quia illa vnio fuit illa humanitas:
+            <lb ed="#S" n="104"/>quae in triduo remansit distinctae res vnitae non
+            <lb ed="#S" n="105"/>facientes vnum. quia in triduo anima cum carne christi non
+            <lb ed="#S" n="106"/>faciebat vnum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1016">
+            ¶ Ultima conclusio. Sicut semper
+            <pb ed="#S" n="440-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ante mortem et post resurrectionem anima et caro
+            <lb ed="#S" n="2"/>vna vnione passiua diuinitati vnita
+            fuo<lb ed="#S" n="3" break="no"/>erunt: sic in triduo sine tempore medio duabus
+            vni<lb ed="#S" n="4" break="no"/>onibus passiuis non facientibus tunc vnum: vnita
+            <lb ed="#S" n="5"/>ei manserunt.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1034">
+            ¶ Prima pars quod ante mortem: patet
+            <lb ed="#S" n="6"/>per conclusionem quartam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1039">
+            ¶ Sed quod post resurrectionem
+            <lb ed="#S" n="7"/>patet. quia non minus erat christus post: quam ante mortem
+            <lb ed="#S" n="8"/>nec minus faciebat anima cum carne vnum per suam
+            <lb ed="#S" n="9"/>essentiam diuinitati vnitum post: quam ante. ergo post
+            <lb ed="#S" n="10"/>debebat dici eadem vnione quae ante.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1050">
+            ¶ Sed
+            ter<lb ed="#S" n="11" break="no"/>tia pars patet per primam rationem post oppositum et eius
+            <lb ed="#S" n="12"/>confirmationem factas in mouendo dubium
+            man<lb ed="#S" n="13" break="no"/>sit etiam tam caro quam etiam anima vnita verbo: et non
+            <lb ed="#S" n="14"/>vna vnione: eo quod vnio carnis tunc non potest
+            <lb ed="#S" n="15"/>dici fuisse anima quae distabat a carne. nec vnie
+            <lb ed="#S" n="16"/>batur carni: eo quod caro in absentia animae
+            fu<lb ed="#S" n="17" break="no"/>it mortua sed illa vnio fuit ipsamet caro.
+            Eo<lb ed="#S" n="18" break="no"/>dem modo vnio animae cum deitate fuit ipsamet anima
+            <lb ed="#S" n="19"/>tunc non faciens eandem vnionem cum carne sicut nec
+            <lb ed="#S" n="20"/>faciebat vnum cum eadem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1074">
+            ¶ Per hoc respondetur ad
+            <lb ed="#S" n="21"/>motiua: quae probant quod vna vnione fuerunt
+            vni<lb ed="#S" n="22" break="no"/>ta.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1082">
+            ¶ Ad primum de vnione filii dei illud
+            argu<lb ed="#S" n="23" break="no"/>it de vnione filii actiua terminatiua: et
+            pro<lb ed="#S" n="24" break="no"/>sertia conclusione vera iam posita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1089">
+            ¶ Ad secundum
+            <lb ed="#S" n="25"/>quod ad vnionem passiuam esse vnam non sufficit
+            <lb ed="#S" n="26"/>vnitas termini cum quo vniuntur. nam albedo et
+            <lb ed="#S" n="27"/>dulcedo vniuntur eidem: puta lacti: et tamen notum
+            <lb ed="#S" n="28"/>est quod distinctis vnionibus. potest enim vna
+            mane<lb ed="#S" n="29" break="no"/>re: alia penitus non existente: vt si lac fiat aceto
+            <lb ed="#S" n="30"/>sum dulcedine ablata et albedine
+            remanen<lb ed="#S" n="31" break="no"/>te. ita etiam licet eidem termino personali. scilicet filio
+            <lb ed="#S" n="32"/>dei ambae partes humanitatis christi vniebantur. tamen
+            <lb ed="#S" n="33"/>quia non faciebant vnum: et potuit vna earum
+            ma<lb ed="#S" n="34" break="no"/>nere sine alia: distinctae erant vniones
+            passi<lb ed="#S" n="35" break="no"/>ue sicut etiam albedinum distinctarum similitudines
+            <lb ed="#S" n="36"/>quibus similes sunt tertiae albedini: distinctae sunt
+            <lb ed="#S" n="37"/>similitudines: quamuis albedo cui similantur vna
+            <lb ed="#S" n="38"/>sit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1122">
+            ¶ Ad tertium. recre de assumptione passiua
+            <lb ed="#S" n="39"/>sicut de vnione quod in incarnatione vna assum
+            <lb ed="#S" n="40"/>partione passiua anima et caro assumptae fuerunt
+            <lb ed="#S" n="41"/>quae assumptio post mortem facta est duae vniones
+            <lb ed="#S" n="42"/>non facientes vnam: erat enim in potentia duae: sicut
+            <lb ed="#S" n="43"/>vnio prima quae fuit vna facta est per mortem duae.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1135">
+            <lb ed="#S" n="44"/>¶ Ad rationes quae probant quod fuerunt duae vniones
+            <lb ed="#S" n="45"/>Prima arguit cum sua confirmatione pro vltima
+            <lb ed="#S" n="46"/>conclusione.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1144">
+            ¶ Ad secundam quae videtur arguere contra
+            <lb ed="#S" n="47"/>quartam conclusionem quae dicebatur quod in incarnati
+            <lb ed="#S" n="48"/>one fuit vna vnio passiua quando dicitur sic. Inter
+            <lb ed="#S" n="49"/>quaecumque est ordo: illa sunt plra. potest concedi. et
+            si<lb ed="#S" n="50" break="no"/>militer potest concedi conclusio quod in incarnatione anima
+            <lb ed="#S" n="51"/>et caro fuerunt plura facientia vnum. quia fuerunt
+            <lb ed="#S" n="52"/>plures partes essentiales humanitatis christi:
+            faci<lb ed="#S" n="53" break="no"/>entes vnam numanitatem
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1162">
+            ¶ Et eodem modo potest
+            con<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>cedi quod fuerunt plures vniones partiales
+            fa<lb ed="#S" n="55" break="no"/>cientes vnam vnionem totalem vnius humanitatis
+            <lb ed="#S" n="56"/>filii dei. nec est inconueniens quod vna vnio tota
+            <lb ed="#S" n="57"/>lis sit plures vniones: vt forma extensa in
+            <lb ed="#S" n="58"/>materia est sua vnio totalis cum eadem
+            mate<lb ed="#S" n="59" break="no"/>ria: est tamen plures vniones partiales sicut est
+            plu<lb ed="#S" n="60" break="no"/>res partes vnitae.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1182">
+            ¶ Sed loquendo de pluribus
+            <lb ed="#S" n="61"/>non facientibus vnum. maior est falsa. quia inter
+            me<lb ed="#S" n="62" break="no"/>dietates vieltertias continui est ordo. quae tamen non
+            <lb ed="#S" n="63"/>sunt sic plura quod non faciant vnum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1191">
+            ¶ Ad tertiam
+            <lb ed="#S" n="64"/>quae posset fieri contra eandem cum dicitur. quod non
+            mi<lb ed="#S" n="65" break="no"/>nus deitas diuersis vnionibus vnitur animae quam
+            <lb ed="#S" n="66"/>anima carni et diuinitati. Dicitur primo quod non est
+            <lb ed="#S" n="67"/>simile. quia caro et anima faciunt vnam humanitatem
+            <lb ed="#S" n="68"/>Et ergo alio modo vnitur carni quam verbum carni vel
+            eti<lb ed="#S" n="69" break="no"/>am sibi: cum verbum nec cum carne nec cum anima
+            <lb ed="#S" n="70"/>faciat vnum. vnde apud intellectum ibi non est
+            <lb ed="#S" n="71"/>nisi vnus modus vnionis scilicet hypostaticae. sed
+            <lb ed="#S" n="72"/>animae ad carnem est vnio informatiua. et ad dei
+            <lb ed="#S" n="73"/>tatem est vnio hypostatica quae apud intellectum
+            <lb ed="#S" n="74"/>sunt duo modi vnionum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1217">
+            ¶ Et ideo secundum hunc
+            <lb ed="#S" n="75"/>modum dicendi negetur maior. Ad probationem eius
+            <lb ed="#S" n="76"/>dicitur. quod non oportet quod quia plus distat deitas a
+            car<lb ed="#S" n="77" break="no"/>ne quam anima: quod propter hoc caro nequeat sibi
+            vni<lb ed="#S" n="78" break="no"/>ri eadem vnione qua anima. hoc enim est propter
+            pro<lb ed="#S" n="79" break="no"/>pinquitatem quam habet anima cum carne. propter
+            <lb ed="#S" n="80"/>quam facit cum ea vnam totalem vnionem passiuam
+            <lb ed="#S" n="81"/>qua coniungitur deitati. Et ideo quamuis deitas sum
+            <lb ed="#S" n="82"/>me spiritualis sit: potest tamen vtrique eadem vnione
+            <lb ed="#S" n="83"/>passiua vniri: sicut ipsa duo faciunt vnam
+            <lb ed="#S" n="84"/>vnionem passiuam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1241">
+            ¶ Secus in modo vnionis
+            <lb ed="#S" n="85"/>animae cum vtroque. nam cum ipsa non possit componere
+            <lb ed="#S" n="86"/>cum deitate: necessario est alius modus suae
+            vni<lb ed="#S" n="87" break="no"/>onis cum deitate quam ipsius cum carne: saltem apud
+            <lb ed="#S" n="88"/>intellectum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1252">
+            ¶ Secundo dicitur. quod ratio fundatur in falso
+            <lb ed="#S" n="89"/>fundamento. scilicet quod iuxta maiorem distinctionem
+            <lb ed="#S" n="90"/>vnitorum sumitur maior distinctio in modis
+            vni<lb ed="#S" n="91" break="no"/>onum. quod non est verum. quia maior est distinctio
+            <lb ed="#S" n="92"/>scientiae ab anima quam duarum animarum inter se. et tamen
+            <lb ed="#S" n="93"/>scientiam vnitur animae formaliter et non vna anima
+            <lb ed="#S" n="94"/>alteri animae: cum actui substantiali repugnat
+            re<lb ed="#S" n="95" break="no"/>cipere alium actum substantialem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1270">
+            ¶ Tertio dicitur.
+            <lb ed="#S" n="96"/>quod iuxta opinionem quam sequor. videlicet
+            po<lb ed="#S" n="97" break="no"/>nentem quod in creaturis relationes sunt res
+            abso<lb ed="#S" n="98" break="no"/>lutae. tunc vnio animae ad deitatem passiua: est
+            <lb ed="#S" n="99"/>vnio animae ad carnem. quia expositorie sequitur.
+            <lb ed="#S" n="100"/>haec anima est vnio passiua ad deitatem. et eadem
+            <lb ed="#S" n="101"/>est vnio informatiua carnis. ergo vnio
+            passi<lb ed="#S" n="102" break="no"/>ua ad deitatem est vnio informatiua carnis
+            <lb ed="#S" n="103"/>anima tamen carni alio modo vnita est. quia
+            deitati<lb ed="#S" n="104" break="no"/>hypostatice et carni informatiue. licet reali
+            <lb ed="#S" n="105"/>ter vnio quae est sua essentia: sit vnio ad vtrum
+            <lb ed="#S" n="106"/>que: sicut in naturalibus caliditas alio modo
+            <pb ed="#S" n="440-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>agit. quia fortiter et acure. et alio modo resistit quia
+            de<lb ed="#S" n="2" break="no"/>biliter etremisse tamen eadem est resistentia vel virtus resisti
+            <lb ed="#S" n="3"/>tiua quae est actiuitas eius siue virtus actiua: vt ex
+            <lb ed="#S" n="4"/>naturalibus est manifestum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1310">
+            ¶ Sed est dubium secundum
+            <lb ed="#S" n="5"/>Utrrum caro inaiata deitati vuita fuerit aliqua
+            <lb ed="#S" n="6"/>forma substantiali informata. De hoc dubio
+            <lb ed="#S" n="7"/>videtur mihi quod doctores partim concordant et
+            <lb ed="#S" n="8"/>partim diuersificantur. Concordant enim i hoc quod
+            <lb ed="#S" n="9"/>non habuit nouam formam substantialem quam
+            <lb ed="#S" n="10"/>non habuerit in viuo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1326">
+            ¶ Discordant. quia quidam
+            <lb ed="#S" n="11"/>dicunt quod habuit formam corporeitatis. quae etiam
+            <lb ed="#S" n="12"/>fuit in christo viuo distincta contra animam
+            intel<lb ed="#S" n="13" break="no"/>lectiuam. Et hanc sequitur dominus abbas magister
+            Ia<lb ed="#S" n="14" break="no"/>cobus de Erberbaco quaestione sui tertii libri.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1337">
+            <lb ed="#S" n="15"/>¶ Alii dicunt quod non habuit aliquam formam
+            sub<lb ed="#S" n="16" break="no"/>stantialem: sed stabat materia cum suis
+            disposi<lb ed="#S" n="17" break="no"/>tionibus organicis per triduum illud sine forma
+            <lb ed="#S" n="18"/>substantiali. Et hanc sequitur Thomas de
+            Ar<lb ed="#S" n="19" break="no"/>gentina.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1350">
+            ¶ Pro cuius dubii aliquali declaratione
+            <lb ed="#S" n="20"/>videntur mihi hae propositiones esse probabiles.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1355">
+            <lb ed="#S" n="21"/>¶ Prima. Materia prima quae fuit corpus christi
+            <lb ed="#S" n="22"/>siue etiam caro christi morientis in cruce: non recae
+            <lb ed="#S" n="23"/>pit nouam formam substantialem quamuis hoc
+            demon<lb ed="#S" n="24" break="no"/>stratiue nequeat inferri.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1366">
+            ¶ Probatur prima
+            <lb ed="#S" n="25"/>pars. quia cum illa materia ipsum corpus: siue caro
+            <lb ed="#S" n="26"/>mortua manserit vnita deitati: si nouam
+            for<lb ed="#S" n="27" break="no"/>mam substantialem recaepisset: illa videtur fuisse
+            <lb ed="#S" n="28"/>assumpta. probatio consequentiae. quia quod suppositat
+            <lb ed="#S" n="29"/>materiam: etiam suppositat formam illi materiae
+            <lb ed="#S" n="30"/>inherentem: cum illa nequeat suppositum facerem
+            <lb ed="#S" n="31"/>per se subsistens sine materia.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1385">
+            ¶ Secundo fortius.
+            <lb ed="#S" n="32"/>quia vel verbum suppositasset illam formam nouam
+            <lb ed="#S" n="33"/>suae carnis mortuae vel non. Si dicitur quod sic.
+            habe<lb ed="#S" n="34" break="no"/>tur propositum: quod illam forma fuisset assumpta
+            <lb ed="#S" n="35"/>a verbo hypostatice.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1396">
+            ¶ Si dicitur quod non: tunc illa
+            <lb ed="#S" n="36"/>forma cum carne mortua dedisset esse
+            suppo<lb ed="#S" n="37" break="no"/>situm. quia omnis forma substantialis in materia: non
+            <lb ed="#S" n="38"/>suppositata supposito alieno dat esse
+            sup<lb ed="#S" n="39" break="no"/>positi. Et sic in eo quod sepeliebatur fuissent duo
+            <lb ed="#S" n="40"/>supposita. scilicet suppositum filii dei: et suppositum
+            <lb ed="#S" n="41"/>quod dedisset illa forma noua. quod valde
+            ma<lb ed="#S" n="42" break="no"/>le videtur sonare.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1414">
+            ¶ Et aggrauando consequentes
+            vide<lb ed="#S" n="43" break="no"/>tur manifeste sequi. quod demonstrando id quod de
+            <lb ed="#S" n="44"/>cruce deponebatur: et post in sepulchro
+            repoue<lb ed="#S" n="45" break="no"/>batur: non fuisset filius dei. patet consequentia. quia illud
+            fu<lb ed="#S" n="46" break="no"/>isset duo supposita. modo nunquam filius dei est duo
+            <lb ed="#S" n="47"/>supposita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1427">
+            ¶ Sed falsitas consequentis quod noua
+            for<lb ed="#S" n="48" break="no"/>ma non fuit assumpta. patet. quia cum fuerit
+            in<lb ed="#S" n="49" break="no"/>compossibilis in materia cum anima intellectiua
+            <lb ed="#S" n="50"/>illa redeunte: ipsa fuisset dimissa. et sic sine
+            cul<lb ed="#S" n="51" break="no"/>pa sua fuisset punita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1438">
+            ¶ Iem tunc christus aliquid
+            <lb ed="#S" n="52"/>dimisisset quod assumpsisset. cuius contrarium
+            te<lb ed="#S" n="53" break="no"/>stantur auctores adductae ad conclusionem responsalem et
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>communiter doctores sancti. et patet consequentia. quia hane
+            for<lb ed="#S" n="55" break="no"/>mam dimisisset quam in triduo assumpsisset.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1451">
+            <lb ed="#S" n="56"/>¶ Sed secunda pars. quod hoc non poterit
+            demonstra<lb ed="#S" n="57" break="no"/>ri: apparet. quia qui vellet proteruire diceret quod
+            con<lb ed="#S" n="58" break="no"/>sequens illatum esset verum. puta quod cum filius dei
+            de<lb ed="#S" n="59" break="no"/>ponebatur de cruce et sepeliebatur: simul
+            sepelie<lb ed="#S" n="60" break="no"/>batur et deponebatur quoddam aliud suppositum
+            <lb ed="#S" n="61"/>genitum ex solutione proportionis vitae. sicut in
+            <lb ed="#S" n="62"/>morte aliorum hominum et corrumpendum in
+            resurre<lb ed="#S" n="63" break="no"/>ctione: redeunte complexione vitali sibi
+            incon<lb ed="#S" n="64" break="no"/>possibili.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1474">
+            ¶ Secundo concedent quod illud totum quod
+            <lb ed="#S" n="65"/>fuit positum in sepulcro non fuit filius dei: sed
+            fi<lb ed="#S" n="66" break="no"/>lius dei et illud aliud suppositum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1481">
+            ¶ Tertio.
+            <lb ed="#S" n="67"/>quod materia siue caro mortua mansisset vnita
+            <lb ed="#S" n="68"/>et tamen forma cadaueris informans eam non
+            fu<lb ed="#S" n="69" break="no"/>isset assumpta.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1490">
+            ¶ Quarto. tamen saluaret
+            arti<lb ed="#S" n="70" break="no"/>culos mortis et sepulturae et alios annexos. quia
+            <lb ed="#S" n="71"/>diceret quod christus siue filius dei fuerit vere
+            mor<lb ed="#S" n="72" break="no"/>tuus et sepultus eo quod caro sibi vnita mortua
+            <lb ed="#S" n="73"/>fuerit et sepulta.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1501">
+            ¶ Sed hanc nouitatem sequi non
+            <lb ed="#S" n="74"/>consulo neque auderem sequi. et si auderem: non vellem
+            <lb ed="#S" n="75"/>quia sancti videntur velle quod hoc quod deponebatur
+            <lb ed="#S" n="76"/>de cruce quo ad id quod ibi erat suppositum fuit
+            <lb ed="#S" n="77"/>filius dei et nullum aliud suppositum. Similiter
+            <lb ed="#S" n="78"/>quod illud quod sepeliebatur fuit filius dei et non
+            ali<lb ed="#S" n="79" break="no"/>ud suppositum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1517">
+            ¶ Unde opinionem hanc securius
+            <lb ed="#S" n="80"/>puto esse tacendam: nec video aliquem qui eam
+            <lb ed="#S" n="81"/>posuerit doctorem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1524">
+            ¶ Secunda conduesio. Non videtur
+            <lb ed="#S" n="82"/>quod in corpore hominis sit forma corporeitatis
+            sub<lb ed="#S" n="83" break="no"/>stantialis: distincta contra animam eius intellectiuam
+            <lb ed="#S" n="84"/>quae maneat homine mortuo. probatur sic. quia sequeretur
+            <lb ed="#S" n="85"/>quod subiectum infusionis animae humanae esset ens in
+            <lb ed="#S" n="86"/>actu specifico substantiali specialissimo. falsi
+            <lb ed="#S" n="87"/>tas consequentis patet. quia commentator in de substantia orbis.
+            <lb ed="#S" n="88"/>et philosophus. vii. metaphisicae dicunt. quod actui
+            sub<lb ed="#S" n="89" break="no"/>stantiali repugnat recipere alium actum substantialem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1545">
+            <lb ed="#S" n="90"/>¶ Et si commentator et philosophus nunquam dixissent: ad
+            <lb ed="#S" n="91"/>hoc videtur ratio demonstratiua. quia si posset actus
+            <lb ed="#S" n="92"/>recipere: possibile esset idem indiuiduum esse
+            dua<lb ed="#S" n="93" break="no"/>rum specierum specialissimarum in praedicamento subae
+            <lb ed="#S" n="94"/>modo illud consequens est manifeste falsum. vt idem
+            <lb ed="#S" n="95"/>non est equus et bos: cum substantialis differentia
+            speci<lb ed="#S" n="96" break="no"/>fica praesupponat numeralem Probatio consequentiae
+            <lb ed="#S" n="97"/>quia quilibet actus specialissimus in genere sbae det
+            <lb ed="#S" n="98"/>esse specificum sibi correspondens. ergo vt vbicumque
+            <lb ed="#S" n="99"/>in composito est forma bouis: ibi est
+            indiuidu<lb ed="#S" n="100" break="no"/>um bouinum. da ergo quod simul sit forma lapidis
+            <lb ed="#S" n="101"/>illa dabit esse lapidis. erit ergo hoc
+            indiuidu<lb ed="#S" n="102" break="no"/>um in quo simul sunt homo et lapis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1576">
+            ¶ Probatio
+            <lb ed="#S" n="103"/>tamen primeconsequentiae. quia illa forma corporeitatis aam
+            <lb ed="#S" n="104"/>maneret homine mortuo: dat certum esse
+            specifi<lb ed="#S" n="105" break="no"/>cum in praedicamento substantiae: cum vtique illud
+            compo<lb ed="#S" n="106" break="no"/>situm sit hoc aliquid et alicuius speciei specialissime
+            <pb ed="#S" n="441-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>substantialis quod maneret homine mortuo Si
+            <lb ed="#S" n="2"/>ergo illa fuit in viuo homine: dedit illud esse
+            spe<lb ed="#S" n="3" break="no"/>cificum quod homine mortuo dat ei quod remanet:
+            <lb ed="#S" n="4"/>vel habens formam natam dare esse specialissimum
+            <lb ed="#S" n="5"/>in genere substantiae non habebit illud esse
+            specifi<lb ed="#S" n="6" break="no"/>cum: quod est inimaginabile. Si ergo cum hoc in
+            il<lb ed="#S" n="7" break="no"/>lo indiuiduo viuo est anima intellectiua: simul
+            <lb ed="#S" n="8"/>erit speciei humanae: et speciei cuius est cadauer
+            mor<lb ed="#S" n="9" break="no"/>tuum: et sic duarum specierum. quod erat probandum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1611">
+            ¶
+            Se<lb ed="#S" n="10" break="no"/>cundo sic arguitur. quia vel esset eadem complexio
+            <lb ed="#S" n="11"/>educens hanc formam quae est corporeitatis. et ea
+            <lb ed="#S" n="12"/>cum quae manet forma hominis? vel alia: nullo
+            mo<lb ed="#S" n="13" break="no"/>dorum. igitur patet maior dese. Probatur minor. quia
+            <lb ed="#S" n="14"/>si esset eadem complexio: tunc vna et eadem
+            gene<lb ed="#S" n="15" break="no"/>ratione generarentur et corrumperentur. quod falsum
+            <lb ed="#S" n="16"/>est. quia aduersarius dicit corporis formam
+            mane<lb ed="#S" n="17" break="no"/>re quando dissoluta est proportio sub quae potuit
+            ma<lb ed="#S" n="18" break="no"/>nere forma hominis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1633">
+            ¶ Et patet consequentia. quia si eadem
+            <lb ed="#S" n="19"/>complexio esset causa inesse vtriusque in subiecto
+            <lb ed="#S" n="20"/>ergo quando vna manere amplius non posset: propter
+            <lb ed="#S" n="21"/>corruptionem complexionis sibi conuenientis etiam
+            <lb ed="#S" n="22"/>alia non posset remanere. quia eadem est
+            comple<lb ed="#S" n="23" break="no"/>rio quae conseruat vtramque
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1646">
+            ¶ Si dicatur quod sit alia
+            <lb ed="#S" n="24"/>et alia pro vtraque: et ambae sunt complexiones
+            spe<lb ed="#S" n="25" break="no"/>cialissimae quae sunt sicut numeri: cum forma
+            cor<lb ed="#S" n="26" break="no"/>poris cum sua complexione dat esse
+            specialissi<lb ed="#S" n="27" break="no"/>mum in specie cadaueris humani. et alia scilicet anima
+            <lb ed="#S" n="28"/>intellectiua cum sua complexione dat esse hominis
+            <lb ed="#S" n="29"/>quomodo posunt istae simul manere. scilicet complexiones
+            <sic>vl<lb ed="#S" n="30" break="no"/>timatae</sic> et specialissimae determinantes ad
+            di<lb ed="#S" n="31" break="no"/>uersas species?
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1669">
+            ¶ Et confirmatur sic. quia vtique sicut
+            con<lb ed="#S" n="32" break="no"/>plexio maneret: complexione conueniente ad
+            <lb ed="#S" n="33"/>moram animae intellectiuae dissoluta: ita
+            praecede<lb ed="#S" n="34" break="no"/>ret etiam complexionem conuenientem pro anima
+            intelle<lb ed="#S" n="35" break="no"/>ctiua infundenda. Quo stante signetur
+            indiui<lb ed="#S" n="36" break="no"/>duum praecedens: quod facit forma corporeitatis. et
+            <lb ed="#S" n="37"/>sit de specie specialissima a. per formam be scilicet
+            corpo<lb ed="#S" n="38" break="no"/>reitatis. et sit indiuiduum c. Cunc adueniente
+            <lb ed="#S" n="39"/>forma hominis ipsi c. adhuc maneret forma b
+            <lb ed="#S" n="40"/>Quaero itaque vtrum postquam aduenerit forma
+            <lb ed="#S" n="41"/>hominis adhuc sit de specie a. illud indiuiduum
+            <lb ed="#S" n="42"/>c. Et si sic: et est cum hoc de specie hominis: sequitur quod
+            <lb ed="#S" n="43"/>illud c. indiuiduum est differens specie a seipso
+            <lb ed="#S" n="44"/>Sic arguendo. omne a. differt specie ab homine
+            <lb ed="#S" n="45"/>hoc indiuiduum c. est a. sicut ante per formam b.
+            <lb ed="#S" n="46"/>scilicet ergo hocc. differt specie ab homine. Et est homo.
+            <lb ed="#S" n="47"/>quia etiam habet formam hominis. ergo differt specie a
+            se<lb ed="#S" n="48" break="no"/>ipso. patet maior. quia a. species specialissima: in quae
+            <lb ed="#S" n="49"/>est c. per corporeitatis formam b. differt a specie
+            <lb ed="#S" n="50"/>hominis specialissima sicut bos a cane. Et
+            mi<lb ed="#S" n="51" break="no"/>nor patet per aduersarium. Si dicitur quod c. non
+            mane<lb ed="#S" n="52" break="no"/>at de specie a. et tamen b. forma manet. ergo
+            mane<lb ed="#S" n="53" break="no"/>bit forma substantialis nata dare esse specialissi
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>mum. et non amplius dat esse speciale. quod est
+            im<lb ed="#S" n="55" break="no"/>possibile. Actus enim substantialis manens in
+            sub<lb ed="#S" n="56" break="no"/>iecto: semper componitur cum subiecto.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1729">
+            ¶ Ad istas
+            ratio<lb ed="#S" n="57" break="no"/>nes respondebit fautor opinionis aduersae: credem
+            <lb ed="#S" n="58"/>dose subtiliter expedire quod ista forma
+            corpore<lb ed="#S" n="59" break="no"/>itatis sit forma disponens ad recaeptionem animae
+            <lb ed="#S" n="60"/>intellectiuae: quae in subiecto in pura potentia
+            <lb ed="#S" n="61"/>non sit nata recipi. et sic non sit inconueniens: quod
+            <lb ed="#S" n="62"/>plures formae substantiales simul sint. non enim
+            <lb ed="#S" n="63"/>denominabitur a forma corporeitatis sed a
+            for<lb ed="#S" n="64" break="no"/>ma hominis quae est forma vltimata. Alia enim cum
+            <lb ed="#S" n="65"/>materia habet se per modum potentiae respectu
+            <lb ed="#S" n="66"/>eius. et sic manebit c. sed non dicetur indiuiduum
+            <lb ed="#S" n="67"/>de specie a. sed de specie hominis quam dat forma
+            <lb ed="#S" n="68"/>hominis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1758">
+            ¶ Sed salua reuerentia: ista solutio
+            ni<lb ed="#S" n="69" break="no"/>hil valet quia haec locum haberet si forma
+            cor<lb ed="#S" n="70" break="no"/>poreitatis esset generalis et indifferens ad
+            quan<lb ed="#S" n="71" break="no"/>libet formam specialissimam praedicamenti subsaniae
+            se<lb ed="#S" n="72" break="no"/>cum recipiendam: sic quod sine alia forma
+            deter<lb ed="#S" n="73" break="no"/>minante ad speciem: non possit constituere
+            indiui<lb ed="#S" n="74" break="no"/>duum praedicamenti subsntiae sicut ponunt hi qui ponunt
+            <lb ed="#S" n="75"/>formas subordinatas secundum subordinationem
+            <lb ed="#S" n="76"/>praedicamentorum quidditatiuorum. modo sic non est de
+            <lb ed="#S" n="77"/>ista. quia ista sine alia forma homine moriente
+            <lb ed="#S" n="78"/>dat esse specialissimum in genere substantiae. et cum hoc
+            <lb ed="#S" n="79"/>mixti: non elementi. modo quod talis forma non det
+            <lb ed="#S" n="80"/>esse indiuiduale quicquid sibi adueniat: est contra
+            <lb ed="#S" n="81"/>eius naturam. sicut impossibile est formam ignis
+            <lb ed="#S" n="82"/>manere in subiecto et non dare esse ignis. et ita
+            <lb ed="#S" n="83"/>rationes omnes manent in vigore. quia plures
+            for<lb ed="#S" n="84" break="no"/>mae <sic>vltimatae</sic> in genere substantiae non elementares
+            <lb ed="#S" n="85"/>non compatiuntur se ob causas praedictas. quia
+            indi<lb ed="#S" n="86" break="no"/>uiduum habens ambas esset duarum specierum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1802">
+            <lb ed="#S" n="87"/>¶ Secundo aliquis simplicius dicet. quod verum est: quod
+            <lb ed="#S" n="88"/>hae duae formae corporeitatis scilicet et anima
+            intelle<lb ed="#S" n="89" break="no"/>ctiua manent simul: sed faciunt duo
+            indiui<lb ed="#S" n="90" break="no"/>dua.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1813">
+            ¶ Sed istud est deridendum. quia tunc id quod
+            <lb ed="#S" n="91"/>vocamus hominem: non esset homo sed duo
+            indiui<lb ed="#S" n="92" break="no"/>dua. sclcet homo et vnum corpus nominatum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1820">
+            ¶ Tertio. quia
+            <lb ed="#S" n="93"/>exquo forma praecedit corporeitatem: et sua
+            comple<lb ed="#S" n="94" break="no"/>xio complexionem hominis in subiecto vel in dispositi
+            <lb ed="#S" n="95"/>one ad recaeptionem hominis. haec complexio
+            mu<lb ed="#S" n="96" break="no"/>tatur vel non? Si dicis quod non.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1831">
+            ¶ Contra. Altera
+            <lb ed="#S" n="97"/>tio in qualitatibus primis et secundis consequentibus est cum
+            <lb ed="#S" n="98"/>abiectione contrarii. ergo cum introductio ad formam
+            <lb ed="#S" n="99"/>hominis sit per alterationem in qualitatibus praemis et
+            se<lb ed="#S" n="100" break="no"/>cundis. sequitur quod necessario cum haec inducitur:
+            con<lb ed="#S" n="101" break="no"/>plexio formae prioris mutatur et alteratur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1845">
+            ¶ Si
+            <lb ed="#S" n="102"/>ergo dicitur primum quod mutatur cum omnis mutatio remoue
+            <lb ed="#S" n="103"/>at a natura: vt dicitur in. iiii. phisi. sequitur quod recte
+            <lb ed="#S" n="104"/>sicut fit dispositio ad formam hominis ita fit
+            di<lb ed="#S" n="105" break="no"/>spositio ad corruptionem formae corpore
+            ita<lb ed="#S" n="106" break="no"/>tio praecedentis. ego non manebit cum forma hominis
+            <pb ed="#S" n="441-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>adueniente. patet consequentia. quia sicut tuncem dispositio
+            <lb ed="#S" n="2"/>sufficiens pro receptione formae nouae: ita est
+            suf<lb ed="#S" n="3" break="no"/>ficiens pro corruptione prioris formae.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1869">
+            ¶ Quarto
+            <lb ed="#S" n="4"/>quia aliter cum homo generaretur: nulla substantia corrumpere
+            <lb ed="#S" n="5"/>tur. contra philosophum primo de generatione. Benera
+            <lb ed="#S" n="6"/>tio vnius est corruptio alterius. patet tamen consequentia. quia
+            <lb ed="#S" n="7"/>forma corporeitatis praecedens maneret cum
+            ho<lb ed="#S" n="8" break="no"/>minis anima adueniente.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1882">
+            ¶ Tertia conclusio.
+            Sal<lb ed="#S" n="9" break="no"/>uatore emittente spirim in cruce: non mansit in suo
+            <lb ed="#S" n="10"/>corpore forma substantialis corporeitatis: quae ante fuit
+            <lb ed="#S" n="11"/>cum sua anima benedicta in subiecto. patet per
+            conclu<lb ed="#S" n="12" break="no"/>sionem praecedentem. quia in corpore hominis non est aliqua
+            <lb ed="#S" n="13"/>talis forma corporeitatis distincta cum sua
+            <lb ed="#S" n="14"/>anima: vt probatum est.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1898">
+            ¶ Secundo. quia sic in christo
+            fuis<lb ed="#S" n="15" break="no"/>sent quattuor substia. scilicet diuina et tres assumpte:
+            pu<lb ed="#S" n="16" break="no"/>ta materia: forma corporeitatis et anima. modo
+            <lb ed="#S" n="17"/>consequens est contra doctores communiter dicentes: quod in
+            <lb ed="#S" n="18"/>christo non erant nisi tres substantiae in vno supposito:
+            si<lb ed="#S" n="19" break="no"/>ue vna persona. sicut econtrario in natura diuina
+            <lb ed="#S" n="20"/>vna simplicissima tres sunt personae siue tria
+            <lb ed="#S" n="21"/>supposita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1916">
+            ¶ Tertio. quia sic humanitas christi
+            fu<lb ed="#S" n="22" break="no"/>isset duo composita specialissime diuersa. scilicet
+            <lb ed="#S" n="23"/>compositum ex anima et corpore: et compositum ex
+            for<lb ed="#S" n="24" break="no"/>ma corporeitatis et materia: quod fuisset
+            specia<lb ed="#S" n="25" break="no"/>lissime vnum et diuersum a composito animato.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1927">
+            <lb ed="#S" n="26"/>¶ Quarto sic quia specialiter anima sensitiua in christo
+            <lb ed="#S" n="27"/>non fuit distincta ab anima intellectiua. ergo nec
+            <lb ed="#S" n="28"/>corporeitatis forma ab anima intellectiua.
+            proba<lb ed="#S" n="29" break="no"/>tur consequentia. quia magis videtur quod dispositio
+            ma<lb ed="#S" n="30" break="no"/>terna recta et organisata a spiritusancto in
+            assum<lb ed="#S" n="31" break="no"/>ptione sua: et in generatione aliorum hominum
+            ase<lb ed="#S" n="32" break="no"/>mine paterno: possit cum agentibus vniuersali
+            <lb ed="#S" n="33"/>bus in eductionem formae extensae sensitiuae. quia hoc
+            <lb ed="#S" n="34"/>potest semen bouis in generatione bouis et
+            singu<lb ed="#S" n="35" break="no"/>lorum brutorum perfectorum in sua <sic>speciae</sic> suum semen
+            <lb ed="#S" n="36"/>et ergo fortius videtur quod homo hoc possit. Si ergo homo illam
+            <lb ed="#S" n="37"/>seu talem formam non potest producere vel non
+            proo<lb ed="#S" n="38" break="no"/>tuit: diuina dispositione aliter hoc disponente:
+            mi<lb ed="#S" n="39" break="no"/>nus poterit educere formam corporeitatis
+            di<lb ed="#S" n="40" break="no"/>stinctam. quia vtique de illa minus videtur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1965">
+            ¶ Et
+            il<lb ed="#S" n="41" break="no"/>la forma corporeitati esset simplciter superflua.
+            <lb ed="#S" n="42"/>saluabuntur enim omnia per informationem animae
+            intelle<lb ed="#S" n="43" break="no"/>ctiuae. Antecedens probatur. quia si in christo fuisset anima
+            di<lb ed="#S" n="44" break="no"/>stincta contra intellectiuam animam creatam: illa
+            fu<lb ed="#S" n="45" break="no"/>isset educta artificio spiritus scienti. vel ergo in christo
+            fu<lb ed="#S" n="46" break="no"/>isset vere mortua sicut moritur in aliis hominibus
+            <lb ed="#S" n="47"/>et si sic: tunc christus aliquid dimisisset quod
+            assum<lb ed="#S" n="48" break="no"/>psisset contra conclusionem principalem et auctoritates
+            san<lb ed="#S" n="49" break="no"/>ctorum ad eam adductas: vel non fuisset vere
+            mor<lb ed="#S" n="50" break="no"/>tua. et si sic: christus non fuisset aeque vere mortuus
+            <lb ed="#S" n="51"/>sicut alii homines.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e1991">
+            ¶ Et patet consequentia. quia anima
+            sen<lb ed="#S" n="52" break="no"/>sitiua quae sic poneretur diuersa non minus quam
+            for<lb ed="#S" n="53" break="no"/>ma ipsa corporeitatis et in aliis hominibus
+            morienti<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>bus mori: in christo non fuisset mortua. consequens esi
+            <lb ed="#S" n="55"/>manifeste haereticum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2003">
+            ¶ Quarta conclusio videtur
+            <lb ed="#S" n="56"/>sequae. quod materia assumpta a christo: quae alio nomine
+            <lb ed="#S" n="57"/>vocatur corpus christi vel caro mortua christi: mansit
+            <lb ed="#S" n="58"/>per triduum sine forma substantiali. probatur ex praedictio
+            <lb ed="#S" n="59"/>quia si int ea mansisset forma subsntialis. vel
+            fuss<lb ed="#S" n="60" break="no"/>set forma corporeitatis quae ante fuit cum christi anima
+            in<lb ed="#S" n="61" break="no"/>tellectiua. et hoc non per conclusionen tertiam. vel
+            fuis<lb ed="#S" n="62" break="no"/>set forma cadaueris genita sicutgeneratur in
+            mor<lb ed="#S" n="63" break="no"/>te aliorum hominum quorum corpus non manet sine
+            for<lb ed="#S" n="64" break="no"/>ma. et hoc non per conclusionem primam istius dubii.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2025">
+            <lb ed="#S" n="65"/>¶ Nec est mirandum de hoc. quia in carne christi non fuit
+            <lb ed="#S" n="66"/>nisi vna forma substantialis. quae recedente non
+            decu<lb ed="#S" n="67" break="no"/>it vt deus vlli dispositioni quaelificatiuae coagere
+            <lb ed="#S" n="68"/>ad nouae formae productionem: eo quod non voluit
+            <lb ed="#S" n="69"/>nouam formam assumere. materia autem ab
+            ipso<lb ed="#S" n="70" break="no"/>assumpta mansit semper ei vnita.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2041">
+            ¶ Correlarie
+            se<lb ed="#S" n="71" break="no"/>quitur. quod caro mortua christi et aliorum hominum dece
+            <lb ed="#S" n="72"/>dentium caro mortua non fuerunt eiusdem rationis.
+            <lb ed="#S" n="73"/>patet. quia caro mortua latronum fuit caro
+            mor<lb ed="#S" n="74" break="no"/>tua: per nouam formam cadaueris genitam in
+            mate<lb ed="#S" n="75" break="no"/>ria carnis anima recedente: quia in talibus materia non
+            <lb ed="#S" n="76"/>manet nuda iuxta ordinem naturae. modo
+            caro<lb ed="#S" n="77" break="no"/>mortua christi non fuit nisi materia prima
+            orga<lb ed="#S" n="78" break="no"/>nisata et quaelificata dimensionibus et qualitatibus.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2061">
+            <lb ed="#S" n="79"/>¶ Forte dicetur. quod cum materia sit pura potentia
+            <lb ed="#S" n="80"/>implicat contradictionem quod sit nisi cum actu. ergo nuda non
+            <lb ed="#S" n="81"/>videtur posse manere.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2071">
+            ¶ Secundo. quia videtur quod in
+            <lb ed="#S" n="82"/>triduo deus esset causa imperfectionis materiae: ratione
+            <lb ed="#S" n="83"/>suae assumptionis. consequens falsum. quia deo auctore
+            ni<lb ed="#S" n="84" break="no"/>hil fit deterius: vt dicit b. ille Augustinus. q. iii. libro
+            <lb ed="#S" n="85"/>lxxxiii. quaestionum. patet consequentia. quia sic sua assumptio
+            <lb ed="#S" n="86"/>ne fuisset causa quod per illud triduum stetisset sine
+            for<lb ed="#S" n="87" break="no"/>ma quae eius est perfectio: vt habetur in. i. phisicorum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2087">
+            <lb ed="#S" n="88"/>¶ Tertio. quia ex illa materia adhuc erat
+            ali<lb ed="#S" n="89" break="no"/>quid generabile. ergo in eo fuit aliquid
+            corruptibi<lb ed="#S" n="90" break="no"/>le. ergo non fuit sine forma. vltima consequentia tenet.
+            <lb ed="#S" n="91"/>quia nihil proprie in materia est corruptibile: nisi
+            <lb ed="#S" n="92"/>forma. et prima tenet per philosophum. i. de. generatione
+            <lb ed="#S" n="93"/>quia generatio vnius est corruptio alterius. antecedens
+            <lb ed="#S" n="94"/>patet. quia videtur quod ex illo corpore si non fuisset
+            acce<lb ed="#S" n="95" break="no"/>lerata resurrectio: fuissent generati cincres
+            <lb ed="#S" n="96"/>sicut ex aliis corporibus mortuorum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2109">
+            ¶ Adhas
+            respon<lb ed="#S" n="97" break="no"/>detur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2114">
+            ¶ Ad primam quam doctores veteres vald
+            <lb ed="#S" n="98"/>ponderabant et credo quod ex inaduertentia meta
+            <lb ed="#S" n="99"/>phisicae. quia materia est actu existentiae vna substantia
+            <lb ed="#S" n="100"/>non minus quam forma substantialis. sed dicitur pura potentia
+            <lb ed="#S" n="101"/>in ordine ad formam. quia nullam earum taliter sibi de
+            <lb ed="#S" n="102"/>terminat: vt sine ea manere non possit naturaliter:
+            <lb ed="#S" n="103"/>Sed quia quamlibet formam generabilem indifferent
+            <lb ed="#S" n="104"/>potest recipere: ex hoc pura potentia dicta est
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2132">
+            ¶ Perhoc
+            <lb ed="#S" n="105"/>ad formam dicitur. quod pura potentia ad esse: non praet
+            <lb ed="#S" n="106"/>esse sine actu existentiae: sed pura potentia ad
+            for<pb ed="#S" n="442-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>mam bene potest produci et esse sine forma subali. er
+            <lb ed="#S" n="2"/>minus quam accidens sine subiecto. sicut est in sacramento
+            <lb ed="#S" n="3"/>altaris.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2148">
+            ¶ Ad secundam. quod siue materia sit sine
+            <lb ed="#S" n="4"/>forma siue cum forma essentialitereque perfecta
+            <lb ed="#S" n="5"/>est sicut anima hominis sine scientiis et cum scientiis: sed tamen
+            <lb ed="#S" n="6"/>per formam perficitur tamquam per perfectionem suae essentiae
+            <lb ed="#S" n="7"/>superadditam. ad quam tamen habet naturalem
+            tendenti<lb ed="#S" n="8" break="no"/>ampassiue. eo quod ille est ordo debitus vniuersi
+            <lb ed="#S" n="9"/>vt composita componantur ex forma et materia
+            in<lb ed="#S" n="10" break="no"/>uicem tendentiam habentibus naturalem: hanc
+            for<lb ed="#S" n="11" break="no"/>mam in triduo non habuisset: quamuis habuisset
+            <lb ed="#S" n="12"/>perfectionem accidentaliem maiorem scilicet quia in
+            supposi<lb ed="#S" n="13" break="no"/>to filii dei sustentabatur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2173">
+            ¶ Item quod infertur pro
+            incon<lb ed="#S" n="14" break="no"/>ueniente: non est inconueniens. Quod enim deus sit
+            casa<lb ed="#S" n="15" break="no"/>vt res sit minoris perfectionis accidentalis: siue vt
+            <lb ed="#S" n="16"/>totaliter uon sit: non est inconueniens. quia omnes
+            cre<lb ed="#S" n="17" break="no"/>ature obediunt ei. Et sic facit albedinem sine
+            sub<lb ed="#S" n="18" break="no"/>iecto. quamuis illi perfectio accidentalis sit esse in
+            sub<lb ed="#S" n="19" break="no"/>iecto.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2189">
+            ¶ Auctoritas Augsti. non loquitur de
+            deteri<lb ed="#S" n="20" break="no"/>oratione naturali sed vult quod deo auctore nihil
+            <lb ed="#S" n="21"/>fit deterius malo culpae. In hoc non intendit
+            nega<lb ed="#S" n="22" break="no"/>re quin deus ea corrumpat quae naturalit corrumpuntur.
+            <lb ed="#S" n="23"/>et imperfectiora accidentaliter reddit quae ex
+            tempoe<lb ed="#S" n="24" break="no"/>indisponuntur: sicut contingit in via
+            corrupti<lb ed="#S" n="25" break="no"/>.onis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2205">
+            ¶ Ad tertiam. quod illa consequentia non est bona
+            <lb ed="#S" n="26"/>scilicet. Ex hac materia est aliqua forma substam
+            <lb ed="#S" n="27"/>tialirgenerabitur. ergo in ea est aliquid corruptibiter.
+            <lb ed="#S" n="28"/>quia ex materia informi: erant voluntate dei
+            pro<lb ed="#S" n="29" break="no"/>ducibiles formae. et productae fuerunt: vt in secum
+            <lb ed="#S" n="30"/>do dictum fuit. quamuis nulla huiusmodi forma
+            sub<lb ed="#S" n="31" break="no"/>stantialis erat in ea.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2221">
+            ¶ Ad philosophum. i. de
+            generati<lb ed="#S" n="32" break="no"/>one dicitur. quod loquatur secundum cursum communem naturae.
+            <lb ed="#S" n="33"/>et non de eo quae potest esse per dispositionem dei super
+            <lb ed="#S" n="34"/>naturaliter agentem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2230">
+            ¶ Sed ad illud quod
+            assu<lb ed="#S" n="35" break="no"/>mitur pero probatione antecedentis: doctores nostri sunt
+            <lb ed="#S" n="36"/>um vdard
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2237">
+            ¶ In scilicet corpus christi derelictum in
+            sepul<lb ed="#S" n="37" break="no"/>chro fuisset per moram temporis incineratum: Aliquae
+            <lb ed="#S" n="38"/>dicant quod non. alum dicunt quod sic: nisi deus
+            no<lb ed="#S" n="39" break="no"/>uum miraculum agere voluisset ipsum ab alte
+            <lb ed="#S" n="40"/>ratione praeseruando.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2249">
+            ¶ De quo dubio consequenter
+            <lb ed="#S" n="41"/>dicendum est iuxta quartam conclusionem positam.
+            <lb ed="#S" n="42"/>Primo quod deus ipsum potuisset praeseruasse aeterna
+            <lb ed="#S" n="43"/>liter in sepulchro sine incineratione: sicut ipsum
+            <lb ed="#S" n="44"/>conseruauit per triduum sine forma.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2260">
+            ¶ Secundo. quod
+            <lb ed="#S" n="45"/>sola vnio hypostatica non exclusit ab illo
+            cor<lb ed="#S" n="46" break="no"/>pore possibilitatem alterationis passiue. quia
+            <lb ed="#S" n="47"/>etiam tempore vite posuit ipsum in sole scilicet sub muta
+            <lb ed="#S" n="48"/>tionibus temporum: vt habetur pe. xviii.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2271">
+            ¶ Tertio.
+            <lb ed="#S" n="49"/>quod per mortem non fuit factum corpus eius
+            inalterabi<lb ed="#S" n="50" break="no"/>le vsque ad dotes gloriae. patet. quia videtur apostolus
+            <lb ed="#S" n="51"/>velle. ii. ca. ad Phil. quod in resurrectione
+            accae<lb ed="#S" n="52" break="no"/>pit dotem impassibilitatis. et glosa
+            Augusti<lb ed="#S" n="53" break="no"/>v ididem conrtem quare in sepuichroplus
+            ha<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>buisset impassibilitatem alterationis quam dote
+            <lb ed="#S" n="55"/>subtilitatis vel claritatis. quarum nullam
+            ha<lb ed="#S" n="56" break="no"/>buit vsque ad resurrectionem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2292">
+            ¶ Quarto. quod si
+            <lb ed="#S" n="57"/>longo tempore fuisset in sepulcro: nisi deus ipsum
+            <lb ed="#S" n="58"/>speciali virtute praeseruasset: fuisset resolutum
+            <lb ed="#S" n="59"/>in quattuor elementa sicut alia corpora. patet
+            <lb ed="#S" n="60"/>ex praecedente. quia seclusa illa virtute fuit altera
+            <lb ed="#S" n="61"/>bile more aliorum
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2305">
+            ¶ Quinto. quia si deus egisset
+            mo<lb ed="#S" n="62" break="no"/>re naturae vniuersalis cum dispositione
+            quaelifica<lb ed="#S" n="63" break="no"/>tiua quae derelicta fuit: anima benedicta recedente
+            <lb ed="#S" n="64"/>ad limbum: vel etiam in aliquo alio instanti
+            illi<lb ed="#S" n="65" break="no"/>us tridui fuisset in eo producta forma noua
+            <lb ed="#S" n="66"/>cadaueris sicut fit communiter in morte
+            ho<lb ed="#S" n="67" break="no"/>minum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2321">
+            ¶ Sexto. quod hoc non decuit: sicut dictum
+            <lb ed="#S" n="68"/>est in prima conclusione huius dubii. quia corpus
+            as<lb ed="#S" n="69" break="no"/>sumptum a filio dei non decuit informari alia
+            <lb ed="#S" n="70"/>forma substantiali quam ea cum quae fuerat perpetuo
+            beati<lb ed="#S" n="71" break="no"/>ficandum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2333">
+            ¶ Septimo. quod cum eadem virtute cum quae
+            <lb ed="#S" n="72"/>corpus ipsum praeseruabat ab alterius forme
+            indu<lb ed="#S" n="73" break="no"/>ctione: etiam ipsum aeternaliter praeseruasset ab
+            inci<lb ed="#S" n="74" break="no"/>neratione vnel a conuersione in elementa. patet. quia
+            <lb ed="#S" n="75"/>non potuit incinerari nisi formam nouam
+            recipe<lb ed="#S" n="76" break="no"/>ret. nec in elementa resolui nisi deus in eo
+            for<lb ed="#S" n="77" break="no"/>mam eorum denuo generaret. Ea ergo virtus sic
+            agen<lb ed="#S" n="78" break="no"/>do quae ipsum praeseruauit a nouae formae receptione
+            <lb ed="#S" n="79"/>etiam praeseruasset ipsum ab incmeratione.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2353">
+            ¶ Nec
+            <lb ed="#S" n="80"/>est contrarium dicto tertio et quarto. quia dictum est in
+            <lb ed="#S" n="81"/>tertio quod per mortem non est factum inalterabile et
+            <lb ed="#S" n="82"/>hoc est verum. cum hoc tamen stat quod hax virtute quae praeserua
+            <lb ed="#S" n="83"/>bat a nouae formae receptione fuisset praeserua
+            <lb ed="#S" n="84"/>tum ab alteratione resoluente in cineres vel
+            ele<lb ed="#S" n="85" break="no"/>menta.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2369">
+            ¶ Et dictum est in quarto. quod diu reseruatum
+            <lb ed="#S" n="86"/>in sepulchro fuisset resolutum nisi fuisset
+            di<lb ed="#S" n="87" break="no"/>uina virtute praeseruatum. Cum quo tamen stat quod haec
+            <lb ed="#S" n="88"/>diuina virtus praeseruans ab huiusmodi fuerit eadem
+            <lb ed="#S" n="89"/>cum virtute quae praeseruabat a nouae formae
+            recae<lb ed="#S" n="90" break="no"/>ptione.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2382">
+            ¶ Unde consequenter octauo dicendum est et
+            <lb ed="#S" n="91"/>finaliter. quod ad non incinerationem vel resolutionem
+            <lb ed="#S" n="92"/>in elementa non oportuit concurrere diuinam
+            vir<lb ed="#S" n="93" break="no"/>tutem alio nouo miraculo agentem quam illo quo
+            <lb ed="#S" n="94"/>voluit ipsum praeseruare a nouae formae
+            recaepti<lb ed="#S" n="95" break="no"/>one. quo egit continue ab instanti emissionis
+            <lb ed="#S" n="96"/>spiritus vsque ad instans resurrectionis. Hoc
+            <lb ed="#S" n="97"/>de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2jht5-Dd1e2401">
+          <head xml:id="mdiqss-b2jht5-Hd1e2403">Articulus 2</head>
+          <head xml:id="mdiqss-b2jht5-Hd1e2405" type="question-title">Utrum in eodem triduo Christus fuerit vere homo sicut fuit in vita</head>
+          <p xml:id="mdiqss-b2jht5-d1e2408">
+            <lb ed="#S" n="98"/>Quantum ad
+            secun<lb ed="#S" n="99" break="no"/>dum articulum restat videre de quaesito. scilicet Utrum
+            <lb ed="#S" n="100"/>in eodem triduo christus fuerit vere homo sicut fuit in
+            vi<lb ed="#S" n="101" break="no"/>ta:
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2419">
+            ¶ Pro quo sciendum est Primo. quod de hoc
+            pro<lb ed="#S" n="102" break="no"/>posito sunt tres modi dicendi.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2424">
+            ¶ Primus est
+            <lb ed="#S" n="103"/>venerabilis hHugonis libro secundo de
+            sa<lb ed="#S" n="104" break="no"/>cramentis. parte prima. capstulo. iiii. quod non solum christus:
+            <pb ed="#S" n="442-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>sed qualibet homo principaliter sit sua anima. et ergo cum
+            <lb ed="#S" n="2"/>post mortem maneat ipsa anima: videtur quod etiam
+            <lb ed="#S" n="3"/>quilibet homo moriens maneat homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2443">
+            ¶ Paec ergo
+            <lb ed="#S" n="4"/>opinio: quia anima christi post mortem mansit vnita
+            <lb ed="#S" n="5"/>diuinitati: concedit quod christus post mortem mansit
+            <lb ed="#S" n="6"/>homo. Rationnes magistri Hugonis tactae fuerunt
+            <lb ed="#S" n="7"/>in quinto argumento facto pro quaesito. quam
+            opi<lb ed="#S" n="8" break="no"/>nionem seque videtur Linconien. ponens quod tota
+            <lb ed="#S" n="9"/>quidditas rei est sua forma.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2459">
+            ¶ Secundus modus
+            <lb ed="#S" n="10"/>dicendi est magistri dis. xxii. quod quia vnio deitatis
+            man<lb ed="#S" n="11" break="no"/>sit ad vtramque partem essentialem humanitatis christi
+            <lb ed="#S" n="12"/>in triduo. ideo christus mansit homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2468">
+            ¶ Unde imagina
+            <lb ed="#S" n="13"/>batur et verum est: in incarnatione verbi duplicem
+            <lb ed="#S" n="14"/>fuisse vnionem. Primam animae benedictae cum
+            incon<lb ed="#S" n="15" break="no"/>taminata carne. Secundam deitatis cum
+            huma<lb ed="#S" n="16" break="no"/>nitate. Modo ex solutione primae vnionis dicit in
+            <lb ed="#S" n="17"/>triduo christum fuisse hominem mortuum. Sed quia
+            <lb ed="#S" n="18"/>secunda vnio mansit scilicet deitatis cum vtraque parte
+            huma<lb ed="#S" n="19" break="no"/>nitatis: dicit christum mansisse hominem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2486">
+            ¶ Unde
+            con<lb ed="#S" n="20" break="no"/>cederet christum fuisse hominem mortuum et cum hoc
+            <lb ed="#S" n="21"/>hominem propter istas distinctas vniones. quarum
+            <lb ed="#S" n="22"/>vna soluta fuit et alia mansit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2495">
+            ¶ Consequenter
+            <lb ed="#S" n="23"/>dicit magister quod fuerit homo in triduo. et nec
+            mor<lb ed="#S" n="24" break="no"/>talis nec immortalis quia fuit homo iam mortuus. eo
+            <lb ed="#S" n="25"/>quod manserunt anima et caro diuinitati vnitae: vt
+            <lb ed="#S" n="26"/>dictum est. hoc tamen non concederet magister de aliquo
+            <lb ed="#S" n="27"/>alio homine: eo quod in alio non est nisi vna vnio
+            <lb ed="#S" n="28"/>quae soluitur in morte.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2511">
+            ¶ Tertius modus est communis
+            <lb ed="#S" n="29"/>scholae parisienm. dicens quod christus in triduo non
+            fu<lb ed="#S" n="30" break="no"/>it homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2519">
+            ¶ Secundo est notandum. quod secundum
+            suppositi<lb ed="#S" n="31" break="no"/>onem naturalem potest concedi: quod haec fuit in triduo
+            <lb ed="#S" n="32"/>vera. Christus est homo. quae tamen secundum suppositionem
+            <lb ed="#S" n="33"/>accidentalem non fuisset vera in eodem triduo. quia
+            <lb ed="#S" n="34"/>licet per respectum ad triduum non fuerit homo. fuit tamen
+            <lb ed="#S" n="35"/>homo antecedem post. Et suppositio naturalis attendi
+            <lb ed="#S" n="36"/>tur: cum termini accipiuntur indifferenter respectu
+            <lb ed="#S" n="37"/>cuiuslibet differentiae temporis. immo sic qualibet homo:
+            <lb ed="#S" n="38"/>etiam post mortem vel ante natiuitatem vere dicitur homo.
+            <lb ed="#S" n="39"/>quia ad suppositionem naturalem non requiritur
+            verifi<lb ed="#S" n="40" break="no"/>catio talis terminorum per respectum ad tempos praesens sed
+            <lb ed="#S" n="41"/>per respectum ad tempus absolutum vel indifferens
+            <lb ed="#S" n="42"/>scilicet quod est vel quod fuit vel erit praesens. quo modo in
+            <lb ed="#S" n="43"/>vulgato sermone dicitur. quod rosa est pulcerrimus
+            <lb ed="#S" n="44"/>flos: etiam in hyeme nulla rosa exestente.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2552">
+            ¶
+            Se<lb ed="#S" n="45" break="no"/>cundo. adhuc magis proprie iuxta mentem
+            ma<lb ed="#S" n="46" break="no"/>gistri christus diceretur in triduo post mortem fuisse
+            <lb ed="#S" n="47"/>homo. eo quod persona mansit cum partibus assumprae
+            hu<lb ed="#S" n="48" break="no"/>manitatis: aptitudinem habentibus ad
+            reunio<lb ed="#S" n="49" break="no"/>nem. hoc in aliorum hominum morte non contingit. quia
+            per<lb ed="#S" n="50" break="no"/>sona non manet.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2568">
+            ¶ Quibus praemissis est prima
+            <lb ed="#S" n="51"/>conclusio haec. Anima hominis non est persona. probatur
+            <lb ed="#S" n="52"/>sic. omnis persona eo dicitur persona quod proprie est per se
+            <lb ed="#S" n="53"/>sonans: vtin questionibus primilibri dictum fuit.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>Est enim nomen dignitatis. modo anima hominis non
+            <lb ed="#S" n="55"/>est proprie per sesonans. igitur. consequentia est in baroco.
+            <lb ed="#S" n="56"/>et maior est quid nominis personae. Et minor pare.
+            <lb ed="#S" n="57"/>quia anima hominis habet naturalem tendentiam ad
+            cor<lb ed="#S" n="58" break="no"/>pus tanquam habens cum eo sonare: etiam separata. vt
+            <lb ed="#S" n="59"/>supponitur hoc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2592">
+            ¶ Secundo sic. quia si anima hominis esset
+            <lb ed="#S" n="60"/>persona in christo in triduo: et etiam in vita fuissent
+            <lb ed="#S" n="61"/>duae personae. quia quod in eo sit diuina persona notum est
+            <lb ed="#S" n="62"/>Et probatur quod in eo etiam fuisset humana per sona. quia
+            <lb ed="#S" n="63"/>in eo fuit anima hominis quae secundum te est persona. Nec
+            va<lb ed="#S" n="64" break="no"/>leret si diceres quod anima ibi non est personata
+            perso<lb ed="#S" n="65" break="no"/>nalitate propria: sed personalitate verbi. quia etiam
+            pro<lb ed="#S" n="66" break="no"/>ut in homine ponitur: vt in socrate vel platone: non
+            <lb ed="#S" n="67"/>sustentatur personalitate propria sed compositi cuius est
+            <lb ed="#S" n="68"/>forma. et tamen secundum te est persona. quare non in christo
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2614">
+            <lb ed="#S" n="69"/>¶ Tertio. quia in quolibet homine esset per sona
+            dissi<lb ed="#S" n="70" break="no"/>cta contra ipsam. scilicet anima quae distinguitur ab ipso
+            compo<lb ed="#S" n="71" break="no"/>sito: sicut forma ab eo cuius est forma.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2623">
+            ¶ Secunda
+            <lb ed="#S" n="72"/>conclusio. nec forma est tota quidditas rei
+            natura<lb ed="#S" n="73" break="no"/>lis. probatur sic. quia quidditas rei et essentia eius idem
+            <lb ed="#S" n="74"/>sunt. modo forma non est tota essentia. igitur nec
+            to<lb ed="#S" n="75" break="no"/>tam quidditas.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2635">
+            ¶ Patet maior. quia essentia
+            reire<lb ed="#S" n="76" break="no"/>manente cum deo conseruante manet eius quidditas
+            <lb ed="#S" n="77"/>et ea seclusa omnibus aliis remanentibus:
+            seclude<lb ed="#S" n="78" break="no"/>retur quidditas.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2644">
+            ¶ Minor patet. quia etiam corpus rei
+            <lb ed="#S" n="79"/>est pars suae essentiae: cum corpus sit causa sicut
+            mate<lb ed="#S" n="80" break="no"/>ria. et vocatur pars essentialis. quod non esset nisi esset
+            <lb ed="#S" n="81"/>pars essentiae.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2653">
+            ¶ Secundo. quod non est hoc aliquid
+            <lb ed="#S" n="82"/>non est tota quidditas compositi integralis. qraaim
+            <lb ed="#S" n="83"/>forma non est hoc aliquid. igitur etc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2660">
+            ¶ Patet
+            ma<lb ed="#S" n="84" break="no"/>ior. quia hoc aliquid in socrate et quadditas socratis
+            <lb ed="#S" n="85"/>videntur esse penitus idem. quia quidditas compositi
+            <lb ed="#S" n="86"/>est illud quod quaeritur: cum de eo quaeritur quod est hocc
+            <lb ed="#S" n="87"/>Et tunc quaeritur de hoc aliquid: vel de eo quod
+            <lb ed="#S" n="88"/>est hoc aliquid.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2673">
+            ¶ Mino: nota est. quia hoc
+            <lb ed="#S" n="89"/>aliquid de nullo praedicatur: nisi quod est perse
+            <lb ed="#S" n="90"/>existens. sic quod nulli innitatur vt subiecto vel
+            <lb ed="#S" n="91"/>vt toti. DModo forma innititur materiae vt
+            <lb ed="#S" n="92"/>subiecto: et composito cuius est forma vt toti.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2684">
+            <lb ed="#S" n="93"/>¶ Tertio. quia materia siue corpus est quid
+            <lb ed="#S" n="94"/>essentiale compositi. ergo est de quadditate
+            com<lb ed="#S" n="95" break="no"/>positi. ergo forma non est tota quidditas
+            com<lb ed="#S" n="96" break="no"/>positi. vltima consequentia nota est.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2696">
+            ¶ Et
+            pri<lb ed="#S" n="97" break="no"/>ma patet. quia omne quid essentiale alicuius est
+            <lb ed="#S" n="98"/>de quidditate eius. antecedens notum est. quia est
+            <lb ed="#S" n="99"/>altera pars essentialis compositi.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2705">
+            ¶ Item
+            com<lb ed="#S" n="100" break="no"/>munibus rationibus probatur. quia sic homo
+            <lb ed="#S" n="101"/>non esset mortalis. omnis etiam homo esset
+            in<lb ed="#S" n="102" break="no"/>diuisibilis effentialiter et quidditatiue. patet
+            <lb ed="#S" n="103"/>quia ita est de anima hominis quae esset vere homo.
+            <lb ed="#S" n="104"/>Eodem modo omnis homo naturaliter inniteretur
+            al<lb ed="#S" n="105" break="no"/>teri scilicet subiecto corpori. quia ita facit anima
+            <lb ed="#S" n="106"/>Et talia plura possent adduci. Item forma
+            <pb ed="#S" n="443-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>equi non est animalcum non sit animata. non enim est
+            <lb ed="#S" n="2"/>suiipsius anima: nec aliam animam habet.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2731">
+            ¶ Tertia
+            con<lb ed="#S" n="3" break="no"/>clusio sequitur. quod nullus purus homo moriens manet
+            <lb ed="#S" n="4"/>homo. patet. quia si maneret homo: hoc potissime
+            <lb ed="#S" n="5"/>esset ex eo quod ipse esset sua anima quae manet.
+            mo<lb ed="#S" n="6" break="no"/>do oppositum probatum est in conclusionibus
+            praece<lb ed="#S" n="7" break="no"/>dentibus. quia anima non est persona: nec etiam est
+            to<lb ed="#S" n="8" break="no"/>ta quidditas hominis. Imino sicut totum non
+            <lb ed="#S" n="9"/>est sua pars: ita socrates non est sua anima. Et si
+            <lb ed="#S" n="10"/>dicatur quod venerabilis Hugo hoc ponit. dicitur quod in
+            <lb ed="#S" n="11"/>hoc non tenetur. quia alia opinio videtur magister vera
+            <lb ed="#S" n="12"/>ideo illius opinioni praeponenda. nec rationes eius
+            con<lb ed="#S" n="13" break="no"/>cludunt: vt videbitur respondendo ad rationes.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2757">
+            ¶
+            Cor<lb ed="#S" n="14" break="no"/>relarie sequitur. quod christus non debet dici fuisse homo. ex
+            <lb ed="#S" n="15"/>eo quod anima sua fuit ei vnita quae erat homo. patet. quia
+            <lb ed="#S" n="16"/>dictum est quod anima non est persona nec quidditas
+            <lb ed="#S" n="17"/>tota rei
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2768">
+            ¶ Quarta conclusio. Ad hoc quod christus sit
+            ho<lb ed="#S" n="18" break="no"/>mo non sufficit quod habeat vnitas sibi animam et
+            <lb ed="#S" n="19"/>corpus: quae non faciunt vnum. scilicet vbi anima non
+            in<lb ed="#S" n="20" break="no"/>haeret corpori. probatur sic. quia ad hoc quod ratione
+            commu<lb ed="#S" n="21" break="no"/>nicationis idiomatum filius dei dicatur homo.
+            vide<lb ed="#S" n="22" break="no"/>tur requiri quod suppositet illud quod sibi
+            dereli<lb ed="#S" n="23" break="no"/>ctum esset homo. non corpus et anima rationalis non
+            <lb ed="#S" n="24"/>facientia vnum per inhaesionem sibi derelicta non
+            <lb ed="#S" n="25"/>faciunt hominem: nec essent homo. igitur etc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2788">
+            ¶ Patet
+            <lb ed="#S" n="26"/>maior. quia solum nomen suppositi transit communicati
+            <lb ed="#S" n="27"/>one idiomatum in deum vel dei nomen: quod nomen
+            <lb ed="#S" n="28"/>haberet illud quod assumptum est si esset sibi
+            de<lb ed="#S" n="29" break="no"/>rrelictum
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2800">
+            ¶ Minor non est. quia anima et corpus nunquam
+            <lb ed="#S" n="30"/>sunt homo proprie loquendo: nisi anima inhereat
+            <lb ed="#S" n="31"/>corpori. immo ex hoc homo moritur et desinit esse homo.
+            <lb ed="#S" n="32"/>.quia anima seperatur a corpore.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2809">
+            ¶ Correlarium. Christus
+            <lb ed="#S" n="33"/>non ex eo in triduo dicitur fuisse homo: quia partes quae
+            fue<lb ed="#S" n="34" break="no"/>runt humanitatis: diuise abinuicem: manserunt
+            vni<lb ed="#S" n="35" break="no"/>iae deitati. patet. quia per conclusionem hoc non sufficit
+            <lb ed="#S" n="36"/>rad hoc quod christes dicatur vel sit homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2820">
+            ¶ Ex his infert
+            <lb ed="#S" n="37"/>conclusio responsali cum communi schola parisienm. quod christus in
+            <lb ed="#S" n="38"/>triduo non fuit homo. probatur. quia si fuisset homo
+            <lb ed="#S" n="39"/>hoc vel esset ex eo quod anima quae est proprie homo: mansit
+            <lb ed="#S" n="40"/>ei vnita. et hoc non per correlarium tertiae conclusionis
+            <lb ed="#S" n="41"/>vel ex eo quod ambae partes humanitatem natae
+            con<lb ed="#S" n="42" break="no"/>stituere manserunt assumptae. et hoc non per
+            correla<lb ed="#S" n="43" break="no"/>rium quarte conclusionis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2838">
+            ¶ Secundo vt argutum
+            <lb ed="#S" n="44"/>est. christus in triduo nec fuit homo ratione
+            assumpti<lb ed="#S" n="45" break="no"/>onis. nec ratione propriae naturae. igitur. Patet
+            ma<lb ed="#S" n="46" break="no"/>ior. scilicet quod non ratione assumptionis. quia ea quae
+            assum<lb ed="#S" n="47" break="no"/>pta erant: eo modo quo tunc assumpta erant si
+            fuis<lb ed="#S" n="48" break="no"/>sent dimissa non fuissent homo. ergo ab eorum tali
+            <lb ed="#S" n="49"/>assumptione non potuit filius dei dici homo praelus quam
+            <lb ed="#S" n="50"/>angelus. quia dimissa fuissent non plus homo quam
+            <lb ed="#S" n="51"/>ongelus. Et minor patet. quia numquam ratione naturae
+            <lb ed="#S" n="52"/>diuinae quae christo est propria fuit homo sed deus.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2860">
+            <lb ed="#S" n="53"/>¶ Tertio sic communiter arguitur. quia homo mortuus non
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>est homo. modo vere dicitur: quod christus in triduo fuit homo
+            <lb ed="#S" n="55"/>mortuus. igitur etc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2871">
+            ¶ Correlarium. eisdem assumptis
+            <lb ed="#S" n="56"/>adaequate christus vno tempore fuit homo: et alio tempore non
+            <lb ed="#S" n="57"/>patet. quia christus non assumpsit nisi carnem et animam
+            <lb ed="#S" n="58"/>hominis. scilicet humanitatem sine vnione accidentali
+            su<lb ed="#S" n="59" break="no"/>peraddita: vt in tertia quaestione dictum est. modo
+            <lb ed="#S" n="60"/>istis ante mortem et post resurrectionem fuit homo. et in
+            <lb ed="#S" n="61"/>triduo eisdem assumptis non fuit homo: vt dictum
+            <lb ed="#S" n="62"/>est.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2890">
+            ¶ Sed contra. Christus in triduo descendit ad
+            in<lb ed="#S" n="63" break="no"/>ferna. ergo in triduo fuit homo. probatio consequentiae. quia
+            <lb ed="#S" n="64"/>non potuit descendere secundum deitatem. ergo solum secundum
+            hu<lb ed="#S" n="65" break="no"/>manitatem. ergo secundum quod homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2899">
+            ¶ Et circa hoc dubitatur
+            <lb ed="#S" n="66"/>merito. Utrum descenderit? et si descend:rit: ad
+            <lb ed="#S" n="67"/>quid descenderit. Tertio quid ibi feceritet et quos
+            re<lb ed="#S" n="68" break="no"/>demerit? Qua. to quantam moram ibi fecerit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2908">
+            <lb ed="#S" n="69"/>¶ Respondetur ad primam scilicet ad rationem factam contra
+            con<lb ed="#S" n="70" break="no"/>clusionem concedendo antecedens. quia filius dei qui est christus
+            <lb ed="#S" n="71"/>sancto mysterio suae passionis impleto secundum
+            car<lb ed="#S" n="72" break="no"/>nem mansit pendens in ligno. de quo depositus positus
+            <lb ed="#S" n="73"/>est in sepulchro: et secundum animam descendit ad
+            in<lb ed="#S" n="74" break="no"/>fernum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2924">
+            ¶ Unde nunquam secundum corpus fuit vel
+            <lb ed="#S" n="75"/>descendit ad infernum: nec secundum totam
+            humani<lb ed="#S" n="76" break="no"/>tatem: sed solum secundum animam. Et ex hoc est haec
+            <lb ed="#S" n="77"/>vera. Christus descendit ad inferos. quia sequicit:
+            <lb ed="#S" n="78"/>hic filius dei descendit ad inferos et est christus. ergo etc
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2935">
+            <lb ed="#S" n="79"/>¶ Et ideo negetur haec consequentia. Christus in triduo
+            de<lb ed="#S" n="80" break="no"/>scendit ad inferos. ergo fuit in triduo homo. Ad
+            <lb ed="#S" n="81"/>probationem eius dicitur. quod verum est quod non potuit
+            de<lb ed="#S" n="82" break="no"/>scendere secundum deitatem: nec etiam descendit secundum
+            to<lb ed="#S" n="83" break="no"/>tam humanitatem: sed descendit secundum animam quae
+            <lb ed="#S" n="84"/>non erat humanitas. nee in triduo pars
+            huma<lb ed="#S" n="85" break="no"/>nitatis erat: sed apta erat esse pars humanitatis: et
+            <lb ed="#S" n="86"/>facta est pars eius post christi resurrectionem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2955">
+            ¶ Sed
+            <lb ed="#S" n="87"/>tunc est dubium. Utrum concedendum sit quod totus christus
+            <lb ed="#S" n="88"/>fuerit in inferno? Respondetur. quod masculinum
+            ge<lb ed="#S" n="89" break="no"/>nus significat personam. faemininum vel neutrum
+            <lb ed="#S" n="90"/>naturam. Et quia tota persona christi fuit in inferno.
+            <lb ed="#S" n="91"/>dicendum est quod totus christus fuerit in inferno. Unde
+            <lb ed="#S" n="92"/>Augustinus. in sermone de simbolo dicit. Totus filius
+            <lb ed="#S" n="93"/>apud patrem. totus in caelo. totus in terra. totus in
+            vte<lb ed="#S" n="94" break="no"/>ro virginis. totus in crunce. totus in inferno. totus in
+            <lb ed="#S" n="95"/>paradiso: quo latronem introduxit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2978">
+            ¶ Ex quo
+            ha<lb ed="#S" n="96" break="no"/>betur. quod concedendum est quod totus christus est vbique.
+            <lb ed="#S" n="97"/>quia persona christi est vbique.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2985">
+            ¶ Sed dices. totus christus
+            <lb ed="#S" n="98"/>fuit in inferno. ergo qualibet pars christi.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e2990">
+            ¶ Secundo quia
+            <lb ed="#S" n="99"/>aliquid christi erat extra infernum. ergo non totus in
+            in<lb ed="#S" n="100" break="no"/>ferno. tenet consequentia. quia ibi dicitur totum esse vbi
+            ni<lb ed="#S" n="101" break="no"/>hil eius est extra. et antecedens patet. quia corpus christi fuit in se
+            <lb ed="#S" n="102"/>pulchro
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3001">
+            ¶ Respondetur ad primam quod persona increata
+            <lb ed="#S" n="103"/>non habet partes. quamuis christus secundum humanitatem
+            habu<lb ed="#S" n="104" break="no"/>erit partes: vnde corpus quod erat in sepulcro non fuit
+            <lb ed="#S" n="105"/>pars personae christi. et ergo cum totus christus significet
+            perso<lb ed="#S" n="106" break="no"/>nam: non sequitur totus christus est ibi. ergo quaelibet pars
+            <pb ed="#S" n="443-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>personae christi.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3019">
+            ¶ Ad secundam. conceditur antecedens et negetur
+            <lb ed="#S" n="2"/>consequentiam. Ad probationem consequentiae dicitur quod illud quod ibi
+            <lb ed="#S" n="3"/>dicitur est tota persona vbi nihil est extra: locum
+            <lb ed="#S" n="4"/>habet in his quae sunt diffinitiue in loco quali
+            <lb ed="#S" n="5"/>ter non est de persona christi. Est enim vbique totus
+            <lb ed="#S" n="6"/>sed non totaliter: neque totum. quia non secundum omnem
+            natu<lb ed="#S" n="7" break="no"/>ram.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3035">
+            ¶ Ad illud ergo primum dubium dicitur sine
+            du<lb ed="#S" n="8" break="no"/>bio quod christus descendit ad infernum. quia ita habetur in
+            <lb ed="#S" n="9"/>simbolo apostolorum et in aliis simbolis approba
+            <lb ed="#S" n="10"/>tis per ecclesiam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3045">
+            ¶ Sed contra. quia dicit beatus
+            Au<lb ed="#S" n="11" break="no"/>gustinus ad Dardanum et super Ben. ad literam
+            <lb ed="#S" n="12"/>Non facile in scripturis nomen inferni in bonum
+            <lb ed="#S" n="13"/>inuenitur. modo indecens esset aliquid mali domino
+            <lb ed="#S" n="14"/>ascribi. igitur etc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3056">
+            ¶ Respondetur quod verum est quod in
+            scriptu<lb ed="#S" n="15" break="no"/>ris communiter nomen inferni sumitur in malum.
+            nul<lb ed="#S" n="16" break="no"/>lus enim illuc descendit nisi ad paenam sensus vel
+            <lb ed="#S" n="17"/>ad paenam damni: praeter christum qui venit vt electos
+            <lb ed="#S" n="18"/>redempretos eximeret: et secum honore regio
+            per<lb ed="#S" n="19" break="no"/>enniter exaltaret.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3069">
+            ¶ Ad secundam partem potest
+            quae<lb ed="#S" n="20" break="no"/>stio intelligi ad quem locum infemi descenderit:
+            <lb ed="#S" n="21"/>vel propter quem finem descenderit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3076">
+            ¶ Pro primo
+            in<lb ed="#S" n="22" break="no"/>tellectu est notandum: quod vt sancti ponunt: sunt
+            <lb ed="#S" n="23"/>quattuor status inferni scilicet primus et superior quae
+            voca<lb ed="#S" n="24" break="no"/>batur sinus Abraae. quia recaeptaculum fidelium
+            vel<lb ed="#S" n="25" break="no"/>limbus patrum. Secundus locus purgatorii vbi
+            re<lb ed="#S" n="26" break="no"/>cipiuntur animae sanctorum in quibus mansit aliquid purgam
+            <lb ed="#S" n="27"/>dum Tertius infantum in solo peccato originali dece
+            <lb ed="#S" n="28"/>cedentium. Et quartus damnatorum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3094">
+            ¶ Secundo vt dicit
+            <lb ed="#S" n="29"/>beatus Tho. iii. parte sum. q. lii. arti. ii. christum
+            de<lb ed="#S" n="30" break="no"/>scendisse ad infernum potest intelligi dupliciter
+            <lb ed="#S" n="31"/>vno modo per suum effectum. secundo modo per suam essentiam
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3103">
+            <lb ed="#S" n="32"/>¶ Nunc ponuntur duae conclusiones.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3109">
+            ¶ Prima. quod christus
+            <lb ed="#S" n="33"/>per effectum suum ad omnes hos status descendit:
+            di<lb ed="#S" n="34" break="no"/>uersimode tamen. descendit enim ad infernum
+            dam<lb ed="#S" n="35" break="no"/>natorum: daemiondes deterrendo et damnatos pro sua
+            <lb ed="#S" n="36"/>perfidia sua praesentia confutando.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3120">
+            ¶ Ad infernum
+            <lb ed="#S" n="37"/>purgandorum vieleis spem veniae promittendo. vel
+            <lb ed="#S" n="38"/>de miseriis relaxando
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3127">
+            ¶ Item ad infetnum pro solo
+            <lb ed="#S" n="39"/>originali detentorum eis status diuersos
+            manife<lb ed="#S" n="40" break="no"/>stando: quamuis statum salutis consequi non valebant
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3134">
+            <lb ed="#S" n="41"/>¶ Et ad infernum iustorum in limbo ibidem
+            reclu<lb ed="#S" n="42" break="no"/>sorum: ipsos paterne visitando et exinde
+            liberan<lb ed="#S" n="43" break="no"/>do.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3143">
+            ¶ Secundo dicitur conclusiue. quod christus descendit per
+            es<lb ed="#S" n="44" break="no"/>sentiam animae suae benedictae non nisi ad limbum
+            pa<lb ed="#S" n="45" break="no"/>trum: vt quis illunstrabat per gratiam interius: etiam
+            visi<lb ed="#S" n="46" break="no"/>taret secundum animam ab extra.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3152">
+            ¶ Sed contra. videtur
+            <lb ed="#S" n="47"/>quod descenderit per essentiam ad infernum damnatorum
+            <lb ed="#S" n="48"/>quia sapientia diuina dicit de se Ecci. xxiiii. Pene
+            <lb ed="#S" n="49"/>trabo omnes inferiores partes terrae. ergo infernum
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3162">
+            <lb ed="#S" n="50"/>¶ Secundo. quia descendit ad locum dolorum. ergo consequentia
+            <lb ed="#S" n="51"/>tenet. quia locus dolorum est infernus dannatorum.
+            <lb ed="#S" n="52"/>antecedens patet Actu. ii. petro dicente: quod deus
+            suscita<lb ed="#S" n="53" break="no"/>uit christum solutis doloribus inferni. iuxta quod in
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>possibile erat teneriillum ab eo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3178">
+            ¶ Et
+            confirma<lb ed="#S" n="55" break="no"/>tur per illud quod habetur. i. Pe. iii. vbi dicitur quod christus
+            <lb ed="#S" n="56"/>his quie in carcere conclusi erant spiritu veniens
+            praedi<lb ed="#S" n="57" break="no"/>cauit: qui increduli fuerant aliquando. Quod sicut
+            <lb ed="#S" n="58"/>Athanasius dicit in epistula ad epitetum: intelligitur
+            <lb ed="#S" n="59"/>de descen su christi ad inferos. Dicit enim quod corpus
+            <lb ed="#S" n="60"/>christi fuit in sepulcro positum quando ipse perrexit
+            praedi<lb ed="#S" n="61" break="no"/>care his quae in custodia erant spiritibus. modo
+            <lb ed="#S" n="62"/>manifestum est quod increduli erant in inferno
+            dam<lb ed="#S" n="63" break="no"/>natorum. ergo videtur ad infernum dannatorum
+            descen<lb ed="#S" n="64" break="no"/>disse.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3202">
+            ¶ Hoc etiam Augustinus. in eplula ad Enodium
+            <lb ed="#S" n="65"/>videtur innuere dicens sic. Si in illum Abraae
+            si<lb ed="#S" n="66" break="no"/>num christum mortuum venisse sacra scriptura
+            dixis<lb ed="#S" n="67" break="no"/>set: non nominato inferno eiusque doloribus miror
+            <lb ed="#S" n="68"/>si quisquam eum ad inferos descendisse asserere ande
+            <lb ed="#S" n="69"/>ret. sed quia euidentia testimonia et infernum
+            com<lb ed="#S" n="70" break="no"/>memorat et dolores. nulla tamen occurrit ratio cur
+            <lb ed="#S" n="71"/>illo credatur venisse saluator: nisi vt ab eisdem
+            <lb ed="#S" n="72"/>doloribus eos saluos faceret. vbi manifeste
+            <lb ed="#S" n="73"/>dicit Augustinus. eum descendisse ad locum dolorum quie
+            vi<lb ed="#S" n="74" break="no"/>detur esse infernus dannatorum. igitur. Respondetur ad has
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3226">
+            <lb ed="#S" n="75"/>¶ Ad primam. quod illa auctoritas Eccni. xxiiii. loquitur
+            <lb ed="#S" n="76"/>de descensu sapientiae per effectum. de quo dicit prema conclusio
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3233">
+            <lb ed="#S" n="77"/>¶ Ad secundam dicit sanctus Tho. in dicta quaestione
+            <lb ed="#S" n="78"/>in solutione secundi argumenti facti in secundo arti. qad
+            <lb ed="#S" n="79"/>duplex est dolor inferni scilicet sensus. qui affligit pro
+            <lb ed="#S" n="80"/>peccato actuali. de quo scribitur in persalmo. Dolores
+            <lb ed="#S" n="81"/>inferni circundederunt me. Et alius de dilatione
+            <lb ed="#S" n="82"/>gloriae quae speratur: iuxta illud Proum. vii. Spes qaua
+            <lb ed="#S" n="83"/>differtur affligit animam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3251">
+            ¶ Et dicit quod talem dolorem
+            <lb ed="#S" n="84"/>patiebantur sancti patres apud inferos. quod probat
+            au<lb ed="#S" n="85" break="no"/>ctoritate beati Augsti. in seuiusmode de passione domini.
+            <lb ed="#S" n="86"/>dicentis. quod lachrymabili obsecratione christum
+            <lb ed="#S" n="87"/>orabant.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3263">
+            ¶ Et hoc etiam videtur sentire ecclesia in
+            an<lb ed="#S" n="88" break="no"/>tiphona quae in diuersis locis in festo
+            paschae<lb ed="#S" n="89" break="no"/>solita est cantari: am incipit Cum rex gloriae etc. inqui
+            <lb ed="#S" n="90"/>continetur quod sanctorum populus qui tenebatur in morte
+            <lb ed="#S" n="91"/>captiuus: voce lachrymabili clamauerat
+            <lb ed="#S" n="92"/>Aduenisti desiderabilis. Et sequitur. Le nostra
+            vo<lb ed="#S" n="93" break="no"/>cabant suspiria: te larga requirebant lamenta.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3279">
+            <lb ed="#S" n="94"/>¶ Nunc subdit beatus Tho. quod vtrosque dolores
+            <lb ed="#S" n="95"/>christus soluit. sensus: ab eis praeseruando: et dilationis
+            <lb ed="#S" n="96"/>gloriam actualiter praebendo
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3288">
+            ¶ Ad confirmationem dicitur quod
+            <lb ed="#S" n="97"/>illud dictum petri a quaebusdam exponitur de descensu
+            <lb ed="#S" n="98"/>christi ad inferos. sic his qui in carcere id est n inferno
+            <lb ed="#S" n="99"/>inclusi erant: spiritu id est anima praedicauit. quae increduli
+            fu<lb ed="#S" n="100" break="no"/>erant aliquando. Iuxta quod etiam dicit Damas. li. in
+            <lb ed="#S" n="101"/>quod sicut his qui in terra sunt euangelisauit: ita et his
+            <lb ed="#S" n="102"/>quie in inferno. non quidem vt incredulos ad fidem
+            <lb ed="#S" n="103"/>conuerteret: sed vt eorum infidelitatem confutaret. quia
+            <lb ed="#S" n="104"/>et ipsa praedicatio nihil aliud intelligi potest quam
+            ma<lb ed="#S" n="105" break="no"/>nifestatio deitatis eius: quae manifestata est in
+            <lb ed="#S" n="106"/>fernalibus per virtuosum descensum christi ad inferos
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3312">
+            <pb ed="#S" n="444-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>¶ Sed Augustinus melius exponit eam in epistula
+            <lb ed="#S" n="2"/>ad Enodium: vt referatur non ad descensum christi
+            <lb ed="#S" n="3"/>ad inferos: sed ad operationem diuinitatis eius
+            <lb ed="#S" n="4"/>quam exercuit a principio mundi: vt sit sensus.
+            <lb ed="#S" n="5"/>quod his quae in carcere conclusi erant: hoc est in corpore
+            <lb ed="#S" n="6"/>mortali: quod est quasi quidam carcer animae: spiritu
+            <lb ed="#S" n="7"/>suae diuinitatis veniens praedicauit per intemas
+            <lb ed="#S" n="8"/>inspirationes et etiam exteriores admonitiones
+            <lb ed="#S" n="9"/>perora iustorum. his inquam praedicauit qui
+            incredu<lb ed="#S" n="10" break="no"/>li fuerant aliquando. Noe scilicet praedicanti quando expecta
+            <lb ed="#S" n="11"/>bant dei patientiam per quam differebatur pena
+            di<lb ed="#S" n="12" break="no"/>luuii. Et sic non est auctoritas ad propositum. quia non
+            <lb ed="#S" n="13"/>m loquitur de descensu christi ad inferos.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3347">
+            ¶ Ad auctoritatem
+            <lb ed="#S" n="14"/>Augi. sicut dictum est. quod sinus abraae potest dici
+            locun<lb ed="#S" n="15" break="no"/>dolorum ratione dilationis gloriae quam expectabant ibi
+            <lb ed="#S" n="16"/>sancti.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3356">
+            ¶ Uel potest dici quod soluit dolores
+            infer<lb ed="#S" n="17" break="no"/>ni: etiam in purgatorio existentium. quibus veniens
+            <lb ed="#S" n="18"/>pleuam remissionem tribuit peccatorum vt pie credi
+            <lb ed="#S" n="19"/>tur a quibusdam. Hoc de prima parte.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3366">
+            ¶ Sed ad
+            <lb ed="#S" n="20"/>um quem finem descenderit: cum absens suos liberare
+            <lb ed="#S" n="21"/>o potuerit: et ad se solutos adducere. Dicitur quod
+            <lb ed="#S" n="22"/>ad duplicem scilicet iustorum consolationem et aduersario
+            <lb ed="#S" n="23"/>iu confutationem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3377">
+            ¶ Ad iustorum consolationem. quia
+            <lb ed="#S" n="24"/>maxima consolatio iustis fuit praesentia benedictae
+            <lb ed="#S" n="25"/>animae christi. et maximae dilectionis et dignationis
+            ont<lb ed="#S" n="26" break="no"/>sio. quod christus voluit personaliter descendere ipsis ad
+            <lb ed="#S" n="27"/>solamen. Ie enim est fortior quae in cruce
+            daemo<lb ed="#S" n="28" break="no"/>ne forti ligato intrauit in domum eius et vasam eius
+            <lb ed="#S" n="29"/>dirupit. quia sanctos patres secum ascendere fecit. de
+            <lb ed="#S" n="30"/>quo habetur Math. xii. et Luce. xi. Unde
+            Da<lb ed="#S" n="31" break="no"/>mascenus descendit: vt his qui in tenebris et in
+            vm<lb ed="#S" n="32" break="no"/>bra mortis sederent: superlucescat. sicut in sua
+            na<lb ed="#S" n="33" break="no"/>tiuitate descendit vt luceret his qui erant in
+            <lb ed="#S" n="34"/>terris.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3403">
+            ¶ Sed secundo ad daemonum confutationem.
+            <lb ed="#S" n="35"/>scilicet vt ipsi daemones confunderentur ex sui
+            praesen<lb ed="#S" n="36" break="no"/>tia: vt sicut vicerat eos in terra per naturam
+            assum<lb ed="#S" n="37" break="no"/>pata de eis triumphando. sic vinceret eos in anima
+            <lb ed="#S" n="38"/>apud inferos: eos inuitos despoliando
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3414">
+            ¶ Ad
+            <lb ed="#S" n="39"/>tertiam quaestionem. Quid ibidem fecerit et quos rede
+            <lb ed="#S" n="40"/>imerit de inferiur:
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3421">
+            ¶ Ubi primo dicitur quod sine dubio
+            <lb ed="#S" n="41"/>t. aerauit omnes quae erant in limbo. scilicet in primo statu
+            <lb ed="#S" n="42"/>interni. patet per quandam omeliam: quae legitur
+            infra<lb ed="#S" n="43" break="no"/>octauas paschae. in qua beatus Augstnus dicit sic
+            <lb ed="#S" n="44"/>quod ante passionem suam dixit: in resurrectione sua
+            <lb ed="#S" n="45"/>dominus impleuit. Si exaltatus fuero a
+            ter<lb ed="#S" n="46" break="no"/>ra: omnia traham ad me. omnia enim traxit qui de
+            <lb ed="#S" n="47"/>electis suis apud inferos nullum reliquit Ubi
+            <lb ed="#S" n="48"/>manifeste habetur. quod omnes accaepti et liberati
+            <lb ed="#S" n="49"/>sunt quae in limbo patrum antea detenti fuerunt.
+            <lb ed="#S" n="50"/>Haec est enim captiuitas quam ascendens in altum
+            <lb ed="#S" n="51"/>captiuam secum duxit. pes. lxvii.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3447">
+            ¶ Secundo
+            cre<lb ed="#S" n="52" break="no"/>ditur communiter quod neminem liberauerit de quarto
+            <lb ed="#S" n="53"/>statu. scilicet de statu damnatorum. patet. quia
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>de existentibus in illo statu dictum est. Uerminis
+            <lb ed="#S" n="55"/>eorum non morietur. Esa. vlti. in fi. et Marci. ix
+            <lb ed="#S" n="56"/>Item dicitur de illis quod in inferno nulla est
+            redem<lb ed="#S" n="57" break="no"/>ptio.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3466">
+            ¶ Quod etiam probatur ratione sic. quia peccatores
+            <lb ed="#S" n="58"/>qui nunc in mortali decedunt: merito
+            passio<lb ed="#S" n="59" break="no"/>nis christi non liberantur. ergo nec illi qui antea in
+            pec<lb ed="#S" n="60" break="no"/>cato mortali decesserunt. consequentia tenet. quia non
+            <lb ed="#S" n="61"/>fuerunt melioris conditionis peccatores ante
+            <lb ed="#S" n="62"/>christi passionem quam post. Et antecedens patet
+            <lb ed="#S" n="63"/>per illud symboli. Et ibunt qui mala egerunt
+            <lb ed="#S" n="64"/>in ignem aeternum. quod intelligitur de his qui finaliter
+            <lb ed="#S" n="65"/>in peccato mortali decesserunt.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3486">
+            ¶ Sed dices
+            <lb ed="#S" n="66"/>Nunquid sanctus Iob per christum fuit liberatus.
+            <lb ed="#S" n="67"/>qui tamen videtur fuisse in inferiori statu: cum dicat
+            <lb ed="#S" n="68"/>de se. In profundissimum infernum descendent
+            om<lb ed="#S" n="69" break="no"/>nia mea. Iob. xvii. in fine.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3497">
+            ¶ Secundo. quia
+            pro<lb ed="#S" n="70" break="no"/>pheta in persona christi dicit. Eruisti animam
+            me<lb ed="#S" n="71" break="no"/>am ex inferno inferiori. ergo christus ad inferius
+            <lb ed="#S" n="72"/>infernum descendit. ergo ex illo aliquos
+            rede<lb ed="#S" n="73" break="no"/>mit. quia non descendit principaliter nisi ad
+            re<lb ed="#S" n="74" break="no"/>dimendum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3510">
+            ¶ Tertio. quia glosa super illud
+            <lb ed="#S" n="75"/>Each. ix. In sanguine testamenti tui
+            eduxi<lb ed="#S" n="76" break="no"/>sti vinctos de lacu. dicit eos qui tenebantur
+            <lb ed="#S" n="77"/>vincti carceribus vbi nulla misericordia eos
+            <lb ed="#S" n="78"/>refrigerabat quam diues ille petebat: tu
+            libe<lb ed="#S" n="79" break="no"/>rasti. modo videtur quod isti solum erant damnati. quia
+            <lb ed="#S" n="80"/>apud non damnatos sicut apud Abraam
+            <lb ed="#S" n="81"/>aqua misericordiae fuit. nam alas diues eam a
+            <lb ed="#S" n="82"/>TLazaro non petisset mittendo per abraam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3530">
+            <lb ed="#S" n="83"/>¶ Quarto. quia pro omnibus illis descendit ad
+            libe<lb ed="#S" n="84" break="no"/>randum pro quibus passus est in cruce. sed omnibus
+            <lb ed="#S" n="85"/>passus est in cruce. ergodescendit ad omnes
+            liberan<lb ed="#S" n="86" break="no"/>dos. Et si dicatur. quod non sit pro omnibus passus quo
+            <lb ed="#S" n="87"/>ad efficientiam: sicut in praecedenti dictum est quaestione
+            <lb ed="#S" n="88"/>sed solum pro electis siue iustis. Contra: ad
+            Ro<lb ed="#S" n="89" break="no"/>ma. v. dicitur. Christus pro impiis passus est. et certum
+            <lb ed="#S" n="90"/>est quod multi impii merito passionis christi liberam
+            <lb ed="#S" n="91"/>tur et iustificantur. quantomagis ibi inuenti
+            liberari<lb ed="#S" n="92" break="no"/>debebant?
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3554">
+            ¶ Quinto. quia si omnes malos ibi
+            reli<lb ed="#S" n="93" break="no"/>quit. et illi fuerunt plures quam boni. sequitur quod
+            <lb ed="#S" n="94"/>christus victoriam habuit imperfectam. immo non
+            se<lb ed="#S" n="95" break="no"/>miplenam de demone. quia plures daemon
+            ob<lb ed="#S" n="96" break="no"/>tinuit quam christus liberauit
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3566">
+            ¶ Respondetur. quod christus
+            infer<lb ed="#S" n="97" break="no"/>num momordit: sed non omnimode destruxit.
+            <lb ed="#S" n="98"/>Unde Osee. xiii. Q mors ero mors tua:
+            mor<lb ed="#S" n="99" break="no"/>sus tuus ero inferne. Et per hoc respondetur ad primam
+            <lb ed="#S" n="100"/>quod profundissimum et profundius dicuntur comparatiue.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3577">
+            <lb ed="#S" n="101"/>¶ Est autem triplex infernus secundum Bonauenturam.
+            <lb ed="#S" n="102"/>scilicet aer caliginosus qui est carcer daemonum
+            vs<lb ed="#S" n="103" break="no"/>que ad diet iudicii: vt dictum est in secundo. Et
+            in<lb ed="#S" n="104" break="no"/>fernus eorum et circa terram: vbi exercentes
+            homi<lb ed="#S" n="105" break="no"/>nes infernum suum habent secum. Et infra terram
+            <lb ed="#S" n="106"/>cuius sunt illi quattuor status de quibus
+            <pb ed="#S" n="444-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ante dictum est.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3599">
+            ¶ Moduper hoc ad
+            argumen<lb ed="#S" n="2" break="no"/>tum dicitur quod Iob fuit in profundissimo inferno
+            <lb ed="#S" n="3"/>respectu inferni qui est in aere et qui est circa
+            ter<lb ed="#S" n="4" break="no"/>ram. sed non fuit in infimo statu eius sed in
+            lyum<lb ed="#S" n="5" break="no"/>bus patrum quem vocabat profundissimum
+            infer<lb ed="#S" n="6" break="no"/>num.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3612">
+            ¶ Per idem patet ad secundum. quia christus per deum
+            <lb ed="#S" n="7"/>secundum eius animam erutus est ab inferno inferiori:
+            <lb ed="#S" n="8"/>hoc modo dicto: sed non abinfimo statu eius
+            <lb ed="#S" n="9"/>quia ad eum non descendit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3621">
+            ¶ Ad tertiam. ad glosam
+            <lb ed="#S" n="10"/>illam Tach. ix. dicit Bonauentura quod est satis
+            <lb ed="#S" n="11"/>impropa. Et exponit eam dupliciter.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3628">
+            ¶ Uno
+            mo<lb ed="#S" n="12" break="no"/>do sic quod referatur ad diuersos status inferni vt
+            <lb ed="#S" n="13"/>sit sensus. Tueduxisti vinctos de carceribus
+            <lb ed="#S" n="14"/>scilicet de limbo qui pars est vel erit inferni vel
+            carce<lb ed="#S" n="15" break="no"/>ris vbi nulla erat misericordia refrigerans
+            <lb ed="#S" n="16"/>quo ad illam partem inferi in qua tenebantur dam
+            <lb ed="#S" n="17"/>nati.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3645">
+            ¶ Alio modo et clarius quod in limbo non fuit
+            <lb ed="#S" n="18"/>misericordia liberans: quamuis erat
+            misericor<lb ed="#S" n="19" break="no"/>dia relaxans. scilicet spes liberationis. et quod glosa
+            lo<lb ed="#S" n="20" break="no"/>quitur de misericordia relaxante.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3654">
+            ¶ Ad quartam
+            <lb ed="#S" n="21"/>conceditur maior. quod pro illis qui actu in inferno
+            <lb ed="#S" n="22"/>erant: pro quibus passus est quo ad efficientiam:
+            de<lb ed="#S" n="23" break="no"/>scendit: sed illi non fuerunt nisi electi. Tu dicis
+            <lb ed="#S" n="24"/>obiiciendo quod etiam apostolus dicit. quod pro inimicis
+            <lb ed="#S" n="25"/>mortuus est. Respondetur. quod hoc apostolus intelligit de
+            <lb ed="#S" n="26"/>inimicis qui adhuc erant viatores. et non de his
+            <lb ed="#S" n="27"/>inimicis qui erant in malo obstinati
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3672">
+            ¶ Ad quin
+            <lb ed="#S" n="28"/>tam cum dicitur. quod tunc christi victoria non erat
+            plena<lb ed="#S" n="29" break="no"/>negetur consequentia. quia mali per amplexum finalem
+            pec<lb ed="#S" n="30" break="no"/>cati: quod nihil est: in mhilum redacti sunt vt.
+            <lb ed="#S" n="31"/>sic et ad nhilum semper tendunt vnde pro nhilo
+            repu<lb ed="#S" n="32" break="no"/>tantur. Et sic victoria non est minor propter eorum
+            <lb ed="#S" n="33"/>non liberationem: sicut nec ciuitas superna
+            mi<lb ed="#S" n="34" break="no"/>nor est vel erit propter eorum absentiam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3690">
+            ¶ Aliter
+            <lb ed="#S" n="35"/>potest dici quod christi victoria est facta secundum
+            miseri<lb ed="#S" n="36" break="no"/>cordiam: non ad tollendam dei iusticiam. et ergo
+            ele<lb ed="#S" n="37" break="no"/>cti per eam liberati sunt: quos ante daemon
+            de<lb ed="#S" n="38" break="no"/>tinuit. iu quibus dominus voluit suam
+            patefieri<lb ed="#S" n="39" break="no"/>misericordiam. mali autem dimissi sunt. quia
+            mi<lb ed="#S" n="40" break="no"/>sericordia quo ad liberationem ipsis non debetur
+            <lb ed="#S" n="41"/>quia deus disposuit in ipsis suam eternaliter pate
+            <lb ed="#S" n="42"/>fieri iusticiam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3710">
+            ¶ De tertio nescitur. quia non est
+            <lb ed="#S" n="43"/>expressum an aliquem liberauerit de statu pur
+            <lb ed="#S" n="44"/>gandorum. et ideo de illo tutius est deo committ
+            e<lb ed="#S" n="45" break="no"/>re quam aliquid temere asserere.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3719">
+            ¶ Dicit tamen
+            Tho<lb ed="#S" n="46" break="no"/>mas de argentina eligendo partem mitiorem. quod
+            <lb ed="#S" n="47"/>christus descendit secundum animam ad purgatorium:
+            ca<lb ed="#S" n="48" break="no"/>ptiuos ibi ex misericordia liberando.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3729">
+            ¶ Iprise
+            <lb ed="#S" n="49"/>persuadet partem istam. quia in baptisatis
+            bap<lb ed="#S" n="50" break="no"/>tismus delet ex merito passionis christi paenam et
+            <lb ed="#S" n="51"/>culpam. ergo in purgandis paenam. probat consequentiam.
+            <lb ed="#S" n="52"/>quia non minus est passus pro in purgatorio
+            <lb ed="#S" n="53"/>existentibus quam pro baptisandis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3742">
+            ¶ Secundo. quia in
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>aduentu noui principis captiui quae non sunt
+            <lb ed="#S" n="55"/>rei mortis: et quorum liberatio nemini est
+            noci<lb ed="#S" n="56" break="no"/>ua: liberantur. modo ita iam vicit leo de
+            taibu<lb ed="#S" n="57" break="no"/>iuda. qui iam venit videre regnum suum: etiam apud
+            <lb ed="#S" n="58"/>inferos volens electos suos secum ducere ad
+            <lb ed="#S" n="59"/>celos. ergo videtur quod liberauit purgandos. cum non
+            <lb ed="#S" n="60"/>fuerunt rei mortis: nec inimici sed amici. et
+            eo<lb ed="#S" n="61" break="no"/>rum liberatio nemini praeiudicauit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3764">
+            ¶
+            Pro<lb ed="#S" n="62" break="no"/>batur etiam per illud Actuum. ii. Quem deus
+            susci<lb ed="#S" n="63" break="no"/>tauit a mortuis solutis doloribus inferni. quod
+            <lb ed="#S" n="64"/>dicit ipse) de limbo non potest intelligi
+            vbi<lb ed="#S" n="65" break="no"/>non fuit dolor sensus saltem. Et adducit
+            au<lb ed="#S" n="66" break="no"/>ctoritatem beati Augustini ad Enodium prius
+            <lb ed="#S" n="67"/>allegatam: qua dicit christum manifeste ideo
+            de<lb ed="#S" n="68" break="no"/>scendisse ad dolores: vt eos sustinentes a
+            do<lb ed="#S" n="69" break="no"/>loribus liberaret
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3784">
+            ¶ Sed haec opinio quamuis
+            pia<lb ed="#S" n="70" break="no"/>sit. et nesciam an ita sit sicut dicit. Cnpon
+            contra<lb ed="#S" n="71" break="no"/>se habet argumentum factum pro secundo dicto.
+            <lb ed="#S" n="72"/>quod tunc mortui ante passionem christi cum debito
+            pae<lb ed="#S" n="73" break="no"/>netemporalis: magis habuissent fiuctum de
+            pas<lb ed="#S" n="74" break="no"/>sione christi quam baptisati sic decedentes. quod
+            vti<lb ed="#S" n="75" break="no"/>que falsum est. Et patet consequentia. quia licet in baptis
+            <lb ed="#S" n="76"/>mate omnes paenae sicut culpae deleantur:
+            tamen<lb ed="#S" n="77" break="no"/>si post peccetur et hic non sufficienter per penitentiam
+            <lb ed="#S" n="78"/>satisfaciat: quamuis contritus etiam sanctus decedat
+            <lb ed="#S" n="79"/>non obstante merito passionis christi: purgati
+            <lb ed="#S" n="80"/>onem sustinebit: quae fuisset eis indulta. Uerum est
+            <lb ed="#S" n="81"/>quod non nego quin christus potuit sed si ordini diuine
+            <lb ed="#S" n="82"/>iusticiae repugnauerit: tunc certum est quod non
+            fe<lb ed="#S" n="83" break="no"/>cit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3817">
+            ¶ Ad motiua magistri Thomae facile est non
+            <lb ed="#S" n="84"/>dere tenendo aliam partem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3822">
+            ¶ Ad primam. concedendo
+            <lb ed="#S" n="85"/>antecedens et negando consequentiam. quia ita fides de
+            <lb ed="#S" n="86"/>passione christi in illis qui eranr in purgatorio:
+            de<lb ed="#S" n="87" break="no"/>leuit eis penam et culpam de originali. licet non
+            <lb ed="#S" n="88"/>aperuerit ianuam. Sed de actualibus postea
+            <lb ed="#S" n="89"/>commissis de quibus iusticia dei in contritl exigit
+            <lb ed="#S" n="90"/>satisfactionem propriam: non oportet quod meritum
+            <lb ed="#S" n="91"/>passionis in eis aliquid deleuerit: nisi christus eis
+            <lb ed="#S" n="92"/>suum meritum specialiter applicare voluerit:
+            <lb ed="#S" n="93"/>plus quam modo decedentibus contritis. potuit non.
+            <lb ed="#S" n="94"/>nam sicut potest papa contrito decedenti plenam te
+            <lb ed="#S" n="95"/>missionem concedere: ita potuit hoc purgandis
+            <lb ed="#S" n="96"/>dominus exhibere.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3852">
+            ¶ Ad secundam potest dici sustinem
+            <lb ed="#S" n="97"/>do aliam opinionem. quod liberatio purgandorum
+            <lb ed="#S" n="98"/>de peccatis post primam receptam gratiam commissis
+            <lb ed="#S" n="99"/>quae creditur deleuisse penam et culpam qui ad
+            praece<lb ed="#S" n="100" break="no"/>dentia peccata repugnat diuinae iusticiae.
+            cu<lb ed="#S" n="101" break="no"/>ius est debitam penam: minorem tamen quam deberetur:
+            <lb ed="#S" n="102"/>nisi meritum passionis eam alleuiaret: recipere
+            <lb ed="#S" n="103"/>de peccatis: nisi tunc meritum passionis eis
+            vo<lb ed="#S" n="104" break="no"/>luerit de nuo specialiter applicari. sicut papa
+            <lb ed="#S" n="105"/>facit sepe contritis finaliter: concedendo eis
+            ple<lb ed="#S" n="106" break="no"/>nam remissionem peccatorum. quod satis sussse coguum
+            <pb ed="#S" n="445-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quia suffragia ecclesiae paenam diminuunt
+            pur<lb ed="#S" n="2" break="no"/>gandorum. modo omnia alia merita ecclesiae non
+            <lb ed="#S" n="3"/>tantum valent. Immo incomparabiliter mino
+            <lb ed="#S" n="4"/>ra sunt merito passionis christi. quare ergo in
+            pur<lb ed="#S" n="5" break="no"/>gatorio pro tunc existentes non fuissent ab illo per
+            <lb ed="#S" n="6"/>tantum christi meritum omnimode releuati.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3894">
+            ¶ Ad
+            <lb ed="#S" n="7"/>auctoritates illas dictum est antea quod per
+            do<lb ed="#S" n="8" break="no"/>lores de quibus loquuntur beatus Petrus et
+            Au<lb ed="#S" n="9" break="no"/>gustinus: intelliguntur dolores spirituales de
+            di<lb ed="#S" n="10" break="no"/>latione gloriae. et non dolores sensus punientes
+            <lb ed="#S" n="11"/>purgandos. sicut a principio praemisi. Nihil
+            mi<lb ed="#S" n="12" break="no"/>hi de isto constat. et ideo nihil assero. magis
+            <lb ed="#S" n="13"/>autem inclinor ad opinionem primam: quia magis
+            <lb ed="#S" n="14"/>pia.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3914">
+            ¶ De quarto statu. scilicet de loco ad quem
+            de<lb ed="#S" n="15" break="no"/>scendunt pueri in solo originali obnoxii: iuxta
+            <lb ed="#S" n="16"/>traditionem ecclesiae non videtur christus aliquem
+            libe<lb ed="#S" n="17" break="no"/>rasse. Ron est haec. quia non poterant liberari nisi
+            <lb ed="#S" n="18"/>per gratiam siue per charitatem infusam. et illius de
+            <lb ed="#S" n="19"/>ordinata potentia dei non erant recaeptiui. ergo
+            <lb ed="#S" n="20"/>nullus eorum liberatus fuit. Maior patet. quia sine
+            <lb ed="#S" n="21"/>veste nuptiali charitatis nequit aliquis
+            veni<lb ed="#S" n="22" break="no"/>re ad caenam agni Et minor patet. quia iam erant
+            <lb ed="#S" n="23"/>extra statum meriti. quia erant iam in termino
+            consti<lb ed="#S" n="24" break="no"/>tuti.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3938">
+            ¶ Sed forte dices. Passio christi maxime
+            <lb ed="#S" n="25"/>meruit curare peccatum originale. ergo potissime
+            <lb ed="#S" n="26"/>debebat esse medicina eorum qui eo solo noxii
+            <lb ed="#S" n="27"/>erant. et tales fuerunt hi de isto quarto statu. ergo
+            vi<lb ed="#S" n="28" break="no"/>detur quod eos liberauerit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3949">
+            ¶ Secundo. quia si secundum
+            <lb ed="#S" n="29"/>opinionem recitatam liberanit purgandos: tunc
+            <lb ed="#S" n="30"/>etiam liberauit solo originali obnoxios: sed
+            pi<lb ed="#S" n="31" break="no"/>um est credere quod liberauerit purgandos: vt
+            <lb ed="#S" n="32"/>dictum est. ergo etiam quod liberauerit eos de tertio
+            <lb ed="#S" n="33"/>statu. tenet consequentia. et patet maior. quia ad
+            redi<lb ed="#S" n="34" break="no"/>mendum aliquem purgandum: requiritur quod liberetur
+            <lb ed="#S" n="35"/>tam de paena sensus quam de paena damni. hoc autem
+            <lb ed="#S" n="36"/>maius est quam liberare de solam paena damni quae
+            <lb ed="#S" n="37"/>debetur eis de tertio statu.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3971">
+            ¶ Sed haec non
+            conclu<lb ed="#S" n="38" break="no"/>dunt. non enim illi de tertio statu melioris
+            con<lb ed="#S" n="39" break="no"/>ditionis erant quam infantes christianorum in vtero
+            <lb ed="#S" n="40"/>materno mortui. de quibus tamen tenet ecclesia
+            <lb ed="#S" n="41"/>quod dani paenam perpetuo sustinebunt. ergo et illi.
+            te<lb ed="#S" n="42" break="no"/>net consequentia. Et patet maior. quia qua ratione
+            debe<lb ed="#S" n="43" break="no"/>ret passio christi fuisse magis meritoria in
+            ori<lb ed="#S" n="44" break="no"/>ginali decedentibus tunc quam nunc. Minor patet
+            <lb ed="#S" n="45"/>per illud Ioh. iii. Nisi quas renatus fuerit ex aduae
+            <lb ed="#S" n="46"/>et spiritusancato non potest videre regnum dei. modo in
+            <lb ed="#S" n="47"/>vtero decedentes non sunt renati. igitur etc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e3996">
+            ¶ Et
+            <lb ed="#S" n="48"/>ergao ad eas respondendo dicitur. quod christus sua passione
+            me<lb ed="#S" n="49" break="no"/>ruit eurare maxime peccatum originale pro statu
+            <lb ed="#S" n="50"/>viae. Sed his qui iam sunt in eo mortui et
+            ex<lb ed="#S" n="51" break="no"/>tra statum merendi positi: non meruit eius
+            reme<lb ed="#S" n="52" break="no"/>dium. sicut eis non competit gratia quae est celestis
+            <lb ed="#S" n="53"/>conuiuii vestimentum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4012">
+            ¶ Ad secundam. negetur
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>maior. quia purgandi iam vestiti erant in fine
+            vi<lb ed="#S" n="55" break="no"/>tae suae veste nuptiali. scilicet charitate: contriti de
+            <lb ed="#S" n="56"/>peccatis actualibus. et ideo eis debebatur
+            re<lb ed="#S" n="57" break="no"/>gnum ex merito christi. quamuis ad aliquam temporalem
+            <lb ed="#S" n="58"/>satisfactionem fuerant obligati: quam potuit
+            pro<lb ed="#S" n="59" break="no"/>eis delere meritum christi. Secus est de mortuis in
+            <lb ed="#S" n="60"/>originali qui nunquam charitatem in hac vita
+            re<lb ed="#S" n="61" break="no"/>ceperunt. et post mortem eius capaces non sunt
+            <lb ed="#S" n="62"/>iuxta legem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4036">
+            ¶ Ad probationem. quia magis erat
+            <lb ed="#S" n="63"/>delere actualem paenam sensus cum paena damni
+            <lb ed="#S" n="64"/>quam solum paenam dani. Dicitur quod hoc est verum: caeteris
+            <lb ed="#S" n="65"/>paribus. hic autem non sunt caetera paria. quia isti
+            <lb ed="#S" n="66"/>sunt in gratia. et sic solum ad tempus ad vtranque penam
+            <lb ed="#S" n="67"/>obligati sunt. alim autem sunt extra gratiam. vnde
+            <lb ed="#S" n="68"/>ad penam damni aeternaliter deputati sunt
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4052">
+            ¶ Ad
+            <lb ed="#S" n="69"/>quartam dubitationem cum quaeritur Quantam
+            <lb ed="#S" n="70"/>moram ibidem fecerit. Est conclusio responsalis. quod
+            tan<lb ed="#S" n="71" break="no"/>to tempore christus secundum animam fuit in inferno: quanto
+            <lb ed="#S" n="72"/>tempore secundum corpus fuit in sepulchro. Ad hoc est
+            <lb ed="#S" n="73"/>auctoritas beati Augustino xv. de ciui. dei. c. xliiii.
+            di<lb ed="#S" n="74" break="no"/>centis. Propheta cum in ventre ceti triduo
+            <lb ed="#S" n="75"/>fuit: illum significauit in profundo inferni
+            tri<lb ed="#S" n="76" break="no"/>duo futurum qui dominus est omnium prophetarum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4072">
+            ¶ Idem
+            <lb ed="#S" n="77"/>beatus Augustinus. dicit de fide ad petrum. satis post
+            <lb ed="#S" n="78"/>principium. quod anima christi de inferis die tertia
+            re<lb ed="#S" n="79" break="no"/>uertente: idem deus secundum carnem qua in sepulchro
+            <lb ed="#S" n="80"/>iacuit: de sepulchro resurrexit. Cuius
+            congrui<lb ed="#S" n="81" break="no"/>tas erat. quia deus disposuerat sua benedicta
+            sa<lb ed="#S" n="82" break="no"/>pientia. quod sicut animae non viderenr deum clara visio
+            <lb ed="#S" n="83"/>ne quousque christus diabolum moriendo vicisset
+            <lb ed="#S" n="84"/>sic etiam de loco corporali inferni non educerentur
+            <lb ed="#S" n="85"/>nisi ea hora qua victurus mortem ad
+            immor<lb ed="#S" n="86" break="no"/>talitatem resurrexisset. et ideo tanto tempore mansit cum
+            <lb ed="#S" n="87"/>eis christus in inferno.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4098">
+            ¶ Sed contra. Subito
+            po<lb ed="#S" n="88" break="no"/>tuit animas educere. ergo frustra tanto tm pere ibidem
+            <lb ed="#S" n="89"/>mansit. patet consequentia. et probatur antecedens per illud Eccsi.
+            <lb ed="#S" n="90"/>xi. Facile est in conspectu dei subito
+            honesta<lb ed="#S" n="91" break="no"/>re pauperem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4110">
+            ¶ Et confirmatur. quia dicit b. Augustinus.
+            <lb ed="#S" n="92"/>in sermone de dominica passione. quod sine mora ad
+            <lb ed="#S" n="93"/>imperium domini ac saluatoris omnes ferrei confracti
+            <lb ed="#S" n="94"/>sunt vectes. ergo subito factum fuit illud: propter
+            <lb ed="#S" n="95"/>quod descendit. patet consequentia. quia propter hoc descendit
+            <lb ed="#S" n="96"/>vt dicunt vt vectes inferni confringeret. et
+            er<lb ed="#S" n="97" break="no"/>go frustra ibidem remansisset.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4126">
+            ¶ Secundo. quia
+            eo<lb ed="#S" n="98" break="no"/>dem die erat in paradiso. ergo non mansit triduo
+            <lb ed="#S" n="99"/>in inferno. consequentia videtur tenere. quia non videtur
+            <lb ed="#S" n="100"/>secundum animam simul fuisse in diuersis locis. antecedens
+            <lb ed="#S" n="101"/>patet per illud promissum domini in cruce factum
+            la<lb ed="#S" n="102" break="no"/>troni Math. xxvii. Hodie mecum eris in
+            pa<lb ed="#S" n="103" break="no"/>radiso.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4142">
+            ¶ Tertio sic quaeritur. quantam moram
+            ibi<lb ed="#S" n="104" break="no"/>dem fecerit determinate. vtrum tribus integris
+            <lb ed="#S" n="105"/>diebus vel aliquo minore?
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4149">
+            ¶ Respondetur ad primam.
+            <lb ed="#S" n="106"/>quod animas subito honestauit. quia lumine gloriae
+            <pb ed="#S" n="445-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>beatifieauit. Et quamuis eas subito educere
+            po<lb ed="#S" n="2" break="no"/>tuerit: non tamen statim eduxit: ob causam
+            praedi<lb ed="#S" n="3" break="no"/>ctam: vt in educendo viderent experimento
+            mor<lb ed="#S" n="4" break="no"/>tem corporalem christi: resurrectione deuictam: et se
+            <lb ed="#S" n="5"/>sicut christum viderunt resurrexisse: sperarent
+            re<lb ed="#S" n="6" break="no"/>surrecturos.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4171">
+            ¶ Ad secundam. quod verum est omnes
+            <lb ed="#S" n="7"/>vectes fuisse fractos subito. quia hi vectes
+            qui<lb ed="#S" n="8" break="no"/>bus ab inferno prohibebantur exire sancti
+            pa<lb ed="#S" n="9" break="no"/>tres fuerunt reatus culpe primi parentis: quos christus
+            <lb ed="#S" n="10"/>suo descensu soluit sine mora. nec tamen statim
+            <lb ed="#S" n="11"/>eos eduxit ob causam praedictam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4184">
+            ¶ Ad tertiam.
+            <lb ed="#S" n="12"/>quod promissum factum latroni non necessario
+            intel<lb ed="#S" n="13" break="no"/>ligitur de paradiso terrestri: sed de clara visione
+            <lb ed="#S" n="14"/>quae dicitur paradisus spiritualis in quo omns esse
+            <lb ed="#S" n="15"/>dicuntur quecumque perfruuntur gloria beatorum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4196">
+            ¶ Et dicit
+            <lb ed="#S" n="16"/>beatus Thomas. iii. parte sum. q. lii. art. iiii. in
+            <lb ed="#S" n="17"/>solutione tertiae rationis. quod latro cum christo ad
+            infer<lb ed="#S" n="18" break="no"/>num descendit. et intelligit (vt estimo)Ipost
+            <lb ed="#S" n="19"/>christum. quia vt habetur Ioh. xix. Christus mortuus
+            <lb ed="#S" n="20"/>fuit ante latrones. vnde prius secundum animam
+            descen<lb ed="#S" n="21" break="no"/>dit: quam latro eum secutus fuit. Secutus autem
+            chri<lb ed="#S" n="22" break="no"/>stum statim in paradiso fuit. quia gloriam dei
+            vi<lb ed="#S" n="23" break="no"/>sionem et fruitionem habuit secundum doctrinam
+            beati<lb ed="#S" n="24" break="no"/>Thomaem loco praedicto.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4218">
+            ¶ Posset etiam
+            dici<lb ed="#S" n="25" break="no"/>quod latro in paradiso terrestri fuit et ibidem
+            cla<lb ed="#S" n="26" break="no"/>re deum vidit. et sic duplicem paradisum habuit:
+            <lb ed="#S" n="27"/>nam christus secundum deitatem vbique fuit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4227">
+            ¶ Ad quartam.
+            <lb ed="#S" n="28"/>quantam moram determinate ibidem fecerit:
+            ma<lb ed="#S" n="29" break="no"/>nifestum est primo quod non per tres dies naturales
+            <lb ed="#S" n="30"/>complete. quia die parasceues mortuus est
+            domi<lb ed="#S" n="31" break="no"/>nus hora nona. et per totam diem sabbati pascae.
+            <lb ed="#S" n="32"/>Sed die primo septimanae diluculo resurre
+            <lb ed="#S" n="33"/>xit. et sic per vnum diem naturalem totum et per partem
+            <lb ed="#S" n="34"/>diei parasceues et per partem diei sequentis
+            sab<lb ed="#S" n="35" break="no"/>batum sanctum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4247">
+            ¶ Secundo est manifestum quod a
+            <lb ed="#S" n="36"/>parte ante diutius fuit anima in inferno quam
+            cor<lb ed="#S" n="37" break="no"/>pus in sepulchro. quia in primo instanti vel
+            sta<lb ed="#S" n="38" break="no"/>tim post primum instans mortis christi fuit anima
+            <lb ed="#S" n="39"/>in limbo: cum nihil sibi resistebat. et tamen adhuc
+            <lb ed="#S" n="40"/>non erat corpus in sepulchro. mora enim
+            requi<lb ed="#S" n="41" break="no"/>rebatur. Nam post fractionem tibiarum factam
+            la<lb ed="#S" n="42" break="no"/>tronibus: sequebatur petitio ioseph. et depositio
+            <lb ed="#S" n="43"/>de cruce et inuolutio in sindone et
+            aromati<lb ed="#S" n="44" break="no"/>bus: quae omnia per moram magnam facta sunt.
+            <lb ed="#S" n="45"/>Computatur tamen tempus illud cum tempore quo erat in
+            se<lb ed="#S" n="46" break="no"/>pulcro: quod erat praeparatio ad sepulturam in
+            <lb ed="#S" n="47"/>ipso factam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4276">
+            ¶ Tertio de quantitate temporis
+            vide<lb ed="#S" n="48" break="no"/>tur Beda velle. quod fuit. xl. horarum. scilicet. xxiiii.
+            <lb ed="#S" n="49"/>horis quae correspondebant diei sabbati. et. xvi.
+            <lb ed="#S" n="50"/>horis correspondentibus partidiei parasceues
+            <lb ed="#S" n="51"/>post expirationem et parti dici sequentis
+            sabba<lb ed="#S" n="52" break="no"/>tum. Et forte quod quattuor attribuuntur
+            diei<lb ed="#S" n="53" break="no"/>parasceues quae <sic>sequaebantur</sic> mortem vsque ad
+            oc<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>easum solis quo iudei incipiebant sabbatum. et
+            <lb ed="#S" n="55"/>duodecim vel circa correspondentes diei
+            se<lb ed="#S" n="56" break="no"/>quenti sabbatum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4301">
+            ¶ Uerum est. quod iuxta morem
+            chri<lb ed="#S" n="57" break="no"/>stianorum aliter distribuerentur ille. xvi. hore.
+            <lb ed="#S" n="58"/>quia incipiunt die a media nocte: vt sic tot
+            <lb ed="#S" n="59"/>horis fuerit in sepulchro et in inferno: quot
+            <lb ed="#S" n="60"/>diebus conuersabatur post resurrectionem cum
+            di<lb ed="#S" n="61" break="no"/>scipulis in hoc mundo. Alii dicunt quod solum
+            <lb ed="#S" n="62"/>xxxvi. horis fuerit in sepulchro. prima est
+            con<lb ed="#S" n="63" break="no"/>munior. Hoc de secundo articulo.
+            <lb ed="#S" n="64"/>Ad rationes
+            princi<lb ed="#S" n="65" break="no"/>pales. Ad primam qua probatur. quod non manst
+            <lb ed="#S" n="66"/>vtraque pars vnita verbo. negetur antecedens. quod anima
+            <lb ed="#S" n="67"/>non mansit vnita verbo. Ad probationem eius
+            <lb ed="#S" n="68"/>dicitur. quod non omnia quae in eius natiuitate
+            vni<lb ed="#S" n="69" break="no"/>ebantur: separabantur. sed solum ea quae
+            immedi<lb ed="#S" n="70" break="no"/>ate dant sua vnione supposito esse hominem.
+            <lb ed="#S" n="71"/>Haec autem fuerunt anima et corpus coniunctione sua:
+            <lb ed="#S" n="72"/>et haec in morte separabantur. Sed vnio cum
+            <lb ed="#S" n="73"/>verbo vel diuinitate non immediate dedit
+            sup<lb ed="#S" n="74" break="no"/>posito esse hominem. et ergo hanc in triduo non
+            <lb ed="#S" n="75"/>oportet solui.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4346">
+            ¶ Ad secundam probationem antecedent
+            <lb ed="#S" n="76"/>dentis negetur consequentia qua infertur quod ex vnione
+            <lb ed="#S" n="77"/>animae <sic>sequaeretur</sic> verbum dei mansisse animam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4355">
+            <lb ed="#S" n="78"/>¶ Ad probationem consequentiae dicitur. quod communicatio
+            idio<lb ed="#S" n="79" break="no"/>matum non extendit se ad nomina naturarum. Est
+            <lb ed="#S" n="80"/>enim humanitas vnita: non tamen est verbum
+            hu<lb ed="#S" n="81" break="no"/>manitas. sic nec in triduo erat anima: sed vt
+            di<lb ed="#S" n="82" break="no"/>ctum est illa communicatio extendit se ad
+            no<lb ed="#S" n="83" break="no"/>mina suppositorum assumentis et assumpti: si
+            <lb ed="#S" n="84"/>vtrumque habeat nomen suppositale. Et ideo in
+            <lb ed="#S" n="85"/>triduo verbum non mansit anima: sed habens animam
+            <lb ed="#S" n="86"/>sibi hypostatice vnitam. et deus erat suppositum
+            <lb ed="#S" n="87"/>hypostatice sibi habens animam vnitam. et
+            econ<lb ed="#S" n="88" break="no"/>tra: non tamen deus erat anima humana. quia anima non
+            <lb ed="#S" n="89"/>est nomen suppositi sed naturae.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4384">
+            ¶ Ad tertiam
+            <lb ed="#S" n="90"/>quod illud dictum Iohannis in persona christi prolatum:
+            <lb ed="#S" n="91"/>intelligitur vt dicit beatus Augustinus. super eodem. et
+            <lb ed="#S" n="92"/>allegatur a magistro dis. xxi. c. vi. quod caro virtute la
+            <lb ed="#S" n="93"/>entis in ea deitatis posuit animam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4395">
+            ¶ Ad
+            im<lb ed="#S" n="94" break="no"/>probationem quando dicitur quod non habet vim actiuam
+            <lb ed="#S" n="95"/>Respondetur quod verum est secundum se: sed bene deitatis in ea
+            ex<lb ed="#S" n="96" break="no"/>istentis virtute.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4404">
+            ¶ Ad secundam rationem principalem.
+            <lb ed="#S" n="97"/>negetur quod in triduo deitas fuit separata a
+            came<lb ed="#S" n="98" break="no"/>Ad probationem primam quando dicitur quod anima quae erat vnio
+            <lb ed="#S" n="99"/>deitatis cum carne: fuit a came remota: dictum
+            <lb ed="#S" n="100"/>est in primo articulo et etiam ante. quod deitaris
+            <lb ed="#S" n="101"/>vnio cum carne non fuerat medium necessarium
+            <lb ed="#S" n="102"/>siue via necessitatis: sed solum via
+            congruita<lb ed="#S" n="103" break="no"/>tis. modo sine tali vinculo potest manere
+            <lb ed="#S" n="104"/>caro vnita deitati. immo vna vnione quae erat
+            <pb ed="#S" n="446-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>humanitas tam anima quam caro vniebatur verbo.
+            li<lb ed="#S" n="2" break="no"/>cet haec carni per posterius: et animae per prius ratione suae
+            <lb ed="#S" n="3"/>spritualitatis et maioris nobilitatis fuerat atem
+            <lb ed="#S" n="4"/>tributa. quod que illa vnio passiua in morte
+            fa<lb ed="#S" n="5" break="no"/>cta est duae vniones: sicut patet in positione
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4439">
+            <lb ed="#S" n="6"/>¶ Ad secundam probationem. quod vbi vnio
+            poste<lb ed="#S" n="7" break="no"/>rioris ad primum necessario dependet per illud
+            <lb ed="#S" n="8"/>quod est prius: ibi esset maior vera. quod ablata
+            prio<lb ed="#S" n="9" break="no"/>ri vnione: anfertur posterior. sed talis ordo non
+            <lb ed="#S" n="10"/>fuit inter vnionem carnis cum deitate. puta quod
+            <lb ed="#S" n="11"/>potuit ei vniri vel remanere vnita nisi per
+            <lb ed="#S" n="12"/>animam. Alia est vnio congruitatis
+            posterio<lb ed="#S" n="13" break="no"/>ris ad prius. sicut quis duci coniungitur per consiliarium
+            <lb ed="#S" n="14"/>quo mortuo vel amoto ex officio adhuc
+            ma<lb ed="#S" n="15" break="no"/>net coniunctus. Et in tali non oporteret quod
+            priori<lb ed="#S" n="16" break="no"/>ablato auferatur posterior vnio Et talis erat
+            <lb ed="#S" n="17"/>ordo vnionis carnis cum deitate respectu sue
+            <lb ed="#S" n="18"/>vnionis prioris quam habebat cum anima. vnde
+            so<lb ed="#S" n="19" break="no"/>luta priori adhuc sua vnio posterior cum
+            dei<lb ed="#S" n="20" break="no"/>m tate remansit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4475">
+            ¶ Ad tertiam probationem dicitur. quod
+            <lb ed="#S" n="21"/>vnio carnis cum verbo fuit terminata ad vnita
+            <lb ed="#S" n="22"/>tem personae verbi. quia suppositabatur a persona
+            vir<lb ed="#S" n="23" break="no"/>bi. Ad improbationem non sequitur. quod vrbum fuisset
+            <lb ed="#S" n="24"/>caro: capiendo carnem pro materia. cum caro non
+            <lb ed="#S" n="25"/>sit sic nomen suppositi sicut dictum est ante de
+            <lb ed="#S" n="26"/>anima. Sed quod verbum fuisset persona carnis: ad
+            bo<lb ed="#S" n="27" break="no"/>num intellectum potest concedi. scilicet quod fuit persona
+            sup<lb ed="#S" n="28" break="no"/>positans carnem mortuam: vel habens sibi illam
+            hy<lb ed="#S" n="29" break="no"/>postatice vnitam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4497">
+            ¶ Ad quartam. negetur consequentia quae in
+            <lb ed="#S" n="30"/>fertur. non mansit corpus. ergo non mansit corpori verbum
+            <lb ed="#S" n="31"/>vnitum Eodem modo nunc argueres. verbum non est
+            <lb ed="#S" n="32"/>humanitas. ergo non est humanitati vnitum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4506">
+            ¶ Ad
+            <lb ed="#S" n="33"/>probationem consequentiae dictum est ante quod communicati
+            <lb ed="#S" n="34"/>one idiomatum non fit denominatio assumentis
+            <lb ed="#S" n="35"/>nisi pernomina suppositalia naturae assumptae
+            <lb ed="#S" n="36"/>corpus autem prout est pars humanitatis non est nomen
+            <lb ed="#S" n="37"/>suppositi sed partis essentialis. Corpus enim in
+            ge<lb ed="#S" n="38" break="no"/>nere subtntiae videtur significare substantiam compositam
+            <lb ed="#S" n="39"/>ex materia et forma quae dicitur substantia corporea
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4524">
+            <lb ed="#S" n="40"/>¶ Ad confirmationem dictum est in positione quod ipsa
+            <lb ed="#S" n="41"/>caro mortua saluatoris mansit vnita
+            deita<lb ed="#S" n="42" break="no"/>ti sine aliqua forma subtiali. Et conceditur quod per
+            poten<lb ed="#S" n="43" break="no"/>tiam dei factum est quod materia stabat sine
+            for<lb ed="#S" n="44" break="no"/>ma substantiali. sicut etiam per eandem fit: vt
+            albe<lb ed="#S" n="45" break="no"/>do in sacramento stat sine subiecto.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4540">
+            ¶ Et cum dicitur quod
+            <lb ed="#S" n="46"/>esset tunc quid per se vel in actu. conceditur quod sit quid
+            <lb ed="#S" n="47"/>actu: quo ad actum existentiae. et quod erat quid per se: sic
+            <lb ed="#S" n="48"/>quod stabat solitarie sine forma virtute diuina
+            <lb ed="#S" n="49"/>Nec hoc est inconueniens vt dictum est. immo
+            for<lb ed="#S" n="50" break="no"/>te informis et sine forma fuit creata: saltem
+            <lb ed="#S" n="51"/>substantiali. vel hoc non implicat.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4556">
+            ¶ Ad quintam
+            <lb ed="#S" n="52"/>probationem negetur consequentia cum infertur. quod caro
+            man<lb ed="#S" n="53" break="no"/>sisset viua. et ad probationem negetur maior quae dicitur
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>quod quicquid est vnitum summae vitae: viuit per
+            il<lb ed="#S" n="55" break="no"/>lam. Nam in creaturis vita dicitur vel essentialiter
+            <lb ed="#S" n="56"/>ipsa anima quae sua essentia viuit. vel quod
+            infor<lb ed="#S" n="57" break="no"/>matur ea: scilicet corpus cui anima inheret. modo in
+            <lb ed="#S" n="58"/>triduo caro non informabatur aliquae vita. nec
+            <lb ed="#S" n="59"/>erat essentialiter vita. vnde non debet pro tunc
+            dici<lb ed="#S" n="60" break="no"/>vixisse. summae vero vitae vnita erat
+            hyposta<lb ed="#S" n="61" break="no"/>tice: sed non formaliter. quia non est nata essentia
+            <lb ed="#S" n="62"/>diuina supplere genus causae formalis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4586">
+            ¶ Ad
+            il<lb ed="#S" n="63" break="no"/>lud quod dicitur. quod si inferior vita suffecit carnem
+            <lb ed="#S" n="64"/>viuificare vnita ei: poterit hoc etiam superior
+            <lb ed="#S" n="65"/>Respondetur. quod hoc haberet apparentiam si superior posset
+            <lb ed="#S" n="66"/>ei eodem modo vniri qualiter inferior ei vnitur:
+            <lb ed="#S" n="67"/>dando vitam. hoc autem diuinae vitae non conuenit cum
+            <lb ed="#S" n="68"/>nequeat inhaerere.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4602">
+            ¶ Ad rationes factas pro qua
+            <lb ed="#S" n="69"/>sito.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4607">
+            ¶ Ad primam quod magister in hoc non tenetur
+            commu<lb ed="#S" n="70" break="no"/>niter: vt dictum est in positione. et probatum quod
+            ra<lb ed="#S" n="71" break="no"/>tionabiliter in hoc non debet teneri.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4614">
+            ¶ Ad rationem
+            <lb ed="#S" n="72"/>eius quod ad esse hominem non suffecit habere omnes
+            <lb ed="#S" n="73"/>partes essentiales: quae fuerunt hominis sibi vnitas
+            <lb ed="#S" n="74"/>nisi habuisset eas eo modo vnitas: quo natae
+            <lb ed="#S" n="75"/>fuerant dare esse hominis. Dodo sic christus non
+            ha<lb ed="#S" n="76" break="no"/>buit eas in triduo: cum ad esse hominem requiratur
+            <lb ed="#S" n="77"/>quod anima inhaereat corpori. quod in christo tunc non fuit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4630">
+            <lb ed="#S" n="78"/>¶ Quod autem dicit Athanasius quod caro et anima
+            <lb ed="#S" n="79"/>sunt homo. intelligitur cum sunt vnita inter se.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4637">
+            ¶ Ad
+            <lb ed="#S" n="80"/>secundam. quod Augustinus. loquitur de illa susceptione:
+            <lb ed="#S" n="81"/>quae fuit in incarnatione in qua anima inhaesit
+            car<lb ed="#S" n="82" break="no"/>ni sicut forma materiae. Et licet in triduo per
+            <lb ed="#S" n="83"/>tes manserint susceptae non tamen sicut in incarnatim
+            <lb ed="#S" n="84"/>one vel ante mortem siue post resurrectionem.
+            <lb ed="#S" n="85"/>quia non manserunt inter se vnitae. quod tamen requiritur
+            <lb ed="#S" n="86"/>si deberet esse sniceptio sufficiens vt deus esset
+            <lb ed="#S" n="87"/>homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4658">
+            ¶ Ad tertiam. negetur maior: nisi addatur
+            <lb ed="#S" n="88"/>habens animam humanam in corpore est homo. et sic
+            chri<lb ed="#S" n="89" break="no"/>stus non habuit animam in triduo: sed solum eam
+            <lb ed="#S" n="90"/>habuit sibi hypostatice vnitam.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4667">
+            ¶ Ad quartam
+            <lb ed="#S" n="91"/>quod susntia animata potest dici. vel quia habet animam per
+            in<lb ed="#S" n="92" break="no"/>haesionem: et adhuc definitio non esset sufficiens
+            <lb ed="#S" n="93"/>quia humanitas in christo non est homo: quamuis sit substantia
+            <lb ed="#S" n="94"/>animata rationalis. et ergo oportet addi suppositalis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4678">
+            <lb ed="#S" n="95"/>¶ Alio modo dicitur substantia animata quia habet animam
+            si<lb ed="#S" n="96" break="no"/>bi hypostatice vnitam. et hoc modo concedenda est
+            mi<lb ed="#S" n="97" break="no"/>nor. quia christus in triduo erat substantia habens animam
+            <lb ed="#S" n="98"/>sensitiuam rationalem sibi vnitam. Sed neganda est
+            <lb ed="#S" n="99"/>maior. quia plus requiritursclicet quod sit substantia animata per
+            ani<lb ed="#S" n="100" break="no"/>mam corpori inhaerentem et ita christus in triduo non
+            <lb ed="#S" n="101"/>erat substantia animata. nam quamuis animam habuerit:
+            <lb ed="#S" n="102"/>tamen illa corpori non inhaesit.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4698">
+            ¶ Ad quintam. negetur
+            <lb ed="#S" n="103"/>maior. quod tota personalitas hominis sit ipsa anima.
+            <lb ed="#S" n="104"/>Ad primam probationem ad autriatem scilicet Hugonis:
+            <lb ed="#S" n="105"/>dictum est in positione. quod Hugo fuit illius
+            opini<lb ed="#S" n="106" break="no"/>onis: et quod in hoc non tenetur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4709">
+            ¶ Ad primam suam rationem
+            <pb ed="#S" n="446-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ad definitionem personae quam ponit Ioecius dici:
+            <lb ed="#S" n="2"/>quod Boecius ibi per indiuiduam substantiam intelligit
+            <lb ed="#S" n="3"/>substantiam suppositalem scilicet quae non innititur alteri
+            sup<lb ed="#S" n="4" break="no"/>posito vt suppositanti ipsam. et talis non est anima
+            <lb ed="#S" n="5"/>quae in christo innititur verbo. et in aliis hominibus innititur
+            <lb ed="#S" n="6"/>composito vt suppositanti: et corpori vt subiecto
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4729">
+            <lb ed="#S" n="7"/>¶ Nec per indiuiduam substantiam vult quod persona
+            de<lb ed="#S" n="8" break="no"/>beat esse indiuisibilis sed suppositalis indiuisa a
+            <lb ed="#S" n="9"/>se suppositaliter et dinisa suppositaliter ab aliis
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4739">
+            <lb ed="#S" n="10"/>¶ Ad secundam probationem. quod homo non proprie dicitur
+            <lb ed="#S" n="11"/>corpus: prout corpus est pars compositi. quamuis possit
+            <lb ed="#S" n="12"/>dici corpus prout corpus est genus subalternum
+            prae<lb ed="#S" n="13" break="no"/>dicamenti substantiae. quia sic omne animal est corpus: totum
+            <lb ed="#S" n="14"/>enim non est aliqua sua pars. modo corpus praemio modo
+            di<lb ed="#S" n="15" break="no"/>ctum est pars hominis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4755">
+            ¶ Ad illud quod adducitur:
+            <lb ed="#S" n="16"/>quod petrus dicitur sepeliri: quia corpus sepelitur. Respondetur quod
+            <lb ed="#S" n="17"/>hoc est equoce et non vniuoce. sic etiam dicimus
+            <lb ed="#S" n="18"/>quod beatus petrus est in caelo: quia anima eius est in
+            caelo<lb ed="#S" n="19" break="no"/>cuntamen nec corpus sine anima: nec anima sine
+            corpe<lb ed="#S" n="20" break="no"/>sit petrus. Sed vt dixi hoc est equoce. scilicet nomen
+            <lb ed="#S" n="21"/>suppositi attribuendo partibus ab inuicem
+            diui<lb ed="#S" n="22" break="no"/>sis. quae coniunctione natae sunt fieri petrus. neutrum
+            <lb ed="#S" n="23"/>tamen talium proprie dicitur petrus: prout est nomen personae
+            <lb ed="#S" n="24"/>vel suppositi.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4777">
+            ¶ Ad philosophum. ix. ethicit. dicitur quod non
+            <lb ed="#S" n="25"/>voluit quod homo sit intellectus: sed quod intellectus sit
+            prin<lb ed="#S" n="26" break="no"/>cipalior pars hominis quam corpus. et ideo a principalio
+            <lb ed="#S" n="27"/>ri parte potest dici homo magis intellectus quam corpus
+            <lb ed="#S" n="28"/>simplciter. Sed secundum vim seionis nec est vnum
+            <lb ed="#S" n="29"/>nec reliquum.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4790">
+            ¶ Ad sextam. scilicet ad auctoritatem
+            Linco<lb ed="#S" n="30" break="no"/>niensis dictum est etiam in positione. quod ipse fuit
+            il<lb ed="#S" n="31" break="no"/>lius opinionis quod quidditas rei esset eius forma.
+            <lb ed="#S" n="32"/>quod non communiter tenetur. vnde in hoc negatur sua
+            aucto<lb ed="#S" n="33" break="no"/>ritas. quia quidditas et essentia rei idem sunt. quorum
+            <lb ed="#S" n="34"/>neutrum dicit solum formam: sed compositum ex
+            ma<lb ed="#S" n="35" break="no"/>teria et forma in substantiis compositis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4806">
+            ¶ Ad
+            ratio<lb ed="#S" n="36" break="no"/>nem quae probatur. quod corpus non sit de quidditate rei.
+            <lb ed="#S" n="37"/>negetur quod quidditas rei sit perpetua vel
+            ingene<lb ed="#S" n="38" break="no"/>rabilis et incorruptibilis in corporibus. quia quando
+            so<lb ed="#S" n="39" break="no"/>crates moritur: sua quidditas moritur
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4817">
+            ¶ Ad
+            phi<lb ed="#S" n="40" break="no"/>losophum. vii. metaphi. quod voluit quod
+            propositi<lb ed="#S" n="41" break="no"/>ones in quibus definitio praedicatur de definito sunt
+            <lb ed="#S" n="42"/>perpetuae veritatis et ingenerabilis et
+            incorrup<lb ed="#S" n="43" break="no"/>tibilis veritatis. vocat enim quod quid est definitio
+            <lb ed="#S" n="44"/>nem. et eandem vocat quidditatem rei: non quia sit
+            <lb ed="#S" n="45"/>quidditas rei: sed quia supponit pro ea.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4834">
+            ¶ Ad
+            <lb ed="#S" n="46"/>confirmationem. negetur antecedens. immo materia est
+            princi<lb ed="#S" n="47" break="no"/>pium cognoscendi. non enim perfecte noscit
+            ho<lb ed="#S" n="48" break="no"/>minem qui non noscit eius materiam. nec quis noscit
+            <lb ed="#S" n="49"/>serram: quae non noscit ferrum: vt habetur. ii. phisico.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4845">
+            <lb ed="#S" n="50"/>¶ Ad philosophum primo phisicorum dicitur. quod ibi loquitur de
+            <lb ed="#S" n="51"/>materia simpliciter prima. puta prout consideratur vt
+            <lb ed="#S" n="52"/>est in potentia ad omnem formam. et sic dicit eam
+            <lb ed="#S" n="53"/>ignotam secundum se. scibilem tamen in analogia ad trans
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>mutationem. modo quod est cogno scibile per
+            discur<lb ed="#S" n="55" break="no"/>sum: non est omnimode ignotum: sed aliquo modo
+            no<lb ed="#S" n="56" break="no"/>tum. immo multae proprietates de homine sciuntur per hoc
+            <lb ed="#S" n="57"/>quod habet materiam. puta quod est corruptibilis. quod est
+            <lb ed="#S" n="58"/>alterabilis etc.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4869">
+            ¶ Secundo dicitur et melius. quod quamuis
+            <lb ed="#S" n="59"/>materia prima sit sic ignota tamen materia secunda
+            <lb ed="#S" n="60"/>vt corpora animalium vel plantarum organisata et
+            fi<lb ed="#S" n="61" break="no"/>guris et proprietatibus distincta sunt bene nota
+            <lb ed="#S" n="62"/>et facile cognoscuntur discursu rationis. et ideo illa
+            <lb ed="#S" n="63"/>sunt principia cognoscendi res per suas causas
+            <lb ed="#S" n="64"/>intrinsecas.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4885">
+            ¶ Ad septimam. quod christus fuit
+            sepul<lb ed="#S" n="65" break="no"/>tus ratione assumpti corporis: et non ratione deitatis
+            <lb ed="#S" n="66"/>nec ratione humanitatis: sed corporis vt dictum est
+            <lb ed="#S" n="67"/>Et ideo illa diuisio quae ibi innuitur negatur.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4894">
+            ¶ Ad
+            <lb ed="#S" n="68"/>octauam cum dicitur. quod in triduo christus fuit christus.
+            Respon<lb ed="#S" n="69" break="no"/>detur quod hic terminus christus in locutionibus doctorum
+            <lb ed="#S" n="70"/>vt Augustini et aliorum accipitur duplicitex
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4903">
+            <lb ed="#S" n="71"/>¶ Uno modo vt est nomen personae habentis
+            huma<lb ed="#S" n="72" break="no"/>nitatem. et sic est inferius ad hunc terminum homo
+            <lb ed="#S" n="73"/>Et hoc modo de vi sermuomodis. sicut in triduo christu
+            <lb ed="#S" n="74"/>erat mortuus et non homo. ita nec erat christus. quia non
+            <lb ed="#S" n="75"/>erat persona filii dei habens humanitatem
+            sibi<lb ed="#S" n="76" break="no"/>vnitam in triduo: cum anima et caro diuisae non sint
+            <lb ed="#S" n="77"/>humanitas.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4922">
+            ¶ Alio modo li christus dicit personam
+            si<lb ed="#S" n="78" break="no"/>lii prout habet aliquid quod natum est esse pars
+            hu<lb ed="#S" n="79" break="no"/>manitatis: assumptum secundum quod in se vel in suo
+            <lb ed="#S" n="80"/>formali informatiuo natum est esse vnctum
+            <lb ed="#S" n="81"/>gratia. Et sic christus diceretur persona filum cum anima: qaua
+            <lb ed="#S" n="82"/>vncta erat plenitudine gratiarum in triduo in
+            in<lb ed="#S" n="83" break="no"/>ferno. et etiam persona filii cum corpore: quod secundum sun
+            <lb ed="#S" n="84"/>formam natum erat esse inunctum in sepulchro
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4940">
+            <lb ed="#S" n="85"/>¶ Et sic dicit be. Augstius. quod totus christus in tiduo
+            <lb ed="#S" n="86"/>erat in inferno: et quod totus erat in sepulchro: sed
+            <lb ed="#S" n="87"/>non totum. quia non secundum omnem naturam assumptam
+            <lb ed="#S" n="88"/>et hoc modo non est christus inferius ad hunc terminum
+            <lb ed="#S" n="89"/>homo. quia sic non sequitur. christus in inferno erat
+            <lb ed="#S" n="90"/>christus. ergo in inferno erat homo. nec etiam in
+            sepul<lb ed="#S" n="91" break="no"/>chro erat christus. ergo in sepulchro erat homo.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4958">
+            ¶ Aii
+            <lb ed="#S" n="92"/>ter dicunt alii. quod christus in triduo erat christus: secundum
+            <lb ed="#S" n="93"/>suppositionem naturalem secundum quam conceditur.
+            nul<lb ed="#S" n="94" break="no"/>la rosa existente quod rosa est rosa. quia fuit rosa.
+            <lb ed="#S" n="95"/>Nam suppositio naturalis ad nullam certam
+            dif<lb ed="#S" n="96" break="no"/>ferentiam temporis determinat. Et eo modo posset
+            con<lb ed="#S" n="97" break="no"/>cedi. quod in triduo verum erat dicere. christus est homo.
+            <lb ed="#S" n="98"/>quia fuit homo non tamen fuit haec vera. christus est in
+            tri<lb ed="#S" n="99" break="no"/>duo mortis homo. quia ibi restringitur esse hominem
+            <lb ed="#S" n="100"/>ad triduum mortis: pro quo illud christo non
+            compete<lb ed="#S" n="101" break="no"/>bat. nec etiam christus pro illo triduo erat christus prout
+            <lb ed="#S" n="102"/>christus est inferius ad hominem.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e4984">
+            ¶ Contra. Lu dicis.
+            <lb ed="#S" n="103"/>in ista: christus in triduo fuit christus: praedicaturidem
+            <lb ed="#S" n="104"/>de se. ergo propositio est vera. Respondetur. quod consequentia non
+            va<lb ed="#S" n="105" break="no"/>let. vnde illa regula Boecii: nulla est verior illa
+            <lb ed="#S" n="106"/>etc. intelligitur: subiecto supponente pro aliquo.
+            <pb ed="#S" n="447-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>No enim est ista vera. chimera est chimera. nec
+            <lb ed="#S" n="2"/>ista. deus qui est malus est deus qui est malus. quamuis ibi
+            <lb ed="#S" n="3"/>idem de seipso praedicetur. modo in triduo respectu
+            co<lb ed="#S" n="4" break="no"/>pulae de praesenti hic terminus christus pro nullo
+            suppo<lb ed="#S" n="5" break="no"/>suit. et hoc prout est indiuiduum inferius ad hunc
+            <lb ed="#S" n="6"/>terminum homo. eo quod sicut tunc ille homo non erat: ita
+            <lb ed="#S" n="7"/>nec christus qui ille homo erat tunc fuerat propter
+            diuisi<lb ed="#S" n="8" break="no"/>onem animae a corpore factam in morte.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e5017">
+            ¶ Ad hoc autem
+            <lb ed="#S" n="9"/>quod dicitur quod haec est necessaria. homo est animal.
+            Responde<lb ed="#S" n="10" break="no"/>tur. quod articulus parisien. ponens illam
+            necessari<lb ed="#S" n="11" break="no"/>am si intelligatur de necessitate cathegorica:
+            lo<lb ed="#S" n="12" break="no"/>quitur secundum suppositionem naturalem. quia necesse est
+            <lb ed="#S" n="13"/>hominem fuisse animal. Et eodem modo concedi posset
+            <lb ed="#S" n="14"/>quod haec esset necessaria. christus est christus. vt dictum
+            <lb ed="#S" n="15"/>est.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e5035">
+            ¶ Ad nonam negetur antecedens. quod in triduo anima
+            <lb ed="#S" n="16"/>christi erat vnita suo corpori. Et ad probationem cum
+            <lb ed="#S" n="17"/>dicitur quod quecumque vniuntur in vno tertio: vniuntur
+            in<lb ed="#S" n="18" break="no"/>ter se. Respondetur quod istud principium non intelligitur
+            <lb ed="#S" n="19"/>de rebus proprie. cum nullae duae res saltem
+            dependen<lb ed="#S" n="20" break="no"/>tes vniantur in vno tertio distincto ab eis simul
+            <lb ed="#S" n="21"/>acceptis.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e5052">
+            ¶ Sed intelligitur de terminis. scilicet quod
+            termi<lb ed="#S" n="22" break="no"/>ni qui de eodem tertio termino singulari et discreto
+            <lb ed="#S" n="23"/>vniuoce tento sic praedicantur: quod ab eo ad vnam de
+            <lb ed="#S" n="24"/>omni sit bona consequentia. tales etiam vniuntur inter se quo ad
+            <lb ed="#S" n="25"/>verificationem. quia inferuntur vere praedicari de se
+            inui<lb ed="#S" n="26" break="no"/>cem in syllogismo expositorio. vt si animal et homo
+            <lb ed="#S" n="27"/>verificentur de socrate. bene sequitur quod homo est animal
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e5068">
+            <lb ed="#S" n="28"/>¶ Alii dicunt sic quod intellectum de rebus est verum
+            <lb ed="#S" n="29"/>addendo quod eo modo quo vniuntur in vno tertio:
+            vni<lb ed="#S" n="30" break="no"/>antur inter se. vnde cum pater et filius vniuntur in essentia.
+            <lb ed="#S" n="31"/>idem sunt essentialiter. Et in proposito cum in triduo
+            <lb ed="#S" n="32"/>anima et corpus saluatoris vniebantur in vno tertio
+            <lb ed="#S" n="33"/>scilicet supposito: vniebantur inter se suppositaliter id est
+            <lb ed="#S" n="34"/>eodem supposito fuerunt suppositata.
+          </p>
+          <p xml:id="mdiqss-b2jht5-d1e5086">
+            ¶ Ad ea
+            <lb ed="#S" n="35"/>quae inferuntur pro parte affirmatiua suppositi: et
+            ne<lb ed="#S" n="36" break="no"/>gatiua quaesiti: non oportet respondere: quia sunt pro
+            di<lb ed="#S" n="37" break="no"/>ctis. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

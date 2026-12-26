@@ -1,0 +1,1739 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 2, Quaestio 12</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 2, Quaestio 12</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="251-v"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a475u8"><!-- l2q12 -->
+        <head xml:id="mdiqss-a475u8-Hd1e101">Quaestio 12</head>
+        <head xml:id="mdiqss-a475u8-Hd1e103" type="question-title">Utrum possibile sit esse locum super terram in quo homo possit semper vivere, qualis esse deberet paradisus</head>
+        <p xml:id="mdiqss-a475u8-d1e106">
+          <lb ed="#S" n="92"/>INde
+          queri<lb ed="#S" n="93" break="no"/>tur duodecimo circa
+          distin<lb ed="#S" n="94" break="no"/>ctionem decimamseptimam
+          secun<lb ed="#S" n="95" break="no"/>di libri et tres sequentes quae sunt de statu
+          na<lb ed="#S" n="96" break="no"/>turae integre. Utrum possibile sit esse locum
+          <lb ed="#S" n="97"/>super terram in quo homo possit semper
+          vi<lb ed="#S" n="98" break="no"/>uere: qualis esse deberet paradisus?
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e124">
+          ¶ Quod
+          <lb ed="#S" n="99"/>non. quia quod in se habet principium suae
+          cor<lb ed="#S" n="100" break="no"/>ruptionis non videtur posse praeseruari a
+          mor<lb ed="#S" n="101" break="no"/>te. modo homo habet in se suae
+          corruptio<lb ed="#S" n="102" break="no"/>nis principium. igitur. patet maior. quia quod est
+          <lb ed="#S" n="103"/>intrinsecum videtur esse naturale: et tale
+          im<lb ed="#S" n="104" break="no"/>pediri non potest pro semper: cuu uullum
+          vio<pb ed="#S" n="252-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>lentum sit perpetuum
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e144">
+          ¶ Et ex alio. quia
+          princi<lb ed="#S" n="2" break="no"/>pium corruptionis intrinsecum videtur se
+          <lb ed="#S" n="3"/>qui naturam materiae et appetitum eius qui
+          <lb ed="#S" n="4"/>est naturaliter ad aliam formam: et cum non
+          <lb ed="#S" n="5"/>possit appetitus naturalis frustrari suo
+          fi<lb ed="#S" n="6" break="no"/>ne: videtur quod materia necessario quandoque erit
+          <lb ed="#S" n="7"/>sub alia forma et ex consequenti corrumpetur illud quod
+          <lb ed="#S" n="8"/>habet materiam: et huiusmodi principium intrinsecum
+          <lb ed="#S" n="9"/>minor patet. quia homo habet in se materiam
+          <lb ed="#S" n="10"/>sicut alia animalia: quae est principium corruptio
+          <lb ed="#S" n="11"/>nis. vt vult commentator. ii. phisicorum.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e169">
+          ¶
+          se<lb ed="#S" n="12" break="no"/>cundo sic. quia omne compositum ex
+          contra<lb ed="#S" n="13" break="no"/>riis necessario corrumpetur. sed homo est
+          hu<lb ed="#S" n="14" break="no"/>iusmodi. igitur. patet maior. quia contraria semper agunt
+          <lb ed="#S" n="15"/>vt calidum et sic cum consumendo humidum
+          <lb ed="#S" n="16"/>pingue. modo minor est manifesta Gen.
+          <lb ed="#S" n="17"/>secundo. quia deus formauit hominem de limo
+          <lb ed="#S" n="18"/>terrae. id est de terra viscosa virtualiter
+          quat<lb ed="#S" n="19" break="no"/>tuor elementa includente.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e189">
+          ¶ Tertio fic. si
+          ali<lb ed="#S" n="20" break="no"/>quis talis locus esset: maxime esset
+          paradi<lb ed="#S" n="21" break="no"/>sus terrestris. sed illa non est ponenda talis
+          virtu<lb ed="#S" n="22" break="no"/>tis. igitur etc. consequentia nota est. et maior patet per
+          ma<lb ed="#S" n="23" break="no"/>gistrum in litera dicentem. vi. cap. distin. praesentis. quod
+          <lb ed="#S" n="24"/>deus hominem posuit in paradiso
+          volupta<lb ed="#S" n="25" break="no"/>tis: quam formauerat a principio tanquam loco
+          <lb ed="#S" n="26"/>amenissimo. idem Gente. ii. Item expresse hoc
+          di<lb ed="#S" n="27" break="no"/>cit dis. xix. c. ii. quod homo in eo potuit non mori. et
+          <lb ed="#S" n="28"/>Gen 3. dicitur. quod dominus praeceperat ne homo mitteret
+          <lb ed="#S" n="29"/>manum ad lignum vite et viueret in aetnum. et ergo
+          <lb ed="#S" n="30"/>locus debe ret esse maxime talis virtutis. sed
+          <lb ed="#S" n="31"/>minor probatur primo. quia vbi poneretur: vel sub
+          aequi<lb ed="#S" n="32" break="no"/>noctiali? et ibi esset nimius calor. quia sol
+          ni<lb ed="#S" n="33" break="no"/>mis propinquus est capitibus eorum. vel in
+          clientia<lb ed="#S" n="34" break="no"/>timbus terrae communis habitabilis: et sic esset eiusdem
+          <lb ed="#S" n="35"/>naturae cum aliis climatibus: et ex consequenti non red
+          <lb ed="#S" n="36"/>deret immortales.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e228">
+          ¶ Quarto sic. in
+          quocum<lb ed="#S" n="37" break="no"/>que loco homo positus fuisset: ipse
+          indiguis<lb ed="#S" n="38" break="no"/>set nutrimento: saltem secluso miraculo. ergo in
+          <lb ed="#S" n="39"/>nullo loco potuit poni vbi fuisset
+          immorta<lb ed="#S" n="40" break="no"/>lis: vel vbi posset semper viuere. probatio
+          con<lb ed="#S" n="41" break="no"/>sequentiae. quia sequitur. indiguit nut rimento.
+          er<lb ed="#S" n="42" break="no"/>go humnidum radicale potuit de siccari. et
+          vl<lb ed="#S" n="43" break="no"/>tra. ergo cum per cibum non aeque perurum resti
+          <lb ed="#S" n="44"/>tuatur: manifestum est quod tandem fuisset totum
+          <lb ed="#S" n="45"/>siccum. et si c non potuit semper viuere. Secum
+          <lb ed="#S" n="46"/>do quia potuit desiccari. ergo homo potuit de
+          <lb ed="#S" n="47"/>bilitari. ergo a prima sanitate destitui. Et
+          vl<lb ed="#S" n="48" break="no"/>tra. ergo ad mortem deduci. a ntecedeus patet per
+          <lb ed="#S" n="49"/>textum Gen. primo. vbi dominus dedit
+          homi<lb ed="#S" n="50" break="no"/>ni omnem herbam: vt essent illi in escam: sicut
+          <lb ed="#S" n="51"/>et caeteris animantibus. ergo homo indiguit
+          <lb ed="#S" n="52"/>nutrimento: sicut caetera animantia.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e265">
+          ¶
+          Quin<lb ed="#S" n="53" break="no"/>to. quia si homo potuit semper viuere: hoc
+          ma<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>xime fuit per lignum. sed per illud non. ego atc
+          <lb ed="#S" n="55"/>patet maior per textum prius allegatum ex
+          Be<lb ed="#S" n="56" break="no"/>nesi. iii. ca. patet minor. quia lignum vitae
+          po<lb ed="#S" n="57" break="no"/>tuit in se corrumpi: alis in cibum non valui sim
+          <lb ed="#S" n="58"/>ergo sempiternam vitam dare non poterat
+          <lb ed="#S" n="59"/>tenet consequentia. quia nihil agit vlira
+          virtu<lb ed="#S" n="60" break="no"/>tem quam in se habet.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e286">
+          ¶ In oppositum arguitur
+          <lb ed="#S" n="61"/>sic. In paradiso comedens de lisno vitae semper
+          <lb ed="#S" n="62"/>vixisset. ergo. consequentia tenet. quia
+          paradi<lb ed="#S" n="63" break="no"/>sus est locus super terram et lignum illud est in
+          <lb ed="#S" n="64"/>eo. vt patet Gen. ii. et magister dicit distin.
+          <lb ed="#S" n="65"/>psente caplis. vii. viii. et. ix.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e299">
+          ¶ Et
+          confuma<lb ed="#S" n="66" break="no"/>tur. quia non poterat esse mors ante
+          pecca<lb ed="#S" n="67" break="no"/>tum. sed homo potuit non peccare: ergo. patet
+          <lb ed="#S" n="68"/>maior ad Roma. v. vbi apostolus dicit. quod
+          per<lb ed="#S" n="69" break="no"/>peccatum mors intrauit in mundum. et hoc ex
+          <lb ed="#S" n="70"/>ratione. quia mori est paena. modo a iusto
+          iudi<lb ed="#S" n="71" break="no"/>ce paena non praecedit culpam. minor patet. quia
+          <lb ed="#S" n="72"/>si Adam non potuisset non peccasse: peccatum
+          su<lb ed="#S" n="73" break="no"/>um non fuisset voluntarium. et sic non fuisset
+          <lb ed="#S" n="74"/>peccatum.
+        </p>
+        <p xml:id="mdiqss-a475u8-d1e322">
+          ¶ In hac quaestione quae quasi
+          practi<lb ed="#S" n="75" break="no"/>ca est et speculatiua primo videbitur illud quod
+          com<lb ed="#S" n="76" break="no"/>muniter aestimatur de paradiso. quia parum
+          <lb ed="#S" n="77"/>noticiae de hoc habe mus a magistris
+          deter<lb ed="#S" n="78" break="no"/>minatum. Secundo. hominem nunc ad mortem
+          <lb ed="#S" n="79"/>de lege communi esse necessitatum. Et tertio. in
+          <lb ed="#S" n="80"/>statu naturae integrae potuisse fuisse
+          praeser<lb ed="#S" n="81" break="no"/>uatum.
+        </p>
+        <div xml:id="mdiqss-a475u8-Dd1e340">
+          <head xml:id="mdiqss-a475u8-Hd1e342">Articulus 1</head>
+          <head xml:id="mdiqss-a475u8-Hd1e344" type="question-title">De paradiso</head>
+          <p xml:id="mdiqss-a475u8-d1e347">
+            <lb ed="#S" n="82"/>Quantum ad
+            pri<lb ed="#S" n="83" break="no"/>mum est notandum. quod Beda dicit in glosa
+            <lb ed="#S" n="84"/>super illud Gen. Plantauerat autem
+            domi<lb ed="#S" n="85" break="no"/>nus deus paradisum voluptatis a
+            princi<lb ed="#S" n="86" break="no"/>pio: paradisus est locus amaenissimus
+            fru<lb ed="#S" n="87" break="no"/>ctuosis arboribus consitus: magno fonte
+            <sic>sae<lb ed="#S" n="88" break="no"/>cundus</sic>: in parte orientali: a regionibus quas
+            <lb ed="#S" n="89"/>incolunt homines secretissimus. vsque ad
+            <lb ed="#S" n="90"/>globum lunarem pertingens: vnde nec aquae
+            <lb ed="#S" n="91"/>diluuii illuc peruenerunt.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e374">
+            ¶ Ubi merito dum
+            <lb ed="#S" n="92"/>bitatur quo die paradisus sit conditus? quia
+            <lb ed="#S" n="93"/>dicit textus: a principio. Secundo. vbi sit
+            <lb ed="#S" n="94"/>conditus? Et tertio vtrum hominum habita
+            <lb ed="#S" n="95"/>tioni sit congruus et Et quarto. quare
+            cos<lb ed="#S" n="96" break="no"/>mographi et historiographi de ea non
+            scri<lb ed="#S" n="97" break="no"/>pserunt?
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e390">
+            ¶ Pro primo ponitur prima
+            conclu<lb ed="#S" n="98" break="no"/>sio. quod paradisus est quid corporale super
+            ter<lb ed="#S" n="99" break="no"/>ram: et non tantummodo spirituale. proatet per beatum
+            <lb ed="#S" n="100"/>Augustinum. viii. super Gen. ad literam. quod
+            <lb ed="#S" n="101"/>probat tripliciter. Primo quia homo
+            corpo<lb ed="#S" n="102" break="no"/>ralis fuit in ea positus. Secundo ex hoc. quia
+            <lb ed="#S" n="103"/>dicta Ben. non tnm mystice: sed litteraliter
+            de<lb ed="#S" n="104" break="no"/>bent intelligi. Et tertio. quia sensus
+            mysti<pb ed="#S" n="252-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>cus debet fundari in litterali. vt hierusalem
+            <lb ed="#S" n="2"/>anagogice significat caelestem ciuitatem. sic
+            <lb ed="#S" n="3"/>tamen quod ad litteram etiam significet terrestrem. Haec
+            eti<lb ed="#S" n="4" break="no"/>am est Damasceni libro. ii. ca. xiiii. et est de
+            <lb ed="#S" n="5"/>intentione magistri distin. praesente. ca. viii.
+            <lb ed="#S" n="6"/>ix. et sequentibus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e424">
+            ¶ Correlarie sequitur: quod haec
+            pa<lb ed="#S" n="7" break="no"/>radisus est ornatus terrae et mansio super terram
+            <lb ed="#S" n="8"/>patet. quia est locus consitus arboribus: hoc
+            ter<lb ed="#S" n="9" break="no"/>rae est vt notum est.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e433">
+            ¶ Secundo sequitur quod
+            <lb ed="#S" n="10"/>paradisus est conditus tertio die cum terra
+            <lb ed="#S" n="11"/>et hoc dicit magister ca. viii. dis. praesentis quod
+            <lb ed="#S" n="12"/>paradisus intelligitur conditus a principio
+            ter<lb ed="#S" n="13" break="no"/>tiae diei: quo totam terram remotis aquis
+            her<lb ed="#S" n="14" break="no"/>bas et ligna producere iussit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e446">
+            ¶ Ad secundum
+            <lb ed="#S" n="15"/>dubium dicitur communiter. quod paradisus sub
+            aequi<lb ed="#S" n="16" break="no"/>noctionali situatus sit. Sed de modo quo est
+            <lb ed="#S" n="17"/>ibi situatus: duae sunt opiniones. Una videtur
+            <lb ed="#S" n="18"/>esse Bedae. quod in altissimo monte: ad cuius
+            al<lb ed="#S" n="19" break="no"/>titudinem aquae diluuii non peruenerunt. Secunda opinio
+            <lb ed="#S" n="20"/>quod sub aequinoctiali in terra communi plana:
+            <lb ed="#S" n="21"/>remota tamen ab habitatione hominum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e464">
+            ¶ Ubi
+            ori<lb ed="#S" n="22" break="no"/>tur dubium. Utrum regio sub aequinoctiali sit
+            <lb ed="#S" n="23"/>temperata? De hoc inter philosophos sunt duae
+            opini<lb ed="#S" n="24" break="no"/>ones. Una est Auicenne volentis: quod sub
+            aequi<lb ed="#S" n="25" break="no"/>noctiali sit regio temperatissima. et ratio est
+            pri<lb ed="#S" n="26" break="no"/>ma. quia semper est ibi equinoctium Unde
+            fri<lb ed="#S" n="27" break="no"/>giditas noctis introducta sole absente
+            ne<lb ed="#S" n="28" break="no"/>quit expelli de die: quin sol sit iterum in occasu.
+            <lb ed="#S" n="29"/>Secunda est velocitas motus. quia cum tunc
+            <lb ed="#S" n="30"/>sol maximum circulum describit: velocissime
+            <lb ed="#S" n="31"/>mouetur. et ideo radii minus figuntur in obiecta
+            <lb ed="#S" n="32"/>Etiam cum sol describit equinoctialem. tenet
+            con<lb ed="#S" n="33" break="no"/>sequentia. quia experientia docet quod manus
+            velo<lb ed="#S" n="34" break="no"/>citer mota per flammam aliquante profunditatis
+            <lb ed="#S" n="35"/>non vritur: quae valde lederetur si lente moueretur
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e497">
+            <lb ed="#S" n="36"/>¶ Secunda opinio est Aristotelis. iii.
+            methe<lb ed="#S" n="37" break="no"/>ororum. qui vult quod sit locus intemperatus propter
+            ni<lb ed="#S" n="38" break="no"/>mium calorem. In hoc etiam sistit Durandus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e506">
+            <lb ed="#S" n="39"/>¶ Cum quibus ponitur prima conclusio. quod
+            verisi<lb ed="#S" n="40" break="no"/>mile est: quod sub equinoctiali in terra plana sit
+            <lb ed="#S" n="41"/>locus iuxta cursum communem naturae non
+            habi<lb ed="#S" n="42" break="no"/>tabilis propter nimium aestum. probatur sic.
+            lo<lb ed="#S" n="43" break="no"/>cus sic situatus ad solem quod est semper soli
+            pro<lb ed="#S" n="44" break="no"/>pinquior quam nobis in aestate calidissima: est
+            <lb ed="#S" n="45"/>inhabitabilis propter aestum. sed locus sub
+            equi<lb ed="#S" n="46" break="no"/>noctiali est huiusmodi. igitur etc. patet maior. quia si
+            <lb ed="#S" n="47"/>sol maneret nobis sic propinquus sicut est
+            no<lb ed="#S" n="48" break="no"/>bis quando est in cancro: locus noster esset
+            inhabi<lb ed="#S" n="49" break="no"/>tabilis: tum quia communiter non fierent pluuiae:
+            <lb ed="#S" n="50"/>eo quod sol suo ardore terram desiccaret. vnde non
+            <lb ed="#S" n="51"/>surgeret exalatio grossa: apta ad pluuiam:
+            <lb ed="#S" n="52"/>et si aliquae per ventum adducerentur
+            exure<lb ed="#S" n="53" break="no"/>rentur ab ardore solis qui nimius fieret ex
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>continua mora iuxta experientiam qua magis
+            <lb ed="#S" n="55"/>patimur a calore sub canicularibus quam in
+            can<lb ed="#S" n="56" break="no"/>cro: cum tamen tunc sol per integrum signum plus
+            <lb ed="#S" n="57"/>distet a nobis. Cuius ratio nequit reddi
+            <lb ed="#S" n="58"/>alia nisi longitudo morae. quid igitur fieret si
+            <lb ed="#S" n="59"/>tanta mora vel semper maneret nobis
+            propin<lb ed="#S" n="60" break="no"/>quissimus. minor patet. quia quando sol
+            maxi<lb ed="#S" n="61" break="no"/>me ab eis distat. hoc est quando describit
+            <lb ed="#S" n="62"/>tropicos. et tunc non distat. xxiiii. gradus: sed
+            <lb ed="#S" n="63"/>solum. xxiii. et. li. minutis. modo cum polus
+            co<lb ed="#S" n="64" break="no"/>lore eleuetur. et hic fere. 50. gradibus a cenit
+            capi<lb ed="#S" n="65" break="no"/>tis nostri distat. vel. i. gradus fere ab
+            equi<lb ed="#S" n="66" break="no"/>noctionali per conclusionem demonstratam: quod
+            quan<lb ed="#S" n="67" break="no"/>ta est eleuatio poli super orisontem: tanta est
+            di<lb ed="#S" n="68" break="no"/>stantia a cenit: ab aequinoctiali: a quo
+            remo<lb ed="#S" n="69" break="no"/>ueatur maxima solis declinatio. scilicet. xxiiii.
+            gra<lb ed="#S" n="70" break="no"/>dus. manent. xxvi. ergo cum est nobis
+            propin<lb ed="#S" n="71" break="no"/>quissimus. scilicet cum describit tropicum cancri:
+            <lb ed="#S" n="72"/>distat a cenit capitis nostri. xxvi. gradibus
+            <lb ed="#S" n="73"/>et ab aequinoctiali nunquam plus quam. xxiiii. nec
+            <lb ed="#S" n="74"/>complete tamen:
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e590">
+            ¶ Correlarium. sub
+            aequinocti<lb ed="#S" n="75" break="no"/>ali in terra plana communi non videtur situatus
+            <lb ed="#S" n="76"/>paradisus deliciarum: nisi tunc speciali miraculo a
+            <lb ed="#S" n="77"/>deo fuerit praeseruatus ab aestu. patet ex
+            conclusio<lb ed="#S" n="78" break="no"/>ne. quia intemperatus esset in calore.
+            Secun<lb ed="#S" n="79" break="no"/>do. quia diluuium illic fuisset. scilicet quia terram
+            pla<lb ed="#S" n="80" break="no"/>nam vndique circumdedit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e606">
+            ¶ Sed quaeretur.
+            <lb ed="#S" n="81"/>nunquid probabile est ponere. quod praeseruetur ab
+            <lb ed="#S" n="82"/>his per speciale priuilegium per deum.
+            Respon<lb ed="#S" n="83" break="no"/>detur quod iuxta mentem Augustini. quia licet
+            <lb ed="#S" n="84"/>rerum ab initio fuerit productio miraculosa
+            <lb ed="#S" n="85"/>singula tamen quae ab initio producta sunt
+            <lb ed="#S" n="86"/>sic facta sunt: vt communi influxu sine speciali
+            <lb ed="#S" n="87"/>miraculo valeant remanere. non enim (vt
+            di<lb ed="#S" n="88" break="no"/>cit beatus Augustinus super Gen.) est nobis
+            <lb ed="#S" n="89"/>quaestio de re qualis sit per miracula: sed
+            qua<lb ed="#S" n="90" break="no"/>lis in natura.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e630">
+            ¶ Ad rationes Auicenne. Ad
+            <lb ed="#S" n="91"/>primam quod verum dicit quod ex parte motus
+            diur<lb ed="#S" n="92" break="no"/>ni bene esset temperies. sed ex nimia solis
+            pro<lb ed="#S" n="93" break="no"/>pinquitate qua semper est eis presens per
+            to<lb ed="#S" n="94" break="no"/>tum annum: sic quod nunquam recedit quin
+            recti<lb ed="#S" n="95" break="no"/>us eos respiciat quam nos in capite aestatis quo
+            <lb ed="#S" n="96"/>nobis est propinquissimus: totam
+            regio<lb ed="#S" n="97" break="no"/>nem incendit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e648">
+            ¶ Ad secundam. verum est quod
+            quo<lb ed="#S" n="98" break="no"/>libet die minus infigitur in aequali spacio quam
+            <lb ed="#S" n="99"/>si tardius moueretur: tamen vtique moratur.
+            x<lb ed="#S" n="100" break="no"/>ii. horis semper super orisontem.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e657">
+            ¶ Secunda
+            conclu<lb ed="#S" n="101" break="no"/>sio. probabilis videtur opinio Bedae. quod
+            pa<lb ed="#S" n="102" break="no"/>radisus sit situs sub aequinoctiali in altissimo
+            <lb ed="#S" n="103"/>monte medium regionis aeris transcendente ad
+            <lb ed="#S" n="104"/>cuius cacumen aquae diluuii non poterant
+            <lb ed="#S" n="105"/>peruenire. patet. quia si esset in terra
+            commu<lb ed="#S" n="106" break="no"/>ni habitabili septem climatum: vtique aliqua
+            <pb ed="#S" n="253-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>suspitio haberetur de regione circa quam est.
+            <lb ed="#S" n="2"/>sed nulla de hac habetur apud scribentes
+            histo<lb ed="#S" n="3" break="no"/>rias: de partibus mundi memoria. igitur videtur
+            <lb ed="#S" n="4"/>quod extra climata: et sic sub aequinoctiali: et cum
+            <lb ed="#S" n="5"/>uomdo in terra plana. vt dictum est in correlario
+            <lb ed="#S" n="6"/>sequitur quod in altissimo monte.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e690">
+            ¶ Et confirmatur
+            <lb ed="#S" n="7"/>quia sic saluabitur quod torrida zona est
+            gladi<lb ed="#S" n="8" break="no"/>us flammeus et versatilis contra illuc
+            procede<lb ed="#S" n="9" break="no"/>re volentes: qui Ben. iii. dicitur per deum
+            posi<lb ed="#S" n="10" break="no"/>tus ad custodiam viae ligni vitae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e702">
+            ¶ Sed
+            con<lb ed="#S" n="11" break="no"/>tra istum modum sunt dubitatrtiones pulchrae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e707">
+            <lb ed="#S" n="12"/>¶ Prima an si sub aequinoctiali situatus sit
+            pri<lb ed="#S" n="13" break="no"/>mi parentes ex eo eiecti poterant transire tor
+            <lb ed="#S" n="14"/>ridam zonam: veniendo ad climata
+            habita<lb ed="#S" n="15" break="no"/>bilia.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e718">
+            ¶ Secunda. si transit mediam regionem
+            <lb ed="#S" n="16"/>vude veniunt ad locum pluuiae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e723">
+            ¶ Tertia.
+            quo<lb ed="#S" n="17" break="no"/>modo ex hac altitudine possit ibi esse
+            tem<lb ed="#S" n="18" break="no"/>peries: cum acr post mediam regionem sit
+            ve<lb ed="#S" n="19" break="no"/>lut ignis. vt dicitur in primo metheo.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e732">
+            ¶
+            Quar<lb ed="#S" n="20" break="no"/>ta. quia in descriptione Bedae dicitur quod
+            globum<lb ed="#S" n="21" break="no"/>lunarem attingit. ergo esset in sphaera ignis: et
+            <lb ed="#S" n="22"/>esset nox valde breuis ibidem: eo quod vmbra
+            <lb ed="#S" n="23"/>terrae quae est causa noctis: est valde parua
+            <lb ed="#S" n="24"/>in sphaera lunae. quia desinit in sphaera
+            mercu<lb ed="#S" n="25" break="no"/>rii: vt dicit Ptolomeus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e748">
+            ¶ Item quinta. quia
+            <lb ed="#S" n="26"/>Solinus refert quod ascendentes in montem olymprum
+            <lb ed="#S" n="27"/>homines deferunt spongias plenas aqua:
+            <lb ed="#S" n="28"/>quaetinus ardorem solis valeant sustinere:
+            per<lb ed="#S" n="29" break="no"/>inspirationem aeris infrigidati per aquam. quia
+            <lb ed="#S" n="30"/>als esset (vt dicitur) nimis calidum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e762">
+            ¶ Item
+            sex<lb ed="#S" n="31" break="no"/>ta quia Gent. vii. dicitur: quod operti sunt omnes
+            modo<lb ed="#S" n="32" break="no"/>tes. ergo et paradisus: si iu mote sit collocatus
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e769">
+            <lb ed="#S" n="33"/>¶ Et septima dubitatio. quia dicit Beda in
+            <lb ed="#S" n="34"/>oriente: vbi debet sumi illud oriens: cum
+            quae<lb ed="#S" n="35" break="no"/>libet pars caeli inter polos sit oriens:
+            respe<lb ed="#S" n="36" break="no"/>ctu alicuius orizontis e?
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e780">
+            ¶ Et octauo. quia
+            Da<lb ed="#S" n="37" break="no"/>amscenus dicit quod ille fons ex quo exeunt quae
+            <lb ed="#S" n="38"/>tuor flumina paradisi: est oceanus. hic
+            au<lb ed="#S" n="39" break="no"/>tem nconra accedit mediam regionem aeris.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e789">
+            ¶ Ad
+            i<lb ed="#S" n="40" break="no"/>stas probabiliter nihil asserendo respondetur. Ad
+            <lb ed="#S" n="41"/>primam: quod primi parentes poterant transire: quia
+            <lb ed="#S" n="42"/>quarto die creata sunt luminaria magna
+            <lb ed="#S" n="43"/>et tertio die arida. et sexto die primi parentes
+            <lb ed="#S" n="44"/>eiecti. intra autem triduum non poterat sol
+            tan<lb ed="#S" n="45" break="no"/>tum aestum introducere: quin primi parentes
+            <lb ed="#S" n="46"/>congrue partransirent.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e807">
+            ¶ Ad secundam potest diciquod
+            <lb ed="#S" n="47"/>totus fonte irrigatur: temperibus aptis: sicut
+            egv<lb ed="#S" n="48" break="no"/>ptus vbi rarissime pluit: faecundatur nilo
+            <lb ed="#S" n="49"/>Alio modo quod rore temparato faecurdatur. scilicet
+            de<lb ed="#S" n="50" break="no"/>die eleuato et cessante nocte caloe solis
+            sta<lb ed="#S" n="51" break="no"/>tim reuertenti.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e820">
+            ¶ Ad tertiam respondetur: quod cum
+            <lb ed="#S" n="52"/>media regio sit semp frigida: aer immediate
+            <lb ed="#S" n="53"/>super eam est sufficientur infrigidatus ab ipsa: sic
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>vt ab ardore ignis et calefactione solis
+            ser<lb ed="#S" n="55" break="no"/>uat locum Itn maximo temper amento. Ad per
+            hi<lb ed="#S" n="56" break="no"/>losophum in primo metheororum: quod loquitur de
+            <lb ed="#S" n="57"/>aere contingere spbaeram ignis: quae longe est
+            al<lb ed="#S" n="58" break="no"/>tior: et super illud tempamentum ex calido
+            er<lb ed="#S" n="59" break="no"/>frigido: illum enim calor ignis vehementur
+            incen<lb ed="#S" n="60" break="no"/>dit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e845">
+            ¶ Ad quartam: quod illa locutio bede est
+            hy<lb ed="#S" n="61" break="no"/>perbolica. vult enim quod sit tantae altitudinis:
+            <lb ed="#S" n="62"/>quod hominibus est quasi non bene mensurabile: vels
+            <lb ed="#S" n="63"/>valde altus: que admodum dicitur de iuuene
+            mul<lb ed="#S" n="64" break="no"/>tum longitudinem aliorum excedente: quod vult
+            cre<lb ed="#S" n="65" break="no"/>scere vsque ad caelum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e858">
+            ¶ Ad quintam de olympo
+            di<lb ed="#S" n="66" break="no"/>cit petrus de tharantasia: quod potuit homo in
+            sta<lb ed="#S" n="67" break="no"/>tu innocentie viuere ex aere puriori quam post
+            <lb ed="#S" n="68"/>peccatum. Durandus dicit: quod miranda canunt et
+            <lb ed="#S" n="69"/>non credenda poetae. Et est verum quod Solinus de
+            <lb ed="#S" n="70"/>miraculis mundi multa mirabilia scribit
+            ne<lb ed="#S" n="71" break="no"/>scio si omnia sint vera. et credo quod ipsemet
+            scri<lb ed="#S" n="72" break="no"/>pserit ex auditu. vbi quilibet referentium
+            secu<lb ed="#S" n="73" break="no"/>rc poterat mentiri: nullo sciente statum patriae
+            <lb ed="#S" n="74"/>de qua retulit: ibi praesente. Item potest dici quod
+            <lb ed="#S" n="75"/>mons iste speciali aspectu superius habeat
+            virtu<lb ed="#S" n="76" break="no"/>tem sulphuream: ratione cuius aqua indigebant
+            a<lb ed="#S" n="77" break="no"/>scendentes: non ratione altitudinis. Posset
+            exi<lb ed="#S" n="78" break="no"/>am esse quod aquam secum detulissent ob
+            refrigeri<lb ed="#S" n="79" break="no"/>um fatigationis quae contigit ex diuturno
+            <lb ed="#S" n="80"/>itinere ascendenris vel impetu mutationis.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e893">
+            <lb ed="#S" n="81"/>¶ Ad sextam quod illa descriptio est accommoda
+            <lb ed="#S" n="82"/>et intelligitur quod operti sunt omnes modotes ab
+            <lb ed="#S" n="83"/>hominibus communiter accessibiles.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e902">
+            ¶ Sed obiicitur
+            <lb ed="#S" n="84"/>quia secunda Petri. ii. dicit glosa: quod tantum ascendet
+            <lb ed="#S" n="85"/>ille ignis quantum aquae diluuii ascenderunt
+            <lb ed="#S" n="86"/>sed ille videtur ascendere totum. quare et c.
+            Respon<lb ed="#S" n="87" break="no"/>detur vno modo: quod cum glosa stat quod altius
+            a<lb ed="#S" n="88" break="no"/>scendet. quia quod altius ascendit: etiam ascendit
+            <lb ed="#S" n="89"/>ad tantum Et tunc consequenter diceretur. quod ignis
+            ha<lb ed="#S" n="90" break="no"/>be bit innouare mundum corporeum. et non
+            so<lb ed="#S" n="91" break="no"/>lum purgare. aqua autem solum habuit
+            pux<lb ed="#S" n="92" break="no"/>gare e. Uerum ad quanram altitudinem asc. det
+            <lb ed="#S" n="93"/>pertinet ad librum quartum. nec me hic deter
+            <lb ed="#S" n="94"/>mino. muniti enim dicunt quod non ascendet vsque
+            <lb ed="#S" n="95"/>ad paradisum qugo Posset etiam tertio dici quod
+            circa<lb ed="#S" n="96" break="no"/>locum fontis sunt aliqua virtutis attractiue a
+            <lb ed="#S" n="97"/>quarum ex oceano vt magnes ferri. et quod a tali
+            <lb ed="#S" n="98"/>attractu continuatur fiuxus fontis.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e937">
+            ¶ Ad
+            septi<lb ed="#S" n="99" break="no"/>mam diciis: quod illud oriens conuenienter in tel
+            <lb ed="#S" n="100"/>ligitur sub nobiliori parte caeli empyrei: quod non
+            <lb ed="#S" n="101"/>mouetur. est enim dextrum caeli. vt habetur
+            se<lb ed="#S" n="102" break="no"/>cudo de caelo parte prima. et hoc debet esse magis
+            <lb ed="#S" n="103"/>nobile.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e950">
+            ¶ Ad dictum Damasceni: quod fors
+            pri<lb ed="#S" n="104" break="no"/>mus fuit elementum aquae: quod vocatur
+            oce<lb ed="#S" n="105" break="no"/>anus: sed post separationem fons emanauit
+            <lb ed="#S" n="106"/>de loco paradisi ex quo quattuor fluuii de
+            <pb ed="#S" n="253-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>riuantur. Uel posset dici quod loquatur secundum
+            opi<lb ed="#S" n="2" break="no"/>nionem eorum qui ui dicunt terram perforatam
+            <lb ed="#S" n="3"/>et aquas maris scaturire et ebulire vsque ad
+            <lb ed="#S" n="4"/>ora fontium.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e973">
+            ¶ Sed tunc est dubium. vnd
+            con<lb ed="#S" n="5" break="no"/>tinuatur fluxus istius fontis: exquo est
+            alti<lb ed="#S" n="6" break="no"/>or et in monte situatus altissimo?
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e980">
+            ¶ Ad quod
+            <lb ed="#S" n="7"/>est difficile respondere: nisi modo praelibato. quod
+            <lb ed="#S" n="8"/>mare sic redundet. quem modum tamen valud
+            <lb ed="#S" n="9"/>pertinenter philosophus improbat in primo
+            methe<lb ed="#S" n="10" break="no"/>ororum recitans illum: quem tamen Ecclesiastes
+            <lb ed="#S" n="11"/>sequi videtur dicens. Omnia flumina exeunt
+            <lb ed="#S" n="12"/>a mari: et iterum intrant mare.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e996">
+            ¶ Potest aliter
+            <lb ed="#S" n="13"/>dici. quod in ssto loco sunt montes amae
+            nissi<lb ed="#S" n="14" break="no"/>mi et valles delectabiles. et quod in poris mon
+            <lb ed="#S" n="15"/>tium multus aer et frigidus est:
+            appropin<lb ed="#S" n="16" break="no"/>quans ad mediam regionem conuertitur in
+            aquim<lb ed="#S" n="17" break="no"/>quae ad vnum locum collecta scaturit. et
+            prin<lb ed="#S" n="18" break="no"/>cipium fuuiorum illorum existit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1012">
+            ¶ Ad tertium
+            <lb ed="#S" n="19"/>Utrum paradisus hominum habitationi sit
+            con<lb ed="#S" n="20" break="no"/>gruus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1019">
+            ¶ Praemitto quod paradisus dicitur hortus
+            <lb ed="#S" n="21"/>vel locus deliciarum. quod potest intelligi: vel
+            de<lb ed="#S" n="22" break="no"/>liciarum temporalium vel perpetuarum. temperalium est
+            <lb ed="#S" n="23"/>paradisus terrestris. et perpetuarum est caelestis
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1028">
+            <lb ed="#S" n="24"/>¶ Secundo. quod locus deliciarum perpetuarum
+            po<lb ed="#S" n="25" break="no"/>test capi proprie et corporaliter. scilicet pro caelo
+            <lb ed="#S" n="26"/>empyreo in quo sancti sunt in perpetuis
+            deli<lb ed="#S" n="27" break="no"/>ciis. quo modo sumitur. ii. ad Corinth. xii. vbi
+            <lb ed="#S" n="28"/>Paulus dicitur raptus in paradisum.
+            glo<lb ed="#S" n="29" break="no"/>sa. in caelum empyreum. Potest etiam capi
+            me<lb ed="#S" n="30" break="no"/>taphorice et spiritualiter pro statu beatitudinis
+            <lb ed="#S" n="31"/>beatorum in patria. sic caepit dominus Lu. etm.
+            <lb ed="#S" n="32"/>dicendo latroni. Hodie mecum eris in
+            pa<lb ed="#S" n="33" break="no"/>radiso.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1053">
+            ¶ Et tertio. quod locus deliciarum temporalium
+            <lb ed="#S" n="34"/>etiam sumitur dupliciter. vel corporaliter et
+            pro<lb ed="#S" n="35" break="no"/>prie de quo hic agitur. et de quo ante est dicta
+            <lb ed="#S" n="36"/>definitio Bedae: et accipitur a magistro in
+            lit<lb ed="#S" n="37" break="no"/>tera Uel etiam potest sumi metaphorice et
+            <lb ed="#S" n="38"/>spiritualiter. pro statu innocentiae vel iusticiae
+            <lb ed="#S" n="39"/>originalis in quo Adam creatus fuit. Et
+            <lb ed="#S" n="40"/>dicit Damascenus. quod primus homo in
+            vtro<lb ed="#S" n="41" break="no"/>que paradiso temporalium fuit positus. scilicet in
+            <lb ed="#S" n="42"/>loco eorporalium deliciarum secundum corpus. et in
+            sta<lb ed="#S" n="43" break="no"/>tu spiritualium deliciarum secundum animam. postea
+            <lb ed="#S" n="44"/>trans ferendus in locum perpetuarum deliciarum corporalium
+            <lb ed="#S" n="45"/>secundum corpus. et in statum visionis beatificae et
+            spi<lb ed="#S" n="46" break="no"/>ritualium perpetuarum deliciarum secundum animam
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1084">
+            ¶
+            Qui<lb ed="#S" n="47" break="no"/>bus praemissis sit conclusio responsalis ad hanc
+            <lb ed="#S" n="48"/>partem. et est tertia articuli. quod ille locus erat
+            <lb ed="#S" n="49"/>congruus habitationi primi hominis in
+            sta<lb ed="#S" n="50" break="no"/>tu innocentiae. patet. quia congruum fuit vt
+            no<lb ed="#S" n="51" break="no"/>bilissimae creaturae terrestri nobilissimum
+            lo<lb ed="#S" n="52" break="no"/>cum daret super terram. sed homo erat huiusmodi
+            <lb ed="#S" n="53"/>igitur. patet maior. de se. quia locus debet
+            propor<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tionari locato. minor patet. quia homo erat
+            no<lb ed="#S" n="55" break="no"/>bilior inter o mnes creaturas: vnde et ob hoc
+            <lb ed="#S" n="56"/>dominium super caetera rece pit: deo
+            dante<lb ed="#S" n="57" break="no"/>Item locus ille esst nobilissimus inter loca
+            <lb ed="#S" n="58"/>terrae. quia inter partes eius magis caelo
+            pro<lb ed="#S" n="59" break="no"/>pinquus et sub nobiliori parte caeli emimpyrei
+            <lb ed="#S" n="60"/>quia sub nobiliori parte caeli. scilicet dextera situatus
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1118">
+            <lb ed="#S" n="61"/>¶ Secunda conclusio. videntur quod adhuc homini
+            con<lb ed="#S" n="62" break="no"/>ueniret licet eo indignus sit. prima pars patet
+            <lb ed="#S" n="63"/>quia locus est naturaliter temparatissimus
+            <lb ed="#S" n="64"/>et arboribus amaenissimis et maxime
+            homi<lb ed="#S" n="65" break="no"/>ni conuenientibus consitus. Secundo. quia
+            eti<lb ed="#S" n="66" break="no"/>am Cnoch dicitur ibidem viuere. vt translatus
+            <lb ed="#S" n="67"/>dicitur cum deo: Ben. v. et Helyas de quo. a
+            <lb ed="#S" n="68"/>Hegum. ii. quod ascendit per turbinem in caelum.
+            glo<lb ed="#S" n="69" break="no"/>sa in pararadisum rerrestrem.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1140">
+            ¶ Sed forte
+            di<lb ed="#S" n="70" break="no"/>ces quod hi viri sancti sunt: et ex hoc non videtur
+            <lb ed="#S" n="71"/>quod conueniret peccatoribus. Respondetur quod tamen adam
+            <lb ed="#S" n="72"/>cum Eua post peccatum ibidem fuit. et in penam
+            <lb ed="#S" n="73"/>criminis eiectus est: et ergo videtur quod ibi
+            viue<lb ed="#S" n="74" break="no"/>re potuisset: potissimum sumendo de ligno
+            vi<lb ed="#S" n="75" break="no"/>tae. quia ita videtur dicere textus Ben. iii. quod
+            <lb ed="#S" n="76"/>vixisset comedendo de illo in aeternum.
+            Non<lb ed="#S" n="77" break="no"/>tamen assero vtrum in loco tam puro et
+            inno<lb ed="#S" n="78" break="no"/>centiae deputato: nocens siue peccator valeat vt
+            <lb ed="#S" n="79"/>valeret remanere. quia bene naret: loci
+            pu<lb ed="#S" n="80" break="no"/>ritatem esse criminis vltricem: quamuis in Adam
+            <lb ed="#S" n="81"/>factum non fuerit. quia exquo non erant alii
+            ho<lb ed="#S" n="82" break="no"/>mines: deus eum misericorditer reseruauit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1171">
+            <lb ed="#S" n="83"/>¶ Secunda pars conclusionis patet. ob peccatum
+            <lb ed="#S" n="84"/>originale statutum est bomiuibus semlis mori:
+            <lb ed="#S" n="85"/>iusto et misericordi dei iudicio. et ergo cum
+            <lb ed="#S" n="86"/>ille locus ligno vite: vt post dicetur: a morte
+            <lb ed="#S" n="87"/>praeseruauit: sic homo illo loco post peccatum
+            in<lb ed="#S" n="88" break="no"/>dignus existit. Hoc de tertio dubio.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1187">
+            ¶ Ad
+            <lb ed="#S" n="89"/>quartum quod historiographi et
+            cosmographi<lb ed="#S" n="90" break="no"/>scribunt de his que videntur in locis
+            accessibi<lb ed="#S" n="91" break="no"/>libus per homines: qualis non est paradisus.
+            <lb ed="#S" n="92"/>de quo mihi nulla per experientiam nota sunt
+            <lb ed="#S" n="93"/>cum sit locus inaccessibilis. Hoc de
+            quar<lb ed="#S" n="94" break="no"/>to dubio et de toto. i. ar
+          </p>
+        </div>
+        <div xml:id="mdiqss-a475u8-Dd1e1204">
+          <head xml:id="mdiqss-a475u8-Hd1e1206">Articulus 2</head>
+          <head xml:id="mdiqss-a475u8-Hd1e1208" type="question-title">Utrum homo nunc ad mortem de lege communi sit necessitatus</head>
+          <p xml:id="mdiqss-a475u8-d1e1211">
+            <lb ed="#S" n="95"/>Quantum ad
+            secun<lb ed="#S" n="96" break="no"/>dum articulum videndum est hominem nunc
+            <lb ed="#S" n="97"/>ad mortem necessitatum vt videamus qualis
+            <lb ed="#S" n="98"/>fuerit in statu innocentiae. Ubi primo
+            vide<lb ed="#S" n="99" break="no"/>bitur hominem ad mortem necessitari.
+            Se<lb ed="#S" n="100" break="no"/>cundo quod per nullam artem potest ab hac
+            prae<lb ed="#S" n="101" break="no"/>seruari. Tertio quod tamen aliquo modo potest
+            <lb ed="#S" n="102"/>hominis vita prolongari.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1231">
+            ¶ Quo ad primum
+            <lb ed="#S" n="103"/>est conclusio responsalis. Secundum legem dei ordina
+            <lb ed="#S" n="104"/>tam haec est necessaria. omnis homo viator
+            <pb ed="#S" n="254-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>morietur. haec habetur originaliter ex ulo
+            Ge<lb ed="#S" n="2" break="no"/>ne. iii. vbi scribitur de ligno scientiae boni et
+            <lb ed="#S" n="3"/>mali ne comedas: quacunque die ex eo
+            co<lb ed="#S" n="4" break="no"/>mederis: morte morieris. id est temporalis
+            mor<lb ed="#S" n="5" break="no"/>tis debitor eris. vnde posse non mori: vt ps
+            <lb ed="#S" n="6"/>dicetur: ordinatione dei stabat cum statu
+            in<lb ed="#S" n="7" break="no"/>nocentiae: sed ead ordinatione repugnat
+            sta<lb ed="#S" n="8" break="no"/>tui culpe. scilicet post perditam iusticiam
+            origina<lb ed="#S" n="9" break="no"/>lem. Item ex sententia diuina secuta
+            cul<lb ed="#S" n="10" break="no"/>pam commissam quam recaepit primus parens
+            <lb ed="#S" n="11"/>pro se: et omnibus ab eo per propagationem
+            semi<lb ed="#S" n="12" break="no"/>nis descensuris siue generandis: cum dixit deus
+            <lb ed="#S" n="13"/>puluis es: et in puluerem reuerteris. Et ob
+            <lb ed="#S" n="14"/>haec dictum est. Statutum est homnibus semel
+            <lb ed="#S" n="15"/>mori. ad Hebreos. ix.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1275">
+            ¶ Secundo. hec
+            propo<lb ed="#S" n="16" break="no"/>sitio in lumine naturali est principium. ergo
+            <lb ed="#S" n="17"/>iuxta cursum nature solitum debet
+            reputari<lb ed="#S" n="18" break="no"/>necessaria. tenet consequentia. quia talia
+            vni<lb ed="#S" n="19" break="no"/>uersalia principia quae non sunt moralia
+            communi<lb ed="#S" n="20" break="no"/>ter sunt necessaria. et antecedens patet. quia
+            expe<lb ed="#S" n="21" break="no"/>rientia docet adiuncto lumine rationis. quod
+            nul<lb ed="#S" n="22" break="no"/>lus est quin in senio debiletetur: et ad hanc
+            se<lb ed="#S" n="23" break="no"/>quitur quod tandem morietur. Nec tradit
+            scriptu<lb ed="#S" n="24" break="no"/>ra memoriam de aliquo qui semper vixit.
+            Un<lb ed="#S" n="25" break="no"/>de psalmista. Quis est homo qui viuit et
+            <lb ed="#S" n="26"/>non videbit mortem: quasi diceret nullus
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1302">
+            <lb ed="#S" n="27"/>¶ Sed quaeritur: quae est causa huius
+            necessi<lb ed="#S" n="28" break="no"/>tatis. Utrum solum sit paena peccati: vel aliqua
+            <lb ed="#S" n="29"/>alia causa: hic philosophus diceret. quod necessitas
+            <lb ed="#S" n="30"/>moriendi inest homui ex parte materiae qua
+            <lb ed="#S" n="31"/>est in potentia ad aliam formam quam
+            alterati<lb ed="#S" n="32" break="no"/>one caeli disponente eam ad illam: necessario
+            <lb ed="#S" n="33"/>tandem consequetur.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1320">
+            ¶ Secunda causa est apud
+            <lb ed="#S" n="34"/>lumen naturale: verum iuxta statum sequentem
+            <lb ed="#S" n="35"/>peccatum commissum repugnantia contrariorum in
+            <lb ed="#S" n="36"/>homine. scilicet calidi sicci consumentis humidum
+            <lb ed="#S" n="37"/>radicale: quo desiccato: non potest secundum cursum
+            <lb ed="#S" n="38"/>naturae manere vita: eo quod omne viuum est calidum et
+            <lb ed="#S" n="39"/>humidum. vt experientia docet et philosophus deducit in
+            <lb ed="#S" n="40"/>de longitudine et breuitate vitae. et in libello
+            <lb ed="#S" n="41"/>de vita et morte.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1340">
+            ¶ Tertia causa est sta tus
+            na<lb ed="#S" n="42" break="no"/>turae: quae habet determinatum tempus pro
+            suo<lb ed="#S" n="43" break="no"/>augmento: aliud tempus pro statu: et sequens tempus
+            <lb ed="#S" n="44"/>pro detrimento: quod terminatur in morte. Nec
+            <lb ed="#S" n="45"/>aliud potest lumen naturale videre. nec etiam
+            <lb ed="#S" n="46"/>aliud est nisi dominus velit agere cum aliquo homine
+            <lb ed="#S" n="47"/>preter statum naturae solitum. hoc atem semper
+            do<lb ed="#S" n="48" break="no"/>minus sibi reseruauit. vt dicit magister dis. idd
+            <lb ed="#S" n="49"/>quod potest agere preter concursum causarum
+            secun<lb ed="#S" n="50" break="no"/>darum. Unde in capslulo. x. hoc probat ex
+            ver<lb ed="#S" n="51" break="no"/>bis beati Augustini. ix. super Ben. ad literam
+            <lb ed="#S" n="52"/>c. xxvi. dicentis. omnis naturae cursus
+            ha<lb ed="#S" n="53" break="no"/>bet naturales leges. sed super hunc naturalem
+            cur<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>sum habet creator apud se: posse deo menibus
+            <lb ed="#S" n="55"/>facere aliud quam eorum naturalis ratio hahet
+            <lb ed="#S" n="56"/>Item dicit magister distin. xvii. c. v. in his
+            <lb ed="#S" n="57"/>verbis. multa enim secundum <sic>infaeriores</sic> causas
+            fu<lb ed="#S" n="58" break="no"/>tura sunt: sed in praescientia dei futura non sunt
+            <lb ed="#S" n="59"/>sd est fieri secundum ordinem causarum secundarum
+            de<lb ed="#S" n="60" break="no"/>berent iuxta consuetum cursum: quae tamen non
+            fi<lb ed="#S" n="61" break="no"/>ent: domino aliter disponente. et in contrarium illius
+            <lb ed="#S" n="62"/>dispositionis entia disponentis.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1391">
+            ¶ Quarta
+            <lb ed="#S" n="63"/>causa et theologica. quod necessitas haec moriem
+            <lb ed="#S" n="64"/>di inflicta est homini pro percctio inobedientiae
+            <lb ed="#S" n="65"/>vt patet ex propositionibus superius allegatis.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1400">
+            ¶ Sed
+            <lb ed="#S" n="66"/>fortassis quaeritur. Utrum ante peccatum homo secundum
+            <lb ed="#S" n="67"/>naturam suam fuisset mortuus? Istud dubium
+            <lb ed="#S" n="68"/>spectat ad sequentem articulum. et ideo vsque ad
+            <lb ed="#S" n="69"/>eum expectetur.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1411">
+            ¶ Secunda conclusio. quamuis per
+            <lb ed="#S" n="70"/>potentiam dei absolutam: vel etiam ligni vite
+            <lb ed="#S" n="71"/>vsu si haberetur possit homo a morte
+            praeser<lb ed="#S" n="72" break="no"/>uari: nihilominus per nullam viam artis vel
+            na<lb ed="#S" n="73" break="no"/>turae secund cursum solitum potest a morte
+            liberari<lb ed="#S" n="74" break="no"/>prima pars patet. quia hoc diuinae potentiae non
+            <lb ed="#S" n="75"/>repugnat: quod semper conseruaret hominem etiam
+            si<lb ed="#S" n="76" break="no"/>ne cibo. vt esset semper mortalis: et tamen nunquam
+            <lb ed="#S" n="77"/>moreretur. hoc enim non implicat.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1432">
+            ¶ Secunda pars
+            <lb ed="#S" n="78"/>patet. quia lignum vitae habuit illam virtutem
+            <lb ed="#S" n="79"/>quod poterat praeseruare. vt innuit textus Gen
+            <lb ed="#S" n="80"/>iii. vbi dominus dicit angelis: vt videant ne
+            ho<lb ed="#S" n="81" break="no"/>mo comedat de ligno vitae et viuat in aeternum
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1443">
+            <lb ed="#S" n="82"/>¶ Tertia pars patet. quia iuxta cursum solitum
+            <lb ed="#S" n="83"/>post tempus augmenti semper sequitur status. et
+            <lb ed="#S" n="84"/>post statum naturalis continuus defectus
+            vs<lb ed="#S" n="85" break="no"/>que ad mortem. nec aliquis potest hoc impedire
+            <lb ed="#S" n="86"/>quia ille in homine saltem post peccatum fuit
+            or<lb ed="#S" n="87" break="no"/>do naturae: sicut etiam in aliis animalibus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1459">
+            ¶
+            Di<lb ed="#S" n="88" break="no"/>cetur fortassis. si homo esset peritissimus
+            astro<lb ed="#S" n="89" break="no"/>nomus: et videret omna quae corpori dati
+            homi<lb ed="#S" n="90" break="no"/>nis essent nociua: et per contraria ab illis eum
+            <lb ed="#S" n="91"/>praeseruaret. Item ade sset optimus medicus quae
+            <lb ed="#S" n="92"/>semper eum optimo humido cibali
+            reforma<lb ed="#S" n="93" break="no"/>ret: nunquid sic posset perpetuari
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1475">
+            ¶ Respondetur
+            <lb ed="#S" n="94"/>quod antecedens est impossibile: quo ad primam per
+            <lb ed="#S" n="95"/>tem. scilicet quod aliquis per artem possit praeuidere
+            om<lb ed="#S" n="96" break="no"/>nia nocumenta indiuidui. artes enim non
+            pos<lb ed="#S" n="97" break="no"/>sunt ad indiuidua descendere: quae infinita sunt
+            <lb ed="#S" n="98"/>Secundo impossibile est quod aliquis medicus
+            vni<lb ed="#S" n="99" break="no"/>uersalia considerando possit scire quid huic sit
+            <lb ed="#S" n="100"/>optimum. quia non omnium membrorum eius
+            comple<lb ed="#S" n="101" break="no"/>xiones indiuiduales potest cognoscere. et si
+            sci<lb ed="#S" n="102" break="no"/>ret coraplexiones: non sciret gradus secundum quos
+            <lb ed="#S" n="103"/>complexio est eleuata: et si gradus sciret proportiones
+            <lb ed="#S" n="104"/>ditur: orum membrorum inter se secundum quaes sibi conferunt
+            <lb ed="#S" n="105"/>vel nociua sunt: prunctualiter scire non potest. et ex
+            <lb ed="#S" n="106"/>hoc non potest illum optimo cibus cibare. sed admissis
+            <pb ed="#S" n="254-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>omnibus illis quod semper in optimo statu et
+            con<lb ed="#S" n="2" break="no"/>plexionis temparatae conseruaretur vsque ad instans
+            <lb ed="#S" n="3"/>mortis: ad huc in eo: nisi dominus vltra cursum
+            <lb ed="#S" n="4"/>solitum miraculum faceret: aetates sibi
+            succede<lb ed="#S" n="5" break="no"/>rent. vt post augmentum status: et post statum
+            <lb ed="#S" n="6"/>diminutio: et vltimo mors. quia hoc sequitur
+            <lb ed="#S" n="7"/>naturam lapsam. Uerum est quod in hoc casu non
+            <lb ed="#S" n="8"/>esset in morte dolor: sed extinctio. deficieute
+            <lb ed="#S" n="9"/>enim humido radicali moreretur sine dolore
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1530">
+            <lb ed="#S" n="10"/>¶ Tertia conclusio. quamuis arte periti
+            medi<lb ed="#S" n="11" break="no"/>ci possit vita prolongari sine miraculo vltra
+            <lb ed="#S" n="12"/>periodum naturaliter debitam indiuiduo. non
+            <lb ed="#S" n="13"/>tamen potest vltra periodum debitam speciei vita
+            pro<lb ed="#S" n="14" break="no"/>longari sine miraculo.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1543">
+            ¶ Pro declaratione
+            <lb ed="#S" n="15"/>huius est aduertendum. quod si ad
+            imaginati<lb ed="#S" n="16" break="no"/>onem nasceretur homo temparatae complexionis ad
+            <lb ed="#S" n="17"/>iusticiam. scilicet nec in toto nec in aliqua parte
+            sui<lb ed="#S" n="18" break="no"/>lapsam: et post debite rectus: sic quod illa
+            com<lb ed="#S" n="19" break="no"/>plexio semper per imaginationem conseruaretur
+            vs<lb ed="#S" n="20" break="no"/>que ad instans mortis: temporus per quod ille
+            ho<lb ed="#S" n="21" break="no"/>mo viueret: esset maximum tempus per quod
+            <lb ed="#S" n="22"/>homo posset manere. Uel verius: tempus
+            me<lb ed="#S" n="23" break="no"/>dium inter primum instans eius esse et primum
+            <lb ed="#S" n="24"/>instans non esse esset minimum tem prs pr quod
+            <lb ed="#S" n="25"/>indiuiduum speciei humanae in ordine ad illam
+            <lb ed="#S" n="26"/>speciem non posset manere. quia per illud non posset
+            <lb ed="#S" n="27"/>ct per quodlibet minus posset: quia per
+            quodli<lb ed="#S" n="28" break="no"/>bet minus vixisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1577">
+            ¶ Secundo. quod periodus
+            de<lb ed="#S" n="29" break="no"/>bita indiuiduo vocatur totum tempus quod
+            <lb ed="#S" n="30"/>est a primo instanti esie indiuidui oprtine
+            re<lb ed="#S" n="31" break="no"/>cti vsque ad primum instans sui non esse. Ul
+            lar<lb ed="#S" n="32" break="no"/>gius. totum tempus per quod indiuiduum viuit
+            <lb ed="#S" n="33"/>quod tamen moritur morte naturali non per
+            vio<lb ed="#S" n="34" break="no"/>lentiam ab extra.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1593">
+            ¶ Lunc patet conclusio quo
+            <lb ed="#S" n="35"/>ad primam partem. quia sine miraculo nullus
+            po<lb ed="#S" n="36" break="no"/>test excedere vitam indiuidui suae speciei.
+            opti<lb ed="#S" n="37" break="no"/>mae complexionis: et semper optime recii: nus
+            me<lb ed="#S" n="38" break="no"/>lius illi ponet aliquid proficere: quia semper esset
+            <lb ed="#S" n="39"/>in statu optimo a quo mutatio essec
+            noci<lb ed="#S" n="40" break="no"/>ua.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1609">
+            ¶ Patet secunda pars. quia certum est quod
+            me<lb ed="#S" n="41" break="no"/>dicus peritus potest arte sua videre lapsum
+            <lb ed="#S" n="42"/>complexionis: et contra aegritudines mortses
+            <lb ed="#S" n="43"/>debito regimine praeuenire. Item potest lapersum
+            <lb ed="#S" n="44"/>aliquo modo remediari. puta colericu
+            nutri<lb ed="#S" n="45" break="no"/>endo per humidum et temparate calidum. et ita in
+            <lb ed="#S" n="46"/>aliis: et ex consequenti plus eum tra here ad
+            tempa<lb ed="#S" n="47" break="no"/>mentum quam naturalis complexio lapsa dabat: et
+            <lb ed="#S" n="48"/>sic etiam vitam prolongare versus speciei terminum plus
+            <lb ed="#S" n="49"/>quam lapsa complexio accessisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1631">
+            ¶ Cor. valde
+            <lb ed="#S" n="50"/>vtile est diuitibus habere paritum medicum custodem
+            <lb ed="#S" n="51"/>sui corporis. sequitur ex. i. parte conclusionis. Haec de. i
+            <lb ed="#S" n="52"/>articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a475u8-Dd1e1641">
+          <head xml:id="mdiqss-a475u8-Hd1e1643">Articulus 3</head>
+          <head xml:id="mdiqss-a475u8-Hd1e1645" type="question-title">Utrum homo in statu naturae integrae potuerit a morte fuisse praeservatus</head>
+          <p xml:id="mdiqss-a475u8-d1e1648">
+            <lb ed="#S" n="53"/>Quantum ad
+            terti<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>um articulum restat videre. hominem in statu
+            <lb ed="#S" n="55"/>naturae integrae potuisse a morte fuisse
+            praeser<lb ed="#S" n="56" break="no"/>uatum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1660">
+            ¶ Ubi primo videndum est. si homo in eo
+            sta<lb ed="#S" n="57" break="no"/>tu fuisset passibilis?: Secundo. vtrum immortalis?
+            <lb ed="#S" n="58"/>Tertio vtrum adhuc homo possit praeseruari ne
+            mo<lb ed="#S" n="59" break="no"/>reretur: et de quaesito.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1669">
+            ¶ Quanium ad primum est primo
+            <lb ed="#S" n="60"/>notandum: quod passio vel alteratio est duplex.
+            quae<lb ed="#S" n="61" break="no"/>dam enim est perfectiua. vt sensatio vel intelle ctio
+            <lb ed="#S" n="62"/>quedam vero est directiua. scilicet quae disponit rem ad
+            <lb ed="#S" n="63"/>corruptionem. Et haec in sentiente est duplex
+            <lb ed="#S" n="64"/>quaedam dolorosa tactui. vt quae fit a verberante
+            <lb ed="#S" n="65"/>veli extrinseco ledente. quaedam quae non fit cum
+            dolo<lb ed="#S" n="66" break="no"/>re tactus: sed quasi insensibiliter: sicut in resolione quae
+            <lb ed="#S" n="67"/>fit a calore naturali: vel etiam decisione
+            semi<lb ed="#S" n="68" break="no"/>nis pro similis generatione.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1692">
+            ¶ Secundo est notandum.
+            <lb ed="#S" n="69"/>quod possumus loqui vel de actu. scilicet vtrum ante
+            pecca<lb ed="#S" n="70" break="no"/>tum fuisset passus. vel de potentia. scilicet vtrum ante
+            <lb ed="#S" n="71"/>peccatum ipsum pati erat possibile
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1701">
+            ¶ Tertio est
+            no<lb ed="#S" n="72" break="no"/>tandum: quod non est dubium de diuisia quin hae
+            fu<lb ed="#S" n="73" break="no"/>erint verae. demodostrando Adam statim cre atum
+            <lb ed="#S" n="74"/>etiam ante peccatum. Iste potest mori. Iste potest pati.
+            <lb ed="#S" n="75"/>Iste potest dolere. quia illarum de inesse postea
+            fue<lb ed="#S" n="76" break="no"/>runt verae. scilicet iste postea patitur. iste moritur etcs
+            <lb ed="#S" n="77"/>potuit enim peccare. et tunc actibus illorum
+            omni<lb ed="#S" n="78" break="no"/>bul subiacere: sicut et facrum est. Eod modo inlae erant
+            <lb ed="#S" n="79"/>verae. Adam ante peccatum potest mori. etc. pa. quia
+            <lb ed="#S" n="80"/>idem erat: Adam et Adam ante peccatum. Sed
+            <lb ed="#S" n="81"/>principalis intentio quaerentis est. vtrum
+            composssbi<lb ed="#S" n="82" break="no"/>le sit Adam non peccare: et tamen pati vel mori
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1727">
+            <lb ed="#S" n="83"/>¶ Quarto est notandum. quod adhuc de illis
+            con<lb ed="#S" n="84" break="no"/>positis non est dubium de potentia dei
+            absolu<lb ed="#S" n="85" break="no"/>ta quia sic deus gratis ei dona concessit naturae
+            <lb ed="#S" n="86"/>et gratiae gratis datae: ita auferre potuit. et
+            <lb ed="#S" n="87"/>ex consequint: potuit annihilari. potuit
+            dole<lb ed="#S" n="88" break="no"/>re. et alia huiusmodi subire: de potentia dei absoluta
+            <lb ed="#S" n="89"/>Sed de ordinata dei potentia est dubium. vtrum
+            <lb ed="#S" n="90"/>si Adam mandatum seruasset: vel non peccas
+            <lb ed="#S" n="91"/>set: huiusmodi passionibus subiici potuisset? Et fina
+            <lb ed="#S" n="92"/>liter. vtrum de ordinata lege dei erat
+            compossi<lb ed="#S" n="93" break="no"/>bile Adam pati vel mori: et numquam peccare: vel
+            <lb ed="#S" n="94"/>peccasse:
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1756">
+            ¶ Illis praemissis sit prima conclusio haec.
+            <lb ed="#S" n="95"/>Adam patiebatur ante peccatum passione perfecta.
+            <lb ed="#S" n="96"/>patet. quia sensit et intellexit res praesentatas. et
+            senti<lb ed="#S" n="97" break="no"/>re et intelligere in homine est quoddam pati. vt
+            <lb ed="#S" n="98"/>habetur. ii. et. iii. de anima.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1767">
+            ¶ Secunda conclusio est haec.
+            <lb ed="#S" n="99"/>Adam ante peccatum pariebatur passione resoluti
+            <lb ed="#S" n="100"/>oniscorporis. patet. quia calor naturalis de
+            san<lb ed="#S" n="101" break="no"/>guine eius formauit iu eo spiritus motiuos et
+            <lb ed="#S" n="102"/>sensitiuos. Et hoc sine miraculo esse non
+            po<lb ed="#S" n="103" break="no"/>tuit quin semel ageret in membra: aliqui
+            mo<lb ed="#S" n="104" break="no"/>do resolutionis. igitur consequentia nota est. et
+            <lb ed="#S" n="105"/>antecedens patet. quia ad sentiendum requi
+            <pb ed="#S" n="255-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>rebantur. vel etiam ad mouendum requerebantur
+            <lb ed="#S" n="2"/>huiusmodi. et cum continue per naturam euolent:
+            <lb ed="#S" n="3"/>oportuit quod continue reformarentur.
+            Secun<lb ed="#S" n="4" break="no"/>do. quia ei praeceptum fuit quod de omni ligno
+            <lb ed="#S" n="5"/>par adisi comederet: preterquam de ligno
+            scien<lb ed="#S" n="6" break="no"/>tiae boni et mali. et hoc non fuisset ei praeceptum
+            <lb ed="#S" n="7"/>nisi quia sustentationi suae necessarium. Et
+            <lb ed="#S" n="8"/>ex consequenti sequitur. quod exquo etiam in illo
+            sta<lb ed="#S" n="9" break="no"/>tu indiguisset nutrimento: quod in illo statu in
+            <lb ed="#S" n="10"/>eo facta fuisset resolutio. non enim est aliud
+            nu<lb ed="#S" n="11" break="no"/>tritio quam restauratio deperditi.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1813">
+            ¶ Correlarium
+            <lb ed="#S" n="12"/>videtur mihi sequi quod hae erant compossibiles.
+            <lb ed="#S" n="13"/>Adam non peccauit: et tamen famescit. sequi
+            <lb ed="#S" n="14"/>tur ex conclusione. quia si deus nihil ei praecepisset
+            <lb ed="#S" n="15"/>tunc in expectando licentiam comedendi non
+            <lb ed="#S" n="16"/>peccasset: sed congrue aegisset. sicut Gen. viii
+            <lb ed="#S" n="17"/>Noe non exiuit arcam: quamuis sciuerit
+            cessas<lb ed="#S" n="18" break="no"/>se aquas: donec dominus ei licentiam dederat
+            <lb ed="#S" n="19"/>egrediendi. et quia per conclusionem pairebatur
+            pas<lb ed="#S" n="20" break="no"/>sione resoliionis corporis cessante miraculsio
+            famen<lb ed="#S" n="21" break="no"/>passus extitisset: nisi dominus praeuenisset cum
+            licen<lb ed="#S" n="22" break="no"/>tia famem. quod non oportebat. ergo
+            compossibi<lb ed="#S" n="23" break="no"/>les erant illae. Adam famescit: et non
+            pecca<lb ed="#S" n="24" break="no"/>uit: etiam de lege ordinata.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1845">
+            ¶ Secundum
+            correla<lb ed="#S" n="25" break="no"/>rium. videtur mihi sequi. quod si ignis fuisset
+            ap<lb ed="#S" n="26" break="no"/>plicatus corpori Adae: in ipsum aegisset: et dolo
+            <lb ed="#S" n="27"/>rem ei intulisset: nisi deus speciali miraculo
+            <lb ed="#S" n="28"/>prohibuisset. patet. quia non videtur quod Adam plus
+            <lb ed="#S" n="29"/>potuisset prohibuisse actionem ignis quam
+            passi<lb ed="#S" n="30" break="no"/>ones intrinsecas famis et sitis. sed etiam
+            pos<lb ed="#S" n="31" break="no"/>sibile erat quod illae venirent ante peccatum. erga. etc.
+            <lb ed="#S" n="32"/>patet maior. quia maius dominium
+            habu<lb ed="#S" n="33" break="no"/>it supra se: et ea quae in ipso erant: quam super
+            acti<lb ed="#S" n="34" break="no"/>ones elementorum. minor patet per
+            correla<lb ed="#S" n="35" break="no"/>rium praecedens.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1871">
+            ¶ Sed contra primum
+            correlari<lb ed="#S" n="36" break="no"/>um arguitur. quia nunquam paena potest
+            praecede<lb ed="#S" n="37" break="no"/>re peccatum. modo fames et sitis sunt paenae
+            pec<lb ed="#S" n="38" break="no"/>cati. quia non habuissent haec homines in
+            <lb ed="#S" n="39"/>statu innocentiae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1882">
+            ¶ Secundo. quia eadem
+            <lb ed="#S" n="40"/>ratione mori potuisset sine peccato. vt si dominus non
+            <lb ed="#S" n="41"/>dedisset licentiam comedendi. et ipse tanto
+            <lb ed="#S" n="42"/>tempor e ex pectasset quod inedia famis
+            defe<lb ed="#S" n="43" break="no"/>cisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1893">
+            ¶ Tertio contra secundum correlarium. quia
+            di<lb ed="#S" n="44" break="no"/>cit Isidorus. quod si Adam in paradilo
+            inno<lb ed="#S" n="45" break="no"/>center viueret: ignis non vreret: aeris
+            inde<lb ed="#S" n="46" break="no"/>centia non suffocaret: aqua non submergeret.
+            <lb ed="#S" n="47"/>nec omnia quae nocere solent hominibus
+            im<lb ed="#S" n="48" break="no"/>pedirent.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1906">
+            ¶ Quarto. innuit glosa super illo
+            <lb ed="#S" n="49"/>Gene iii. Cum cognouissent se esse nudos:
+            <lb ed="#S" n="50"/>consuerunt folia ficus: et fecerunt sibi
+            periso<lb ed="#S" n="51" break="no"/>mata quod statim sracto praecepto senserunt
+            re<lb ed="#S" n="52" break="no"/>bellionem carnis. Et ex consequenti dicunt
+            <lb ed="#S" n="53"/>sancti doctores quod quamdiu erat homo deo
+            obe<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>diens: suum inferius obediebat ei. ergo ignis
+            <lb ed="#S" n="55"/>et omnia huiusmodi non laesissent Adam quamdiu
+            <lb ed="#S" n="56"/>deo obediuisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1927">
+            ¶ Respondetur ad haec quod non
+            <lb ed="#S" n="57"/>videtur mihi multum concludere.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1933">
+            ¶ Ad
+            pri<lb ed="#S" n="58" break="no"/>mam. quod duplex est passio paenosa. quaedam
+            <lb ed="#S" n="59"/>sequens naturam. et quaedam illata pervio
+            <lb ed="#S" n="60"/>lentiam ab extra illatam naturae. prima non est
+            <lb ed="#S" n="61"/>proprie paenosa: sed naturalis. Unde fames
+            <lb ed="#S" n="62"/>et sitis brutis insunt. quia naturales sunt
+            <lb ed="#S" n="63"/>quae tamen peccare non possunt. vnde haec
+            <lb ed="#S" n="64"/>etiam corpus Adae secuta fuisset: si longo
+            <lb ed="#S" n="65"/>tempore expectando licentiam non
+            comedis<lb ed="#S" n="66" break="no"/>set: et dominus cum licentia non proraeuenisset
+            <lb ed="#S" n="67"/>haec enim non est paena dicenda: sed magis est
+            <lb ed="#S" n="68"/>a natura hominis non glorificata.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1959">
+            ¶ Ad
+            <lb ed="#S" n="69"/>secundam. non valet consequentia. quia praeceptum
+            <lb ed="#S" n="70"/>naturae habuit de uodo interficiendo seipsum
+            <lb ed="#S" n="71"/>et ergo si dominus licentiam nimis distulis
+            <lb ed="#S" n="72"/>set: fame vigente sub paena peccati
+            comede<lb ed="#S" n="73" break="no"/>re tenebatur: ne sui occisor esset: cum
+            domi<lb ed="#S" n="74" break="no"/>nus ei cibaria sufficientia presentasset. et
+            <lb ed="#S" n="75"/>discretionem dedisset: qua posset per illa
+            <lb ed="#S" n="76"/>se preseruare.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1979">
+            ¶ Ad tertiam. ad
+            auctorita<lb ed="#S" n="77" break="no"/>tem Isidori dicitur quod ipse loquatur de facto
+            <lb ed="#S" n="78"/>sed non quando ita fuisset: si ignis
+            corpo<lb ed="#S" n="79" break="no"/>ri Adae applicatus fuisset: et dominus snam
+            <lb ed="#S" n="80"/>actionem non prohibuisset miraculose. non
+            <lb ed="#S" n="81"/>enim erat corpus eius gloriosum: sed
+            ad<lb ed="#S" n="82" break="no"/>huc alterationi subiicibile secundum illum statum
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e1995">
+            <lb ed="#S" n="83"/>¶ Ad quartam. quod verum est quod corpus
+            obe<lb ed="#S" n="84" break="no"/>diebat Adae promptae: nec vlla inclinatio
+            <lb ed="#S" n="85"/>erat in contrarium rationis. et hoc volunt sancti
+            do<lb ed="#S" n="86" break="no"/>ctores. Sed non minus naturales
+            opera<lb ed="#S" n="87" break="no"/>tiones fuissent in corpore: vt fames et huiusmodi
+            <lb ed="#S" n="88"/>et agens extrinsecum alterasset: stante
+            appli<lb ed="#S" n="89" break="no"/>catione
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2013">
+            ¶ Tertia conclusio. quod iuxta ea quae
+            do<lb ed="#S" n="90" break="no"/>minus disposuit pro homine. non statr quod
+            ho<lb ed="#S" n="91" break="no"/>mo passione dolorosa fuisset passus: et non
+            <lb ed="#S" n="92"/>peecasset. patet. quia ex quo dei opera erant
+            val<lb ed="#S" n="93" break="no"/>de bona: nulla erant cum dolore producta: et ergo
+            <lb ed="#S" n="94"/>passio dolorosa non debuit habere locum
+            nl<lb ed="#S" n="95" break="no"/>si pro culpa. quod ideo non stabat quod homo
+            do<lb ed="#S" n="96" break="no"/>leret: nisi culpa id exigeret: vnde contra
+            pas<lb ed="#S" n="97" break="no"/>siones intrinsecas scilicet famis et sitis
+            con<lb ed="#S" n="98" break="no"/>uenientissimum cibum scilicet fructus
+            pa<lb ed="#S" n="99" break="no"/>radisi disposuit. Secundo. cum licentia
+            <lb ed="#S" n="100"/>cum praecepto preuenit: vt de omni ligno
+            <lb ed="#S" n="101"/>paradisi comederet et ratione viuace
+            pro<lb ed="#S" n="102" break="no"/>ductum hominem dotauit: vt famem ad
+            <lb ed="#S" n="103"/>implendo praeceptum dei de comedendo
+            <lb ed="#S" n="104"/>preueniret: et contra passiones extrnisecas
+            <lb ed="#S" n="105"/>in loco amaenissimo et aere
+            temperatissi<lb ed="#S" n="106" break="no"/>mo hominem collocauit. et in
+            complexi<pb ed="#S" n="255-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>one temperata
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2057">
+            ¶ Et confirmatur. quia expresse
+            pas<lb ed="#S" n="2" break="no"/>sio doloris est addita mulieri in paenam
+            pec<lb ed="#S" n="3" break="no"/>cati. Ben. iii. per deum dicentem ei. In dolore
+            <lb ed="#S" n="4"/>paries filios tuos. ergo ante peccatum non
+            fuis<lb ed="#S" n="5" break="no"/>set dolor
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2069">
+            ¶ Correlarium. quamuis homo secundum sua
+            <lb ed="#S" n="6"/>naturalia passibilis erat passione
+            doloro<lb ed="#S" n="7" break="no"/>sa: nunquam tamen aliqua tali passus extitisset
+            ni<lb ed="#S" n="8" break="no"/>si peccasset. patet ex conclusione et eius deductione
+            <lb ed="#S" n="9"/>omnem enim dolorosam passionem deus
+            praeuenis<lb ed="#S" n="10" break="no"/>set sua paterna custodia et indita homini
+            <lb ed="#S" n="11"/>prudentia.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2085">
+            ¶ Dicetur forte. nunquid mulier in
+            <lb ed="#S" n="12"/>dolore peperisset: et probatur quod sic. quia naturalis
+            di<lb ed="#S" n="13" break="no"/>uisio et pressura est in dolore et cum dolore
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2092">
+            <lb ed="#S" n="14"/>¶ Secundo. nunquid potuit Adam
+            expecta<lb ed="#S" n="15" break="no"/>re famen: et sine peccato: et sic doluisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2099">
+            ¶ De
+            pri<lb ed="#S" n="16" break="no"/>ma forte dicetur post: tamen quantum ad praesens
+            vi<lb ed="#S" n="17" break="no"/>detur quod mulier sine delore peperisset: naturali
+            <lb ed="#S" n="18"/>emissione partus maturi dilatatione sui et
+            <lb ed="#S" n="19"/>interata constrictione.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2110">
+            ¶ Ad secundam. quod homo
+            ra<lb ed="#S" n="20" break="no"/>ro indiguisset cibo: propter temporam entum suae
+            con<lb ed="#S" n="21" break="no"/>plexionis: dulcedinem continuae contemplatio
+            <lb ed="#S" n="22"/>nis: et vim confortatiuam illorum fructuum
+            para<lb ed="#S" n="23" break="no"/>disi praesertim ligni vitae. Secundo quod per
+            pruden<lb ed="#S" n="24" break="no"/>tiam concreatam sciuisset ante famen quando
+            co<lb ed="#S" n="25" break="no"/>medendum extitisset: et si sic tunc contra egisset:
+            ex<lb ed="#S" n="26" break="no"/>quo praeceptum habuit de comedendo:
+            pec<lb ed="#S" n="27" break="no"/>casset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2130">
+            ¶ Secundum correlarium. haec hominis
+            im<lb ed="#S" n="28" break="no"/>passibilitas fuit pure ex gratia et non ex
+            na<lb ed="#S" n="29" break="no"/>tura. patet ex conclusione Hoc de prima parte
+            ar<lb ed="#S" n="30" break="no"/>ticuli.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2140">
+            ¶ Quantum ad secundum. Utrum homo
+            fu<lb ed="#S" n="31" break="no"/>isset immortalis? Est sciendum quod aliquid
+            di<lb ed="#S" n="32" break="no"/>citur immortale tripliciter.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2147">
+            ¶ Uno modo quia suae
+            <lb ed="#S" n="33"/>nature vita li repugnat mori. vt angelo vel
+            <lb ed="#S" n="34"/>animae intellectiuae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2154">
+            ¶ Secundo modo. quia quamuis
+            <lb ed="#S" n="35"/>secundum naturam sit de genere corruptibilium: tamen
+            <lb ed="#S" n="36"/>habet aliquod donum omnis corruptionis
+            exclu<lb ed="#S" n="37" break="no"/>siuum. et haec erit incorruptibilitas hominum post
+            <lb ed="#S" n="38"/>glorificationem corporum. quia tunc gloria
+            ani<lb ed="#S" n="39" break="no"/>mae in tantum in corpus redundabit: quod ipsum
+            <lb ed="#S" n="40"/>ab omni passione praeseruabit. Unde beatus
+            <lb ed="#S" n="41"/>Augustinus in epistula ab Dioscorum. Tam
+            po<lb ed="#S" n="42" break="no"/>tenti natura deus fecit animam: vt eius
+            be<lb ed="#S" n="43" break="no"/>atitudine redundet in corpus plenitudo
+            sa<lb ed="#S" n="44" break="no"/>nitatis. id est incorruptionis vigor.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2178">
+            ¶
+            Ter<lb ed="#S" n="45" break="no"/>tio modo dicitur aliquid immortale: non quia non
+            <lb ed="#S" n="46"/>potest mori: sed quod sibi prouisum est sufficienter
+            de<lb ed="#S" n="47" break="no"/>remediis sempiternam sanitatem conseruantibus:
+            <lb ed="#S" n="48"/>sine quaecumque debilitatione.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2189">
+            ¶ Qua distinctione
+            prae<lb ed="#S" n="49" break="no"/>missa est prima conclusio. Primus parens non erat
+            <lb ed="#S" n="50"/>immortalis primo vel secundo modo patet. quia habuit
+            cor<lb ed="#S" n="51" break="no"/>pus passibile qua etiam potuit mori. et post
+            pec<lb ed="#S" n="52" break="no"/>catum in eo mortuus est. vtet Sen. e: et ergo suae
+            <lb ed="#S" n="53"/>naturae vitali non repugnabat mori: sicut
+            ange<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>lo vel anime suae quae sunt sine materia. Item nec
+            <lb ed="#S" n="55"/>secundo modo. quia non erat in gloria. nondum enim erat
+            <lb ed="#S" n="56"/>beatus praemiatorie. et tamen sola gloria est quae facit in
+            <lb ed="#S" n="57"/>illo modo immortale. Secundo. quia indiguit
+            cibo<lb ed="#S" n="58" break="no"/>vt dictum est: et patiebatur passione resolutionis
+            <lb ed="#S" n="59"/>talis autem non est immortalitas secundo modo dcam.
+            <lb ed="#S" n="60"/>quia ibi donum acceptum excludit omnem passionem
+            <lb ed="#S" n="61"/>debilitatiuam.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2221">
+            ¶ Secunda conclusio. iuxta legem
+            ordi<lb ed="#S" n="62" break="no"/>natam dei non stabat ipsum mori et non peccare.
+            <lb ed="#S" n="63"/>patet. quia mors non est ei innata: nisi ex
+            trans<lb ed="#S" n="64" break="no"/>gressione mandati. vtet Gen. iii. quae transgressio
+            <lb ed="#S" n="65"/>ne peccauit.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2233">
+            ¶ Secundo. quia vel ab extrinseco
+            <lb ed="#S" n="66"/>inducta fuisset ei mors: vel ab intrinseco:
+            <lb ed="#S" n="67"/>non ab extrinseco. quia ab hoc deus praeseruabat
+            tem<lb ed="#S" n="68" break="no"/>peramento loci et hominis custodia speciali quae nihil
+            <lb ed="#S" n="69"/>ei laesiuum aduenire permisit. nec ab intrinseco.
+            <lb ed="#S" n="70"/>quia omnem debilitatem lignum vitae sufficienter
+            refor<lb ed="#S" n="71" break="no"/>mauit et ine odem vigore sustinuit: suo
+            tem<lb ed="#S" n="72" break="no"/>pore comestum: quod homo indita sibi
+            pruden<lb ed="#S" n="73" break="no"/>tia sciuit. nisi dicas quod homo potuissed nolle
+            co<lb ed="#S" n="74" break="no"/>medere: vel se in ignem vel aquaem sua sponte
+            pro<lb ed="#S" n="75" break="no"/>iecisse. et si sic: tunc peccasset. quia praeceptum de
+            co<lb ed="#S" n="76" break="no"/>medendo ex eo habuit. Ben. iii. de omni
+            li<lb ed="#S" n="77" break="no"/>gno paradisi comedes: et contra sui nocumentum
+            <lb ed="#S" n="78"/>habuit praeceptum naturae et inditam sibi
+            pruden<lb ed="#S" n="79" break="no"/>tiam.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2266">
+            ¶ Tertia conclusio. homo fuit immortalis
+            ter<lb ed="#S" n="80" break="no"/>tio modo. probatur sic. ei sufficienter prouisum
+            fu<lb ed="#S" n="81" break="no"/>it de remediis sempiternam sanitatem habentibus
+            <lb ed="#S" n="82"/>conseruare. ergo etc. consequentia tenet ex notabili. et
+            <lb ed="#S" n="83"/>antecedens patet. quia animae data fuit vis et scientia quae
+            cor<lb ed="#S" n="84" break="no"/>pus suum per lignum vitae et alia ligua
+            paradi<lb ed="#S" n="85" break="no"/>si in sempiterna sanitate potuit conseruare.
+            <lb ed="#S" n="86"/>igitur antecedens verum. tenet consequentia. et antecedens patet. quia illa est
+            <lb ed="#S" n="87"/>conditio ligni vitae. vt dicit magister dis. xvii. c.
+            <lb ed="#S" n="88"/>ix. Stabilis sanitas. perpetua soliditas.
+            nl<lb ed="#S" n="89" break="no"/>la infirmitas. nullius aetatis imbecillitas. et
+            <lb ed="#S" n="90"/>non in peius vel in mortem declinabilitas. Et
+            su<lb ed="#S" n="91" break="no"/>mit a dictis venerabilis Bedae et strabi in
+            glo<lb ed="#S" n="92" break="no"/>sa qui hoc dicunt Ben. iii. c. Correla. homo non
+            <lb ed="#S" n="93"/>dicitur fuisse immortalis in statu innocentiae. quia non
+            <lb ed="#S" n="94"/>potuit mori. quia potuit peccare et mori: sicut
+            <lb ed="#S" n="95"/>factum est: sed quia potuit non mori: et quia iuxta
+            le<lb ed="#S" n="96" break="no"/>gem conditoris non potuit mori: nisi
+            pecca<lb ed="#S" n="97" break="no"/>ret. patet ex conclusi one ista et praecedente
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2308">
+            <lb ed="#S" n="98"/>¶ Secundum corre. illa hominis immortalitas non
+            <lb ed="#S" n="99"/>fuit eiusdem speciei cum angelorum immortalitate. patet
+            <lb ed="#S" n="100"/>quia illi non posunt mori.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2317">
+            ¶ Tertium corre. nec
+            fu<lb ed="#S" n="101" break="no"/>it eiusdem speciei cum imortalitate corporum
+            glrifi<lb ed="#S" n="102" break="no"/>catorum. patet quia etiam illi non posunt mori per peccatum:
+            <lb ed="#S" n="103"/>sicut potuit homo. Item illi sunt sani perpetua
+            <lb ed="#S" n="104"/>sanitate gloriae sine nutrimenti acceptione
+            <lb ed="#S" n="105"/>et taliter non erat homo: sed indiguit
+            nu<lb ed="#S" n="106" break="no"/>trimento. Item vita hominis est cum resolone
+            <pb ed="#S" n="256-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>et non beatorum in corpore.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2339">
+            ¶ Fortassis
+            di<lb ed="#S" n="2" break="no"/>cetur. homo erit passibilis ex nutrimento
+            <lb ed="#S" n="3"/>ergo etiam mortalis. probatio consequentie. conse
+            <lb ed="#S" n="4"/>cuta passio debilitat et ex consequenti disponit
+            <lb ed="#S" n="5"/>ad mortem. et antecedens patet. quia
+            opor<lb ed="#S" n="6" break="no"/>tebat nutrimentum conuerti in substantiam
+            <lb ed="#S" n="7"/>aliti. quod non poterat esse sine actione
+            con<lb ed="#S" n="8" break="no"/>trariorum. et per consequens in agendo repatie
+            <lb ed="#S" n="9"/>batur. quia omne agens in agendo repatitur.
+            <lb ed="#S" n="10"/>t
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2361">
+            ¶ Secundo. quia in superflua nutrimenti emit
+            <lb ed="#S" n="11"/>tendo ad minus patiebatur sensu olfa ctus.
+            <lb ed="#S" n="12"/>eo quod talia superflua naturaliter mali odoris
+            <lb ed="#S" n="13"/>sunt.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2371">
+            ¶ Secundo. quia videtur quod patiebatur
+            <lb ed="#S" n="14"/>calore estatis super calefactionem. et frigore
+            hy<lb ed="#S" n="15" break="no"/>emis infrigidationem. ergo inordinate
+            di<lb ed="#S" n="16" break="no"/>sponebatur. ergo videtur quod mori potuisset:
+            eti<lb ed="#S" n="17" break="no"/>am si non peccasset. consequentiae notae sunt. et
+            <lb ed="#S" n="18"/>antecedens patet. quia illae sunt causae
+            agen<lb ed="#S" n="19" break="no"/>tes naturales et applicatae homini. et ex
+            con<lb ed="#S" n="20" break="no"/>sequenti secluso miraculo agent in hominem
+            <lb ed="#S" n="21"/>sicut dicit correlarium secundum secundae conclusionis
+            <lb ed="#S" n="22"/>partis praecedentis.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2393">
+            ¶ Et tertio. numquaed homo
+            <lb ed="#S" n="23"/>fuisset sub tempore. et ex consequenti senio
+            defe<lb ed="#S" n="24" break="no"/>cisset. iuxta textum philosophi. a. phisicorum. quia
+            <lb ed="#S" n="25"/>omnia quae sunt sub tempore senescunt sub eodem
+            <lb ed="#S" n="26"/>vel patiuntur a tempore.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2404">
+            ¶ Quarto. quomodo
+            po<lb ed="#S" n="27" break="no"/>mum potuit conseruare in sempiterna
+            vir<lb ed="#S" n="28" break="no"/>tute: cum vtique <sic>vidaeatur</sic> quod non possit
+            nutri<lb ed="#S" n="29" break="no"/>re: nisi corpus sua alteratione aliqualiter
+            indis<lb ed="#S" n="30" break="no"/>ponendo.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2417">
+            ¶ Ad haec respondetur ad primam. quod
+            <lb ed="#S" n="31"/>homo non patiebatur ex nutrimento: nisi
+            perfe<lb ed="#S" n="32" break="no"/>ctiue in illo statu. Et ad probationem dicitur quod
+            <lb ed="#S" n="33"/>non oportet semper agens vel dirigens cibum
+            <lb ed="#S" n="34"/>indisponi a cibo. hoc enim solum habet locum
+            <lb ed="#S" n="35"/>vbi cibus disconuenienter potest alterare corpus
+            <lb ed="#S" n="36"/>quod in statu illo respectu illius naturalis
+            <lb ed="#S" n="37"/>simi cibi: quem hominis vsui deputauit
+            de<lb ed="#S" n="38" break="no"/>us: non habuit locum. potuit enim plus
+            vir<lb ed="#S" n="39" break="no"/>tus corporis humani resistere quam cibus
+            discon<lb ed="#S" n="40" break="no"/>uenienter alterare.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2441">
+            ¶ Ad secundam: de
+            superflui<lb ed="#S" n="41" break="no"/>tate cibi dicunt quidam. quod homo in statu
+            in<lb ed="#S" n="42" break="no"/>nocentiae non plus recepisset de cibo quam sibi
+            fu<lb ed="#S" n="43" break="no"/>isset congruum. et sic non fuisse aliquid superfluum
+            <lb ed="#S" n="44"/>sed totum in naturam nutriti conuersum. Istam
+            <lb ed="#S" n="45"/>solutionem reprobat beatus Thomas prima
+            <lb ed="#S" n="46"/>parte sum. quaestio. xcvii. articul o. iii. dicens
+            <lb ed="#S" n="47"/>quod hoc non videntur rationabile quod in cibus nulla
+            fe<lb ed="#S" n="48" break="no"/>culentia fuisset ad nutritionem inepta. et ideo
+            <lb ed="#S" n="49"/>dicit aliter quod opertuit superfluitates emitti: sed
+            <lb ed="#S" n="50"/>fuisset diuinitus prouisum ne ex hoc aliquae
+            <lb ed="#S" n="51"/>indecentia prouenisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2467">
+            ¶ Ad secundum
+            argu<lb ed="#S" n="52" break="no"/>mentum: quod locus ille tanti est temperamenti quod ibi
+            <lb ed="#S" n="53"/>calor estatis et frigus hyemis nullam lesiuam
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>faciunt alterationem: sed semper est plenus
+            <lb ed="#S" n="55"/>deliciis: omnibus suis fructibus
+            indefectibi<lb ed="#S" n="56" break="no"/>liter redimitus: semper viridis et humano vsui
+            <lb ed="#S" n="57"/>conuenientissimus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2486">
+            ¶ Ad tertium. quod sic: sed
+            <lb ed="#S" n="58"/>quamuis homo sub tempe fuerat: tamen quia
+            <lb ed="#S" n="59"/>indispositionem medii non habebat
+            extrin<lb ed="#S" n="60" break="no"/>sece a tempore non patiebatur. et quamuis ex dium
+            <lb ed="#S" n="61"/>sa partium complexione senesceret: tamen
+            li<lb ed="#S" n="62" break="no"/>gno vitae in iuuentute stabili et semper eadem
+            <lb ed="#S" n="63"/>remansisset: vnde non senuisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2502">
+            ¶ Ad
+            quar<lb ed="#S" n="64" break="no"/>tum. quod ligno vitae tantae virtutis erat: vt
+            a<lb ed="#S" n="65" break="no"/>nimam in eadem virtute conseruando sibi aequa
+            <lb ed="#S" n="66"/>purum humidum ex cibo formaret: sicut
+            il<lb ed="#S" n="67" break="no"/>lud quod ante resolutionem habuerat. et sic
+            <lb ed="#S" n="68"/>in eodem statu conseruabat. Unde beatus
+            <lb ed="#S" n="69"/>Augustinus. xiiii. de ciuita. dei dicit. quod
+            ci<lb ed="#S" n="70" break="no"/>bus aderat homini ne esuriret potus ne si
+            <lb ed="#S" n="71"/>tiret. lignum vitae ne illum senectus dissolue
+            <lb ed="#S" n="72"/>ret. Unde contra resolutionem humidi
+            ra<lb ed="#S" n="73" break="no"/>dicalis habuit fructus communes
+            paradi<lb ed="#S" n="74" break="no"/>si. Et ne humidum impurius esset quod
+            ge<lb ed="#S" n="75" break="no"/>nerabatur: ligno vitae animae subueniebatur: vt
+            <lb ed="#S" n="76"/>aeque purum faceret. et sic semper in eodem
+            sta<lb ed="#S" n="77" break="no"/>tu conseruabatur. quia cum duobus in
+            ho<lb ed="#S" n="78" break="no"/>mine modis ad senectutem disponitur
+            con<lb ed="#S" n="79" break="no"/>tra vtrumque de remedio erat prouisum:
+            con<lb ed="#S" n="80" break="no"/>tra resolutionem humidi comestione
+            com<lb ed="#S" n="81" break="no"/>munis cibi paradisi: contra
+            impurificati<lb ed="#S" n="82" break="no"/>onem accepti remedio ligni vitae: quod sum:
+            <lb ed="#S" n="83"/>ptum animae virtutem dabat in eadem
+            pu<lb ed="#S" n="84" break="no"/>ritate conseruandi. teste beato Augustino in
+            <lb ed="#S" n="85"/>libro de quaestio. vete. et no. testa menti
+            di<lb ed="#S" n="86" break="no"/>cente: quod virae arbor vice medicinae
+            quodan<lb ed="#S" n="87" break="no"/>modo corruptionem omnium pro habebat:
+            ta<lb ed="#S" n="88" break="no"/>men non simpliciter immortalitatem
+            cau<lb ed="#S" n="89" break="no"/>sabat.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2561">
+            ¶ Ex quo patet quod sumptum ad
+            tem<lb ed="#S" n="90" break="no"/>pus praeseruabat: quo finito iterum sumendum
+            <lb ed="#S" n="91"/>erat: vel homo fortassis ad paradisum
+            fu<lb ed="#S" n="92" break="no"/>isset transsatus. Hoc de secunda parte
+            arti<lb ed="#S" n="93" break="no"/>culi.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2572">
+            ¶ Quo ad tertiam partem videndum est
+            <lb ed="#S" n="94"/>An adhuc homo possit preseruari ne
+            mo<lb ed="#S" n="95" break="no"/>reretur: scilicet post lapsum in peccatum? et
+            <lb ed="#S" n="96"/>de quaesito.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2581">
+            ¶ Ubi primitus prcmitto non
+            es<lb ed="#S" n="97" break="no"/>se dubium quin per potentiam dei homo
+            <lb ed="#S" n="98"/>posset semper prae seruari in vita et in
+            sanita<lb ed="#S" n="99" break="no"/>te: etiam in corpore. quod quantum est ex
+            na<lb ed="#S" n="100" break="no"/>turalibus esset transmutabile ad aliam
+            for<lb ed="#S" n="101" break="no"/>mam. quia hoc omnipoteutiae non derogat
+            <lb ed="#S" n="102"/>Secundo. etiam non dubitatur quin deus
+            <lb ed="#S" n="103"/>possit facere talem locum: in quo bomo
+            <lb ed="#S" n="104"/>positus poer adminicula loci et ibi
+            existen<lb ed="#S" n="105" break="no"/>tia semper posset manere. haec enim omnia deum posse in
+            <lb ed="#S" n="106"/>eius omnipotentia sunt inclusa. quia quodlibet istorum
+            <pb ed="#S" n="256-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>fieri non implicat. Sed est principale
+            dubi<lb ed="#S" n="2" break="no"/>um tractandum. Utrum secundum primcuam producti
+            <lb ed="#S" n="3"/>onem mundi sit aliquislocus in quo homo st
+            <lb ed="#S" n="4"/>ne nouo miraculo possit preseruari ne
+            mo<lb ed="#S" n="5" break="no"/>reretur? sicut dictum est quod potuit in
+            paradi<lb ed="#S" n="6" break="no"/>so ante peccatum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2623">
+            ¶ Ad cuius terminationem est
+            <lb ed="#S" n="7"/>conclusio prima baec. quod lignum vitae etiam post
+            <lb ed="#S" n="8"/>peccatum saepe sumptum habet virtutem
+            conserua<lb ed="#S" n="9" break="no"/>tiuam hominis in perpetuo vigore et sanitate
+            <lb ed="#S" n="10"/>sine debilitatione sensibili. Istam tetigi iu
+            <lb ed="#S" n="11"/>primo articulo in conclusione vltima:
+            dicen<lb ed="#S" n="12" break="no"/>do quod paradisus etiam post peccatum esset locus
+            <lb ed="#S" n="13"/>homini naturalis et conueniens. Sed
+            dimis<lb ed="#S" n="14" break="no"/>sis illis probo conclusionem auctoritatibus et
+            <lb ed="#S" n="15"/>rationibus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2646">
+            ¶ Prima auctoritas est Bene. iii.
+            <lb ed="#S" n="16"/>vbi dominus dicitur dixisse angeli. Ecce Adam
+            <lb ed="#S" n="17"/>factus est quasi vnus ex nobis: sciens
+            bo<lb ed="#S" n="18" break="no"/>num et malum. nunc ergo ne forte mittat
+            ma<lb ed="#S" n="19" break="no"/>num suam: et sumat etiam de ligno vitae et
+            co<lb ed="#S" n="20" break="no"/>medat et viuat in aeternum. vbi manifeste
+            do<lb ed="#S" n="21" break="no"/>minus innuit quod etiam post peccatum comestum
+            <lb ed="#S" n="22"/>habebat virtutem viuificandi et conseruandi in
+            ae<lb ed="#S" n="23" break="no"/>ternum saltem interrupte comestum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2666">
+            ¶
+            Se<lb ed="#S" n="24" break="no"/>cunda est beati Augustini in libro de
+            quae<lb ed="#S" n="25" break="no"/>stio. ve. et no. testamenti dicentis. Gustus
+            ar<lb ed="#S" n="26" break="no"/>boris vitae corruptionem corporis inhibebat:
+            de<lb ed="#S" n="27" break="no"/>nique etiam post peccatum potuit in solubilis
+            rema<lb ed="#S" n="28" break="no"/>nere si permissum esset illi edere de arbore
+            <lb ed="#S" n="29"/>vitae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2682">
+            ¶ Tertia auctoritas est Richardi de
+            <lb ed="#S" n="30"/>sancto victore dicentis. quod T dam habuit
+            <lb ed="#S" n="31"/>ante peccatum corruptibilitatem post
+            pec<lb ed="#S" n="32" break="no"/>catum corruptionem. sed vtroque modo
+            per<lb ed="#S" n="33" break="no"/>esum ligni vitae potuit sustentari.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2693">
+            ¶
+            Secun<lb ed="#S" n="34" break="no"/>do probatur conclusio rationibus. quia vel lignum
+            <lb ed="#S" n="35"/>vitae habuit naturaliter vim conseruatiuam in
+            <lb ed="#S" n="36"/>sanitate et vigore respectu humani
+            corporis<lb ed="#S" n="37" break="no"/>vel per miraculum? Si naturaliter: tunc cum
+            <lb ed="#S" n="38"/>natura in eo non sit mutata nec in
+            suscipien<lb ed="#S" n="39" break="no"/>te post peccatum: ita post conseruabit sicut
+            an<lb ed="#S" n="40" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2711">
+            ¶ Si dicatur. quod non habuit illam
+            natu<lb ed="#S" n="41" break="no"/>raliter: sed ex miraculo. hoc est vt videtur in
+            <lb ed="#S" n="42"/>probabile. quia non videtur probabile quod a
+            <lb ed="#S" n="43"/>miraculo sit nominatum lignum vitae. quia sic
+            <lb ed="#S" n="44"/>quodlibet lignum posset vocari lignum
+            vi<lb ed="#S" n="45" break="no"/>tae si deus vellet ex <sic>aeo</sic> comedenti dare
+            vir<lb ed="#S" n="46" break="no"/>tutem perpetuo remanendi: sicut posset de
+            <lb ed="#S" n="47"/>virtute sua: licet illam virtutem non
+            habe<lb ed="#S" n="48" break="no"/>ret natura ligni.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2733">
+            ¶ Item runc frustra
+            dixis<lb ed="#S" n="49" break="no"/>set dominus Ben. iii. quod comedens ex eo
+            viue<lb ed="#S" n="50" break="no"/>ret in aeternum. quia post peccatum non
+            potuis<lb ed="#S" n="51" break="no"/>set hoc lignum: nisi deus per miraculum
+            vo<lb ed="#S" n="52" break="no"/>luisset secum fuisse operatus: sicut nec
+            an<lb ed="#S" n="53" break="no"/>te hoc habebat per aduersarium.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2747">
+            ¶ Forte
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>dicetur quod ante precatum cum vires inferiores
+            <lb ed="#S" n="55"/>erant animae obedientes: fuit homo magis
+            <lb ed="#S" n="56"/>praeseruabilis quam post peccatum postquam sensus
+            <lb ed="#S" n="57"/>incaepit obuiare legi rationis. quia tale bellum
+            <lb ed="#S" n="58"/>intrinsecum multum de bilitat virtutes
+            natu<lb ed="#S" n="59" break="no"/>rales.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2765">
+            ¶ Secundo arguit magister
+            Pe<lb ed="#S" n="60" break="no"/>trus de tharautasio. quia Gen. iii. dicitur
+            Qua<lb ed="#S" n="61" break="no"/>cunque hora ex eo comederis: morte
+            morie<lb ed="#S" n="62" break="no"/>ris. id est necessitatus eris ad mori ergo non
+            <lb ed="#S" n="63"/>potuit per lignum vitae a morte praeseruari.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2776">
+            ¶ ter.
+            <lb ed="#S" n="64"/>tio quia iumenta non praeseruantur nec possunt
+            <lb ed="#S" n="65"/>praeseruari per esum ligni vitae: et homo est
+            con<lb ed="#S" n="66" break="no"/>paratus eis per peccatum. vt dicit psalmi.
+            <lb ed="#S" n="67"/>persal. xl viii. ergo nec homo.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2787">
+            ¶ Quarto sic
+            <lb ed="#S" n="68"/>argustur quia non poterat de mortuo facere
+            vi<lb ed="#S" n="69" break="no"/>uum: cum hoc sit solius dei. ergo nec de
+            mor<lb ed="#S" n="70" break="no"/>tali immortale. probatio consequentiae. quia
+            ma<lb ed="#S" n="71" break="no"/>ius esset facere de mortali immortale: cum
+            <lb ed="#S" n="72"/>differant genere. vt dicitur. x. met ha. de
+            cor<lb ed="#S" n="73" break="no"/>rupribili et incorruptibili: quam de mortuo
+            vi<lb ed="#S" n="74" break="no"/>uum quae habeut fieri circa idem genus Ob
+            <lb ed="#S" n="75"/>has tres vltimas rationes Petrus pe tharam
+            <lb ed="#S" n="76"/>tasio tenet conclunonem contrariam distin. xix.
+            se<lb ed="#S" n="77" break="no"/>cundi. quae stio. secunda. articulo secundo. Sed secundum
+            <lb ed="#S" n="78"/>veritatem salua reuerentia doctoris haec
+            ni<lb ed="#S" n="79" break="no"/>hil concludunt de posse: nec de natura ligni:
+            <lb ed="#S" n="80"/>sed solum de esse.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2818">
+            ¶ Unde ad primam conceditur
+            <lb ed="#S" n="81"/>quod conseruabilior erat homo ante peccatum
+            <lb ed="#S" n="82"/>quam post sed non in infinitum. Et ideo
+            consequen<lb ed="#S" n="83" break="no"/>ter concedendum est: quod post peccatum sepius
+            in<lb ed="#S" n="84" break="no"/>diguisset vti ligno vitae vt non moreretur quam
+            <lb ed="#S" n="85"/>ante peccatum: eo quod virtus eius naturalis
+            ege<lb ed="#S" n="86" break="no"/>bat pluri confortatiuo: propter plura
+            bel<lb ed="#S" n="87" break="no"/>la interiora et plures dispositiones ad
+            mor<lb ed="#S" n="88" break="no"/>tem. sed vno modo et alio si permissus
+            fuis<lb ed="#S" n="89" break="no"/>set vti: fuisset a morte praeseruatus.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2840">
+            ¶ Ad
+            ra<lb ed="#S" n="90" break="no"/>tiones magistri Petri de tbarantasio. Ad
+            <lb ed="#S" n="91"/>primam dicitur. quod sententia de i obligabat
+            ho<lb ed="#S" n="92" break="no"/>minem ad sel mori: et ideo etiam obligabat eum
+            <lb ed="#S" n="93"/>ne comederet de ligno vitae. vnde eiectus est
+            <lb ed="#S" n="94"/>vel emissus est de paradiso vt operaretur
+            ter<lb ed="#S" n="95" break="no"/>ram de qua sumptus est. et de illa viueret qua
+            <lb ed="#S" n="96"/>eum a morte praeseruare non valeret. non
+            <lb ed="#S" n="97"/>autem claudebat sententia dei omnipotentiam
+            <lb ed="#S" n="98"/>quin hominem posset semper conseruare: nec
+            <lb ed="#S" n="99"/>mutauit naturasrerum quin si de ligno
+            vi<lb ed="#S" n="100" break="no"/>tae edere permissus fuisset semper vixisset:
+            ni<lb ed="#S" n="101" break="no"/>si deus naturalem vim eius suspendisset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2870">
+            <lb ed="#S" n="102"/>¶ Ad tertiam. quicquid sit de antecedente
+            con<lb ed="#S" n="103" break="no"/>sequentia non est bona. quia illud lignum
+            ha<lb ed="#S" n="104" break="no"/>bet illam vim super homines: non super
+            be<lb ed="#S" n="105" break="no"/>stias. quod enim est homini ctbus: forte bestins ess
+            <lb ed="#S" n="106"/>veuenuuu. et econtra. vt araneae sunt cibus
+            <pb ed="#S" n="257-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>auicularum: et venenum homini.
+            Aucrori<lb ed="#S" n="2" break="no"/>tas psalmistae loquitur de statu hominis quo ad
+            <lb ed="#S" n="3"/>animam principaliter: puta quod secutus est
+            sen<lb ed="#S" n="4" break="no"/>sum transgrediendo mandatum et non rationem
+            <lb ed="#S" n="5"/>rectam.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2899">
+            ¶ Ad quartam: quod lignum vitae non
+            fe<lb ed="#S" n="6" break="no"/>cisset hominem immortalem: sic quod non potuisset
+            <lb ed="#S" n="7"/>mori. vt dictum est in praecedenti parte
+            articu<lb ed="#S" n="8" break="no"/>li. sed mortalem existentem semper incolumen
+            <lb ed="#S" n="9"/>seruasset debitis horis successiue pluries
+            sum<lb ed="#S" n="10" break="no"/>ptum.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2912">
+            ¶ Ex conclusione hac correlarie seque
+            <lb ed="#S" n="11"/>tur: quod adhuc homo per virtutes mundo
+            con<lb ed="#S" n="12" break="no"/>creatas possit praeseruari vt semper viueret: et
+            <lb ed="#S" n="13"/>nunquam moreretur. patet per conclusionem. quia ita
+            pos<lb ed="#S" n="14" break="no"/>set fieri per lignum vitae.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2923">
+            ¶ Secunda
+            conclu<lb ed="#S" n="15" break="no"/>sio sequitur. quod est possibilis aliquis locus super
+            <lb ed="#S" n="16"/>terram: vt paradisus in quo homo per osset
+            <lb ed="#S" n="17"/>semper viuere. patet ex conclusione. prima. quia
+            li<lb ed="#S" n="18" break="no"/>gnum vite hominem existentem in paradiso:
+            <lb ed="#S" n="19"/>adhuc praeseruaret sicut tunc: vt in ea
+            dedu<lb ed="#S" n="20" break="no"/>ctum est.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2939">
+            ¶ Tertia conclusio. non videtur quod
+            ali<lb ed="#S" n="21" break="no"/>quis locus sit talis locus. patet. quia omnis
+            a<lb ed="#S" n="22" break="no"/>lius locus est homini concessus et in nullo
+            <lb ed="#S" n="23"/>concessum est ei perpetuari. ergo etc. consequentia
+            <lb ed="#S" n="24"/>uota est. et antecedens pro prima parte patet.
+            <lb ed="#S" n="25"/>quia propter peccatum non est exclusus nisi de
+            pa<lb ed="#S" n="26" break="no"/>radiso: totam terram residuam dedit ante ei
+            de<lb ed="#S" n="27" break="no"/>us. et etiam post peccatum ei dimisit. Et pro
+            secun<lb ed="#S" n="28" break="no"/>da parte patet ex sententia domini prius
+            allega<lb ed="#S" n="29" break="no"/>ta. quia statutum est hominibus semel mori.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e2961">
+            <lb ed="#S" n="30"/>¶ Dicetur de triuallis: quod historiae tradant ibi
+            <lb ed="#S" n="31"/>hominem non posse mori. Et ideo philosophus. ii.
+            to<lb ed="#S" n="32" break="no"/>picorum dicit non sequi: bonum est interficere
+            <lb ed="#S" n="33"/>patrem in triuallis. ergo bonum est
+            interfice<lb ed="#S" n="34" break="no"/>re patrem. Et respondetur: quod ibi homines
+            more<lb ed="#S" n="35" break="no"/>rentur sed difficulter. debilitantur enim: et ergo
+            <lb ed="#S" n="36"/>vtique tandem sequeretur mors. sed quia ibi
+            <lb ed="#S" n="37"/>difficulter moriuntur: filii videntes suorum
+            pa<lb ed="#S" n="38" break="no"/>rentum miserias compatiendo ipsis in
+            tan<lb ed="#S" n="39" break="no"/>tis angustiis et cruciatibus constitutis: vel
+            <lb ed="#S" n="40"/>eos inter ficiunt: vel ad alian: patriam
+            du<lb ed="#S" n="41" break="no"/>cunt: vbi non est illa influentia: sic animc cum
+            <lb ed="#S" n="42"/>corpore conseruatiua. Et quicquid dico: ne
+            <lb ed="#S" n="43"/>scio si sit verum super quo fundatur argu nun
+            <lb ed="#S" n="44"/>tum. Hoc de tertia parte: et ex consequenti de
+            <lb ed="#S" n="45"/>toto articulo.
+            <lb ed="#S" n="46"/>Ad rationes
+            prin<lb ed="#S" n="47" break="no"/>cipales.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3004">
+            ¶ Ad primam negetur maior. ad primam
+            <lb ed="#S" n="48"/>probationem eius dicitur: quod non omne quod sequitur
+            prin<lb ed="#S" n="49" break="no"/>cipia intrinseca est simpliciter naturale. quam uis
+            <lb ed="#S" n="50"/>forte sit naturale materiae. sed non esset in
+            con<lb ed="#S" n="51" break="no"/>ueniens quod aliquid tale materia num quam
+            consequare<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>tur. puta si semper maneret sub vna forma per
+            <lb ed="#S" n="53"/>preseruationem. nec hoc est ei proprie violentum
+            <lb ed="#S" n="54"/>quia non minus naturaliter est materia
+            sub<lb ed="#S" n="55" break="no"/>vna forma quam sub aliis. quia cum forma nata
+            <lb ed="#S" n="56"/>est esse: et quo ad essentiam eius non plus vnam
+            <lb ed="#S" n="57"/>appetit quam aliam. homini autem vel composito
+            cor<lb ed="#S" n="58" break="no"/>ruptio inquantum huiusmodi non est naturalis
+            sim<lb ed="#S" n="59" break="no"/>pliciter: cum sit contra naturalem inclinationem
+            <lb ed="#S" n="60"/>formae. Quod autem. v. phisicorum in fine: dicuntur
+            <lb ed="#S" n="61"/>corruptiones naturales: intelligitur quod sint
+            mi<lb ed="#S" n="62" break="no"/>nus violentae. sicut si moritur quis ex senio
+            na<lb ed="#S" n="63" break="no"/>turalius dicitur mori quam si gladio.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3042">
+            ¶ Ad secundam
+            <lb ed="#S" n="64"/>probationem maioris quod verum est quod appetitus
+            <lb ed="#S" n="65"/>desiderii materiae est ad aliam formam. sed ille
+            <lb ed="#S" n="66"/>est cum confusione et indeterminatione. et ergo
+            in<lb ed="#S" n="67" break="no"/>finitas formas potest recipere quas nunquam
+            ha<lb ed="#S" n="68" break="no"/>bebit. nec in hoc frustrati dicitur quia confusio
+            <lb ed="#S" n="69"/>appetitus satiatur per semper esse sub aliqua
+            for<lb ed="#S" n="70" break="no"/>ma. et ita est si semper maneat cum ea quam habet.
+            <lb ed="#S" n="71"/>et ergo non est eius <sic>appaetitus</sic> frustra: sicut
+            <lb ed="#S" n="72"/>angelus in patria vel homo in via
+            natu<lb ed="#S" n="73" break="no"/>raliter in confuso omnis scibilis appetit
+            cogni<lb ed="#S" n="74" break="no"/>tionem: sicut perfectionem sui intellectus.
+            infini<lb ed="#S" n="75" break="no"/>ta ta mem scibilia nunquam in particulari sciet:
+            <lb ed="#S" n="76"/>nec in hoc frustratur vel violentatur. quia
+            suffi<lb ed="#S" n="77" break="no"/>cit bono pro scire visio beatifica. et viatori
+            <lb ed="#S" n="78"/>cognitio possibilis sibi pro via.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3079">
+            ¶ Ad
+            secun<lb ed="#S" n="79" break="no"/>dam principalem respondetur. negando
+            maio<lb ed="#S" n="80" break="no"/>rem. quia compositum ex elementis
+            contra<lb ed="#S" n="81" break="no"/>runs potuit et posset adhuc per esum limi
+            vi<lb ed="#S" n="82" break="no"/>tae in perpetua sanitate conseruari. Ad
+            proba<lb ed="#S" n="83" break="no"/>tionem conceditur quod calidum agit in humidum
+            <lb ed="#S" n="84"/>et consumit: sed lignum vitae sumptum eque
+            <lb ed="#S" n="85"/>pure et sufficienter restitu: sset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3097">
+            ¶ Ad tertiam:
+            <lb ed="#S" n="86"/>conceditur maior. et negetur minor. et ad
+            pro<lb ed="#S" n="87" break="no"/>bationem dictum est quomodo sub
+            aequinoctia<lb ed="#S" n="88" break="no"/>li est paradisus trerestris in secunda
+            conclu<lb ed="#S" n="89" break="no"/>sione primi articuli quo ad secundam parte eius
+            <lb ed="#S" n="90"/>et quomodo ibi potest esse temperies: in solutione
+            <lb ed="#S" n="91"/>tertiae dubitationis motae contra secundam
+            conclusi<lb ed="#S" n="92" break="no"/>onem.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3115">
+            ¶ Ad. 4a. conceditur antecedens. et negetur consequentia. et
+            <lb ed="#S" n="93"/>ad probationem conceditur quod vbicumque fuisset homo
+            po<lb ed="#S" n="94" break="no"/>situs: calidum desiccasset humidum. sed quia per
+            aequapu<lb ed="#S" n="95" break="no"/>rum restitutum sper mansisset vita.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3124">
+            ¶ Ad. et.
+            probati<lb ed="#S" n="96" break="no"/>onem conceditur quod homo in paradiso potuit
+            debilira<lb ed="#S" n="97" break="no"/>ri: sic quoi potuit indigere accipere cibum: sed non a
+            <lb ed="#S" n="98"/>sanitate destitui. quia cibi praesentiam humit
+            sufficien<lb ed="#S" n="99" break="no"/>tem et discretionem ad praeueniendam debilitarest.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3136">
+            ¶ ad
+            <lb ed="#S" n="100"/>v. conceditur quod hoc erat per lignum vitae. et negetur
+            mi<lb ed="#S" n="101" break="no"/>nor. ad probationem conceditur quod lignum vite. id est
+            fru<lb ed="#S" n="102" break="no"/>ctus eius comestum in naiam corporis fuisset conum sum
+            <lb ed="#S" n="103"/>et quod in se fuisset corruptibile. et ex hoc sequitur quod fuit
+            <lb ed="#S" n="104"/>finitae virtutis: et ob hoc etiam conceditur
+            <pb ed="#S" n="257-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quod semel comestum non fuffecisset ad semper
+            <lb ed="#S" n="2"/>viuere: sed ad longum: et post iterato
+            come<lb ed="#S" n="3" break="no"/>stum omnem pristinam dispositionem ad
+            <lb ed="#S" n="4"/>mortem remouisset. et sic hominem semper in
+            <lb ed="#S" n="5"/>istabili sanitate conseruasset.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3165">
+            ¶ Ad
+            ratio<lb ed="#S" n="6" break="no"/>nes post oppositum. prima est pro dictis
+            <lb ed="#S" n="7"/>in secunda et tertia conclusionibus secundae per
+            <lb ed="#S" n="8"/>tis tertii articuli. Ad aliam rationem quae videtur
+            <lb ed="#S" n="9"/>agere contra secundum correlarium secundae conclusionis primae
+            <lb ed="#S" n="10"/>partis tertii articuli. vbi dictum est quod si ignis
+            <lb ed="#S" n="11"/>applicatus fuisset Ade primo parenti: aegisset
+            <lb ed="#S" n="12"/>in eum. Et ratio arguit quod mors non potuit
+            <lb ed="#S" n="13"/>quicquam ante peccatum: ideo respondetur ad eam
+            <lb ed="#S" n="14"/>quod quamuis ex gratia hoc deus disposuit vt non
+            <lb ed="#S" n="15"/>esset mors: nisi per peccatum. vt dictum est in
+            ter<lb ed="#S" n="16" break="no"/>tia conclusione illius partis articuli: et in
+            corre<lb ed="#S" n="17" break="no"/>lario vltimo eiusdem partis: tamen quo ad
+            na<lb ed="#S" n="18" break="no"/>turam possibilis erat mors etiam si numquam ad am
+            <lb ed="#S" n="19"/>peccasset. Unde si corpus Adae fuisset
+            dere<lb ed="#S" n="20" break="no"/>lictum extra paradisum: vbi lignum vitae
+            at<lb ed="#S" n="21" break="no"/>tingere non potuisset: etiam si non peccasset:
+            ta<lb ed="#S" n="22" break="no"/>men mortuus fuisset. quia mors debetur naturae
+            a<lb ed="#S" n="23" break="no"/>nimalis vel hominis: etiam ex suis natura
+            li<lb ed="#S" n="24" break="no"/>bus. Uerum est quod probabile est quod sine
+            pecca<lb ed="#S" n="25" break="no"/>to viuens mortuus fuisset sine dolore sensuon
+            <lb ed="#S" n="26"/>ex extinctione humidi radicalis: sicut ignis
+            <lb ed="#S" n="27"/>in lampade.
+          </p>
+          <p xml:id="mdiqss-a475u8-d1e3215">
+            ¶ Ad improbationem quod mors est
+            <lb ed="#S" n="28"/>paena: quae non potuit esse ante peccatum.
+            Respon<lb ed="#S" n="29" break="no"/>detur quod proprie sic mori non fuisset paena: sed
+            na<lb ed="#S" n="30" break="no"/>tura. Et est verum quod de facto fuit paena
+            pecca<lb ed="#S" n="31" break="no"/>ti: eo quod propter peccatum ablata sunt ei gratuita
+            <lb ed="#S" n="32"/>quibus potuit non mori. sed potuit non esse
+            pae<lb ed="#S" n="33" break="no"/>na. vt si conditus homo suae naturae dimis
+            <lb ed="#S" n="34"/>sus extitisset sine illis remediis et sine
+            peccato<lb ed="#S" n="35" break="no"/>vixisset: sine dubio ex senio defecisset. et sic
+            <lb ed="#S" n="36"/>mors ei non fuisset paena. sed debita ex
+            natu<lb ed="#S" n="37" break="no"/>ra. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

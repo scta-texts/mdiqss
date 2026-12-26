@@ -1,0 +1,2201 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 42</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 42</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="175-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3rc23"><!-- l1q42 -->
+        <head xml:id="mdiqss-a3rc23-Hd1e101">Quaestio 42</head>
+        <head xml:id="mdiqss-a3rc23-Hd1e103" type="question-title">Utrum Deus possit potentia sua producere aliquid infinitum</head>
+        <p xml:id="mdiqss-a3rc23-d1e106">
+          <lb ed="#S" n="73"/>QUeritur
+          qua<lb ed="#S" n="74" break="no"/>dragesimosecundo circa dis. xlii.
+          <lb ed="#S" n="75"/>et. xliii. Utrum deus possit
+          poten<lb ed="#S" n="76" break="no"/>tia sua producere aliquid
+          infini<lb ed="#S" n="77" break="no"/>tum? Quae quaestio vnum supponit scilicet in deo
+          <lb ed="#S" n="78"/>esse potentiam. et aliud quaerit scilicet an possit producere
+          <lb ed="#S" n="79"/>infinitum.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e124">
+          ¶ Contra suppositum arguitur sic. In
+          <lb ed="#S" n="80"/>deo nulla est potentia ergo. consequentia nota est. et antecedens
+          pro<lb ed="#S" n="81" break="no"/>batur sic. quia des est purus actes: ergo nulla est in eo
+          po<lb ed="#S" n="82" break="no"/>tentia. consequentia tenet. quia purus actus potentiam non ad
+          <lb ed="#S" n="83"/>mittit. cum actus et potentia sint opposita. vt se
+          <lb ed="#S" n="84"/>tit philosophus im prologo de anima. anteceden est phi. tum. meth.
+          <lb ed="#S" n="85"/>ca. a. vbi probat deum esse actum simplicem. et idem
+          <lb ed="#S" n="86"/>intelligit per actum simplicem quod per actum purum
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e142">
+          <lb ed="#S" n="87"/>¶ Secundo sic. sicut se habet purum simplex ad
+          compo<lb ed="#S" n="88" break="no"/>sition em: ita se habet purus actus ad potentiam. sed
+          <lb ed="#S" n="89"/>purum simplex nullam admittit compositionem
+          <lb ed="#S" n="90"/>igitur nec purus actus aliquam potentia. consequentia nota
+          <lb ed="#S" n="91"/>est. et maior patet conuenienti similitudine. et minor
+          si<lb ed="#S" n="92" break="no"/>militer.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e159">
+          ¶ Tertio sic. quia si in deo est potentia. vl haec
+          <lb ed="#S" n="93"/>esset actina. vel passiua. nulo modorum. igitur. patet
+          <lb ed="#S" n="94"/>maior sufficienti diuisione ex. v. meth. probatur
+          <lb ed="#S" n="95"/>minor primo: quod non est in deo potentia passiua. quia
+          <lb ed="#S" n="96"/>tunc non esset summe simplex. cus contrarium dicit magitr supra
+          <lb ed="#S" n="97"/>dis. d. nec actina. quia vel esset naturalis. et hoc non. quia tunc
+          <lb ed="#S" n="98"/>faceret tantum quantum posset. et sic cum omnia producta
+          <lb ed="#S" n="99"/>sint mensurabilia: des esset mensurabilis: contra
+          diui<lb ed="#S" n="100" break="no"/>Athanalii symbolum. immensus pater etc. ne libsna.
+          <lb ed="#S" n="101"/>quia potentia liba potest esse sine actu. et ex consequenti
+          <lb ed="#S" n="102"/>posset ese ds sine actu. patet antecedens. quia potentia ideo
+          <lb ed="#S" n="103"/>dicitur libsna. quia potest in actum et in eius contrarium. ergo
+          <lb ed="#S" n="104"/>quia potest esse sine actu.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e188">
+          ¶ Confirmatur sic.
+          <lb ed="#S" n="105"/>quia potentia libera cognito eo quod est
+          ma<pb ed="#S" n="175-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>lius: perfecte facit ipsum cessante
+          impedimen<lb ed="#S" n="2" break="no"/>to. sed potentia diuina non sic facit. igitur. etc
+          <lb ed="#S" n="3"/>patet maior. quia alis libertas esset in
+          ma<lb ed="#S" n="4" break="no"/>lum: si cognito perfecte bono non amplexare
+          <lb ed="#S" n="5"/>tur ipsum. minor nota est. quia potentia
+          diui<lb ed="#S" n="6" break="no"/>na nouit perfectius vniuersum quam est istud
+          <lb ed="#S" n="7"/>et tamen non fecit ipsum: prout supponitur ad
+          prae<lb ed="#S" n="8" break="no"/>sens. Item cum nouit vniuersum melius
+          pos<lb ed="#S" n="9" break="no"/>se fieri: cum sit finite bonum. Uel ideo non
+          <lb ed="#S" n="10"/>fecit ipsum melius. quia non potuit. et sic
+          impo<lb ed="#S" n="11" break="no"/>tens fuisset. vel quia non voluit. et sic
+          displi<lb ed="#S" n="12" break="no"/>cuisset aei perfectio. quia cum maiorem potuisset
+          <lb ed="#S" n="13"/>habuisse: noluit eam habere.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e223">
+          ¶ Deinde
+          ar<lb ed="#S" n="14" break="no"/>guitur pro quaesito sic. Deus intelligit actu
+          infini<lb ed="#S" n="15" break="no"/>tum. ergo potest ipsum facere. consequentia nota est. quia
+          <lb ed="#S" n="16"/>videtur quod quicquid extra se intelligit: hoc
+          face<lb ed="#S" n="17" break="no"/>re possit. et antecedens probatur primo. quia
+          intel<lb ed="#S" n="18" break="no"/>ligit obiectum extensum adaequatum suae
+          po<lb ed="#S" n="19" break="no"/>tentiae productiuae. et hoc nequit esse finitum
+          <lb ed="#S" n="20"/>prout notum est. igitur etc. maior probatur sic. quia
+          <lb ed="#S" n="21"/>intelligit perfecte et comprehensiue suam
+          poten<lb ed="#S" n="22" break="no"/>tiam productiuam in extensione. et hoc non
+          pos<lb ed="#S" n="23" break="no"/>set esse: nisi intelligeret aliquod obiectum
+          adae<lb ed="#S" n="24" break="no"/>quatum in extensione. igitur. etc. consequentia iterum
+          <lb ed="#S" n="25"/>nota est. et maior supponitur ex dictis. sed
+          mi<lb ed="#S" n="26" break="no"/>nor patet. quia quolibet finito accepto vel
+          <lb ed="#S" n="27"/>omnibus simul si non repraesentarent nisi extensio
+          <lb ed="#S" n="28"/>nem finitam: non intelligeretur in eis perfecte
+          to<lb ed="#S" n="29" break="no"/>talitas potentie productiuae diuinae in extensio
+          <lb ed="#S" n="30"/>ne: prout notum est igitur.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e262">
+          ¶ Secundo sic. tam
+          ex<lb ed="#S" n="31" break="no"/>tensi producibilis ad extra est essentia
+          diui<lb ed="#S" n="32" break="no"/>na signum: quanta est entitas ad intra. sed
+          ipsa<lb ed="#S" n="33" break="no"/>est infinita entitas ad intra. ergo est signum
+          <lb ed="#S" n="34"/>infiniti producibilis ad extra: consequentia
+          no<lb ed="#S" n="35" break="no"/>ta est. et maior similiter videtur vera: eo quod est
+          tan<lb ed="#S" n="36" break="no"/>te signum quante est ens: cum ipsa omnia in se
+          in<lb ed="#S" n="37" break="no"/>telligit.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e280">
+          ¶ Secundo. quia si non: tunc deus
+          <lb ed="#S" n="38"/>non cognosceret maxiumm quod posset
+          pro<lb ed="#S" n="39" break="no"/>ducere. quod videtur mirabiliter sonare.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e287">
+          ¶
+          Ter<lb ed="#S" n="40" break="no"/>tio. quia sicut aliquid intra est: sic vtique
+          re<lb ed="#S" n="41" break="no"/>presentat sibi coaequatum producibile: si sit
+          <lb ed="#S" n="42"/>perfecte cognita.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e297">
+          ¶ Quarto. si aliquo
+          da<lb ed="#S" n="43" break="no"/>to magno aliquid quantumlibet maius
+          es<lb ed="#S" n="44" break="no"/>set: hoc esset infinitum. ergo quod aliquo
+          da<lb ed="#S" n="45" break="no"/>to quantumlibet maius representat: hoc
+          re<lb ed="#S" n="46" break="no"/>presentat infinitum actu. sed essentia
+          diui<lb ed="#S" n="47" break="no"/>na dato finito quantumlibet maius repraesentat
+          <lb ed="#S" n="48"/>ergo repraesentat infinitum. consequentia nota est: et primum
+          an<lb ed="#S" n="49" break="no"/>tecedes simimiliter. quia quod finito dato esset
+          quan<lb ed="#S" n="50" break="no"/>tumlibet mains vtique esset extensum sine
+          ter<lb ed="#S" n="51" break="no"/>mino. potissime in quantitatibus eiusdem
+          specii<lb ed="#S" n="52" break="no"/>et prima consequentia tenet. quia sicut se
+          ha<lb ed="#S" n="53" break="no"/>bet esse ad esse ita representare ad
+          representa<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tum. et minor patetur. quia dato finito quam
+          <lb ed="#S" n="55"/>rumlibet maius potest producere: quod non
+          es<lb ed="#S" n="56" break="no"/>set nisi quantumlibet maius representaret.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e331">
+          ¶ Et
+          <lb ed="#S" n="57"/>confirmatur. quia si aliquo dato quantumlibet maius
+          <lb ed="#S" n="58"/>esset: ad minus aggregatum ex omnibus esset in
+          <lb ed="#S" n="59"/>finitum. ergo quod aliquo dato finito
+          quantumli<lb ed="#S" n="60" break="no"/>bet maius intelligit: intelligit infinitum.
+          <lb ed="#S" n="61"/>patet consequentia vt primo. sed manifestum est
+          <lb ed="#S" n="62"/>catholico quod dato pedali: deus quantumlibet
+          <lb ed="#S" n="63"/>maius intelligit. quia quantumlibet maius
+          <lb ed="#S" n="64"/>potest facere. igitur aggregatum ex omnibus quae
+          <lb ed="#S" n="65"/>intelligit: erit intellectum infinitum.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e353">
+          ¶
+          Quin<lb ed="#S" n="66" break="no"/>to sic. dus omnia corpora facta et factibilia per
+          <lb ed="#S" n="67"/>eum intelligit. et potest ea intelligere vt vnum.
+          <lb ed="#S" n="68"/>ergo potest intelligere infinitum. consequentia
+          no<lb ed="#S" n="69" break="no"/>ta est. quia omria talia non possent
+          consti<lb ed="#S" n="70" break="no"/>tuere finitum. et antecedens pro prima parte
+          <lb ed="#S" n="71"/>similiter. sed pro secunda patet. quia omnia quae
+          in<lb ed="#S" n="72" break="no"/>telligit vt diuisa: posset facere continua in
+          ge<lb ed="#S" n="73" break="no"/>gere quantitatis. et ex consequenti potest ea
+          intelli<lb ed="#S" n="74" break="no"/>gere vt vnum.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e375">
+          ¶ Secundo arguitur principali
+          <lb ed="#S" n="75"/>ter sic. Non minus deus potest facere: eo quod est
+          <lb ed="#S" n="76"/>agens liberum: quam si ageret naturaliter.
+          mo<lb ed="#S" n="77" break="no"/>do si ageret naturaliter: produceret de facto
+          <lb ed="#S" n="78"/>infinitum. ergo. patet maior. quia libertas
+          op<lb ed="#S" n="79" break="no"/>positionis nihil tollit de potentia. et minor
+          <lb ed="#S" n="80"/>patet. quia si ageret naturaliter: ageret secundum
+          <lb ed="#S" n="81"/>vltimum suum pe sse: primo ccli de potentia
+          a<lb ed="#S" n="82" break="no"/>ctiua. quia virtus attenditur secundum excellentiae
+          <lb ed="#S" n="83"/>terminum: et productum corpus secundum vltimum
+          <lb ed="#S" n="84"/>posse potentiae diuinae agentis extem siue: non
+          <lb ed="#S" n="85"/>posset esse finitum. quia tunc potentia diuina
+          <lb ed="#S" n="86"/>esset limitata.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e404">
+          ¶ Tertio principaliter arguitur
+          <lb ed="#S" n="87"/>sic. Poss bile est quod dus in qualibet parte
+          <lb ed="#S" n="88"/>propo rcionali huius horae consequenter se
+          ha<lb ed="#S" n="89" break="no"/>bente: producat lapidem pedalem. et eum
+          pro<lb ed="#S" n="90" break="no"/>ductum conseruet cum quolibet postea
+          produ<lb ed="#S" n="91" break="no"/>cendo. ergo possibile est quod faciat infinitum.
+          <lb ed="#S" n="92"/>consequentia nota est. et antecedens patet. quia in
+          qua<lb ed="#S" n="93" break="no"/>libet parte potest. pone in esse: quod in omnibus
+          fa<lb ed="#S" n="94" break="no"/>ciat. Forte dices quod ista non debet poni in
+          es<lb ed="#S" n="95" break="no"/>se: cum nota vniumsalitatis. sed per singulares
+          <lb ed="#S" n="96"/>bene. pone omnes singulares in esse: omnes sunt
+          <lb ed="#S" n="97"/>possiblles et sibi inuicem compossibiles. et ergo
+          ea<lb ed="#S" n="98" break="no"/>rum vniuersalis erit possibilis. scilicet. deus in qualibet
+          <lb ed="#S" n="99"/>parte proportionali huius horae consequenter se
+          ha<lb ed="#S" n="100" break="no"/>bente producit lapidem pedalem.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e437">
+          ¶ Quarto. quia hoc
+          <lb ed="#S" n="101"/>deum facere nullam videtur implicare conrdictionem. igitur.
+          <lb ed="#S" n="102"/>consequentia nota est catholico. et antecedens patet. quia ex hoc quod in
+          <lb ed="#S" n="103"/>finitum in magnitudine eset: non videtur per sse
+          infemi<lb ed="#S" n="104" break="no"/>contrdictoria.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e449">
+          ¶. I. quia dees potest facere infinitam
+          multi<lb ed="#S" n="105" break="no"/>tudinem actu. ergo et magnitudinem.
+          con<lb ed="#S" n="106" break="no"/>sequenntia nota est. antecedens probatur.
+          <pb ed="#S" n="176-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>quia quicquid potest facere successiue: potest
+          fa<lb ed="#S" n="2" break="no"/>cere simul. sed infinitam multitudinem
+          ani<lb ed="#S" n="3" break="no"/>marum vel hominum potest facere successiue.
+          igi<lb ed="#S" n="4" break="no"/>tur. maior nota est. quia potentie infinitae
+          ni<lb ed="#S" n="5" break="no"/>hil resistit. minor videtur manifesta de se
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e471">
+          ¶
+          Se<lb ed="#S" n="6" break="no"/>cundo probatur. quia deus potest omnes partes
+          propor<lb ed="#S" n="7" break="no"/>tionales continui ab inuicem separare: et separa
+          <lb ed="#S" n="8"/>tim conseruare. ergo consequentia nota est. et antecedens patet. quia
+          <lb ed="#S" n="9"/>iam omnes conseruat coniunctas. quare ergo etiam non
+          <lb ed="#S" n="10"/>posset eas separare: et separatas ab inuicem
+          con<lb ed="#S" n="11" break="no"/>seruare?
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e487">
+          ¶ Tertio. quia deus facit quod
+          mobi<lb ed="#S" n="12" break="no"/>le in vna hora transit omnes partes continui: quae
+          <lb ed="#S" n="13"/>re ergo non posset omnes illas diuidere: et
+          diui<lb ed="#S" n="14" break="no"/>sim conseruare:
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e496">
+          ¶ Quarto. quia vtique nouit
+          om<lb ed="#S" n="15" break="no"/>nes partes continui proportionales
+          consequen<lb ed="#S" n="16" break="no"/>ter se habentes: et sicut eas distincte
+          no<lb ed="#S" n="17" break="no"/>uit. ita eas distincte seperare posset: et
+          conser<lb ed="#S" n="18" break="no"/>uare.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e507">
+          ¶ Quinto. quia deus nouit distincte
+          <lb ed="#S" n="19"/>omnia creabilia et voiatas etus non en
+          aini<lb ed="#S" n="20" break="no"/>ris potentiae quam sua cognitio. igitur potest facere:
+          <lb ed="#S" n="21"/>quod omnia creabilia sint simul. ergo
+          multitudi<lb ed="#S" n="22" break="no"/>nem infinitam. consequentie notae sunt. patet maior. quia
+          <lb ed="#S" n="23"/>male esset dictum quod aliquae creabilia
+          cognosce<lb ed="#S" n="24" break="no"/>ret: et aliqui non. et patet minor de se. quia eadem
+          <lb ed="#S" n="25"/>est cognitio quae voluntas et potentia.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e525">
+          ¶ Sex
+          <lb ed="#S" n="26"/>to. quia non minus potest facere deus quam infiniti
+          <lb ed="#S" n="27"/>angeli si essent. sed si tales essent: possent
+          fa<lb ed="#S" n="28" break="no"/>cere multitudinem infinitam. igitur. patet maior.
+          <lb ed="#S" n="29"/>quia excellentius infinitas potentiae est in deo quam
+          <lb ed="#S" n="30"/>esset in infinitis angelis. patet minor. quia tales
+          <lb ed="#S" n="31"/>possent omnes simui intelligere: et sic in se
+          pro<lb ed="#S" n="32" break="no"/>ducerent infinitos actus intelligendi.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e544">
+          ¶ S
+          <lb ed="#S" n="33"/>pro supposito est magister in distinctione praesenti.
+          <lb ed="#S" n="34"/>xlii. quia ponit deum omnia posse: et quod in eo est omni
+          <lb ed="#S" n="35"/>potentia. Sed contra quaesitum videtur esse intentio
+          <lb ed="#S" n="36"/>sua in distinctione. xlii quia tunc potentia dei esset
+          <lb ed="#S" n="37"/>terminata ad maximum quod posset producere
+          <lb ed="#S" n="38"/>scilicet ad infinitum: cum nihil possit esse maius in
+          <lb ed="#S" n="39"/>finito.
+        </p>
+        <p xml:id="mdiqss-a3rc23-d1e562">
+          ¶ In hac quaestio. erunt articuli tres.
+          <lb ed="#S" n="40"/>In primo videbitur. Utrum in deo sit potentiam
+          <lb ed="#S" n="41"/>et an finita vel infinita? In secundo: quid philosophus
+          <lb ed="#S" n="42"/>de hoc diceret in lumine naturali. Et in
+          ter<lb ed="#S" n="43" break="no"/>tio articulo videbitur de quaesito
+        </p>
+        <div xml:id="mdiqss-a3rc23-Dd1e573">
+          <head xml:id="mdiqss-a3rc23-Hd1e575">Articulus 1</head>
+          <head xml:id="mdiqss-a3rc23-Hd1e577" type="question-title">Utrum in Deo sit potentia et an finita vel infinita</head>
+          <p xml:id="mdiqss-a3rc23-d1e580">
+            <lb ed="#S" n="44"/>Quantum ad
+            pri<lb ed="#S" n="45" break="no"/>mum: sciendum est quod cum duplex sit potentia. scilicet
+            <lb ed="#S" n="46"/>actiua quae est principium transmutandi alterum
+            <lb ed="#S" n="47"/>inquantum alterum. Alia est passiua quae est
+            prin<lb ed="#S" n="48" break="no"/>cipium transmutandi ab altero. Potentia
+            <lb ed="#S" n="49"/>passiua omnino a deo secluditur quo ad
+            na<lb ed="#S" n="50" break="no"/>turam diuinam. quia cum sit summe simplex: vt
+            <lb ed="#S" n="51"/>dictum est circa distinctionem octauam: omnino
+            <lb ed="#S" n="52"/>repugnat eni recipere. et ex consequenti pati. et ideo
+            nl<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>la est in eo potentia passiua.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e605">
+            ¶ Secundo et
+            no<lb ed="#S" n="54" break="no"/>tandum. quod cum duplex sit infinitas. scilicet
+            du<lb ed="#S" n="55" break="no"/>rationis. puta secundum quam aliquid semper manet idem
+            <lb ed="#S" n="56"/>de ista non est ad prseus. quia manifestum est
+            e<lb ed="#S" n="57" break="no"/>tiam in lumine naturali concluso quod deus est: quo
+            <lb ed="#S" n="58"/>ipse est omnimode immutabilis. et ex consequenti
+            in<lb ed="#S" n="59" break="no"/>corruptibilis inannihilabilis: et ita de alus
+            <lb ed="#S" n="60"/>Unde philosophus. xii. meth. redarguit poetas
+            fin<lb ed="#S" n="61" break="no"/>gentes quandoque nihil fuisse. quia sic aliquando deus
+            <lb ed="#S" n="62"/>non fuisset: et si ille non fuisser. ipse non
+            peroxuir<lb ed="#S" n="63" break="no"/>set produci. non enim ab alio. cum nihil seipsum
+            pro<lb ed="#S" n="64" break="no"/>ducere sufficiat. vt dicit beatus Augst. de
+            tri<lb ed="#S" n="65" break="no"/>ni. et dicit magister supr. Alia est infinitas
+            <lb ed="#S" n="66"/>virtutis vel vigoris quo ad extra: et
+            perfe<lb ed="#S" n="67" break="no"/>ctionis vel bonitatis essentialis quo ad
+            intra
+            <lb ed="#S" n="68"/>et de ista est intensio huius articuli. Dicitur autem
+            <lb ed="#S" n="69"/>infinitas virtutis potentiae vel vigoris ad
+            ex<lb ed="#S" n="70" break="no"/>tra quae omni effectu dato vel dabili potest in
+            <lb ed="#S" n="71"/>quantumlibet maiorem.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e647">
+            ¶ Quibus praemissis sip
+            <lb ed="#S" n="72"/>prima conclusio haec. In deo est potentia
+            acti<lb ed="#S" n="73" break="no"/>ua. probatur sic. quia in omni eo quod agit est
+            poten<lb ed="#S" n="74" break="no"/>tia actiua sed deus agit. ergo patet. maior. quia
+            <lb ed="#S" n="75"/>quod agit: hoc transmutat alterum. quod non posset
+            ni<lb ed="#S" n="76" break="no"/>si in eo esset principium transmutandi alterum. et
+            <lb ed="#S" n="77"/>ex consequenti potentia actiua. minor patet. quia
+            de<lb ed="#S" n="78" break="no"/>us mouet primum mobile. vt habetur. xii. meth
+            <lb ed="#S" n="79"/>et catholicus dicit quod deus fecerit caesum et
+            ter<lb ed="#S" n="80" break="no"/>ram: hoc autem crat agere.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e670">
+            ¶ Secunda conclusion est.
+            poten<lb ed="#S" n="81" break="no"/>tia actiua dei est deus. probatur sic. quia vel
+            <lb ed="#S" n="82"/>est deus: et habetur propositum. vel est distincta
+            <lb ed="#S" n="83"/>a deo. et hoc non quia cum sit in deo: si esset
+            di<lb ed="#S" n="84" break="no"/>stincta: deus non esset simplex. cuius
+            contra<lb ed="#S" n="85" break="no"/>rium dictum est supra circa distinctionem. viii
+            <lb ed="#S" n="86"/>et patet consequentia quia in ercunque est aliquid distinctum
+            <lb ed="#S" n="87"/>ab eo: hoc componitur alteri: et ex consequenti non est
+            feupon<lb ed="#S" n="88" break="no"/>me simplex.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e690">
+            ¶ Secundo. quia esse potentiam
+            acti<lb ed="#S" n="89" break="no"/>uam est perfectionis simpliciter. igitur. consequentia tenm. quia
+            <lb ed="#S" n="90"/>quodlibet tale denominat deum et est deus. et
+            ante<lb ed="#S" n="91" break="no"/>cedens patet. quia est in quolibet melius ipsum quam non
+            <lb ed="#S" n="92"/>ipsum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e701">
+            ¶ Et tertio. quia deus est primus actus: et ex
+            con<lb ed="#S" n="93" break="no"/>sequenti prima potentia actiua.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e706">
+            ¶ Tertia conclusio.
+            <lb ed="#S" n="94"/>simpliciter concedendum est deum esse infinitae virtutis in
+            <lb ed="#S" n="95"/>vigore. ista patet. quia quod est infinitae
+            magnitu<lb ed="#S" n="96" break="no"/>dinis spiritualis: est infiniti vigoris. sed deus est
+            in<lb ed="#S" n="97" break="no"/>finitae magnitudinis spiritualis. igitur. etc. tenm consequentia
+            <lb ed="#S" n="98"/>et maior patet per ea quae dicta fuerunt in. ii.
+            quae<lb ed="#S" n="99" break="no"/>stione distinctionis decimaenonae.
+            magni<lb ed="#S" n="100" break="no"/>tudinis enim spiritualis tres partes sunt. vt
+            di<lb ed="#S" n="101" break="no"/>cit magister dis. xix. et. xx. scilicet duratio quae in deo est
+            <lb ed="#S" n="102"/>aeternitas. essentialis bonitas quae attenditur
+            pe<lb ed="#S" n="103" break="no"/>nes ipsam essentiam dei in se: et potentie siue
+            <lb ed="#S" n="104"/>vigoris quae attenditur penes effectum:
+            <lb ed="#S" n="105"/>et ergo vbi est infinitas quanttatius
+            speri<pb ed="#S" n="176-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ritualis: ibi est vigor infinitus. minor patet per
+            <lb ed="#S" n="2"/>illud pesal. magnitudinis dei non e st finis. et
+            <lb ed="#S" n="3"/>per illud Baruch. O israel magna est
+            do<lb ed="#S" n="4" break="no"/>mus dei: et ingens locus possessionis eius
+            <lb ed="#S" n="5"/>magnus et non habens fincm: excelsus et
+            im<lb ed="#S" n="6" break="no"/>mensus. et per illud Athanasii in symbolo.
+            <lb ed="#S" n="7"/>immensus pater. etc. Et de ista materia et
+            cor<lb ed="#S" n="8" break="no"/>relariis est satis dictum in dicta secunda
+            quaesti<lb ed="#S" n="9" break="no"/>one circa distinctionem. xix. et idco transeo de
+            <lb ed="#S" n="10"/>praesenti. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3rc23-Dd1e759">
+          <head xml:id="mdiqss-a3rc23-Hd1e761">Articulus 2</head>
+          <head xml:id="mdiqss-a3rc23-Hd1e763" type="question-title">Utrum Deum esse infinitae virtutis in vigore sit ponendum in lumine naturali</head>
+          <p xml:id="mdiqss-a3rc23-d1e766">
+            <lb ed="#S" n="11"/>Restat videre in
+            se<lb ed="#S" n="12" break="no"/>cundo articu. an deum esse infinitae virtutis
+            <lb ed="#S" n="13"/>in vigore sit ponendum in lumine naturali
+            <lb ed="#S" n="14"/>Ubi primo praemittendum quod lumen narale
+            vo<lb ed="#S" n="15" break="no"/>catur lum en intellectus creati: fundatum in
+            <lb ed="#S" n="16"/>principiis per se notis. vel in principiuns notis per
+            <lb ed="#S" n="17"/>sensum: memoriam: et experientiam. vel quod est
+            a<lb ed="#S" n="18" break="no"/>liquid eorum: vel omnia ista siml seclusa
+            illumina<lb ed="#S" n="19" break="no"/>tione superiori quae fit per fidem. Unde lumen
+            na<lb ed="#S" n="20" break="no"/>turale ita habetur ab infidelibus: sicut a
+            fide<lb ed="#S" n="21" break="no"/>libus.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e792">
+            ¶ Et breuiter lumen naturale hoc
+            vo<lb ed="#S" n="22" break="no"/>columen intellectus creati: quo assentit
+            his<lb ed="#S" n="23" break="no"/>quae sub sensu cadunt et principiis: quorum
+            noti<lb ed="#S" n="24" break="no"/>ciam habet cum sensu: ac etiam principiis notis
+            <lb ed="#S" n="25"/>ex implicatione cuidenti veritatis in
+            signifi<lb ed="#S" n="26" break="no"/>catione terminorum et conclusionibus quae ex talibus
+            <lb ed="#S" n="27"/>possunt inferri probabilius quam eorum oppositae
+            <lb ed="#S" n="28"/>seclusa illuminatione superiori: quae est per fidem.
+            <lb ed="#S" n="29"/>Ex opposito: lumen supernaturale voco quod
+            <lb ed="#S" n="30"/>non potest intellectus viatoris attingere:
+            nisi<lb ed="#S" n="31" break="no"/>adiutus reuelatione diuina: vel fide vltra
+            prae<lb ed="#S" n="32" break="no"/>dicta: sicut esset lumen quo fidelis assentit
+            ar<lb ed="#S" n="33" break="no"/>ticulo trinitatis. vel articulo incarnationis
+            <lb ed="#S" n="34"/>verbi. vel aliis huiusmodi. Et istud est quid nominis
+            <lb ed="#S" n="35"/>quod in omni scientia oportet praesupponi.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e825">
+            ¶ Corre.
+            <lb ed="#S" n="36"/>sequitur: quod quicquid in lumine naturali debet esse notum
+            <lb ed="#S" n="37"/>debet esse per se notum vel per experientiam notum: vel ex
+            <lb ed="#S" n="38"/>sensu notum: vel debet esse ex his
+            deduci<lb ed="#S" n="39" break="no"/>bile: probabilius quam suum oppositum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e837">
+            ¶ Secundo
+            <lb ed="#S" n="40"/>notandum: quod modus procedendi in isto lumine
+            <lb ed="#S" n="41"/>naturali est triplex in genere: vt determinat philosophus
+            <lb ed="#S" n="42"/>in. vi. meth.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e846">
+            ¶ Quidam qui fundatur super esse
+            <lb ed="#S" n="43"/>rerum: et super quidditates. vt in. ii. meth.
+            pro<lb ed="#S" n="44" break="no"/>batur primam causam efficientem esse: eo quod effectus
+            <lb ed="#S" n="45"/>est vel dependet a sua causa creante: quae non
+            cre<lb ed="#S" n="46" break="no"/>aret nisi aliqua esset prima in efficiendo. et iste
+            <lb ed="#S" n="47"/>est metaphisicalis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e859">
+            ¶ Secundus procedit per
+            mo<lb ed="#S" n="48" break="no"/>tum et mutationem. vnde iste supponit motum
+            <lb ed="#S" n="49"/>esse et mutationem: et inquirit eius causas. et
+            <lb ed="#S" n="50"/>iste est naturalis: inquantum est speculatiuus.
+            <lb ed="#S" n="51"/>et inquantum applicatur praxi: subsialternat sibi
+            <lb ed="#S" n="52"/>processus qui ex motibus et mutationibus et
+            er<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>experientiis habitis ex his ostendunt quid
+            pro<lb ed="#S" n="54" break="no"/>st corpori specialiter humano. et de his est sciemn
+            <lb ed="#S" n="55"/>tia medicinae. Item. subalternat sibi processus
+            <lb ed="#S" n="56"/>quibus ostenditur ex motu: experientia: et
+            muta<lb ed="#S" n="57" break="no"/>tione: quid sit bonum homin quo ad animam
+            <lb ed="#S" n="58"/>scilicet ex quibus he mines fiunt boni vel mali.
+            <lb ed="#S" n="59"/>et isti processus pertinent ad scientiam moralem:
+            <lb ed="#S" n="60"/>ad quam postea venit scientia legum: quae ad
+            par<lb ed="#S" n="61" break="no"/>ticularia descendit inquantum potest. in
+            quoli<lb ed="#S" n="62" break="no"/>bet casu ostendit quid aequum et quid in
+            i<lb ed="#S" n="63" break="no"/>quum: et hoc vt ciues fiant boni.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e897">
+            ¶ Tertius
+            pro<lb ed="#S" n="64" break="no"/>cessus est ex principer iis per se notis: et communibus animae
+            <lb ed="#S" n="65"/>conccptionibus de quantitatibus. considerans eas
+            <lb ed="#S" n="66"/>ac si essent immobiles et immutabiles: non
+            <lb ed="#S" n="67"/>quia sic sint. sed quia considerateas et non in
+            or<lb ed="#S" n="68" break="no"/>dine ad motum. et iste modus est mathema
+            <lb ed="#S" n="69"/>ticus. Plurimi alii sunt processus particulares
+            <lb ed="#S" n="70"/>his subialternati: vel plr buo istorum simul. vt
+            per<lb ed="#S" n="71" break="no"/>spectiua geometriae et naturali philosophi e.
+            musi<lb ed="#S" n="72" break="no"/>ca arithmeticae et natur ali philosophiae. et ad huc
+            parti<lb ed="#S" n="73" break="no"/>cularius qui vellet descendere posset. de
+            quae<lb ed="#S" n="74" break="no"/>bus non est cura ad praesens. De his habetur a
+            <lb ed="#S" n="75"/>per hilosopho. vi. meth. et isti sunt modi
+            proce<lb ed="#S" n="76" break="no"/>dendi in lumine naturali.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e928">
+            ¶ Tertio est
+            no<lb ed="#S" n="77" break="no"/>tandum. quod haec conclusio. dens est probatur
+            meta<lb ed="#S" n="78" break="no"/>phisicaliter: primo modo procedendi scilicet ex
+            es<lb ed="#S" n="79" break="no"/>se effectuum. quia prima causa efficiens vel etiam
+            <lb ed="#S" n="80"/>finalis est. sicut patet. xii. meth.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e939">
+            ¶ Sed haec
+            <lb ed="#S" n="81"/>conclusio. deus est infiniti vigoris: cum non
+            <lb ed="#S" n="82"/>sit per se nota viatori: si debet ei probari e
+            por<lb ed="#S" n="83" break="no"/>tet quod probetur a posteriori. scilicet ex effectibus
+            depen<lb ed="#S" n="84" break="no"/>dentibus a de o. patet. quia a pori non debet
+            proba<lb ed="#S" n="85" break="no"/>ri: cum nulla sit causa vigoris dei. nec
+            mathe<lb ed="#S" n="86" break="no"/>matice potest: cum iste terminus vigor sit
+            ternn<lb ed="#S" n="87" break="no"/>nus pertinens ad motum vel mutationem. quia
+            <lb ed="#S" n="88"/>maior vigor dicitur qui maiorem effectum: motum
+            <lb ed="#S" n="89"/>scilicet vel mutationem potest qui nullo modo est de
+            conside<lb ed="#S" n="90" break="no"/>ratione mathematici.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e964">
+            ¶ Quarto supposito. quod
+            <lb ed="#S" n="91"/>omnes effectus quae sensui apperent vel intellectui
+            <lb ed="#S" n="92"/>mediante experientia sensus sunt finiti. hoc
+            <lb ed="#S" n="93"/>patet inductiue. quia inter illos effectus
+            ma<lb ed="#S" n="94" break="no"/>ximus qui apparet est motus diurnus quantum ad
+            <lb ed="#S" n="95"/>intensionem et extensionem simul existentem:
+            <lb ed="#S" n="96"/>et certum est quod finitus est.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e980">
+            ¶ Quinto est
+            no<lb ed="#S" n="97" break="no"/>tandum. quod in lumine naturali nunquam fuit
+            <lb ed="#S" n="98"/>creatio manifesta. immo ab omnibus
+            philo<lb ed="#S" n="99" break="no"/>sophis fuit negata. Unde philosophus primo
+            perhi<lb ed="#S" n="100" break="no"/>sicorum. et primo de generatione. omnes d hoci
+            ab<lb ed="#S" n="101" break="no"/>horrebant dicere: aliquid fieri nullo subiecto
+            prae<lb ed="#S" n="102" break="no"/>supposito. Uerum est quod de hoc macis dicetur in
+            <lb ed="#S" n="103"/>ii. li. per gratiam dei. et supposito sici:t collatime
+            <lb ed="#S" n="104"/>dixi cum magistris meis ex quo princix io fieret
+            phi<lb ed="#S" n="105" break="no"/>losoper Do in lumine natu: ali nota. non enim
+            <pb ed="#S" n="177-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>est per se nota. nec sequitur ad propositiones
+            <lb ed="#S" n="2"/>per se notas. et sensu et expientia inquantum aeis
+            <lb ed="#S" n="3"/>creditur: deducunt oppositum creationis: scilicet semper
+            <lb ed="#S" n="4"/>aliquid subiici: ex quo producitur id quod fit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1015">
+            ¶ Pii
+            <lb ed="#S" n="5"/>praemissis est conclusio responsalis haec. Deum esse
+            in<lb ed="#S" n="6" break="no"/>finiti vigoris non est notum in puro lumine
+            <lb ed="#S" n="7"/>naturali. probatur sic. Solum illud vocatur
+            <lb ed="#S" n="8"/>notum in puro lumine naturali quod est notum
+            <lb ed="#S" n="9"/>per experientiam: vel per sensum seu etiam per se
+            <lb ed="#S" n="10"/>sic quod euidenti implicatione terminorum. patet eius
+            <lb ed="#S" n="11"/>veritas. sicut sunt prima principia vel quod est
+            <lb ed="#S" n="12"/>ex his vel aliquibus eorum deducibile
+            probabi<lb ed="#S" n="13" break="no"/>lius est quam suum oppositum. Sed deum esse
+            infini<lb ed="#S" n="14" break="no"/>ti vigoris non est notum aliquo dictorum modorum
+            <lb ed="#S" n="15"/>ergo non est notum in lumine naturali.
+            conse<lb ed="#S" n="16" break="no"/>quentia nota est. et maior patet per primum nota
+            <lb ed="#S" n="17"/>bile et suum correlarium. minor patet. quia primo
+            <lb ed="#S" n="18"/>quod non sit per se notum manifestum est. quia non
+            in<lb ed="#S" n="19" break="no"/>cludunt se termini euidenter respectu
+            ho<lb ed="#S" n="20" break="no"/>minis viatoris: et manifestum est quod non est
+            no<lb ed="#S" n="21" break="no"/>tum sensu vel experientia. cum nullus infinitum
+            <lb ed="#S" n="22"/>vigorem expartus sit. Sed quod non sit ex his
+            de<lb ed="#S" n="23" break="no"/>ducibile probabilius quam suum oppositum patet. quia
+            <lb ed="#S" n="24"/>debe ret probari ex effectibus. vt dictum est in
+            ter<lb ed="#S" n="25" break="no"/>tio notabili. modo omnes effectus sunt finiti. vt
+            di<lb ed="#S" n="26" break="no"/>cit quarrum notabile. finitus autem effectus non
+            <lb ed="#S" n="27"/>infert infinitatem vigoris in causa eum
+            produ<lb ed="#S" n="28" break="no"/>cente: notificando suam causam: sed solum in
+            <lb ed="#S" n="29"/>fert eam esse tantae virtutis in producendo: quantus est
+            <lb ed="#S" n="30"/>effectus quem producit. Forte dicetur quod licet
+            effe<lb ed="#S" n="31" break="no"/>ctus sit finitus: tamen modus productionis est
+            infi<lb ed="#S" n="32" break="no"/>nitus. quia creare non conuenit nisi virtuti
+            infini<lb ed="#S" n="33" break="no"/>tae. sRepdno. quod licet ita sit sicut assu: nitur: tamen ille modus
+            <lb ed="#S" n="34"/>non potest esse medium probandi in lumine
+            natu<lb ed="#S" n="35" break="no"/>rali. quia est ignotus. vt dictum fuit in quinto
+            prae<lb ed="#S" n="36" break="no"/>missorum: immo oppositus in illo lumine est
+            <lb ed="#S" n="37"/>creditus. scilicet quod omne quod fit. fiat ex subiecto
+            prae<lb ed="#S" n="38" break="no"/>supposito: et non sine tali. modo per ignotum in
+            <lb ed="#S" n="39"/>aliquo lumine nihil potest in illo lumine de
+            <lb ed="#S" n="40"/>duci.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1096">
+            ¶ Secundo arguitur sic. omnes in solo
+            lu<lb ed="#S" n="41" break="no"/>mine naturali loquentes et secundum illud lumen
+            <lb ed="#S" n="42"/>ponunt deum non posse mouere velocius quam nunc
+            <lb ed="#S" n="43"/>mouet primum mobile. crgo non ponunt eum in
+            <lb ed="#S" n="44"/>illo lumine in finiti esse vigoris. consequentia nota
+            <lb ed="#S" n="45"/>est. quia infinitus vigor omni velocitate
+            fi<lb ed="#S" n="46" break="no"/>nita data: idem mobile finitum velocius
+            mo<lb ed="#S" n="47" break="no"/>uere possit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1114">
+            ¶ Antecedens probatur sic. sequitur benede
+            <lb ed="#S" n="48"/>us non potest creare. ergo deus non potest
+            annihi<lb ed="#S" n="49" break="no"/>lare. quia eiusdem rationis sunt: et mutationes
+            <lb ed="#S" n="50"/>opposite. et ergo si in vnam earum non potest deus
+            <lb ed="#S" n="51"/>nec in aliam. et potissime si non potest in positiuam: non
+            <lb ed="#S" n="52"/>potest in priuatiuam.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1127">
+            ¶ Sequitur secundo. Deus
+            <lb ed="#S" n="53"/>uomodo potest annihilare. ergo non potest non velle
+            conser<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>uare fecundam intelligentiam. vel caelum.
+            pro<lb ed="#S" n="55" break="no"/>batur consequentia. quia da oppositum consequentis
+            <lb ed="#S" n="56"/>potest velle non conseruare secundam intelligentiam
+            <lb ed="#S" n="57"/>et pone in esse quod non velit eam conseuarur: sequitur quod
+            se<lb ed="#S" n="58" break="no"/>cunda intelligentia aunihilatur. quia non
+            po<lb ed="#S" n="59" break="no"/>test manere: non conseruata a deo. et ideo cum non
+            <lb ed="#S" n="60"/>possit corrumpi: et non manebit:
+            annihila<lb ed="#S" n="61" break="no"/>bitur. quod est oppositum consequentis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1151">
+            ¶ Sequitur
+            <lb ed="#S" n="62"/>tertio. deus non potest non velle conseruare
+            secun<lb ed="#S" n="63" break="no"/>dam intelligentiam. ergo necessario vult
+            conser<lb ed="#S" n="64" break="no"/>uare eam. quia non posse non et necesse idem valent
+            <lb ed="#S" n="65"/>ii. Perihermenias.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1162">
+            ¶ Sequitur quarto.
+            de<lb ed="#S" n="66" break="no"/>us necessario vult conseruare secundam
+            intelli<lb ed="#S" n="67" break="no"/>gentiam. ergo non est liber libertate oppositionis
+            <lb ed="#S" n="68"/>in his quae facit ad extra. patet consequentia. quia si libsnie ad
+            <lb ed="#S" n="69"/>extra conseruaret: tunc posset non conseruare
+            se<lb ed="#S" n="70" break="no"/>cundam intelligentiam. ergo etiam posset velle
+            <lb ed="#S" n="71"/>eam non conseruare. quod est oppositum
+            antece<lb ed="#S" n="72" break="no"/>dentis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1180">
+            ¶ Sequitur quinto. deus non est liber libta
+            <lb ed="#S" n="73"/>te oppositionis in his quae facit ad extra.
+            er<lb ed="#S" n="74" break="no"/>go non potest velle aliter facere quam facit. patet
+            con<lb ed="#S" n="75" break="no"/>sequentia. quia si aliter faceret: cum hoc non possit
+            <lb ed="#S" n="76"/>esse ex mutatione sua. quia immutabilis est. ne
+            <lb ed="#S" n="77"/>ex impedimento: vel violentatione: quae in deo
+            <lb ed="#S" n="78"/>locum non habet: oporteret quod aliter faceret ex
+            lib<lb ed="#S" n="79" break="no"/>tate oppositionis. quod est oppositum
+            anteceden<lb ed="#S" n="80" break="no"/>tis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1200">
+            ¶ Sequitur sexto. non potest velle aliter
+            fa<lb ed="#S" n="81" break="no"/>cere quam facit. ergo non potest velle velocius
+            moue<lb ed="#S" n="82" break="no"/>re que mouet. illa tenet de se. quia velle velocius
+            <lb ed="#S" n="83"/>mouere: essct velle aliter facere.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1209">
+            ¶ Sequitur
+            <lb ed="#S" n="84"/>septimo. deus non potest velle velocius mouere
+            <lb ed="#S" n="85"/>quam mouet. ergo non potest mouere velocius quam
+            <lb ed="#S" n="86"/>inouet. quia cum moueat intellectum et
+            vo<lb ed="#S" n="87" break="no"/>luntatem: non potest aliter mouere quam sicut
+            <lb ed="#S" n="88"/>vult mouere. ergo cum omnes hae
+            consequen<lb ed="#S" n="89" break="no"/>tiae sint bo nae et in lumine naturali concessc:
+            <lb ed="#S" n="90"/>sequetur de primo ad vltimum. deus non potest
+            <lb ed="#S" n="91"/>creare: ergo non potest velocius mouere quam
+            <lb ed="#S" n="92"/>nunc mouet. et antecedens est phi losop
+            ho<lb ed="#S" n="93" break="no"/>in lumine naturali notum: vt dictum est in
+            <lb ed="#S" n="94"/>tertio notabili: immo est tale quod intellectus
+            <lb ed="#S" n="95"/>non adiutus lumine superiori quam est lumen
+            fi<lb ed="#S" n="96" break="no"/>dei: ei simpliciter assentit. quia intellectus
+            <lb ed="#S" n="97"/>aeque naturaliter assentit huic: propter
+            expe<lb ed="#S" n="98" break="no"/>rientiam quam adducit adeam philosophus
+            <lb ed="#S" n="99"/>in primo phisicorum. omne quod fit: fit ex
+            <lb ed="#S" n="100"/>subiecto praesupposito: sicut huic. omnis
+            <lb ed="#S" n="101"/>ignis est calidus: supposito discursu intet
+            <lb ed="#S" n="102"/>lectus quod consideraret quare in qualibet
+            mu<lb ed="#S" n="103" break="no"/>tatione quam experitur: semper aliquid
+            subiici<lb ed="#S" n="104" break="no"/>tur. ergo consequens etiam in puro lumine naturali
+            <lb ed="#S" n="105"/>concederetur: vt notum est. et hoc fuit antecedens
+            pro<lb ed="#S" n="106" break="no"/>bandum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1261">
+            ¶ Tertio AS n
+            </p>
+          <p xml:id="mdiqss-a3rc23-d1e1264">
+            ¶ hreone Arguuur
+            <pb ed="#S" n="177-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>sic. deus in lumine naturali ponitur non posse
+            <lb ed="#S" n="2"/>mouere maius mobile quam de facto mouet.
+            <lb ed="#S" n="3"/>ergo in illo lumine ponitur solum finiti vigo
+            <lb ed="#S" n="4"/>ris. consequentia nota est vt prius. et antecedens probatur
+            <lb ed="#S" n="5"/>quia illo lumine ponitur quod non possit esse maius
+            <lb ed="#S" n="6"/>mobile. ergo in eodem ponitur quod deus non
+            pos<lb ed="#S" n="7" break="no"/>sit mouere maius mobile. consequentia tenet. quia
+            <lb ed="#S" n="8"/>mouere mobile praesupponit ipsum esse.
+            ante<lb ed="#S" n="9" break="no"/>cedens probatur. quia si philosophus poneret posse
+            es<lb ed="#S" n="10" break="no"/>se maius mobile: vel poneret hoc esse posse per
+            <lb ed="#S" n="11"/>creationem. et hoc non. quia illa in lumine
+            natura<lb ed="#S" n="12" break="no"/>li non conceditur. vel per generationem: et hoc non. quia in
+            <lb ed="#S" n="13"/>lumine naturali non ponitur caelum generabile: et
+            <lb ed="#S" n="14"/>solum ponitur generatio substantiarum esse sub
+            conca<lb ed="#S" n="15" break="no"/>uo orbis lunae: quorum genitorum quodlibet
+            ne<lb ed="#S" n="16" break="no"/>cessario est minus caelo: saltem iu illo lumine
+            <lb ed="#S" n="17"/>vel per augmentationem: et hoc non. quia in
+            lumi<lb ed="#S" n="18" break="no"/>ne naturali non ponitur celum posse augeri vel
+            <lb ed="#S" n="19"/>minui. Hae rationes sunt conformes processui
+            <lb ed="#S" n="20"/>philosophi et sui commentatoris in. viii. phisi. quae
+            pro<lb ed="#S" n="21" break="no"/>pter immutabilitatem voluntatis diuinae. et
+            <lb ed="#S" n="22"/>quia non ponunt eam liberam libertate
+            oppo<lb ed="#S" n="23" break="no"/>sitionis: ponunt mundum aeternum et motum
+            ae<lb ed="#S" n="24" break="no"/>ternum. Unde commentator inquit. a voluntate
+            anti<lb ed="#S" n="25" break="no"/>qua non fit actio noua. et primo caeli. non posse
+            <lb ed="#S" n="26"/>esse plures mundos: nec mundum posse fieri
+            <lb ed="#S" n="27"/>nec corrumpi. Forte dices. in hoc errauerunt
+            <lb ed="#S" n="28"/>Scio frater quod errauerunt a lumine fidei. item
+            <lb ed="#S" n="29"/>etiam a veritate: sed ipsi secuti sunt lumen
+            na<lb ed="#S" n="30" break="no"/>turale: et in sequendo illud istas propositiones
+            <lb ed="#S" n="31"/>posuerunt. et ideo dicere: quod in lumine
+            natu<lb ed="#S" n="32" break="no"/>rali non adiuto diuina reuelatione vel fide:
+            <lb ed="#S" n="33"/>debeat poni deus infiniti vigoris: quod tam
+            il<lb ed="#S" n="34" break="no"/>luminati intellectus sicut erant Aristotelis et
+            <lb ed="#S" n="35"/>commentatoris: in illo lumine videre non
+            po<lb ed="#S" n="36" break="no"/>terant: magis est (vt cum reuerentia
+            loquar<lb ed="#S" n="37" break="no"/>praesumptionis quam naturalis rationis: et
+            volunta<lb ed="#S" n="38" break="no"/>tis quam veritatis. Quilibet enim volens
+            conside<lb ed="#S" n="39" break="no"/>rare et non ex passione vni parti plus
+            adhaere<lb ed="#S" n="40" break="no"/>re quam alteri: videt conclusionis veritatem. et
+            ratio<lb ed="#S" n="41" break="no"/>nes factas eam probabilius probare: quam potest
+            proba<lb ed="#S" n="42" break="no"/>ri pars opposita. Uerum est quod si aliquis posset
+            <lb ed="#S" n="43"/>probare ex lumine naturali creationem esse deo
+            <lb ed="#S" n="44"/>possibilem: tunc hae rationes specialiter secunda et
+            ter<lb ed="#S" n="45" break="no"/>tia non procederent. sed hoc ex lumine natura
+            <lb ed="#S" n="46"/>li aeque facile est probare: sicut asinum volare:
+            <lb ed="#S" n="47"/>cum oppositum creationis sit principium
+            om<lb ed="#S" n="48" break="no"/>nium philosophorum. scilicet nihil fieri nisi ex subiecto prae
+            <lb ed="#S" n="49"/>supposito. de quo magis dicetur: vt
+            aesti<lb ed="#S" n="50" break="no"/>mo in secundo. Sed contrariam opinionem
+            mul<lb ed="#S" n="51" break="no"/>ti solemnnes doctores tenent: qua dicunt quod
+            pos<lb ed="#S" n="52" break="no"/>sit euidenter et ex puro lumine naturali
+            pro<lb ed="#S" n="53" break="no"/>bari deum esse infiniti vigoris.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1386">
+            ¶ Ad quod
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>dominus Egidius sic arguit secundum philosophum. deus est
+            <lb ed="#S" n="55"/>infinitus infinitate cui repugnat esse in
+            ma<lb ed="#S" n="56" break="no"/>gnitudine. sed haec est infinitas vigoris. ergo
+            de<lb ed="#S" n="57" break="no"/>us est infiniti vigoris. consequentia nota est: et
+            ma<lb ed="#S" n="58" break="no"/>ior est philosophi. viii. phisicorum. probat enim ex
+            infi<lb ed="#S" n="59" break="no"/>nitate primi motoris: quod primus motor sit omni
+            <lb ed="#S" n="60"/>no indiuisibilis. et minor manifesta est. qua
+            <lb ed="#S" n="61"/>infinitas durationis bene est in
+            magnitudi<lb ed="#S" n="62" break="no"/>ne: cum omnia corpora caelestia sint infinita in
+            <lb ed="#S" n="63"/>duratione.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1412">
+            ¶ Secundo sic. omne finitum
+            praesuppo<lb ed="#S" n="64" break="no"/>nit aliquid prius se a quo dependet in ratione
+            mensu<lb ed="#S" n="65" break="no"/>rati vel mensurabilis. deus non praesupponit
+            ali<lb ed="#S" n="66" break="no"/>quid prius se: a quo dependeat. igitur. maior
+            pro<lb ed="#S" n="67" break="no"/>batur. quia omne finitum est certis limitibus
+            ter<lb ed="#S" n="68" break="no"/>minatum. et per consequentes ab aliqui mensuratum. non
+            <lb ed="#S" n="69"/>enim stat quod sit immensum et finitum. minor
+            no<lb ed="#S" n="70" break="no"/>ta est de se. quia deo simpliciter nihil est prius.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1430">
+            <lb ed="#S" n="71"/>¶ Tertio. quia non est minoris vigoris quam
+            dili<lb ed="#S" n="72" break="no"/>gibilitatis. sed est infinitae diligibilitatis. igitur
+            <lb ed="#S" n="73"/>maior patet. quia idem est in eo vigor et diligibi
+            <lb ed="#S" n="74"/>litas. patet minor. quia est finis vltimus: de
+            cu<lb ed="#S" n="75" break="no"/>ius ratione est quod sit in infinitum diligibilis.
+            iux<lb ed="#S" n="76" break="no"/>ra illud philosoph primo politicorum. appetitus in in
+            <lb ed="#S" n="77"/>finitum est. Quarto arguit magister Lhom. de
+            ar<lb ed="#S" n="78" break="no"/>gentina sic. Philosophus ( vt assumit. viii. phisico
+            <lb ed="#S" n="79"/>rum) dicit. quod si virtus primi motoris esset virtus in
+            <lb ed="#S" n="80"/>corpore: tunc moueret ipsum in instanti. ergo cum
+            <lb ed="#S" n="81"/>in infinitum sit minus instans quam tempus: oportet
+            <lb ed="#S" n="82"/>virtutem primi motoris esse in infinitum
+            maio<lb ed="#S" n="83" break="no"/>rem quaelibet virtute quae mouet exesens in corpore.
+            conse<lb ed="#S" n="84" break="no"/>quentia tenet: quia sicut in minore tempore
+            moue<lb ed="#S" n="85" break="no"/>ret: ita virtus motoris est maior. vi. phisi. et
+            <lb ed="#S" n="86"/>vii. sed tunc arguit vltra. ergo oportet eius virtutem
+            <lb ed="#S" n="87"/>infinite excedere virtutem quae est in corpore. ergo esse
+            in<lb ed="#S" n="88" break="no"/>finiti vigoris.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1472">
+            ¶ Quinto assumit quod
+            commen<lb ed="#S" n="89" break="no"/>tator ponit praeter primum motorem alium motorem
+            <lb ed="#S" n="90"/>appropriatum qui immediate mouet huiusmodi
+            mo<lb ed="#S" n="91" break="no"/>bile. et dicit quod commentator dicat: quod si primus
+            mo<lb ed="#S" n="92" break="no"/>tor huiusmodi mobile moueret immediate: moue
+            <lb ed="#S" n="93"/>ret ipsum in instanti. et tunc sequitur idem quod prius
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1485">
+            <lb ed="#S" n="94"/>¶ Sexto sic. mouens quod suam actionem propria
+            <lb ed="#S" n="95"/>virtute in infinitum continuat: non innixum alicui
+            <lb ed="#S" n="96"/>alteri: necessario est infinite virtutis intensiue:
+            de<lb ed="#S" n="97" break="no"/>us est huiusmodi. igitur. maior probatur. quia minor est
+            in<lb ed="#S" n="98" break="no"/>finitas virtutis dependentis ab alia virtute in sua
+            <lb ed="#S" n="99"/>actione quam est virtus quae in sua actione a nullo
+            depen<lb ed="#S" n="100" break="no"/>det. ergo cum infinitas durationis sit in motoribus
+            <lb ed="#S" n="101"/>secundis: qui alter. scilicet deo innituntur: oportet quod maior
+            l<lb ed="#S" n="102" break="no"/>finitas virtutis sit in deo quam durationis. et ista
+            ne<lb ed="#S" n="103" break="no"/>quit esse nisi vigoris.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1510">
+            ¶ Septimo. illa
+            vir<lb ed="#S" n="104" break="no"/>tus est infinita intensiue et in vigore cui
+            nul<lb ed="#S" n="105" break="no"/>la potest fieri additio: etiam per intellectum.
+            <lb ed="#S" n="106"/>sed virtus da est huiusmodi igitur. etc probat
+            ma<pb ed="#S" n="178-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>fore. quia omni finito per intellectumppot fieri
+            <lb ed="#S" n="2"/>additio. probat minorem. quia virtuti quae est
+            <lb ed="#S" n="3"/>vniuersaliter perfecta: et quae est tota regula
+            om<lb ed="#S" n="4" break="no"/>nis virtutis: non magis per intellectum
+            po<lb ed="#S" n="5" break="no"/>test fieri additio virtutis: seu cuiuscumque
+            per<lb ed="#S" n="6" break="no"/>fectionis quam perfectissime virtuti determina
+            <lb ed="#S" n="7"/>ti generis potest fieri additio. modo
+            perfectissi<lb ed="#S" n="8" break="no"/>me virtuti determinati generis: vt summe
+            ca<lb ed="#S" n="9" break="no"/>liditati non potest fieri additio etiam per
+            intelle<lb ed="#S" n="10" break="no"/>ctum. igitur neque virtuti vniuersaliter perfectae.
+            con<lb ed="#S" n="11" break="no"/>sequentia nota est. et maior similiter. minorem
+            pro<lb ed="#S" n="12" break="no"/>bat. quia si summae caliditati percepte per
+            in<lb ed="#S" n="13" break="no"/>tellectum vt est summa: possit fieri additior
+            <lb ed="#S" n="14"/>etiam per intellectum alicus gradus caloris: iam
+            <lb ed="#S" n="15"/>non perciperet ipsam vt summam.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1554">
+            ¶ Octauo
+            ar<lb ed="#S" n="16" break="no"/>guit sic. materia prima est successiue
+            recepti<lb ed="#S" n="17" break="no"/>ua infinitarum perfectionum. ergo primus motor
+            a<lb ed="#S" n="18" break="no"/>ctu est infinitae perfectionis. et per consequens infinitae
+            <lb ed="#S" n="19"/>virtutis in vigore. consequentiam probat per dictum
+            co<lb ed="#S" n="20" break="no"/>menta. in. xii. metha. quo dicit vt asserit: quod
+            <lb ed="#S" n="21"/>omnes formae quae sunt in potentia in prima
+            <lb ed="#S" n="22"/>materia: sunt actu in primo motore.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1572">
+            ¶ Ad
+            <lb ed="#S" n="23"/>idem arguit magister Grego. de Arimino
+            <lb ed="#S" n="24"/>sic. Aliqua sunt naturaliter concedenda simplicicr
+            <lb ed="#S" n="25"/>esse possibilia: quae non possunt saluari esse
+            pos<lb ed="#S" n="26" break="no"/>sibilia: vel poni in esse: nisi per virtutem
+            infini<lb ed="#S" n="27" break="no"/>tam intensiue. igitur. consequentia nota est. et antecedens pro prima
+            <lb ed="#S" n="28"/>parte probat. quia quod corpus intense calidum
+            <lb ed="#S" n="29"/>transmutetur in instanti et fiat intense frigidum
+            <lb ed="#S" n="30"/>instantanee: videtur esse concedendum: vt
+            possi<lb ed="#S" n="31" break="no"/>bile in lumine naturali: cum non appareat
+            im<lb ed="#S" n="32" break="no"/>plicare vel inferre contradictionem.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1596">
+            ¶ Secundo aa
+            <lb ed="#S" n="33"/>quod vnum corpus sit per aliquod tempersi vno loco. et in instam
+            <lb ed="#S" n="34"/>ei terminante illud tempus sit in alio loco distam
+            <lb ed="#S" n="35"/>te: non implicat: et ideot possi bile.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1605">
+            ¶ Tertio quod
+            <lb ed="#S" n="36"/>caelum syncathegorematice in infinitum
+            ve<lb ed="#S" n="37" break="no"/>locius possit mo ueri: non videtur implicare
+            con<lb ed="#S" n="38" break="no"/>tradictionem. et ita videtur esse possibile
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1614">
+            ¶
+            No<lb ed="#S" n="39" break="no"/>no potest argui ex eo: quia esse infinitae virtutis
+            <lb ed="#S" n="40"/>in vigor e est perfectionis simpliciter. et ergo debet
+            <lb ed="#S" n="41"/>deo simpliciter ascribi.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1624">
+            ¶ Decimo
+            ponen<lb ed="#S" n="42" break="no"/>dum est in lumine naturali aliquid esse quo
+            ma<lb ed="#S" n="43" break="no"/>ius excogitari non potest. ergo aliquid infinitae
+            vir<lb ed="#S" n="44" break="no"/>tutis in vigore. consequentia nora est. et antecedens
+            proba<lb ed="#S" n="45" break="no"/>tur ratione venerabilis Ansel. de processu spiritus scinti
+            <lb ed="#S" n="46"/>ca. ii. quia audiens hanc orationem. ens quo maius
+            <lb ed="#S" n="47"/>excogitari non potest. ipsam intelligit. vel ergo
+            <lb ed="#S" n="48"/>est in re quod intelligit: et habetur propositum
+            <lb ed="#S" n="49"/>vel quod intelligit est in intellectu tantum: et
+            <lb ed="#S" n="50"/>sic non esset ens quo maius excogitari non
+            <lb ed="#S" n="51"/>hot esst. quia vtique maius esset quod esset in re quam
+            <lb ed="#S" n="52"/>lu N est in intellectu. Hae sunt rationes
+            par<lb ed="#S" n="53" break="no"/>tem oppositam affirmantium: quas
+            pro<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>lixe recitaui. quia videtur mihi quod non concludant.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1656">
+            <lb ed="#S" n="55"/>¶ Consequenter volo addere aliquas rationes
+            <lb ed="#S" n="56"/>apparentes: quamuis credo quod non concludant.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1663">
+            <lb ed="#S" n="57"/>¶ Primo sic. Aristoteles videtur posuisse
+            de<lb ed="#S" n="58" break="no"/>um esse infinitae virtutis. ergo hoc in lumine
+            <lb ed="#S" n="59"/>naturali est ponendum. consequentia tet. quia quod
+            Ari<lb ed="#S" n="60" break="no"/>stoteles posuit: in lumine naturali posuit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1674">
+            <lb ed="#S" n="61"/>¶ Anedens probatur. quia in. iiii. phisi. supponit quod
+            <lb ed="#S" n="62"/>medium possit in infinitum subtiliari. parte. ii. de
+            <lb ed="#S" n="63"/>vacuo. c. iiii. hoc non posset facere aliqua
+            vir<lb ed="#S" n="64" break="no"/>tus finita.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1685">
+            ¶ Item in. v. phisicorum videtur
+            vel<lb ed="#S" n="65" break="no"/>le parte prima: quod omnis motus possit esse
+            regu<lb ed="#S" n="66" break="no"/>laris et irregularis. ergo ponit deum posse
+            mo<lb ed="#S" n="67" break="no"/>uere celum velocius et tardius. ergo ponit eum
+            <lb ed="#S" n="68"/>liberum libertate oppositionis. et ex. consequenti posse
+            <lb ed="#S" n="69"/>creare et annihilare. vt in primo articulo
+            fu<lb ed="#S" n="70" break="no"/>it deductum. et ad hoc sequitur quod est infinitae
+            vir<lb ed="#S" n="71" break="no"/>tutis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1703">
+            ¶ Item in. vii. phisicorum ponit omnia
+            <lb ed="#S" n="72"/>corpora mota subordinata posse continuari:
+            e<lb ed="#S" n="73" break="no"/>tiam si essentinfinita: hoc autem non posset: nisi ver
+            <lb ed="#S" n="74"/>tus infinita.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1713">
+            ¶ Item in primo caeli volens
+            pro<lb ed="#S" n="75" break="no"/>bare quod impossibile sit esse corpus infinitum:
+            <lb ed="#S" n="76"/>probat hoc. quia sequeretur quod infinitum spacium
+            <lb ed="#S" n="77"/>transiret in tempore finito. et sic supponit
+            spaci<lb ed="#S" n="78" break="no"/>um et corpus motum se penetrare quod iuxta
+            vir<lb ed="#S" n="79" break="no"/>tutes finitas in. 4. phisi. dicit esse ipossibile
+            <lb ed="#S" n="80"/>ca. i. de vacuo. et plures tales auctrites ad
+            infini<lb ed="#S" n="81" break="no"/>tatem vigoris sonantes sunt fortassis in libr
+            su<lb ed="#S" n="82" break="no"/>is.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1733">
+            ¶ Secundo arguitur sic. illa virtus est in
+            finiti<lb ed="#S" n="83" break="no"/>vigoris: quae a dato vigore finiro quantumlibet
+            mul<lb ed="#S" n="84" break="no"/>tiplicato non potest attingi. sed vigor primus a
+            vi<lb ed="#S" n="85" break="no"/>gore secundae intelligentiae quantumlibet mul iplicato:
+            <lb ed="#S" n="86"/>no potest attingi. igitur patet maior. quia hoc esset in
+            <lb ed="#S" n="87"/>finitum in magnitudine quod a dara
+            magnitu<lb ed="#S" n="88" break="no"/>dine finita quantumlibet multiplicata non posset
+            <lb ed="#S" n="89"/>attingi. et patet minor. quia quaentuncunque
+            multi<lb ed="#S" n="90" break="no"/>plicaretur vigor intelligen: iae secundae: semper maneret
+            <lb ed="#S" n="91"/>dependens. vigor autem primus est independens:
+            <lb ed="#S" n="92"/>numqua autem dependens esset aequale independenti.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1757">
+            <lb ed="#S" n="93"/>¶ Tertio arguitur sic. quia vigor ille est
+            infini<lb ed="#S" n="94" break="no"/>tus quae est infinitorum simul et setr distincte
+            cogno<lb ed="#S" n="95" break="no"/>scitiuus. sed vigor dei est huiusmodi. ergo estinfinitus. consequentia
+            <lb ed="#S" n="96"/>nota est. et antecedens pro prima parte declaratur. quia quaelibet
+            <lb ed="#S" n="97"/>experitur in se quod quanto plura debet. simil distincte cognoscere
+            <lb ed="#S" n="98"/>quodtanto magis difficultatur. et ideo infinita simil
+            distin<lb ed="#S" n="99" break="no"/>cte et perfecte cognoscere nihil potest: nisi sunit virtutis
+            <lb ed="#S" n="100"/>infinite. et minor probatur. quia des cognoscit distincte esse
+            <lb ed="#S" n="101"/>omnes homines possibiles. probatur. quia aliquem
+            perfe<lb ed="#S" n="102" break="no"/>cte et distincte cognoscit: et non est potior ratio de vno
+            <lb ed="#S" n="103"/>quam de alio. ergo omnes. consequentia tenm. et maiorpet per illud
+            <lb ed="#S" n="104"/>phoi. x. aethicorum. c. de. vbi dicit. secundum intellectum
+            <lb ed="#S" n="105"/>operans et huuc curans optime
+            disposi<lb ed="#S" n="106" break="no"/>tus et deo amantissiuns ese
+            videtu<pb ed="#S" n="178-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>si est optime dispositus et ideo amantissimus
+            <lb ed="#S" n="2"/>tunc deus distincte amat. ergo et distincte
+            co<lb ed="#S" n="3" break="no"/>gnoscit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1799">
+            ¶ Quarto arguitur sic. perfectio
+            essen<lb ed="#S" n="4" break="no"/>tialis dei est infinita. ergo vigor. consequentia
+            te<lb ed="#S" n="5" break="no"/>net. quia in lumine naturali nulla est
+            distin<lb ed="#S" n="6" break="no"/>ctio inter perfectionem essentialem dei et vigorem
+            <lb ed="#S" n="7"/>eius: cum deus sit summe simplex. antecedens
+            pa<lb ed="#S" n="8" break="no"/>tet. quia est simpliciter perfecta: cum sibi non
+            pos<lb ed="#S" n="9" break="no"/>sit fieri additio perfectionis: et omnem aliam
+            perfe<lb ed="#S" n="10" break="no"/>ctionem eminenter includat. hoc autem videtur
+            argu<lb ed="#S" n="11" break="no"/>ere perfectionem infinitam: nam finire posset
+            fieri<lb ed="#S" n="12" break="no"/>additio.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1821">
+            ¶ Et confirmatur. quia perfectio dei
+            om<lb ed="#S" n="13" break="no"/>nem perfectionem dependentem infinite excedit
+            <lb ed="#S" n="14"/>quod non posset esse nisi esset infinita. igitur.
+            con<lb ed="#S" n="15" break="no"/>sequentia nota est: et antecedens pro prima parte
+            <lb ed="#S" n="16"/>est prius argutum. quia quantumlibet perfectum
+            depen<lb ed="#S" n="17" break="no"/>dens intenderetur vel augmentaretur:
+            nullate<lb ed="#S" n="18" break="no"/>nus attingeret perfectionem diuinam. et minor
+            <lb ed="#S" n="19"/>patet. quia si finita esset non excederet aliud
+            fini<lb ed="#S" n="20" break="no"/>tum infinitate: eo quod finiti ad finitum videtur esse
+            <lb ed="#S" n="21"/>determinata proportio.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1843">
+            ¶ Secundo confirmatur sic
+            <lb ed="#S" n="22"/>hoc idem. quia quanta est duratio dei: tanta est
+            per<lb ed="#S" n="23" break="no"/>fectio dei. sed duratio dei est infinita. quia
+            ae<lb ed="#S" n="24" break="no"/>terna. ergo perfectio consequentia nota et maior
+            <lb ed="#S" n="25"/>patet vt prius. quia in deo idem est duratio et
+            <lb ed="#S" n="26"/>perfectio. Haec et consimilia possent esse
+            moti<lb ed="#S" n="27" break="no"/>ua quibus quis moueretur in contrarium praemissae
+            con<lb ed="#S" n="28" break="no"/>clusionis. et crederet quod etiam in puro lumine
+            <lb ed="#S" n="29"/>naturali concedendum esset deum esse
+            infiniti<lb ed="#S" n="30" break="no"/>vigoris.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1866">
+            ¶ Sed credo quod nec haec omnia siml
+            <lb ed="#S" n="31"/>nec eorum aliquid moueret philosophum naturalem
+            <lb ed="#S" n="32"/>non illuminatum vt reputaret ostensum deum
+            <lb ed="#S" n="33"/>esse infiniti vigoris.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1875">
+            ¶ Secundo credo quod
+            e<lb ed="#S" n="34" break="no"/>tiam non fuerit de mente philosophi et sui
+            commentato<lb ed="#S" n="35" break="no"/>ris. philosophus enim in. xii. meth velle videtur quod
+            mo<lb ed="#S" n="36" break="no"/>tores caelestes differant inter se secundum
+            distincti<lb ed="#S" n="37" break="no"/>onem modobilium et motorum et velocitatem motuum
+            <lb ed="#S" n="38"/>sequentium. Et commentator. ii. caeli. commen.
+            <lb ed="#S" n="39"/>xxxix. dicit Aristotelem et se: cum loquantur
+            de<lb ed="#S" n="40" break="no"/>infinitate primi motoris: non intendere: nisi
+            <lb ed="#S" n="41"/>de infinitate motionis: scilicet vt motus non
+            de<lb ed="#S" n="42" break="no"/>ficiat. Sequitur. infinitas autem intensionis vt
+            <lb ed="#S" n="43"/>illic non sit proportio inter potentiam motoris
+            <lb ed="#S" n="44"/>et moti: impossibilis est in formis: inquantum
+            <lb ed="#S" n="45"/>sunt formae. constat autem quod primum motorem
+            <lb ed="#S" n="46"/>quem ponit esse deum: ponit formam primi
+            mo<lb ed="#S" n="47" break="no"/>bilis: per appropriationem vel indistantiam:
+            si<lb ed="#S" n="48" break="no"/>cut etiam caeteros motores caelestes vocat
+            for<lb ed="#S" n="49" break="no"/>mas suorum orbium.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1912">
+            ¶ Unde credo quod
+            Ari<lb ed="#S" n="50" break="no"/>stoteles in lumine naturali loquens non
+            po<lb ed="#S" n="51" break="no"/>neret eum posse velocius mouere: quam mouet.
+            <lb ed="#S" n="52"/>sicut non poneret eum posse non conseruare
+            cae<lb ed="#S" n="53" break="no"/>lum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1923">
+            ¶ Secundo. quod poneret eum aetemaliterse
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>determinasse ad mouere illa velocitate: quae
+            <lb ed="#S" n="55"/>mouet ex bonitate sua: qua voluit singulis
+            <lb ed="#S" n="56"/>participare suam bonitatem: inquantum
+            natu<lb ed="#S" n="57" break="no"/>ra rerum hoc patitur
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1936">
+            ¶ Tertio. quod ideo se
+            determi<lb ed="#S" n="58" break="no"/>nauit ad mouere illa velocitate et non alia.
+            <lb ed="#S" n="59"/>quia illa est optima pro regimine vniunsi.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1943">
+            ¶ Et
+            <lb ed="#S" n="60"/>quarto. quod quia voluntas eius immutabilis
+            <lb ed="#S" n="61"/>est: diceret quod aeternaliter necesse essed eum sic
+            <lb ed="#S" n="62"/>mouere: necessitate immutabilitatis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1953">
+            ¶
+            Quin<lb ed="#S" n="63" break="no"/>to. quod non tamen est coactus: sicut etiam
+            catholi<lb ed="#S" n="64" break="no"/>cus dicit quod pater non coacte generat filium: tamen
+            <lb ed="#S" n="65"/>generat eum: vt dictum est. necessitate immunta
+            <lb ed="#S" n="66"/>bilitatis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1964">
+            ¶ Sexto. quod non esset liber
+            liberta<lb ed="#S" n="67" break="no"/>te oppositionis in agendo. quia hoc in lumine
+            <lb ed="#S" n="68"/>naturali non dicit perfectionem simpliciter: sed
+            in<lb ed="#S" n="69" break="no"/>cludit posse mutari de vna volitione in aliam
+            <lb ed="#S" n="70"/>et econuerso.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1975">
+            ¶ Septimo quod esset liber
+            liberta<lb ed="#S" n="71" break="no"/>te complacentiae. quia agit principaliter: gratia
+            <lb ed="#S" n="72"/>suae propriae bonitatis: et non alicuius coactionis.
+            <lb ed="#S" n="73"/>Haec credo: poneret lumen naturale: quae
+            om<lb ed="#S" n="74" break="no"/>nia sequuntur ad hoc quod ponitur deus non posse
+            <lb ed="#S" n="75"/>creare. sicut aliquo modo tactum fuit in
+            proban<lb ed="#S" n="76" break="no"/>do conclusionem in secunda ratione.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1991">
+            ¶ Et ideo
+            si<lb ed="#S" n="77" break="no"/>stendo in conclusione pro solutione primae rationis est
+            <lb ed="#S" n="78"/>notandum quod dupliciter potest imaginari infinitas
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e1998">
+            <lb ed="#S" n="79"/>¶ Primo vigoris: de qua dictum est quod in
+            lu<lb ed="#S" n="80" break="no"/>mine naturali non ponatur.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2005">
+            ¶ Secundo
+            durati<lb ed="#S" n="81" break="no"/>onis. et haec illis attribuitur quae semper manent
+            <lb ed="#S" n="82"/>eadem. Et est duplex. quia quaedam est
+            infini<lb ed="#S" n="83" break="no"/>tas durationis passiua. et haec datur semper
+            mo<lb ed="#S" n="84" break="no"/>tis. vt materiae primae: in qua solum est
+            infi<lb ed="#S" n="85" break="no"/>nitas durationis passiua. quia semper manens
+            <lb ed="#S" n="86"/>secundum philsophumm: semper patitur: nihil agendo. Et
+            pone<lb ed="#S" n="87" break="no"/>ret istam infinitatem durationis passiuam
+            phi<lb ed="#S" n="88" break="no"/>losophus in omnibus semper motis. Alia est
+            in<lb ed="#S" n="89" break="no"/>finitas durationis actiua. quae semip manens
+            <lb ed="#S" n="90"/>semper agit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2030">
+            ¶ Et est iterum duplex. quaedam enim
+            <lb ed="#S" n="91"/>est infinitas durationis in agnoendo potentiali
+            <lb ed="#S" n="92"/>puta qua res semper manens semper agit
+            mo<lb ed="#S" n="93" break="no"/>ta. scilicet motu recipiendo a motore potentiam seper
+            <lb ed="#S" n="94"/>agendi. Et hanc poneret philosophus in omnibus
+            cor<lb ed="#S" n="95" break="no"/>poribus caelestibus. quia per motum suum quem
+            Ari<lb ed="#S" n="96" break="no"/>stoteles ponit aeternum: recipiunt virtutem semper
+            <lb ed="#S" n="97"/>agendi in haec inferiora.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2048">
+            ¶ Alia est infinitas
+            <lb ed="#S" n="98"/>durationis in agendo. etiam actualis: scilicet quae
+            ali<lb ed="#S" n="99" break="no"/>quid sempiterno tempore manens immutabile
+            <lb ed="#S" n="100"/>sine omni mutatione sui semper agit mouendo
+            <lb ed="#S" n="101"/>mobilia: quae mota vlterius mouent. Et hanc
+            <lb ed="#S" n="102"/>poneret philosophus in omnibus intelligentiis
+            caele<lb ed="#S" n="103" break="no"/>stibus: quas fides nostra vocat virtutes
+            motri<lb ed="#S" n="104" break="no"/>ces. scilicet quae mouent orbes: quas omnes
+            re<lb ed="#S" n="105" break="no"/>putaret philosophus immobiles. quia cum sint
+            di<lb ed="#S" n="106" break="no"/>uisibiles et aeternae coexistentes suis
+            orbibus<pb ed="#S" n="179-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>diceret eas non posse moueri. Et haec est mens
+            <lb ed="#S" n="2"/>philosophi. xii. metaph. ca. vi. in quo postquam posuit deum
+            <lb ed="#S" n="3"/>esse immutabilem. et probauit in ca. v. dicit
+            <lb ed="#S" n="4"/>tot esse tales virtutes immobiles quot sunt
+            <lb ed="#S" n="5"/>motus caelestes.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2083">
+            ¶ Uerum est quod in multis horum
+            <lb ed="#S" n="6"/>deficit lumen naturale a catholica veritate
+            <lb ed="#S" n="7"/>sed experientiae et principia quibus rationes
+            natura<lb ed="#S" n="8" break="no"/>les innituntur: ad altiora deducere non possunt.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2092">
+            <lb ed="#S" n="9"/>¶ Quibus praemissis respondetur ad rationes per ordinem.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2097">
+            <lb ed="#S" n="10"/>¶ Ad primam Egidii dicitur. coneedendo maiorem
+            <lb ed="#S" n="11"/>Et in minore dicitur: quod infinitas durationis
+            <lb ed="#S" n="12"/>actualis etiam nequit esse in maguitudine. quia
+            <lb ed="#S" n="13"/>tunc esset mobilis motu magnitudinis. et sic
+            <lb ed="#S" n="14"/>motu reciperet modum agendi aliter et aliter et ex
+            <lb ed="#S" n="15"/>consequenti non esset actualis: sed potentialis. Et
+            <lb ed="#S" n="16"/>de hoc loquitur philsophus in. viii. physicorum. volens quod
+            <lb ed="#S" n="17"/>quia primus motor est infinitus infinitate
+            dura<lb ed="#S" n="18" break="no"/>tionis actualis. necesse est quod sit indiuisibilis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2119">
+            <lb ed="#S" n="19"/>¶ Et cum dicitur de sole etc. dicitur quod talia sint
+            infi<lb ed="#S" n="20" break="no"/>nitae durationis potentialis. vt dictum est
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2127">
+            ¶ Ad
+            se<lb ed="#S" n="21" break="no"/>cundam negetur maior in lumine naturali:
+            loquen<lb ed="#S" n="22" break="no"/>do de finito in vigore. quia. deus ponitur sic finitus
+            <lb ed="#S" n="23"/>qui tamen in lumine illo nihil praesupponit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2136">
+            ¶ Ad
+            pro<lb ed="#S" n="24" break="no"/>bationem conceditur quodetiam primus motor sit
+            ter<lb ed="#S" n="25" break="no"/>minatus limitibus sui vigoris. non per alium sed
+            <lb ed="#S" n="26"/>pe sdeplum eternitate. bonitate et immutabi
+            <lb ed="#S" n="27"/>li voluntate se determinans ad mouere illa
+            ve<lb ed="#S" n="28" break="no"/>locitate primum mobile. et ad dirigere
+            moto<lb ed="#S" n="29" break="no"/>res secundos singulos ad mouere: sicut
+            mo<lb ed="#S" n="30" break="no"/>uent. et ad regendum vniuersum suum per illum
+            <lb ed="#S" n="31"/>motum et per seipsum quo ad perpetua sicut regit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2156">
+            <lb ed="#S" n="32"/>¶ Nec habet lumen naturale pro inconuenienti:
+            <lb ed="#S" n="33"/>quod deus sit limitatus respectu effectuum. Et est satis
+            <lb ed="#S" n="34"/>impertinens argumentum. quod quia deus est primum ens et
+            <lb ed="#S" n="35"/>independens: quod propter hoc infertur. quod debet esse
+            infi<lb ed="#S" n="36" break="no"/>niti vigoris. vnde sic sufficeret probare ad
+            ha<lb ed="#S" n="37" break="no"/>bendum deum esse infiniti vigoris. Bnion enim
+            sequi<lb ed="#S" n="38" break="no"/>tur. deus est ergo nihil praesupponit ante se. Si ergo
+            <lb ed="#S" n="39"/>ad hoc sequeretur probatiue quod esset infiniti vigoris.
+            <lb ed="#S" n="40"/>non oporteret pro habendo conclusionem de infinitate
+            <lb ed="#S" n="41"/>vigoris probare deum esse praesupponere enim quod
+            om<lb ed="#S" n="42" break="no"/>ne finitum in vigore praesupponat aliud ante se: est
+            <lb ed="#S" n="43"/>petere conclusionem quam deberet probare. Et ideo
+            si<lb ed="#S" n="44" break="no"/>cut dixi in tercio notabili: argumenta quae
+            fun<lb ed="#S" n="45" break="no"/>dantur superesse: sunt impertinentia huic materiae
+            <lb ed="#S" n="46"/>sed ex effectibus deberet argumentum sumi.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2191">
+            <lb ed="#S" n="47"/>¶ Ad terciam potest negari maior. est enim
+            probabi<lb ed="#S" n="48" break="no"/>le in lumine naturali deum se infinite diligere.
+            <lb ed="#S" n="49"/>tamen est finiti vigoris in mouere. se enim
+            infinitedi<lb ed="#S" n="50" break="no"/>ligit. quia in se infinitae perfectionis existit: eo quod
+            <lb ed="#S" n="51"/>omnem rem dependentem infinite excedit.
+            finiti<lb ed="#S" n="52" break="no"/>tamen vigoris existit. quia non potest magis
+            veloci<lb ed="#S" n="53" break="no"/>ter mouere quam vsque nunc mouit. Et ad
+            probati<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>onem conceditur quod idem est vigor dei et diligibilitas
+            <lb ed="#S" n="55"/>sed ex hoc non sequitur quod tanti sit vigoris
+            quan<lb ed="#S" n="56" break="no"/>tae est diligibilis: diuersitate connotatorum
+            im<lb ed="#S" n="57" break="no"/>pediente consequentiam. Sicut etiam non sequitur
+            <lb ed="#S" n="58"/>idem est noticia dei et voluntas dei. ergo tot vel
+            tan<lb ed="#S" n="59" break="no"/>ta vult quot vel quanta nouit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2223">
+            ¶ Aliter
+            pos<lb ed="#S" n="60" break="no"/>set quis dicere: quod deus non est nisi finitae
+            diligi<lb ed="#S" n="61" break="no"/>bilitatis. Et negaretur minor. sed tunc consequemn
+            <lb ed="#S" n="62"/>rer oporteret dicere: quod esset finitae bonitatis. vel
+            <lb ed="#S" n="63"/>perfectionis essentialis: licet incomperabiliter
+            <lb ed="#S" n="64"/>maioris quam sunt res dependentes. tantae enim est
+            di<lb ed="#S" n="65" break="no"/>ligibilitatis sicut bonitatis. vt notum est.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2239">
+            ¶ Et
+            <lb ed="#S" n="66"/>ad probationem minoris dicitur. quod non oportet
+            <lb ed="#S" n="67"/>finem vltimum esse infinite diligibilem: sic quod
+            ali<lb ed="#S" n="68" break="no"/>quante et quantumlibet magis. Nec hoc
+            <lb ed="#S" n="69"/>vult philosophus. loquitur enim ibi de auaro: qui
+            statu<lb ed="#S" n="70" break="no"/>it sibi finem in diuitiis. quae quamuis finite sint
+            <lb ed="#S" n="71"/>et finite diligibiles: et diligantur finite etiam
+            <lb ed="#S" n="72"/>ab ipso. tamen dicit quod appetitus diuitiarum in in
+            <lb ed="#S" n="73"/>finitum crescit. quia non tantae diliguntur quin
+            ma<lb ed="#S" n="74" break="no"/>gis possint diligi.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2262">
+            ¶ Et ita etiam posset dici:
+            <lb ed="#S" n="75"/>quod dilectio dei non est tanta in creatura quin
+            pos<lb ed="#S" n="76" break="no"/>sit esse maior cum hoc stante quod esset finitae
+            per<lb ed="#S" n="77" break="no"/>fectionis essentialis. sicut quamuis omnis pars
+            <lb ed="#S" n="78"/>continui sit finita. tamen non est tanta pars continui
+            <lb ed="#S" n="79"/>quin sit maior: et quamuis grauis descendentis
+            conti<lb ed="#S" n="80" break="no"/>nue velocitas non sit tanta velocitas quin
+            ma<lb ed="#S" n="81" break="no"/>ior. tamen omnis sua veloc itas finita est
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2280">
+            ¶ Ad
+            <lb ed="#S" n="82"/>quartam quae est tercia magistri Thomae de
+            Argen<lb ed="#S" n="83" break="no"/>tina. primo dico quod ego non recordor me
+            vidis<lb ed="#S" n="84" break="no"/>se illum textum in octauo: nec in aliqua parte philosophi.
+            <lb ed="#S" n="85"/>sed admisso quod ita sit: dico quod philosophus per illum non
+            <lb ed="#S" n="86"/>plus voluerit: nisi quod primus motor non possit
+            <lb ed="#S" n="87"/>esse forma inhaerens: mouens pure naturali
+            <lb ed="#S" n="88"/>ter ipsum primum mobile. quia ad hoc sequeretur
+            <lb ed="#S" n="89"/>motus in instanti. non ex eo quod motor est infiniti
+            <lb ed="#S" n="90"/>vigoris: sed ex eo quod mobile non resistit. et ideo
+            <lb ed="#S" n="91"/>si motor moueret naturaliter sine cognitione
+            <lb ed="#S" n="92"/>tanquam forma inhaerens mouet in motu
+            natu<lb ed="#S" n="93" break="no"/>rali grauis vel leuis: fieret mutatio primi
+            mo<lb ed="#S" n="94" break="no"/>bilis in instanti propter defectum resistentiae. sicut s
+            <lb ed="#S" n="95"/>graue simplex existens sursum non prohibitum
+            <lb ed="#S" n="96"/>non habens resistentiam extrinsecam: subito
+            po<lb ed="#S" n="97" break="no"/>neret se ad locum naturalem: vt. dicit philosophus. iiii.
+            <lb ed="#S" n="98"/>physicorum. Sed quia motor est solum coexistens
+            <lb ed="#S" n="99"/>mouens per intellectum et voluntatem. ideo
+            mo<lb ed="#S" n="100" break="no"/>uet mobile determinata velocitate: qua ei est
+            <lb ed="#S" n="101"/>optimum moueri. et quo motu primus motor
+            <lb ed="#S" n="102"/>optime potest regere suum mobile. et ergo negetur
+            <lb ed="#S" n="103"/>consequentia cum infert: quod oportet primum motorem
+            <lb ed="#S" n="104"/>esse infinite maioris virtutis qualibet
+            virtu<lb ed="#S" n="105" break="no"/>te quae est in corpore. immo si argumentum
+            conclu<lb ed="#S" n="106" break="no"/>deret: probaret graue simplex esse infinite
+            <pb ed="#S" n="179-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>virtutis: quia deficiente resistentia etiam se muta
+            <lb ed="#S" n="2"/>ret in instanti.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2345">
+            ¶ Ad quintam. nego hoc fuisse de
+            <lb ed="#S" n="3"/>mente Commentatoris: nec vsquam recolo me hoc
+            <lb ed="#S" n="4"/>vidisse in dictis suis. Sed verum est quod. xii.
+            me<lb ed="#S" n="5" break="no"/>taphysicae in multis commentis: sonat de duo
+            <lb ed="#S" n="6"/>bus motoribus primi mobilis: quorum vnus
+            mo<lb ed="#S" n="7" break="no"/>uet per modum finis. et alius per modum agentis vel
+            ef<lb ed="#S" n="8" break="no"/>ficientis. per quos non intelligit diuersos esse in
+            re<lb ed="#S" n="9" break="no"/>motores primi mobilis: sed deum duplici
+            moue<lb ed="#S" n="10" break="no"/>re ratione. scilicet vt efficientem. et vt finem. et quod vt finis
+            <lb ed="#S" n="11"/>principalius. Sed quod si moueret immediate vt
+            <lb ed="#S" n="12"/>efficiens: quod tunc moueret in instanti: non legi. nec
+            <lb ed="#S" n="13"/>Commentator vt credo) dicit salua reuerentia
+            <lb ed="#S" n="14"/>tanti doctoris. quia Commentator in octauo et in
+            <lb ed="#S" n="15"/>xii. metaphysicae dicit. quod moueat per
+            intelle<lb ed="#S" n="16" break="no"/>ctum et voluntatem: et ergo tanto quanto vult
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2378">
+            ¶ Potest
+            <lb ed="#S" n="17"/>tamen dici quod si talia verba alicubi in dictis
+            Con<lb ed="#S" n="18" break="no"/>mentatoris repeiantur: sumenda veniunt ad
+            sen<lb ed="#S" n="19" break="no"/>sum expressum: in solutione praecedenti: quod non possit
+            <lb ed="#S" n="20"/>mouere ad modum virtutis naturalis
+            inhaeren<lb ed="#S" n="21" break="no"/>tis. quia cum mobile non resistat moueret in
+            instan<lb ed="#S" n="22" break="no"/>ti
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2394">
+            ¶ Ad sextam. in lumine naturali negatur maior
+            <lb ed="#S" n="23"/>quia ibi petitur in maiore: quod deberet probari. certum est
+            <lb ed="#S" n="24"/>enim quod deus nulli alteri innititur. et quod ab aeterno
+            lo<lb ed="#S" n="25" break="no"/>quendo naturaliter et in aeternum suam actionem
+            conti<lb ed="#S" n="26" break="no"/>nuat. Et ad probationem maioris bene conceditur
+            <lb ed="#S" n="27"/>quod maior sit infinitas durationis actualis
+            dei<lb ed="#S" n="28" break="no"/>quam motorum inferiorum: sicut deus est maior eis. et
+            <lb ed="#S" n="29"/>quod maioris vigoris. quia maius mobile et
+            ve<lb ed="#S" n="30" break="no"/>locius mouet. et totummundum gubernat. sed
+            <lb ed="#S" n="31"/>quod sit infiniti vigoris: hoc non sequitur.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2416">
+            ¶ Ad
+            <lb ed="#S" n="32"/>vii. credo: quod philosophus in lumine naturali diceret:
+            <lb ed="#S" n="33"/>quod per intellectum possit vigori diuino addi
+            ali<lb ed="#S" n="34" break="no"/>us vigor. quia intellectus potest imaginari ipsum in
+            <lb ed="#S" n="35"/>duplo velocius mouere quam nunc mouet. et in
+            du<lb ed="#S" n="36" break="no"/>plo maius mobile mouere quam nunc mouet. et
+            er<lb ed="#S" n="37" break="no"/>go negaret minorem. Et ad probationem dicitur: quod
+            <lb ed="#S" n="38"/>intellectus omni caliditati summae quae
+            appre<lb ed="#S" n="39" break="no"/>henditur vt finita: potest addere. Si enim est octo
+            <lb ed="#S" n="40"/>graduum: et summa quae secundum naturam potest esse:
+            <lb ed="#S" n="41"/>ego possum imaginari eam fieri. xvi.
+            gradu<lb ed="#S" n="42" break="no"/>um. et in duplo intensiorent esse summam.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2443">
+            ¶ Et
+            <lb ed="#S" n="43"/>quam dicitur. quod si per intellectum fieret additio: iam non
+            <lb ed="#S" n="44"/>perciperet eam vt summam. Respondetur. quod illud sit
+            im<lb ed="#S" n="45" break="no"/>pertinens. quia potest dici quod primo appraehendat eam.
+            <lb ed="#S" n="46"/>et adhuc appraehendit vt summam quae est. et
+            <lb ed="#S" n="47"/>cum hoc appraehendit vt imaginabilem in
+            du<lb ed="#S" n="48" break="no"/>plo maiorem intensiue quam nunc est. quamuis illa non
+            <lb ed="#S" n="49"/>sit: nec erit fortassis vel in lumine naturali
+            <lb ed="#S" n="50"/>diceretur non posse. tamen intellectus
+            compo<lb ed="#S" n="51" break="no"/>nit conceptus suos: quandoque imaginando
+            fal<lb ed="#S" n="52" break="no"/>se: quibus in re sic compositis nihil omnimode
+            <lb ed="#S" n="53"/>correspondet. et propter hoc propositio falsa est: vt
+            di<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>cendo. hominem esse asinum. albedinem esse centum
+            ga<lb ed="#S" n="55" break="no"/>duum. quorum quilibet sit tantus: sicut albedo
+            <lb ed="#S" n="56"/>salis. talis ratio parum arguit. est enim nimis
+            <lb ed="#S" n="57"/>genoralis. nec locum habet inter rationes proprie
+            <lb ed="#S" n="58"/>probatiuas: cum non procedat ex propriis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2481">
+            ¶ Ad
+            <lb ed="#S" n="59"/>octauam. negetur consequentia. Ad commentatorem
+            <lb ed="#S" n="60"/>quod intelligat quod eminenter includantur in perfectio
+            <lb ed="#S" n="61"/>ne prima omnes formae generabilium. nec omns
+            <lb ed="#S" n="62"/>iliae si per impossibile simul essent: facerent
+            vi<lb ed="#S" n="63" break="no"/>gorem intensiue infinitum: sed solum extensiue. et
+            <lb ed="#S" n="64"/>ergo argumentum non valet. non enim est intensiue
+            <lb ed="#S" n="65"/>maior perfectio essentialis in mille bobus quam in
+            <lb ed="#S" n="66"/>vno eorum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2501">
+            ¶ Ad rationem magistri Gregorii negetur
+            <lb ed="#S" n="67"/>antecedens. Ad probationem primam dicitur. quod
+            nul<lb ed="#S" n="68" break="no"/>la earum quam assumit ponitur in lumine
+            natura<lb ed="#S" n="69" break="no"/>li esse possibilis. Et cum dicit quod nulla earum
+            vi<lb ed="#S" n="70" break="no"/>detur implicare contradictionem. Ditur quod philosophus in
+            <lb ed="#S" n="71"/>lumine naturali loquens: quamlibet earum
+            dice<lb ed="#S" n="72" break="no"/>ret implicare. quia bene sequeretur apud philosophum. hoc
+            <lb ed="#S" n="73"/>corpus est nunc calidum. ergo immediate post
+            <lb ed="#S" n="74"/>hoc erit calidum. et cum ista non potest stare quod
+            im<lb ed="#S" n="75" break="no"/>mediate post hoc erit frigidum: et ita in aliis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2523">
+            <lb ed="#S" n="76"/>¶ Uerum est tamen. quod simpliciter nulla earum
+            im<lb ed="#S" n="77" break="no"/>plicat. Unde etiam sunt possibiles secundum
+            verita<lb ed="#S" n="78" break="no"/>tem. sed haec veritas in lumine naturali non
+            <lb ed="#S" n="79"/>potest ostendi. Haec enim est vera. Mundus est
+            crea<lb ed="#S" n="80" break="no"/>tus. et tamen philosophus in lumine naturali diceret eam
+            <lb ed="#S" n="81"/>impossibilem et implicare.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2539">
+            ¶ Ad nonam diceret
+            <lb ed="#S" n="82"/>philosophus in illo lumine( vt aestimo) quod esse infinitae ver
+            <lb ed="#S" n="83"/>tutis. nec est nec potest esse. et ergo non est
+            perfectio<lb ed="#S" n="84" break="no"/>nis simpliciter.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2548">
+            ¶ Ad decimam: quod in perfectione
+            <lb ed="#S" n="85"/>essentiali ponendum est deum esse tantae
+            perfe<lb ed="#S" n="86" break="no"/>ctionis. quod maior excogitari non possit. sed non
+            <lb ed="#S" n="87"/>vigore.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2558">
+            ¶ Ad argumentum venerabilis
+            Ans<lb ed="#S" n="88" break="no"/>elmi. quod non tenet nisi gratia materiae. quia illo
+            <lb ed="#S" n="89"/>modo probaret: quod esset albedo infinita intensiue.
+            <lb ed="#S" n="90"/>quia albedo qua maior excogitari non potest: est
+            <lb ed="#S" n="91"/>in intellectu. vel ergo est in re. ergo erit infinita
+            <lb ed="#S" n="92"/>albedo. Uel non est in re. ergo in intellectu non
+            <lb ed="#S" n="93"/>est albedo qua maior excogitari non potest. quaa
+            <lb ed="#S" n="94"/>maior esset si esset in re.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2576">
+            ¶ Unde philosopho
+            genti<lb ed="#S" n="95" break="no"/>li illud argumentum nullam fidem faceret
+            <lb ed="#S" n="96"/>vigor quo maior excogitari non potest: est in
+            in<lb ed="#S" n="97" break="no"/>tellectu. Diceret enim geutilis. quod si subiectum
+            <lb ed="#S" n="98"/>supponit personaliter: ipsa est falsa. quia
+            omni<lb ed="#S" n="99" break="no"/>vigore etiam diuino diceret posse
+            imagina<lb ed="#S" n="100" break="no"/>ri maiorem ad bonum intellectum: hunc scilicet quodsta
+            <lb ed="#S" n="101"/>ret imaginari caelum in duplo poelocius
+            mo<lb ed="#S" n="102" break="no"/>ueri: quam nunc mouetur imaginatione falsa: ad
+            <lb ed="#S" n="103"/>quam sequeretur positiua in esse: motorem esse
+            <lb ed="#S" n="104"/>in duplo maioris virtutis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2600">
+            ¶ Si vero
+            subie<lb ed="#S" n="105" break="no"/>ctum staret materialiter: concederet quod illa
+            ora<lb ed="#S" n="106" break="no"/>tio esset in intellectu. et quod ei ex parte rei
+            nibil<pb ed="#S" n="180-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>corresponderet quo ad eius totalem
+            significa<lb ed="#S" n="2" break="no"/>tionem. Potest enim intellectus combinare
+            con<lb ed="#S" n="3" break="no"/>ceptus false in imaginatione.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2616">
+            ¶ Unde philosophus in. iii
+            <lb ed="#S" n="4"/>physicorum in fine. Imaginationi credere
+            incon<lb ed="#S" n="5" break="no"/>ueniens est. Unde concederet quod audiens
+            propositi<lb ed="#S" n="6" break="no"/>onem. ens est quo maius excogitari non potest. eam
+            <lb ed="#S" n="7"/>intelligit. et diceret. quod nihil ei ex parte rei
+            cor<lb ed="#S" n="8" break="no"/>responderet. sicut audiens propositionem hanc. homo
+            <lb ed="#S" n="9"/>est bos. eam intelligit. et tamen in ordine ad
+            to<lb ed="#S" n="10" break="no"/>talem propositionem nihil in re ei correspondet.
+            <lb ed="#S" n="11"/>nec per eam ad extra aliquid tale representatur
+            in<lb ed="#S" n="12" break="no"/>tellectui.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2638">
+            ¶ Ad rationes quae als factae
+            fue<lb ed="#S" n="13" break="no"/>runt. Ad primam negetur antecedens Et ad
+            proba<lb ed="#S" n="14" break="no"/>tionem primam dicitur. quod in quarto physicorum
+            lo<lb ed="#S" n="15" break="no"/>quatur quo ad imaginationem. quia
+            imagina<lb ed="#S" n="16" break="no"/>tioni non repugnat quod in infinitum per discretionis
+            <lb ed="#S" n="17"/>anime subdiuisionem medium subtilietur. et deducit
+            <lb ed="#S" n="18"/>ad imaginabilia. scilicet quod motus naturalis fieret in
+            <lb ed="#S" n="19"/>instanti in vacuo. et quod aeque velociter in pleno et
+            <lb ed="#S" n="20"/>in vacuo haec imaginationi repugnant.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2658">
+            ¶ Ad
+            se<lb ed="#S" n="21" break="no"/>cundam dicitit commentator. quod philosophus loquatur
+            intel<lb ed="#S" n="22" break="no"/>ligendo quod de quolibet genere motus potest esse
+            ali<lb ed="#S" n="23" break="no"/>quis regularis: et aliquis irregularis: non in quali
+            <lb ed="#S" n="24"/>bet specie motus vel indiuiduo
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2670">
+            ¶ Ad terciam
+            respon<lb ed="#S" n="25" break="no"/>det commem. quod philosophus loquatur generaliter in. vii.
+            phy<lb ed="#S" n="26" break="no"/>sicorum. videlicet quod quantum est ex parte corporum: non
+            <lb ed="#S" n="27"/>repugnat omnia continuari sub ratione generali
+            <lb ed="#S" n="28"/>quia philosophus nondum distinxit inter corpora caelestia
+            <lb ed="#S" n="29"/>et elementaria. et ideo quod dicit est
+            imagi<lb ed="#S" n="30" break="no"/>nabile. et deducit ad inimaginabile.
+            videli<lb ed="#S" n="31" break="no"/>cet quod in tempore finito fiat motus infinitus
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2688">
+            ¶
+            Eo<lb ed="#S" n="32" break="no"/>dem modo respondetur. quod loquatur secundum imaginationem
+            <lb ed="#S" n="33"/>in primo caeli. quia bene capit imaginatio. quod
+            cor<lb ed="#S" n="34" break="no"/>pori monto coexistat spacium quiescens: quod
+            <lb ed="#S" n="35"/>ipsum partransit cum mouetur. et deducit ad
+            inimagi<lb ed="#S" n="36" break="no"/>nabile. videlicet quod in tempore finito transe
+            <lb ed="#S" n="37"/>atur magnitudo infinita.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2704">
+            ¶ Alii dicunt. quod
+            <lb ed="#S" n="38"/>philosophus haec ponat tanquam simplicitet possibilia
+            <lb ed="#S" n="39"/>et quae deus potest facere secundum potentiam suam. quamuis
+            <lb ed="#S" n="40"/>hoc ex naturali ratione non possit probari. et quod
+            <lb ed="#S" n="41"/>credidit illam infinitam potentiam dei et libertatem
+            <lb ed="#S" n="42"/>oppositionis. quamuis in naturalibus non scripserit
+            <lb ed="#S" n="43"/>secundum hoc. quia hoc rationibus non potuit probare. quod
+            <lb ed="#S" n="44"/>vellem esse verum siue sit siue non sit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2722">
+            ¶ Ad secundam
+            <lb ed="#S" n="45"/>rationem. quod virtus diuina vel vigor potest
+            considera<lb ed="#S" n="46" break="no"/>ri dupliciter Uno modo quo ad id quod est. et quia
+            <lb ed="#S" n="47"/>est ens independens: illo modo quantumcunque
+            vi<lb ed="#S" n="48" break="no"/>gor dependens multiplicaretur: nunquam aequipare
+            <lb ed="#S" n="49"/>tur vel attingeretur. et in hoc modo negatur maior.
+            <lb ed="#S" n="50"/>quia ad hoc quod attingatur vigor diuinus non
+            requi<lb ed="#S" n="51" break="no"/>ritur quod attingatur in eo quod est. vel in perfectione
+            essentia<lb ed="#S" n="52" break="no"/>li. sed sufficit quod attingatur in ordine ad effectum
+            <lb ed="#S" n="53"/>maximum quem facit. quia vigor comparatur. et
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>non essentia inquantum essentia: sed inquantum
+            <lb ed="#S" n="55"/>vigor.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2751">
+            ¶ Alio modo potest considerari in
+            ordi<lb ed="#S" n="56" break="no"/>ne ad id quod facit: seu quod est maximum:
+            <lb ed="#S" n="57"/>quod in lumine naturali potest facere. et hoc
+            <lb ed="#S" n="58"/>modo vigor eius ad imaginationem potest
+            attin<lb ed="#S" n="59" break="no"/>gi ab intelligentia secunda. quia cum suum mobile
+            <lb ed="#S" n="60"/>solum finite excedat mobile quod mouet
+            in<lb ed="#S" n="61" break="no"/>tesligentia secunda: et velocitas velocitatem: tantum
+            <lb ed="#S" n="62"/>possit imaginari augeri vigor intelligentiae
+            <lb ed="#S" n="63"/>secundae: quod tanta vel maiore velocitate moue
+            <lb ed="#S" n="64"/>ret tantum vel tale mobile. et in hoc sensu
+            conceden<lb ed="#S" n="65" break="no"/>da est maior. neganda est minor. Et ad probatio
+            <lb ed="#S" n="66"/>nem eius dicitur. quod licet non possit fieri independens
+            <lb ed="#S" n="67"/>potest tamen per augmentationem imaginariam fieri
+            ta<lb ed="#S" n="68" break="no"/>lis vel tantus: vel saltem maior: qui illud
+            mobi<lb ed="#S" n="69" break="no"/>le possit mouere: vel maius tanta vel
+            maio<lb ed="#S" n="70" break="no"/>re velocitate.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2786">
+            ¶ Ad terciam dictum est in quaestione
+            <lb ed="#S" n="71"/>de praescientia. vnde neganda est maior. quia non
+            pe<lb ed="#S" n="72" break="no"/>nes idem lumitur vigor et cognitio. Cognitio
+            <lb ed="#S" n="73"/>enim sequitur perfectionem essentia lem interiorem: quae
+            <lb ed="#S" n="74"/>quia infinita est: saltem probabiliter. ideo
+            infi<lb ed="#S" n="75" break="no"/>nitorum est simul cognitiua. Uigor autem
+            cogno<lb ed="#S" n="76" break="no"/>scitur per effectum exteriorem. qui quia est determinatus
+            <lb ed="#S" n="77"/>nec naturaliter ponitur posse fieri maior. ideo
+            <lb ed="#S" n="78"/>finitae virtutis est in vigore. Ad probationem
+            maio<lb ed="#S" n="79" break="no"/>ris. quia plura distincte cognoscere est maioris
+            vir<lb ed="#S" n="80" break="no"/>tutis. Ditur quod hoc sit verum de his qui cognoscunt
+            <lb ed="#S" n="81"/>cognitione superaddita. et non de his qui sua
+            essen<lb ed="#S" n="82" break="no"/>tia cognoscunt. quia ibi nulla est difficultas. quia
+            <lb ed="#S" n="83"/>tanta est cognitio sicut essentia signum. et ergo tantum
+            co<lb ed="#S" n="84" break="no"/>gnoscit quanta representat. et sic simul infinita.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2820">
+            <lb ed="#S" n="85"/>¶ Ad quartam quod concesso antecedente consequentia non va.
+            <lb ed="#S" n="86"/>let. quia licet idem sit perfectio essentialis et eius
+            vi<lb ed="#S" n="87" break="no"/>gor. tamen multa competunt perfectioni essentiali. et in
+            es<lb ed="#S" n="88" break="no"/>sendo et in cognoscendo: quae non competunt vigo
+            <lb ed="#S" n="89"/>ri in efficiendo. est enim cognitio respectu sui. et non
+            <lb ed="#S" n="90"/>est vigor respectu sui. Similiter est idem ibi vt dictum est
+            <lb ed="#S" n="91"/>noticia et voluntas multorum. tamen est cognitio quo
+            <lb ed="#S" n="92"/>rum non est voluntas.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2840">
+            ¶ Ad confirmationes
+            <lb ed="#S" n="93"/>non respondeo. quia credo quod in lumine naturali
+            <lb ed="#S" n="94"/>perfectio dei debet dici infinita intrinsece. eo quod
+            infi<lb ed="#S" n="95" break="no"/>nita est in cognoscendo.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2849">
+            ¶ Secundo. eo quod est
+            indepen<lb ed="#S" n="96" break="no"/>dens. ratione cuius omnem perfectionem dependentem
+            es<lb ed="#S" n="97" break="no"/>sentialiter infinite excedit: quae potest
+            imagina<lb ed="#S" n="98" break="no"/>ri ascendere in infinitum. et ideo reputo. quod etiam
+            <lb ed="#S" n="99"/>perfectiolessentialis dei debeat poni infinita. Unde
+            <lb ed="#S" n="100"/>correlarie concederentur hae: in lumine naturali
+            vi<lb ed="#S" n="101" break="no"/>gor dei est infinitus: in duratione: in cognitione: in
+            essen<lb ed="#S" n="102" break="no"/>tiali perfectione. et vigor dei est duratio dei. et ideo
+            <lb ed="#S" n="103"/>est tantus sicut duratio dei. sed non est tantus in
+            <lb ed="#S" n="104"/>vigore sicut duratio: vel ipsemet vigor est
+            <lb ed="#S" n="105"/>in duratione vel in essentiali perfectione. Hoc de
+            se<lb ed="#S" n="106" break="no"/>cundo articubu
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3rc23-Dd1e2876">
+          <head xml:id="mdiqss-a3rc23-Hd1e2878">Articulus 3</head>
+          <head xml:id="mdiqss-a3rc23-Hd1e2880" type="question-title">Utrum Deus possit facere actu infinitum</head>
+          <p xml:id="mdiqss-a3rc23-d1e2883">
+            <pb ed="#S" n="180-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Quantum ad
+            terci<lb ed="#S" n="2" break="no"/>um artililum restat videre: an deus possit
+            <sic>face<lb ed="#S" n="3" break="no"/>rae</sic> actu infisitilis. Et quia multis modis potest quis
+            <lb ed="#S" n="4"/>imaginari infinitum. scilicet magnitudine
+            multitudi<lb ed="#S" n="5" break="no"/>ne. perfectione et virtute: ego principaliter diuerto
+            <lb ed="#S" n="6"/>me ad declarandum de infinito extensionis vel
+            <lb ed="#S" n="7"/>virtutis. et consideratio de omnibus est fere
+            consi<lb ed="#S" n="8" break="no"/>milis: sed in tam breui tempore non potest homo
+            lo<lb ed="#S" n="9" break="no"/>qui de omnibus.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2912">
+            ¶ Secundo praemitto. quod doctores
+            <lb ed="#S" n="10"/>nostri de isto sicut et de praecedenti sunt
+            diuersificati<lb ed="#S" n="11" break="no"/>Communis enim opinio est quod non. Alia multorum
+            <lb ed="#S" n="12"/>et magnorum est quod sic. Et quia de illa opinione
+            <lb ed="#S" n="13"/>non sum: sed de communi. ideo prosequar opinionem
+            <lb ed="#S" n="14"/>communem: quamuis qui vellet: opinionem contrariam
+            <lb ed="#S" n="15"/>posset probabiliter sustinere.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2928">
+            ¶ Tercio
+            praemit<lb ed="#S" n="16" break="no"/>to. quod infinitum capitur quandoque
+            syncathegorema<lb ed="#S" n="17" break="no"/>tice. et tunc in magnitudine exponitur vno modo sic
+            <lb ed="#S" n="18"/>Aliquantum et non tantum quin maius. et est
+            exposi<lb ed="#S" n="19" break="no"/>tio satis communis. et tamen minus apta. quia secundum
+            <lb ed="#S" n="20"/>eam oportet concedi quod corporis pedalis: infinita
+            <lb ed="#S" n="21"/>est aliqua pars. quod satis mirabiliter sonat
+            <lb ed="#S" n="22"/>et tamen consequentia tenet. quia eius est aliquanta pars.
+            <lb ed="#S" n="23"/>et non tanta quin maior est eius pars. prout notum est.
+            <lb ed="#S" n="24"/>Eodem modo sequeretur. quod Socrates infinitum
+            <lb ed="#S" n="25"/>pondus posset portare. quia aliquantum pondus potest
+            <lb ed="#S" n="26"/>portare. et non tantum pondus potest portare quin
+            <lb ed="#S" n="27"/>maius potest portare.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2958">
+            ¶ Alio modo exponitur sic
+            in<lb ed="#S" n="28" break="no"/>finitum aliquantum et quantumlibet maius. et haec
+            <lb ed="#S" n="29"/>expositio est melior. et secundum eam loqui propono.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2965">
+            <lb ed="#S" n="30"/>¶ Alio modo capitur cathegorematice: et tunc in
+            <lb ed="#S" n="31"/>magnitudine exponitur extensum sine termino
+            <lb ed="#S" n="32"/>Infinitum in virtute. virtus cuius potentiae non
+            <lb ed="#S" n="33"/>est terminus. ad multitudinem breuitatis causa et
+            <lb ed="#S" n="34"/>alia non descendo
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2978">
+            ¶ Quarto praemitto. quod
+            demon<lb ed="#S" n="35" break="no"/>strare vel probare volentes deum posse producere
+            <lb ed="#S" n="36"/>magnitudinem infinitam vtuntur duplicibus
+            me<lb ed="#S" n="37" break="no"/>diis potissime. Primum. quia dicunt eum
+            cogno<lb ed="#S" n="38" break="no"/>scere infinitum. et quod cognoscit simul producere
+            <lb ed="#S" n="39"/>sufficit.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e2991">
+            ¶ Secundo modo arguunt ex partibus
+            proporti<lb ed="#S" n="40" break="no"/>onalibus: puta si aliquid transiret partes
+            proportio<lb ed="#S" n="41" break="no"/>nales continui: consequenter se habentes in vna
+            ho<lb ed="#S" n="42" break="no"/>ra. quod sicut transiret: sic deus quamlibet earum partium
+            pro<lb ed="#S" n="43" break="no"/>portionalium primae medietati adaequaret: quo
+            <lb ed="#S" n="44"/>facto in fine horae esset spacium infinitum: quia in eo
+            <lb ed="#S" n="45"/>essent infinitae partes non communicantes. quarum
+            quaeli<lb ed="#S" n="46" break="no"/>bet esset tanta: sicut fuit prima medietas spacii
+            <lb ed="#S" n="47"/>partransiti. vel alio modo quod in qualibet parte
+            propor<lb ed="#S" n="48" break="no"/>tionali huius horae deus produceret lapidem peda
+            <lb ed="#S" n="49"/>lem: et productum conseruaret: tunc in fine horae esset
+            <lb ed="#S" n="50"/>actu infinitum. quia cum infinitae partes
+            propor<lb ed="#S" n="51" break="no"/>nonales fuerint in hora: manifestum est quod
+            es<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>sent tot lapides pedales quot in hora
+            fue<lb ed="#S" n="53" break="no"/>runt tales partes per casum: ergo infiniti. et illi
+            fa<lb ed="#S" n="54" break="no"/>cerent multitudinem infinitam: et continuati
+            ma<lb ed="#S" n="55" break="no"/>gnitudinem infinitam. quia infinita pedalia non
+            <lb ed="#S" n="56"/>communicantia simul existentia redderent
+            magnitu<lb ed="#S" n="57" break="no"/>dinem infinitam
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3034">
+            ¶ Quinto praemitto quod infinitum
+            ne<lb ed="#S" n="58" break="no"/>quit fieri maius. Illa est commentatoris in. iii.
+            phy<lb ed="#S" n="59" break="no"/>sicorum. commento quarto dicentis. quod infinito nequit
+            fie<lb ed="#S" n="60" break="no"/>ri additio.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3043">
+            ¶ Sexto praemitto. quod si essent duae
+            <lb ed="#S" n="61"/>magnitudines infinitae. vna earum non esset
+            ma<lb ed="#S" n="62" break="no"/>ior alia. Manifestum est quia quaelibet earum
+            om<lb ed="#S" n="63" break="no"/>nem magnitudinem infinitam datam vel dabilem
+            <lb ed="#S" n="64"/>infinities contineret. ergo vna earum non
+            pluri<lb ed="#S" n="65" break="no"/>es quam altera: ergo vna earum non esset maior
+            <lb ed="#S" n="66"/>abtera.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3060">
+            ¶ His praemissis videntur mihi hae
+            <lb ed="#S" n="67"/>propositiones probabiles. et ego assentio eis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3065">
+            <lb ed="#S" n="68"/>¶ Prima est haec. Deus aliquid perfectissime
+            <lb ed="#S" n="69"/>nouit quod nullo modo producere sufficit. nec
+            <lb ed="#S" n="70"/>aliquid illi specialissime simile. Patet de sua
+            bene<lb ed="#S" n="71" break="no"/>dicta essentia quam perfectissime nouit. et nec eam
+            <lb ed="#S" n="72"/>nec aliquid illi simile sprilissime potest
+            produce<lb ed="#S" n="73" break="no"/>re. quia tunc posset producere alium deum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3081">
+            ¶
+            Correla<lb ed="#S" n="74" break="no"/>rium. Haec consequentia non in omnibus valet. deus hoc
+            <lb ed="#S" n="75"/>perfectilsime nouit. ergo hoc producere sufficit. patet
+            <lb ed="#S" n="76"/>per conclusionem et probationem.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3090">
+            ¶ Secunda conclusio est
+            <lb ed="#S" n="77"/>Deus non noscit aliquid sptalissime simile suae
+            essen<lb ed="#S" n="78" break="no"/>tiae. Probatur sic. quia vel nosceret tale priuatiue
+            <lb ed="#S" n="79"/>scilicet quia suum oppositum haberet ideamim deo: sicut
+            no<lb ed="#S" n="80" break="no"/>scit mala per priuationem. quia noscit bonum: cuius
+            <lb ed="#S" n="81"/>sunt priuatio. et hoc non. quia similiter deo nullius esset
+            <lb ed="#S" n="82"/>priuatio. vel nosceret ea positiue. scilicet per idaeam
+            re<lb ed="#S" n="83" break="no"/>praesentantem simile suae essentiae. et hoc non. quia
+            <lb ed="#S" n="84"/>idaeae sunt exemplaria et principales formae
+            pro<lb ed="#S" n="85" break="no"/>ducibilium: vt vult beatus Augustinus
+            li<lb ed="#S" n="86" break="no"/>bro. lxxxiii. quaestionum. quaestione. xlvi. Modo
+            <lb ed="#S" n="87"/>simile dei in specie specialissima non est
+            produ<lb ed="#S" n="88" break="no"/>cibile: per praecedentem conclusionem. ergo non habet
+            ide<lb ed="#S" n="89" break="no"/>am in deo representantem.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3121">
+            ¶ Secundo. quia quicquid
+            de<lb ed="#S" n="90" break="no"/>us noscit: quod nullam imperfectionem includit
+            <lb ed="#S" n="91"/>illius sua essentia est signum. Sed essentia dei
+            si<lb ed="#S" n="92" break="no"/>milis dei non est signum. ergo cum simile deo nullam
+            <lb ed="#S" n="93"/>imperfectionem includat: deus simile suae
+            essen<lb ed="#S" n="94" break="no"/>tiae vel sibi non nouit. Tenet consequentia et
+            ma<lb ed="#S" n="95" break="no"/>ior patet. quia deus nihil noscit nisi per essentiam
+            <lb ed="#S" n="96"/>suam. Minor patet. quia essentia representat deum
+            sub<lb ed="#S" n="97" break="no"/>tali ratione immensitatis quali
+            apprehendi<lb ed="#S" n="98" break="no"/>tur ipsa esse solitaria possibilis.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3143">
+            ¶ Secundo patet
+            <lb ed="#S" n="99"/>illa minor. quia cum simile deo non possit ese vt dictum
+            <lb ed="#S" n="100"/>est: essentia esset signum falsi. quod nefas est
+            dice<lb ed="#S" n="101" break="no"/>re.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3153">
+            ¶ Correlarium. imperlicat contradictionem: deum
+            <lb ed="#S" n="102"/>cognoscere plures deos. patet. quia sua essentia
+            <lb ed="#S" n="103"/>nequit plures representare: et implicat quod
+            ali<lb ed="#S" n="104" break="no"/>quid intelligat nisi suae essentiae representatione
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3162">
+            <pb ed="#S" n="181-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>¶ Tercia conclusio. deus etiam non potest producere
+            ali<lb ed="#S" n="2" break="no"/>quid ei per omnia simile in posse mouere localiter. quamuis
+            <lb ed="#S" n="3"/>in essentia non esset simile. Probatur sic. quia non plus
+            <lb ed="#S" n="4"/>videtur posse ei producere simile respectu vnius
+            ef<lb ed="#S" n="5" break="no"/>fectus producendi quam simpliciter: sed nequit ei simplciter
+            <lb ed="#S" n="6"/>producere simile. ergo nec respectu particulari effectus
+            <lb ed="#S" n="7"/>dati vel dabilis. ergo nec in mouendo localiter.
+            <lb ed="#S" n="8"/>Mator declaratur. quia sicut deus propter immensi
+            <lb ed="#S" n="9"/>tatem simpliciter nequit producere ei simile sim pliciter.
+            <lb ed="#S" n="10"/>ita videtur quod propter immensitatem quam habet
+            respe<lb ed="#S" n="11" break="no"/>ctu cuiuscumque effectus producibilis non possit
+            pro<lb ed="#S" n="12" break="no"/>ducere omnimode ei simile respectu productionis
+            <lb ed="#S" n="13"/>talis effectus. Secundo patet minor per conclusionem primam.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3197">
+            <lb ed="#S" n="14"/>¶ Secundo probatur conclusio sic. quia huiusmodi virtus producta
+            <lb ed="#S" n="15"/>vel omnimode tantum posset mouere localiter sicut
+            <lb ed="#S" n="16"/>deus. et si sic: quaere non posset etiam producere ipsum
+            <lb ed="#S" n="17"/>sic quod etiam tantum posset conseruare sicut ipse. et in
+            sin<lb ed="#S" n="18" break="no"/>gulis aliis speciebus actionis ad extra tantum facere
+            <lb ed="#S" n="19"/>sicut ipse. et ex consequenti faceret aequalem ei virtutem
+            <lb ed="#S" n="20"/>simpliciter. cuius contrarium simpliciter est veritas. uoodo enim
+            <lb ed="#S" n="21"/>potest deus facere alium deum. vel non posset tantum
+            omni<lb ed="#S" n="22" break="no"/>mode mouere localiter sicut deus. et si sic: non est
+            <lb ed="#S" n="23"/>deo perfecte similis in posse mouere localiter.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3221">
+            ¶
+            Ter<lb ed="#S" n="24" break="no"/>cio. quia si hoc potest deus: tunc potest virtutem
+            moti<lb ed="#S" n="25" break="no"/>uam localiter communicari alteri tante: quanta est
+            <lb ed="#S" n="26"/>in eo. et eadem ratione potest omnes alias
+            virtu<lb ed="#S" n="27" break="no"/>tes communicare virtuti productae tante quante sunt
+            <lb ed="#S" n="28"/>in eo. et ex consequente posset facere rem quae in
+            vir<lb ed="#S" n="29" break="no"/>tute effectiua vel productiua esset ei per omnia
+            <lb ed="#S" n="30"/>similis. et sic non posset amplius deus quam illa vir.
+            <lb ed="#S" n="31"/>tus producta respectu producibilium. quod videtur
+            <lb ed="#S" n="32"/>falsum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3243">
+            ¶ Et quarto. quia non potest facere virtutem
+            <lb ed="#S" n="33"/>quae possit mouere nisi dependenter. ergo non aequa
+            <lb ed="#S" n="34"/>lem ei. Consequentia tenet. quia virtus quae non potest
+            <lb ed="#S" n="35"/>mouere nisi adiuta per aliam: non est aequalis in
+            mo<lb ed="#S" n="36" break="no"/>uendo virtuti: quae ad mouere nuio eget
+            adiu<lb ed="#S" n="37" break="no"/>torio. Antecedens est manifestum. quia omne factum
+            <lb ed="#S" n="38"/>agit dependenter. cum in nihil possit causa secunda
+            <lb ed="#S" n="39"/>nisi adiuta per primam
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3261">
+            ¶ Quarta conclusio videtur
+            <lb ed="#S" n="40"/>mihi sequi. quod deus non possit facere virtutem
+            <lb ed="#S" n="41"/>infinitam in mouendo. Probatur sic. quia da
+            oppo<lb ed="#S" n="42" break="no"/>situm quod possit. vel illa est aequalis ei in mouendo
+            <lb ed="#S" n="43"/>vel non. Si dicis quod sicut: sequitur contra conclusionem
+            <lb ed="#S" n="44"/>praecedentem. Si dicis quod non. ergo virtus dei istam
+            ex<lb ed="#S" n="45" break="no"/>cedit in mouendo. Tenet consequentia. quia exquo
+            <lb ed="#S" n="46"/>non est aequalis nec minor: oportet quod sit maior
+            <lb ed="#S" n="47"/>et tunc vltra. ergo potest deus huic virtuti aliam
+            <lb ed="#S" n="48"/>virtutem qua excedit eam in parte
+            comparticipa<lb ed="#S" n="49" break="no"/>re. Patet consequentia. quia excedit et omnipotens est
+            <lb ed="#S" n="50"/>quare ergo huic partem excessus condiuidere
+            <lb ed="#S" n="51"/>non posset. et tunc vltra potest huic addere
+            vir<lb ed="#S" n="52" break="no"/>tutem. ergo haec virtus non est infinita: per vltimum
+            <lb ed="#S" n="53"/>notabile: infinito non potest fieri additio.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3295">
+            ¶
+            Se<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>cundo probatur conclusio sic. Si deus potest facaere
+            vir<lb ed="#S" n="55" break="no"/>tutem infinitam in mouendo: sit a. facto a.
+            faci<lb ed="#S" n="56" break="no"/>at b aequalis virtutis in mouendo sicut est a.
+            <lb ed="#S" n="57"/>hoc potest. quia als sua virtus productiua
+            vir<lb ed="#S" n="58" break="no"/>tutis motiuae esset exhausta. tunc quaero an
+            <lb ed="#S" n="59"/>deus possit producere vnam virtutem in
+            mouen<lb ed="#S" n="60" break="no"/>do: quae tanta est quanta est a et b simul vel non
+            <lb ed="#S" n="61"/>Si dicis quod sic. sit c. tunc cest maior virtus in
+            <lb ed="#S" n="62"/>mouendo quam a. ergo a non erat virtus
+            infini<lb ed="#S" n="63" break="no"/>ta Consequentia tenet. quia infinito nequit
+            <lb ed="#S" n="64"/>esse maius. Moo consequens est contra te. quia
+            dixi<lb ed="#S" n="65" break="no"/>sti quod a esset virtus infinita. Si dicis quod c non
+            <lb ed="#S" n="66"/>est maius quam a. contra. cpotest tantum quantum a et
+            <lb ed="#S" n="67"/>b simul. ergo potest tantum quantum a. et amplius
+            <lb ed="#S" n="68"/>ergo est maior virtus quam a. Si vero dicis quod
+            <lb ed="#S" n="69"/>deus non possit facere tantam virtutem quanta
+            <lb ed="#S" n="70"/>sunt a et b simul. Contra quid impedit: num
+            <lb ed="#S" n="71"/>quid si essent duae magnitudines infinitae.
+            <lb ed="#S" n="72"/>deus posset vnam continuare alteri. quare
+            er<lb ed="#S" n="73" break="no"/>go si sunt duae virtutes infinitae: non potest deus
+            <lb ed="#S" n="74"/>producere vnam quae tanta est sicut illae duae sunt
+            <lb ed="#S" n="75"/>simul: vel essent simul si essent coniunctae
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3346">
+            ¶ Tercio
+            <lb ed="#S" n="76"/>proboconclusioem sic. hoc deus non potest ad quod addito
+            <lb ed="#S" n="77"/>possibili vel possibilibus illi. si hoc sit
+            possi<lb ed="#S" n="78" break="no"/>bile compossibilibus: sequuntur contradictoria
+            si<lb ed="#S" n="79" break="no"/>biinuicem. Sed ad deum producere virtutem
+            infini<lb ed="#S" n="80" break="no"/>tam in mouendo: sequuntur contradictoria. igitur etc.
+            <lb ed="#S" n="81"/>Consequentia nota es et maior similiter. quia ex
+            possibi<lb ed="#S" n="82" break="no"/>libus compossibilibus non sequuntur contradictoria.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3364">
+            <lb ed="#S" n="83"/>¶ Sed probo minorem. nam producta virtute
+            infi<lb ed="#S" n="84" break="no"/>nita in mouendo: producat sibi mobile
+            corre<lb ed="#S" n="85" break="no"/>spondens: quod praecise potest mouere: hoc erit
+            infi<lb ed="#S" n="86" break="no"/>nitum. notum est. Sit ergo virtus a et mobile b.
+            <lb ed="#S" n="87"/>tunc pono quod producat aliam virtutem quae praecise
+            <lb ed="#S" n="88"/>sufficit mouere subduplum mobile ad
+            mobi<lb ed="#S" n="89" break="no"/>le b. et producat sibi mobile. et sit virtus c. et
+            mo<lb ed="#S" n="90" break="no"/>bile d. haec omnia si primum est possibile: videntur
+            il<lb ed="#S" n="91" break="no"/>li compossibilia. tunc probo quod ex his sequantur
+            con<lb ed="#S" n="92" break="no"/>tradictoria. quia primo sequitur quodc est minorvirtus
+            <lb ed="#S" n="93"/>quam a. quia subduplum mobile sufficit mouere. et
+            <lb ed="#S" n="94"/>non amplius: per casum
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3393">
+            ¶ Secundo sequitur quod non
+            <lb ed="#S" n="95"/>sit minor quam a. probatio. quia d est tantum sicut b. ergo c
+            <lb ed="#S" n="96"/>mouet tantum mobile sicuta. ergo est tantae virtutis
+            <lb ed="#S" n="97"/>sicut a. ergo non est minoris virtutis quam a.
+            con<lb ed="#S" n="98" break="no"/>sequentiae notae sunt. et maior rationis patet. quia
+            <lb ed="#S" n="99"/>cmouet d. Modo dest infinitum. ergo est tantum quam
+            <lb ed="#S" n="100"/>tum b. quia vnum infinitum non est maius alio.
+            <lb ed="#S" n="101"/>Patet antecedens. quia d est subduplum ad b.
+            nul<lb ed="#S" n="102" break="no"/>lum autem finitum est subduplum infiniti.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3413">
+            ¶ Secundo
+            <lb ed="#S" n="103"/>quia quotiens datum spacium est in b. totiens est in
+            <lb ed="#S" n="104"/>d: et econtrario. ergo d est aequale b.
+            Consequen<lb ed="#S" n="105" break="no"/>tia iterum nota est quia aequalia sunt quae aequalem
+            <lb ed="#S" n="106"/>quantitatem aeque multotiens continent. et antecedens
+            <pb ed="#S" n="181-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>patet. quia omnem quantitatem finitam dcontinet
+            infi<lb ed="#S" n="2" break="no"/>nities sicut b. cum d sit infinitum sicut b.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3433">
+            ¶
+            Con<lb ed="#S" n="3" break="no"/>firmatur. quia cum praedictis pono quod de ad
+            <lb ed="#S" n="4"/>datur b. tunc sequitur quod be est maius quam prius. quaa
+            <lb ed="#S" n="5"/>continet totum quod prius: et amplius. et non
+            ma<lb ed="#S" n="6" break="no"/>ius quam prius. quia infinito nihil est maius. modo
+            <lb ed="#S" n="7"/>erat prius infinitum. Item vt prius quantitatem
+            fi<lb ed="#S" n="8" break="no"/>nitam datam vel dabilem: totiens continuit ante
+            si<lb ed="#S" n="9" break="no"/>cut post.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3452">
+            ¶ Quarto. quia non est possibile quod deus
+            <lb ed="#S" n="10"/>producat omnia quae potest producere. ergo etiam
+            <lb ed="#S" n="11"/>non est possibile. quod producat virtutem ita magnam
+            <lb ed="#S" n="12"/>quod maiorem nequeat producere. Consequentia
+            te<lb ed="#S" n="13" break="no"/>net. quia non plus potest exhauriri diuina virtus
+            <lb ed="#S" n="14"/>intensiue quam extensiue. et ergo sicut non potest
+            produ<lb ed="#S" n="15" break="no"/>cere tot: quin adhuc alia producere possit. ita
+            vi<lb ed="#S" n="16" break="no"/>detur quod non possit producere virtutem intensiue
+            <lb ed="#S" n="17"/>tam magnam: quan adhuc maiorem possit
+            produ<lb ed="#S" n="18" break="no"/>cere. Antecedens patet. quia si esset possibile quod deus
+            pro<lb ed="#S" n="19" break="no"/>duceret omnia quae potest producere: tunc illo posito
+            <lb ed="#S" n="20"/>in esse ammodo nihil posset producere.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3478">
+            ¶ Ad hoc
+            <lb ed="#S" n="21"/>etiam possent adduci rationes philosophi ex. vi. physicut.
+            <lb ed="#S" n="22"/>scilicet quod tunc esset possibile. quod magnitudo
+            infini<lb ed="#S" n="23" break="no"/>ta transiretur in tempore finito: si moueret mobile
+            <lb ed="#S" n="24"/>infinitum sibi proportionatum. sed quia in physi
+            <lb ed="#S" n="25"/>ca habentur: de illis supersedeo.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3491">
+            ¶ Quinta conclusio
+            <lb ed="#S" n="26"/>videtur mihi sequi. quod deus non possit producere
+            <lb ed="#S" n="27"/>aliquam speciem vel aliquod indiuiduum siue
+            <lb ed="#S" n="28"/>spirituale siue corporale infinitae perfectionis Patet. quia
+            <lb ed="#S" n="29"/>pari ratione posset producerem infinitam virtutem
+            <lb ed="#S" n="30"/>in mouendo. cuius contrarium dicit conclusio praecedens.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3504">
+            <lb ed="#S" n="31"/>¶ Sexta conclusio. deus non potest producaere
+            magnitu<lb ed="#S" n="32" break="no"/>dinem infinitam. patet sicut praecedens. quia nequit
+            produ<lb ed="#S" n="33" break="no"/>cere virtutem motiuam infinitam. ergo nec mobile
+            <lb ed="#S" n="34"/>infinitum. ergo nec magnitudinem infinitam.
+            Conse<lb ed="#S" n="35" break="no"/>quentiae tenent. quia non est potior ratio de vno quam de
+            <lb ed="#S" n="36"/>alio. Antecedens est quarta conclusio.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3520">
+            ¶ Confirmatur omnibus
+            <lb ed="#S" n="37"/>rationibus quibus probata est conclusio quarta. et
+            <lb ed="#S" n="38"/>posunt applicari recte hic sicut ibi. Unde si esset
+            <lb ed="#S" n="39"/>magnitudo infinita ex omni parte: sit pars quae est
+            <lb ed="#S" n="40"/>ad oriens a. et pars quae est ad <sic>occidaens</sic> b.
+            <lb ed="#S" n="41"/>et tota magnitudo sit c. tunc patet quodcomunis
+            animi<lb ed="#S" n="42" break="no"/>conceptio est. quod cest magis quam a. cum sit totum
+            <lb ed="#S" n="43"/>ad a. Item patet quod non est maius quam a. quia a
+            <lb ed="#S" n="44"/>omnem magnitudinem finitam totiens continet
+            <lb ed="#S" n="45"/>sicut c: cum sit infinitum csicut a.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3544">
+            ¶ Item ex
+            a<lb ed="#S" n="46" break="no"/>lio imaginetur: quod de a in prima parte
+            proporti<lb ed="#S" n="47" break="no"/>onali huius horae deus auferat secundum peda
+            <lb ed="#S" n="48"/>le. et ponat versus occidens: et in secunda
+            propor<lb ed="#S" n="49" break="no"/>tionali quartum pedale. et etiam illuc ponat. et
+            <lb ed="#S" n="50"/>sic vsque ad finem horae proportionaliter. et tunc
+            pe<lb ed="#S" n="51" break="no"/>dalia coniungat in ipso. patet quod de a est factum actu
+            <lb ed="#S" n="52"/>infinitum ad oriens et occidens. quia vtrobique sunt
+            <lb ed="#S" n="53"/>infinita pedalia non communicantia: sicut
+            transi<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tae sunt infinitae partes proportionales horae
+            con<lb ed="#S" n="55" break="no"/>sequenter se habentes. ergo ex a sine aliquomdo ab
+            <lb ed="#S" n="56"/>extra addito est factum ex vtraque parte infini tum
+            <lb ed="#S" n="57"/>et tantum erat c. ergo a fuit aequale c. et sic ad
+            infi<lb ed="#S" n="58" break="no"/>nitae magnitudinis positionem sequuntur
+            contra<lb ed="#S" n="59" break="no"/>dictoria. Qultae tales rationes possent fieri:
+            <lb ed="#S" n="60"/>de quibus supersedeo de praesenti.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3581">
+            ¶ Septima conclusio est.
+            <lb ed="#S" n="61"/>quod nec potest esse multitudo actu infinita
+            cathe<lb ed="#S" n="62" break="no"/>gorematice Patet. quia non plus multitudo quam
+            ma<lb ed="#S" n="63" break="no"/>gnitudo. sed dictum est quod nequit esse
+            magni<lb ed="#S" n="64" break="no"/>tudo. ergo nec multitudo.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3592">
+            ¶ Correlarium. deus
+            <lb ed="#S" n="65"/>nullo modo potest producere actu infinitum. quia nec in
+            vir<lb ed="#S" n="66" break="no"/>tute motiua: per conclusiom quartam. nec in specie per quintam.
+            <lb ed="#S" n="67"/>nec in magnitudine per sextam. nec etiam in
+            multitu<lb ed="#S" n="68" break="no"/>dine per. vii. et ergo nullo modo
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3603">
+            ¶ Secundum correlarium
+            <lb ed="#S" n="69"/>deus non cognoscit aliquod infinitum
+            cathegore<lb ed="#S" n="70" break="no"/>matice extra seipsum Patet. quia si cognosceret idaea
+            <lb ed="#S" n="71"/>eius in deo esset. et sic produci posset. quod estcontra prius
+            di<lb ed="#S" n="72" break="no"/>cta.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3614">
+            ¶ Pro solutionibus rationum ponantur aliae
+            propositio<lb ed="#S" n="73" break="no"/>nes. quarum prima est octaua haec. Nullae sunt omnes
+            <lb ed="#S" n="74"/>partes proportionales continui consequenter se habentes.
+            <lb ed="#S" n="75"/>Probatur sic. quia duae medietates non sunt omnes
+            <lb ed="#S" n="76"/>ergo nullae sunt omnes. Consequentia tenet. quia si aliquae
+            <lb ed="#S" n="77"/>essent omnes: maxime essent duae medietates
+            <lb ed="#S" n="78"/>Antecedens probatur. quia si duae medietates
+            <lb ed="#S" n="79"/>datae essent omnes distributiue: tunc ipsae duae
+            <lb ed="#S" n="80"/>octauae eiusdem continui. quod falsum est. Et
+            consequen<lb ed="#S" n="81" break="no"/>tia tenet. quia sequitur. sunt omnes partes huius
+            conti<lb ed="#S" n="82" break="no"/>nui. ergo sunt istae duae partes. demonstratis duabus
+            <lb ed="#S" n="83"/>octauis stante constantia subiecti: sicut patet per
+            lo<lb ed="#S" n="84" break="no"/>cum a toto in quantitate.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3643">
+            ¶ Sed quod non sint omnes
+            <lb ed="#S" n="85"/>collectiue: probatur. quia quando de aliqua
+            multitudi<lb ed="#S" n="86" break="no"/>ne dicitur quod est omnia simul accepta respectu
+            ali<lb ed="#S" n="87" break="no"/>cuius termini: tunc requiritur quod ille terminus pro
+            <lb ed="#S" n="88"/>nullo suppsinat in propositione de praesenti: quin illud
+            <lb ed="#S" n="89"/>sit aliqua vnitas illius multitudinis. vt si. xii.
+            <lb ed="#S" n="90"/>sunt omnes apostoli dei: requiritur quod nullus sit apostolus
+            <lb ed="#S" n="91"/>dei: quin sit aliqua vnitas illorum duodecim. et
+            <lb ed="#S" n="92"/>ergo si duae medietates essent omnes partes
+            pro<lb ed="#S" n="93" break="no"/>portionales continui consequenter se habentes:
+            requi<lb ed="#S" n="94" break="no"/>reretur quod nulla esset pars continui proportionalis
+            consequen<lb ed="#S" n="95" break="no"/>ter se habens: quin esset vna illarum medietatum. et hoc est
+            <lb ed="#S" n="96"/>falsum. quia sic nulla quarta continui esset pars
+            conti<lb ed="#S" n="97" break="no"/>nui consequenter se habens: eo quod nulla quarta continui est
+            <lb ed="#S" n="98"/>aliqua medietatum eiusdem continui.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3676">
+            ¶
+            Correla<lb ed="#S" n="99" break="no"/>rie sequitur. quod impossibile est aliquas esse omnes
+            <lb ed="#S" n="100"/>partes continui Patet. haec est impossibilis. aliquae
+            <lb ed="#S" n="101"/>sunt omnes partes continumi.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3686">
+            ¶ Secundum correlarium.
+            <lb ed="#S" n="102"/>Nullae partes possunt esseomnes partes continui. Patet
+            <lb ed="#S" n="103"/>ex probatione conclusionis. quia quocumque modo
+            ca<lb ed="#S" n="104" break="no"/>piatur omnes iemper propositio implicat
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3695">
+            ¶ Tercium
+            cor<lb ed="#S" n="105" break="no"/>relarium implicat contradictionem. quod aliqua esseni
+            <lb ed="#S" n="106"/>omnes partes confinui. patet ex probatione conclusionis. q
+            <pb ed="#S" n="182-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>tollectiue nullae possunt esse omnes: nisi pars esset aequa
+            <lb ed="#S" n="2"/>lis suo toti: puta nisi quarta dati continui esset
+            <lb ed="#S" n="3"/>eius medietas. quia si duae medietates essent
+            <lb ed="#S" n="4"/>omnes (vt dictum est tunc oporteret quod quaelibet pars
+            <lb ed="#S" n="5"/>esset vna illarum medietatum. et sic quarta
+            es<lb ed="#S" n="6" break="no"/>set medietas respectu eiusdem. et non est
+            me<lb ed="#S" n="7" break="no"/>dietas respectu eiusdem: ecce contradictoria
+            <lb ed="#S" n="8"/>Eodem modo sequuntur contradictoria: si aliquae
+            <lb ed="#S" n="9"/>essent omnes distributiue.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3726">
+            ¶ Quartum
+            correla<lb ed="#S" n="10" break="no"/>rium. deus non potest facere quod aliquae sint omnes partes
+            <lb ed="#S" n="11"/>pportionales continui consequenter ine habentes. Patet
+            <lb ed="#S" n="12"/>per praecedens. quia contradictoria sequuntur ad hanc.
+            <lb ed="#S" n="13"/>duae medietates continui sunt omnes partes
+            con<lb ed="#S" n="14" break="no"/>tinus: quocumque modo tenetur omnes.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3739">
+            ¶
+            Uoco<lb ed="#S" n="15" break="no"/>partes proportionales consequenter se habentes
+            <lb ed="#S" n="16"/>protes sic se habentes: quod qualis est proportio primae
+            <lb ed="#S" n="17"/>ad secundam: talis est secundae ad terciam. et ita
+            dein<lb ed="#S" n="18" break="no"/>ceps. vt sicut se habet medietas prima ad terciam
+            quar<lb ed="#S" n="19" break="no"/>tam continui dati: ita se habet tercia quarta ad
+            septi<lb ed="#S" n="20" break="no"/>mam octauam. quia vtrobique est proportio dupla. et
+            <lb ed="#S" n="21"/>ita deinceps.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3757">
+            ¶ Nona conclusio. quamuis deus omnes per
+            <lb ed="#S" n="22"/>tes continui nouerit: capiendo omnes
+            distributi<lb ed="#S" n="23" break="no"/>ue: tamen contradictionem implicat. quod omnes nouerit.
+            sumen<lb ed="#S" n="24" break="no"/>do omnes collectiue.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3766">
+            ¶ Prima pars patet inductiue
+            </p>
+          <p xml:id="mdiqss-a3rc23-d1e3769">
+            <lb ed="#S" n="25"/>¶ Secunda pars probatur. quia contradictionem iriplicat: quod
+            <lb ed="#S" n="26"/>aliquae sint aut possint esse omnes. ergo etc.
+            Consequaeu<lb ed="#S" n="27" break="no"/>tia nota est. quia deus non nouit. quod implicat
+            contra<lb ed="#S" n="28" break="no"/>dictionem per tercium correlarium. quia si aliquae essent
+            <lb ed="#S" n="29"/>omnes partes proportionales continui: vt decem vel
+            <lb ed="#S" n="30"/>duodecim: oporteret quod nulla esset pars continui
+            <lb ed="#S" n="31"/>quin esset aliqua earum vt dictum est. Modo
+            <lb ed="#S" n="32"/>illud implicat. Si enim decem partes essent decem
+            <lb ed="#S" n="33"/>decimae. et quaelibet pars continui esset vna ea
+            <lb ed="#S" n="34"/>rum: tunc medietas esset vna decima respectu
+            <lb ed="#S" n="35"/>eiusdem. et vicesima esset vna decima respectu
+            <lb ed="#S" n="36"/>eiusdem. Et certum est quod non est decima
+            re<lb ed="#S" n="37" break="no"/>spectu eiusdem. esset ergo decima. et non esset
+            de<lb ed="#S" n="38" break="no"/>eima.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3802">
+            ¶ Decima conclusio. quamuis omnes
+            par<lb ed="#S" n="39" break="no"/>tes continui dati deus possit separare: et seper
+            a<lb ed="#S" n="40" break="no"/>tim conseruare. sumendo omnes distributiue
+            <lb ed="#S" n="41"/>tamen omnes partes continui non potest ab inuicem
+            <lb ed="#S" n="42"/>separare: sumendo omnes collectiue. Patet sicut
+            <lb ed="#S" n="43"/>praecedens prima pars inductiue.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3815">
+            ¶ Secunda patet
+            <lb ed="#S" n="44"/>quia nullae sunt vel possunt esse omnes. Mododo sequitur.
+            <lb ed="#S" n="45"/>nullae possunt esse omnes. ergo non potest omnes separare
+            <lb ed="#S" n="46"/>etc.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3824">
+            ¶ Undecima conclusio. nulla possunt esse omnia
+            <lb ed="#S" n="47"/>producibilia a deo. patet inductiue. sumendo
+            li<lb ed="#S" n="48" break="no"/>omnia distributiue. et patet collectiue. quia tunc
+            il<lb ed="#S" n="49" break="no"/>lis productis non posset deus plura producere
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3833">
+            <lb ed="#S" n="50"/>¶ Correlarie sequitur. quod quamuis deus omnia produci
+            <lb ed="#S" n="51"/>bilia per eum distributiue tenendo omnia cognoscat
+            <lb ed="#S" n="52"/>tamen non cognoscit omnia. immo impossibile est quod
+            cog<lb ed="#S" n="53" break="no"/>noscat omnia per eum producibilia: sumendo omnia
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>eollectiue. patet. quia quae nec sunt nec pssunt esse non
+            cog<lb ed="#S" n="55" break="no"/>noscit. modo omnia producibilia per deum: collectiue
+            <lb ed="#S" n="56"/>tenendo omnia: nec sunt nec possunt esse. vt dicit
+            <lb ed="#S" n="57"/>conclusio praecedens.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3855">
+            ¶ Secundum correlarium. Non
+            <lb ed="#S" n="58"/>debet ex eo deus concedi posse producere. quia
+            <lb ed="#S" n="59"/>nouit omnia continua per eum producibilia. et quia
+            <lb ed="#S" n="60"/>potest ea continuare. quia vel intesligitur hoc
+            sumen<lb ed="#S" n="61" break="no"/>do omnia distributiue. et tunc non sequitur
+            proposi<lb ed="#S" n="62" break="no"/>tum. nam omnia continua quae potest
+            produce<lb ed="#S" n="63" break="no"/>re distributiue sumpta simul adunata sunt
+            <lb ed="#S" n="64"/>finitum vel finita: vt patet inductiue. quia ista
+            <lb ed="#S" n="65"/>duo et ista centum: et ita in omnibus.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3876">
+            ¶ Uel
+            po<lb ed="#S" n="66" break="no"/>tius intelligitur hoc sumendo omnia collectiue
+            <lb ed="#S" n="67"/>et tunc per conclusionem non nouit deus omnia. ergo
+            <lb ed="#S" n="68"/>ex eius noticia omnium non sequitur: eum posse
+            infi<lb ed="#S" n="69" break="no"/>nitum.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3887">
+            ¶ Duodecima conclusio. quamuis deus omnia
+            <lb ed="#S" n="70"/>quae potest successiue producere: saltem in rebus
+            perma<lb ed="#S" n="71" break="no"/>nentibus: potest simul producere distributiue
+            <lb ed="#S" n="72"/>loquendo. tamen hoc non potest collectiue sumendo
+            <lb ed="#S" n="73"/>li omnia. patet sicut praecedens: prima pars inductiue et
+            se<lb ed="#S" n="74" break="no"/>cunda pas. quia nulla possunt esse omnia quae potest
+            successi<lb ed="#S" n="75" break="no"/>ue producere. Item si illa omnia possit producere
+            <lb ed="#S" n="76"/>tunc illis positis nihil po ssed amplius producere.
+            <lb ed="#S" n="77"/>et esset exhausta potentia diuina. quia omnia quae
+            <lb ed="#S" n="78"/>potuit successiue producere: iam essent
+            produ<lb ed="#S" n="79" break="no"/>cta siml.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3911">
+            ¶ Correlarium. non debet concedi quod deus
+            pos<lb ed="#S" n="80" break="no"/>sit facere infinitum in multitndine
+            cathegore<lb ed="#S" n="81" break="no"/>matice: propter hoc. quia omnia quae potest successiue
+            pro<lb ed="#S" n="82" break="no"/>ducere: potest producere simul. patet. quia tenendo
+            <lb ed="#S" n="83"/>li omnia disiributiue: omnia quae potest successiue
+            pro<lb ed="#S" n="84" break="no"/>ducere sunt finita. patet inductiue Et tenendo
+            <lb ed="#S" n="85"/>li omnia collectiue: non potest omnia simul
+            produce<lb ed="#S" n="86" break="no"/>re quae potest successiue producere: vt dixit
+            con<lb ed="#S" n="87" break="no"/>clusio.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3931">
+            ¶ Tredecima conclusio. contradictionem
+            im<lb ed="#S" n="88" break="no"/>plicat quod sit aliqua vltima pars continui.
+            consequen<lb ed="#S" n="89" break="no"/>ter se habens. Probatur sic. quia vel esset
+            diuisibi<lb ed="#S" n="90" break="no"/>lis vel indiuisibilis. Non potest dici quod sit
+            indi<lb ed="#S" n="91" break="no"/>uisibilis. quia nulla pars continui est
+            indiuisi<lb ed="#S" n="92" break="no"/>bilis: cum continuum non possit componi ex in
+            <lb ed="#S" n="93"/>diuisibilibus: vt demonstratur. vi. perhysicorum
+            <lb ed="#S" n="94"/>Si diuisibilis: tunc non est vltima. nam
+            vl<lb ed="#S" n="95" break="no"/>tra eam est sua medietas posterior: et sua ter
+            <lb ed="#S" n="96"/>cia posterior. et sic semper: vt si diuideres lignum in
+            <lb ed="#S" n="97"/>medietates. et secundam medietatem in
+            medie<lb ed="#S" n="98" break="no"/>tates suas. et ita deinceps: nulla esset vltima
+            <lb ed="#S" n="99"/>in proportione se habens ad praecedentem. quia
+            <lb ed="#S" n="100"/>non vltima quarta. quia vltra eam est
+            vltima<lb ed="#S" n="101" break="no"/>octaua: sic in infinitum: ergo si das vltimam
+            <lb ed="#S" n="102"/>ipsa non erit vltima: erit. ergo vltima et non
+            <lb ed="#S" n="103"/>erit vltima: quae sunt contradictoria.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3968">
+            ¶
+            Cor<lb ed="#S" n="104" break="no"/>relarium. Si lignum a esset extensum et
+            termina<lb ed="#S" n="105" break="no"/>tum ad columnam b exclusiue: et inciprent partes
+            <lb ed="#S" n="106"/>proportionales: sic quod semper minores essene
+            <pb ed="#S" n="182-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>versus b. tunc nulla pars proportionalis consequenter se
+            <lb ed="#S" n="2"/>habens tangit b. Patet. quia vltra esset vltima. quia
+            <lb ed="#S" n="3"/>vltra eam nulla esset: et hoc implicat: vt dictum
+            <lb ed="#S" n="4"/>est in conclusione.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e3990">
+            ¶ Decinaquarta conclusio.
+            Con<lb ed="#S" n="5" break="no"/>tradictionem implicat: quod deus in qualibet
+            par<lb ed="#S" n="6" break="no"/>te huius horae consequenter se habente producat
+            lapidem<lb ed="#S" n="7" break="no"/>pedalem: et eum productum conseruaret? Probatur
+            <lb ed="#S" n="8"/>sic. quia ad hoc sequitur adiuncto vno alio
+            possi<lb ed="#S" n="9" break="no"/>bili illi impertinenti. posse dare vltimam partem
+            <lb ed="#S" n="10"/>proportionalem ipsius horae ergo. Consequentia tenet
+            <lb ed="#S" n="11"/>per. xiii. conclusionem. Probatur antecedens. quia si sit
+            <lb ed="#S" n="12"/>possibile quod deus sic faciat. ponatur in esse quod sic
+            fa<lb ed="#S" n="13" break="no"/>ciat. et ponatur simul cum illo: quod lapidem quem
+            <lb ed="#S" n="14"/>creat ponat in situ d: a quo non remoueat
+            pri<lb ed="#S" n="15" break="no"/>mum: nisi ponat ibi secundum: tunc hoc est possibile
+            <lb ed="#S" n="16"/>et impertinens casui priori. quia lapidem quem creat
+            <lb ed="#S" n="17"/>potest ponere vbi vult. et creatum conseruare in
+            <lb ed="#S" n="18"/>eodem situ quandiu vult: tunc ex hoc posito
+            pro<lb ed="#S" n="19" break="no"/>batur consequentia. quia transacta hora
+            quae<lb ed="#S" n="20" break="no"/>ro: vtrum aliquis lapis est in situ d. vel nullus?
+            <lb ed="#S" n="21"/>Si dicis quod nullus: contra casum. quia casus
+            <lb ed="#S" n="22"/>ponit quod non dbet remoueri praecedens: nisi ponatur
+            <lb ed="#S" n="23"/>sequens. Si dicis quod est aliquis in d. quaero vtrum
+            <lb ed="#S" n="24"/>productus sit in vltima parte proportionali?
+            <lb ed="#S" n="25"/>et tunc habetur propositum. vel post horam. et hoc
+            <lb ed="#S" n="26"/>non. quia positum est quod deus praecise sic creat per
+            <lb ed="#S" n="27"/>singulas partes proportionales horae. et
+            er<lb ed="#S" n="28" break="no"/>go lapis nequit esse creatus post horam. vel
+            <lb ed="#S" n="29"/>est creatus in spsa hora: sic tamen quod pars
+            proporti<lb ed="#S" n="30" break="no"/>onalis in qua creabatur non erat vltima. et si sic.
+            <lb ed="#S" n="31"/>tunc infinitae partes proportionales
+            seque<lb ed="#S" n="32" break="no"/>bantur partem in qua lapis datus creabatur.
+            er<lb ed="#S" n="33" break="no"/>go etiam lapis productus erat post istum.
+            er<lb ed="#S" n="34" break="no"/>go iste non debebat esse in situ d: per casum
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e4059">
+            ¶ Et
+            <lb ed="#S" n="35"/>confirmatur. quia certum est quod deus per casum
+            nul<lb ed="#S" n="36" break="no"/>los duos lapides pedales produxit simul:
+            si<lb ed="#S" n="37" break="no"/>cut nullae duae partes proportionales horae erant
+            si<lb ed="#S" n="38" break="no"/>mul. et ergo transacta hora: oportet quod inter
+            la<lb ed="#S" n="39" break="no"/>pides sit vnus vltimo productus. et ille non potest
+            <lb ed="#S" n="40"/>esse productus nisi in vltima parte proportionali
+            <lb ed="#S" n="41"/>quia non ante eam: nec post horam. vt prius est argutum
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e4077">
+            <lb ed="#S" n="42"/>¶ Correlarie sequitur quod non debet concedi posse esse
+            <lb ed="#S" n="43"/>corpus infinitum cathegorematice. quia
+            impos<lb ed="#S" n="44" break="no"/>sibile est quod deus in qualibet parte proportionali
+            <lb ed="#S" n="45"/>vnius horae generaret lapidem pedalem. et
+            produ<lb ed="#S" n="46" break="no"/>ctum conseruaret: vt dictum est in conclusione. patet per
+            con<lb ed="#S" n="47" break="no"/>clusionem.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e4093">
+            ¶ Decimaquinta conclusio. mobile quod
+            <lb ed="#S" n="48"/>transiret lignum a versus b: secundum partes
+            proportiona<lb ed="#S" n="49" break="no"/>les consequenter se habentes praecise transeundo: si in
+            <lb ed="#S" n="50"/>perpetuum moueretur: nunquam veniret ad b. probatur
+            <lb ed="#S" n="51"/>quia non posset venire ad be. nisi transiret omnes
+            <lb ed="#S" n="52"/>partes proportionales consequenter se habentes. et
+            il<lb ed="#S" n="53" break="no"/>las numquam posset omnes pertransisse: sic transeundo. hrga
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>numquam posset venire ad b. Patet maior. quia antebr
+            <lb ed="#S" n="55"/>sunt omnes. patet minor. quia non posset partram sisse
+            om<lb ed="#S" n="56" break="no"/>nes: cum nullae duae earum sint simul nisi
+            transi<lb ed="#S" n="57" break="no"/>uisset vltimam. modo implicat quod aliqua sit
+            vlti<lb ed="#S" n="58" break="no"/>ma. vt dicit conclusio. xiii.
+          </p>
+          <p xml:id="mdiqss-a3rc23-d1e4122">
+            <lb ed="#S" n="59"/>¶ Marsilius nstr itidem effiagitat expurgationem.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

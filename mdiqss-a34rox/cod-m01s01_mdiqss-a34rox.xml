@@ -1,0 +1,996 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 18</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 18</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="77-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a34rox"><!-- l1q18 -->
+        <head xml:id="mdiqss-a34rox-Hd1e101">Quaestio 18</head>
+        <head xml:id="mdiqss-a34rox-Hd1e103" type="question-title">Utrum persona divina possit mitti ab ea persona a qua non procedit</head>
+        <p xml:id="mdiqss-a34rox-d1e106">
+          <lb ed="#S" n="12"/>DEcimooctauo
+          <lb ed="#S" n="13"/>quaeritur circa dist. xv. vtrum persona
+          <lb ed="#S" n="14"/>diuina possit mitti ab ea
+          perso<lb ed="#S" n="15" break="no"/>na a qua non procedit? Quae quaestio vnum
+          suppo<lb ed="#S" n="16" break="no"/>nit: et aliud quaerit. Supponit enim missionem in
+          <lb ed="#S" n="17"/>diuinis esse posse. Secundo quaerit. an persona
+          <lb ed="#S" n="18"/>mitti possit a persona a quae non procedit.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e124">
+          ¶
+          Con<lb ed="#S" n="19" break="no"/>tra suppositum arguitur Nulli personae diuinae
+          co<lb ed="#S" n="20" break="no"/>uenit mitti. ergo suppositum falsum Probatur
+          ante<lb ed="#S" n="21" break="no"/>cedens. quia angelis assistentibus non conuenit
+          mitti<lb ed="#S" n="22" break="no"/>secundum sanctum Dionysium in de angelica hierarchia.
+          <lb ed="#S" n="23"/>ergo neque personis diuinis. Patet consequentia. quia multo
+          per<lb ed="#S" n="24" break="no"/>fectiores sunt personae angelis.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e140">
+          ¶ Secundo. Quia
+          <lb ed="#S" n="25"/>missio importat inferioritatem missi ad mittem
+          <lb ed="#S" n="26"/>tem. igitur. Consequentia nota. quia in diuinis omnes
+          perso<lb ed="#S" n="27" break="no"/>nae sunt aequales. Antecedens patet. quia dicit Dan.
+          <lb ed="#S" n="28"/>quod christus sit obediens patri: non nisi secundum quod
+          <lb ed="#S" n="29"/>homo. ergo vt persona diuina non obedit: quare
+          <lb ed="#S" n="30"/>neque vt sic mittitur.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e157">
+          ¶ Tercio. Quod vbique
+          <lb ed="#S" n="31"/>est nusquam potest mitti. Sed quaelibet persona
+          <lb ed="#S" n="32"/>diuina vbique est. igitur etc. Patet maior. quia
+          <lb ed="#S" n="33"/>missio vtique importat aduentum mittentis ad
+          <lb ed="#S" n="34"/>aliquid: vbi prius non fuit. Minor suppo.
+          <lb ed="#S" n="35"/>nitur hic.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e170">
+          ¶ Confirmatur. Quia dicit hiero. super
+          il<lb ed="#S" n="36" break="no"/>lud Ezech. xv. Conuertens constituam eos. quod
+          con<lb ed="#S" n="37" break="no"/>iunctum est et in vno corde copulatum mitti non
+          <lb ed="#S" n="38"/>potest. Modo quaelibet persona necessario coniuncta est
+          <lb ed="#S" n="39"/>alteri in seperabili vnione. Ioh. xiiii. Non
+          cre<lb ed="#S" n="40" break="no"/>dis quia ego in patre. igitur.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e183">
+          ¶ Quarto. Alicui
+          per<lb ed="#S" n="41" break="no"/>sonae diuinae non conuenit mitti. ergo nulli.
+          Con<lb ed="#S" n="42" break="no"/>sequentia tenet. Quia omnes sunt aequales et
+          <lb ed="#S" n="43"/>aeque potentes. quare ergo plus diceretur
+          mitti<lb ed="#S" n="44" break="no"/>vna quam alia. Antecedens patet per beatum Aug. ii. de
+          <lb ed="#S" n="45"/>tri. ca. v. dicentem. quod si par assumpsit creaturam
+          <lb ed="#S" n="46"/>visibilem: adhuc non deberet dici missus a
+          fi<lb ed="#S" n="47" break="no"/>lio vel a spiritusancto nisi absurdissime. Et hoc
+          eti<lb ed="#S" n="48" break="no"/>am dicit magister in litera dist. praesenti ca. x.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e203">
+          ¶
+          Quin<lb ed="#S" n="49" break="no"/>to. vel necessario cum vna persona diceretur
+          <lb ed="#S" n="50"/>mitti: venirent omnes. Et si sic: non plus
+          vna<lb ed="#S" n="51" break="no"/>mitteretur quam alia. vel veniret vna absque alia.
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="52"/>quod non videretur possibile. Cuicumque enim ad
+          <lb ed="#S" n="53"/>ueniret persona eidem adueniret etiam essentia
+          di<lb ed="#S" n="54" break="no"/>uina: quae est omnes persone.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e221">
+          ¶ Secundo loco
+          ar<lb ed="#S" n="55" break="no"/>guitur contra quaesitum. Quia filius nequit mitti a
+          <lb ed="#S" n="56"/>spiritu sarato. ergo etc. Consequentia tenet. quia de hoc
+          ma<lb ed="#S" n="57" break="no"/>gis videtur: si persona possit mitti a persona a quae
+          <lb ed="#S" n="58"/>non procedit. Antecedes probatur. quia filius nequit
+          mit<lb ed="#S" n="59" break="no"/>tere patrem: vt dicit magister in listera. ca. x. praesentis di.
+          <lb ed="#S" n="60"/>ergo nec spiritus sanctus filium. Patet consequentia. quia
+          <lb ed="#S" n="61"/>sicut filius est a patre: nec auctoritatem habet
+          su<lb ed="#S" n="62" break="no"/>per patrem. ita spiritus sanctus est a filio: nec
+          auctori<lb ed="#S" n="63" break="no"/>tatem habet super filium.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e243">
+          ¶ Secundo probatur idem. quia
+          <lb ed="#S" n="64"/>mitti a spiritu sancto est exire ab ipso. Sed
+          fili<lb ed="#S" n="65" break="no"/>us non exit a spiritusancto. ergo non mittitur ab eo.
+          consequen<lb ed="#S" n="66" break="no"/>tia nota est. et minor similiter. Maior est Augut.
+          dicen<lb ed="#S" n="67" break="no"/>tis. filium mitti a patre est filium exire de patre: et
+          ve<lb ed="#S" n="68" break="no"/>nire in mundum. Secundo arguitur sic. Persona non
+          <lb ed="#S" n="69"/>potest seipsam mittere. ergo nequit mitti nisi
+          <lb ed="#S" n="70"/>ab ea a qua est. Consequentia tenet. quia si ab
+          <lb ed="#S" n="71"/>alia: maxime a seipsa. Antecedens probatur. quia
+          super<lb ed="#S" n="72" break="no"/>se non habet auctoritatem. modo mittens dbet habere
+          auctorita<lb ed="#S" n="73" break="no"/>tem super missum: vt dicit magister in litera: ostendens
+          <lb ed="#S" n="74"/>causam quare pater non dicatur missus. ca. x.
+          <lb ed="#S" n="75"/>di. praesentis.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e273">
+          ¶ Secundo. Quia ca. vi. di. xiiii.
+          di<lb ed="#S" n="76" break="no"/>cit magister. quod homines nequeunt dare
+          spiritum<lb ed="#S" n="77" break="no"/>sanctum. eo quod ab eis non procedit. ergo etiam persona
+          <lb ed="#S" n="78"/>nequit dare seipsam. eo quod a seipsa non
+          proce<lb ed="#S" n="79" break="no"/>dit. Simili ergo ratione nec mittere.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e284">
+          ¶ Et tercio
+          <lb ed="#S" n="80"/>quia missio ponit exitum a mittente. nulla autem
+          <lb ed="#S" n="81"/>persona potest exire a seipsa.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e291">
+          ¶ Quarto Quia
+          <lb ed="#S" n="82"/>dicere hoc esse a se: est ponere distinctionem
+          <lb ed="#S" n="83"/>illius ad se. vel habere principium ad seipsum
+          <lb ed="#S" n="84"/>ergo eodem modo hoc mitti a se: est habere
+          prin<lb ed="#S" n="85" break="no"/>cipium a se. hoc autem personae respectu sui
+          conueni<lb ed="#S" n="86" break="no"/>re non potest. ergo etc.
+        </p>
+        <p xml:id="mdiqss-a34rox-d1e304">
+          ¶ Oppositum vtriusque
+          di<lb ed="#S" n="87" break="no"/>cit magister in praesenti dist.
+          <lb ed="#S" n="88"/>In hac questione
+          <lb ed="#S" n="89"/>erunt quattuor articuli. Primus erit de
+          sup<lb ed="#S" n="90" break="no"/>posito: an videlicet missio sit in diuinis. et quid
+          <lb ed="#S" n="91"/>sit missio. et quot dicatur modis. Secundus
+          ar<lb ed="#S" n="92" break="no"/>ticulus quorum sit mittere. Tercius quorum vel
+          cu<lb ed="#S" n="93" break="no"/>ius est mitti. Et quartus de dubiis huic
+          ma<lb ed="#S" n="94" break="no"/>teriae pertinentibus
+        </p>
+        <div xml:id="mdiqss-a34rox-Dd1e324">
+          <head xml:id="mdiqss-a34rox-Hd1e326">Articulus 1</head>
+          <head xml:id="mdiqss-a34rox-Hd1e328" type="question-title">Utrum missio sit in divinis et quid sit missio et quot dicatur modis</head>
+          <p xml:id="mdiqss-a34rox-d1e331">
+            ¶ Quantum ad primum est haec
+            conclu<lb ed="#S" n="95" break="no"/>sio responsalis. Sacro testante canone missio
+            con<lb ed="#S" n="96" break="no"/>cedenda est in diuinis. Patet. quia ore veritatis
+            <lb ed="#S" n="97"/>dicitur Ioh. xiiii. Spiritus sanctus quem mittet
+            pa<lb ed="#S" n="98" break="no"/>ter in nomine meo etc. Et Ioh. xv. dicit salua
+            <lb ed="#S" n="99"/>tor. Nesciunt eum qui misit me. Et ibidem. Cum
+            <lb ed="#S" n="100"/>venerit paraclvytus quem ego mittam vobis a
+            pa<lb ed="#S" n="101" break="no"/>tre: et in pluribus aliis locis
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e349">
+            ¶ Et potest ad
+            <lb ed="#S" n="102"/>hoc adduci ratio congruentiae. Quia vbicums
+            <pb ed="#S" n="78-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>sunt plures personae: quarum vna habet virtutem et
+            au<lb ed="#S" n="2" break="no"/>ctoritatem ab alia: ibi vera potest dici missio.
+            <lb ed="#S" n="3"/>sed in diuinis sunt plures personae: quarum vna habet
+            <lb ed="#S" n="4"/>virtutem et auctoritatem ab alia. ergo ibi est vera
+            <lb ed="#S" n="5"/>missio. Patet maior. quia quae auctoritatem dat
+            al<lb ed="#S" n="6" break="no"/>teri: potest eam vere mitterc. vt cum radius
+            sola<lb ed="#S" n="7" break="no"/>ris virtutem habeat a sole: potest dici a sole
+            mis<lb ed="#S" n="8" break="no"/>sus. Sic legatus a papa quia auctoriatiem habet ab
+            ip<lb ed="#S" n="9" break="no"/>so etc. Et patet mior. Nam in diuinis sunt tres
+            perso<lb ed="#S" n="10" break="no"/>nae. supra di. v. et filius et similiter spiritus sanctus. sicut a
+            <lb ed="#S" n="11"/>patre habent essentiam: ita et ab eo habent
+            vir<lb ed="#S" n="12" break="no"/>tutem et auctoritatem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e384">
+            ¶ Diceres. Quomodo
+            po<lb ed="#S" n="13" break="no"/>test persona diuina alicubi mitti: cum vbique
+            prae<lb ed="#S" n="14" break="no"/>sens sit? Respon. quod non mittatur per loci mutatio
+            <lb ed="#S" n="15"/>nem. sed per noui effectus operationem nouo
+            quo<lb ed="#S" n="16" break="no"/>dam modo essendi quam fuerit antea. quare etc.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e396">
+            <lb ed="#S" n="17"/>¶ Consequentr dicetur: quid sit huiusmodi missio?ur
+            Pro<lb ed="#S" n="18" break="no"/>quo sciendum. quod triplicia videntur esse nomina in
+            diui<lb ed="#S" n="19" break="no"/>nis. quaedam pure essentialia. vt deus. deitas. esset
+            <lb ed="#S" n="20"/>tia et similia. Secunda sunt pure notionalia. vt
+            <lb ed="#S" n="21"/>pater. filius. Tercia sunt: quae quamuis secundum se sint
+            essen<lb ed="#S" n="22" break="no"/>tialia: connotant tamen respectum personae ad personam
+            <lb ed="#S" n="23"/>ratione cuius qui ad connotationem aliqui modo notiona
+            <lb ed="#S" n="24"/>lia dici possent. Sicut potentia generandi de quae
+            <lb ed="#S" n="25"/>dictm est superius di. vii. de quorum numero videtur esse
+            <lb ed="#S" n="26"/>hic terminus missio: qui connotat rationem personae
+            <lb ed="#S" n="27"/>missae ad suum principium productiuum.
+            maximen<lb ed="#S" n="28" break="no"/>si miisio sit principalis et auctoritatiua.
+            TLa<lb ed="#S" n="29" break="no"/>lis autem respectus notionem importat.
+            Secun<lb ed="#S" n="30" break="no"/>do connotat respectum causae ad effectum
+            tempo<lb ed="#S" n="31" break="no"/>ralem. qui est respectus essentialis: quia est
+            com<lb ed="#S" n="32" break="no"/>munis tribus personis.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e433">
+            ¶ Sed quia nomen
+            mis<lb ed="#S" n="33" break="no"/>sionis ab effectu temporali potius est impositum
+            <lb ed="#S" n="34"/>quam ab emanatione aeterna personae a persona. Et
+            <lb ed="#S" n="35"/>actus temporales vel estxteriores sint communes
+            tri<lb ed="#S" n="36" break="no"/>bus. ideoque nomen missionis in diuinis
+            po<lb ed="#S" n="37" break="no"/>tius dicitur essentiale quam notionale
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e446">
+            ¶ Iuxta quod
+            <lb ed="#S" n="38"/>missio potest sic describi. est datio seu
+            manife<lb ed="#S" n="39" break="no"/>statio personae quae est ab alia: per aliquod ei
+            appro<lb ed="#S" n="40" break="no"/>priatum actum vel habitu: facta alicui quo
+            osten<lb ed="#S" n="41" break="no"/>ditur ab eo haberi talis persona.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e457">
+            ¶ In quae
+            descripti<lb ed="#S" n="42" break="no"/>one patet prima condicio cum dicitur. quod sit
+            manifesta<lb ed="#S" n="43" break="no"/>tio personae quae est ab alia. Secundo etiam tangitur secunda
+            <lb ed="#S" n="44"/>condicio: ctum dicitur. per aliquod ei appropriatum et
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e466">
+            ¶ Ex
+            <lb ed="#S" n="45"/>quo correlarie sequitur. quod missio haec potius dicatur
+            <lb ed="#S" n="46"/>ab effectu temporali qui fit in creatura: quam ab ema
+            <lb ed="#S" n="47"/>natione personae in persona. patet. quia non dicitur persona
+            <lb ed="#S" n="48"/>mitti: nisi aliquem nouum effectum faciat. vel vt
+            <lb ed="#S" n="49"/>faciens habeatur in creatura. vt etiam vult beatus
+            <lb ed="#S" n="50"/>Tho. di. praesente. q. i. arti. i. qui etiam ponit illud
+            <lb ed="#S" n="51"/>correlarium e. q. ar. ii. ergo correlarium verum.
+            Conse<lb ed="#S" n="52" break="no"/>quentia nota est. quia effectus quae fiunt in creatura: non
+            <lb ed="#S" n="53"/>dicunt notionem: sed essentiam communem. et antecedens
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>patet per diffinitionem. quia est datio seu
+            manife<lb ed="#S" n="55" break="no"/>statio personae quae est ab alia: per aliquod ei
+            appropri<lb ed="#S" n="56" break="no"/>atum actu vel habitu. id est per aliquem effectum ei
+            <lb ed="#S" n="57"/>aliqui modo appropriatum.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e499">
+            ¶ Secundum correlarium.
+            <lb ed="#S" n="58"/>Missio in diuinis est magis essentiale quam
+            no<lb ed="#S" n="59" break="no"/>tionale. Patet per praecedens. quia dicitur missio ab
+            <lb ed="#S" n="60"/>effectu qui fit in creatura. talis autem magis
+            re<lb ed="#S" n="61" break="no"/>spicit tres personas: et essentiam quam emanatoem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e511">
+            <lb ed="#S" n="62"/>¶ Tercium correlarium. Missio nihilominus quo
+            <lb ed="#S" n="63"/>ad formalem sui significationem includit notio
+            <lb ed="#S" n="64"/>nem. patet. quia includit processum ab alia persona. per
+            <lb ed="#S" n="65"/>diffinitionem: quia est datio vel manifestatio
+            per<lb ed="#S" n="66" break="no"/>sonae quae est ab alia. hoc autem includit
+            emana<lb ed="#S" n="67" break="no"/>tionem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e527">
+            ¶ Si dixeris quod. b. August. dicat. iiii. de
+            <lb ed="#S" n="68"/>tri. ca. ii. quod pater mittit filium. quia ille est genitor:
+            <lb ed="#S" n="69"/>et ille genitus. ergo videtur quod mitti sit principaliter
+            <lb ed="#S" n="70"/>notionale. R. quod missio quo ad suum
+            principa<lb ed="#S" n="71" break="no"/>se signatum est essentiale: vt dicit secundum
+            correla<lb ed="#S" n="72" break="no"/>rium. eo quod effectum importat factum in creatura. et
+            <lb ed="#S" n="73"/>illud est essentiae. sed tamen connotat notionem: vt
+            di<lb ed="#S" n="74" break="no"/>ctum est in tercio correlario. Et hoc vult Augu.
+            <lb ed="#S" n="75"/>dicens filium esse missum: eo quod ab alio est. patrem
+            <lb ed="#S" n="76"/>vero non: quia non ab alio est. Et ita dicatur ad
+            <lb ed="#S" n="77"/>singula consimilia. Hoc de primo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a34rox-Dd1e552">
+          <head xml:id="mdiqss-a34rox-Hd1e554">Articulus 2</head>
+          <head xml:id="mdiqss-a34rox-Hd1e556" type="question-title">Quorum sit mittere</head>
+          <p xml:id="mdiqss-a34rox-d1e559">
+            <lb ed="#S" n="78"/>Quo ad secundum
+            <lb ed="#S" n="79"/>articulum est haec conclusio prima. Actiue mittere
+            <lb ed="#S" n="80"/>conuenit omnibus tribus personis et earum cuilibet.
+            pro<lb ed="#S" n="81" break="no"/>batur sic Quicquid principaliter dicit effectum in
+            cre<lb ed="#S" n="82" break="no"/>atura: hoc conuenit omnibus tribus personis: et earum cui
+            <lb ed="#S" n="83"/>libet Sed mittere principaliter dicit effectum
+            in<lb ed="#S" n="84" break="no"/>creatura. igitur etc. patet maior. quia opera trinitatis
+            <lb ed="#S" n="85"/>ad extra sunt indiuisa. et patet minor per articulum
+            praece<lb ed="#S" n="86" break="no"/>dentem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e581">
+            ¶ Secundo sic. sola generatio et processio ster
+            <lb ed="#S" n="87"/>propria. missio autem actiua: cum dicat effectum in
+            cre<lb ed="#S" n="88" break="no"/>atura: non est aliquod eorum. igitur. Patet maior per
+            Da<lb ed="#S" n="89" break="no"/>ma. in diuinis omnia sunt idem praeter illas duas
+            produ<lb ed="#S" n="90" break="no"/>ctiones. Et minor patet. quia missio licet connotet
+            pro<lb ed="#S" n="91" break="no"/>cessionem ad intra: non tamen est illarum aliqua. sed
+            prin<lb ed="#S" n="92" break="no"/>cipaliter denotat effectum productum in creatura vt
+            <lb ed="#S" n="93"/>dictum es
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e599">
+            ¶ Secunda conclusio. Non potest vna persona
+            <lb ed="#S" n="94"/>mittere nisi omnes tres mittant. Patet. quia
+            effe<lb ed="#S" n="95" break="no"/>ctum creatum nequit vna facere sine altera.
+            <lb ed="#S" n="96"/>modo mittere dicit principaliter effectum
+            crea<lb ed="#S" n="97" break="no"/>tum. quare etc.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e611">
+            ¶ Correlarium. Qendocumque pater filium
+            <lb ed="#S" n="98"/>mittit: filius seipsum mittit. patet per praecedentem
+            conclu<lb ed="#S" n="99" break="no"/>sionem. quia vna personarum non sine altera mittit immo
+            <lb ed="#S" n="100"/>non nisi omnes mittant
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e620">
+            ¶ Secundum correlarium. filius potest
+            <lb ed="#S" n="101"/>mittere se. patet per praecedens. nam pater potest mitter. immo
+            <lb ed="#S" n="102"/>misit filium suum: ad Gali. iiii. Et si pater mittit:
+            <lb ed="#S" n="103"/>consequens est quod filius mittat: vt patet per praecedens.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e629">
+            <lb ed="#S" n="104"/>¶ Tercium correlarium. Qndocumque pater mittit
+            <pb ed="#S" n="78-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>filium: spiritus sanctus mittit eundem. Patet ex
+            pri<lb ed="#S" n="2" break="no"/>ma conclusione. similiter et ex secunda. missio enim est
+            com<lb ed="#S" n="3" break="no"/>munis tribus. et haec est opinio magistri di. praesenti.
+            <lb ed="#S" n="4"/>ca. iiii qui ad hoc allegat Aug. ii. de triniter.
+            <lb ed="#S" n="5"/>ca. v. vbi hoc probat verbis Esaiae. xl viii. ca.
+            <lb ed="#S" n="6"/>sui libri: dicentis in persona filii. Nunc
+            mi<lb ed="#S" n="7" break="no"/>sit dominus. scilicet pater: et spiritus eius. Et. ii. de trini. ca.
+            <lb ed="#S" n="8"/>v. dicit. mitti a patre filius absque spiritu sancto. non
+            <lb ed="#S" n="9"/>potuit. quia pater intelligitur ipsum misisse. nam ex
+            <lb ed="#S" n="10"/>faemina eum fecit. quod vtique sine spiritusancto fecisse
+            <lb ed="#S" n="11"/>non dicitur. Et ad hoc adducit magister
+            plu<lb ed="#S" n="12" break="no"/>res auctoritates: hoc manifeste sonantes.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e664">
+            <lb ed="#S" n="13"/>¶ Si dicatur In legatioe ordinata: missus
+            re<lb ed="#S" n="14" break="no"/>cipit auctoritatem a mittente. Sed quicquid
+            <lb ed="#S" n="15"/>legationis in deo est hoc ordinatum est. ergo in qui
+            <lb ed="#S" n="16"/>libet legatione: missus recipst auctoritatem a
+            <lb ed="#S" n="17"/>mittente. Maior nota est. Minor est
+            vene<lb ed="#S" n="18" break="no"/>rabilis Anselmi: et omnium sanctorum doctorum. Et
+            <lb ed="#S" n="19"/>tunc vlterius infertur. ergo cum persona filii non a
+            seip<lb ed="#S" n="20" break="no"/>sa recipiat auctoritatem. neque a spiritu sancto.
+            quen<lb ed="#S" n="21" break="no"/>admodum non a seipsa procedit: nec a spiritusancto.
+            <lb ed="#S" n="22"/>ideoque etiam non seipsam mittit. nec spiritus
+            san<lb ed="#S" n="23" break="no"/>ctus ipsam mittit.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e690">
+            ¶ Confirmatur. quod persona
+            fi<lb ed="#S" n="24" break="no"/>lii: non a seipsa habeat auctoritatem. quia
+            quic<lb ed="#S" n="25" break="no"/>quid habet: nascendo accaepit. ergo non a seipsa
+            <lb ed="#S" n="26"/>habet auctoritatem. Sed quod nec a spiritusancto.
+            pro<lb ed="#S" n="27" break="no"/>batur etiam. quia sicut persona producens et non
+            produ<lb ed="#S" n="28" break="no"/>cta: se habet ad recipere auctoritatem: ita persona
+            pro<lb ed="#S" n="29" break="no"/>ducta. et non producens: se habet ad dare
+            aucto<lb ed="#S" n="30" break="no"/>ritatem. Sed persona producens et non producta
+            prope<lb ed="#S" n="31" break="no"/>non esse ab alia: a nulla recipit auctoritatem.
+            <lb ed="#S" n="32"/>ergo etiam persona producta et non producens: vt est
+            <lb ed="#S" n="33"/>spiritus sanctus: nulli personae dat auctoritatem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e714">
+            <lb ed="#S" n="34"/>¶ Item beatus Aug. iiii. de tri. ca. xx. dicit. quod mit
+            <lb ed="#S" n="35"/>tere: et mitti: habent esse in diuinis: ex
+            pro<lb ed="#S" n="36" break="no"/>ducere et produci: sed non cuilibet personae
+            con<lb ed="#S" n="37" break="no"/>petit producere. ergo neque mittere: cuilibetur
+            con<lb ed="#S" n="38" break="no"/>ueniet.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e728">
+            ¶ Pro solutione istorum: dicunt
+            docto<lb ed="#S" n="39" break="no"/>res nostri. quod mittere actiue potest intelligi
+            du<lb ed="#S" n="40" break="no"/>pliciter. Uno modo principaliter et auctoritati
+            <lb ed="#S" n="41"/>ue. Alio modo communiter et determinatiue.
+            Pri<lb ed="#S" n="42" break="no"/>mo modo mittere dicitur ille: qui auctoritatem dat
+            <lb ed="#S" n="43"/>misso. Secundo modo omnes dicuntur mittere qui
+            <lb ed="#S" n="44"/>talem missum destinant: ad vsum et executionem
+            <lb ed="#S" n="45"/>auctoritatis ei collatae.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e746">
+            ¶ Exemplum: vt si
+            im<lb ed="#S" n="46" break="no"/>perator daret alicui imperialem potestatem
+            exercen<lb ed="#S" n="47" break="no"/>dam in certa patria: iuxta decretum militum: et
+            sa<lb ed="#S" n="48" break="no"/>pientum eiusdem patriae. et non aliter. iste
+            aucto<lb ed="#S" n="49" break="no"/>ritatiue mitteretur ab imperatore: sed omnes
+            mili<lb ed="#S" n="50" break="no"/>tes et sapientes eiusdem patriae: qui determinant
+            <lb ed="#S" n="51"/>casus in quibus ille missus: auctoritate ei concessa vti
+            <lb ed="#S" n="52"/>debeat: illum dicerentur mittere determinatiue:
+            <lb ed="#S" n="53"/>quia ad vsum oporis ipsum determinarent.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e766">
+            ¶ Sic
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>etiam est in diuinis. nam solum auctoritatiue
+            dici<lb ed="#S" n="55" break="no"/>tur mittere persona vel personae aliam personam: quae
+            <lb ed="#S" n="56"/>ab ea vel ab eis est. vt pater filium et spiritum
+            san<lb ed="#S" n="57" break="no"/>ctum. et filius spiritum sanctum. et pater et filius
+            spi<lb ed="#S" n="58" break="no"/>ritum sanctum eundem. Nam principaliter
+            auctori<lb ed="#S" n="59" break="no"/>tatem ab eis: vel a persona producente: persona
+            mis<lb ed="#S" n="60" break="no"/>sa recipit: sed determinatiue. quia opus ad quod
+            <lb ed="#S" n="61"/>mittitur: fit consilio et voluntate totius trinita
+            <lb ed="#S" n="62"/>tis. Nam ad extra ( vt dictum est tota trinitas
+            di<lb ed="#S" n="63" break="no"/>citur mittere.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e792">
+            ¶ Per hoc ad formam dicatur. quod in
+            <lb ed="#S" n="64"/>missione diuina: missus recipit
+            auctorita<lb ed="#S" n="65" break="no"/>tem a mittente: principaliter et auctoritatiue. sed
+            <lb ed="#S" n="66"/>etiam mittitur ab aliis personis. scilicet a seipsa vel a
+            spi<lb ed="#S" n="67" break="no"/>rituscato determinatiue.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e803">
+            ¶ Et ad id tendunt
+            <lb ed="#S" n="68"/>confirmationes. conceditur enim: quod filius nec a se nec
+            <lb ed="#S" n="69"/>a spiritu sancto auctoritatem habeat. et ideo nec
+            <lb ed="#S" n="70"/>ase: nec a spiritu sancto auctoritatiue mitti: sed
+            <lb ed="#S" n="71"/>bene determinatiue: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e814">
+            ¶ Per idem
+            <lb ed="#S" n="72"/>patet: quid dicendum sit ad auctoritatem
+            bea<lb ed="#S" n="73" break="no"/>ti Augustini. quia loquitur de auctoritatiua
+            <lb ed="#S" n="74"/>missione.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e824">
+            ¶ Inxta quod ponitur tercia conclusio.
+            <lb ed="#S" n="75"/>quod missione auctentica vel auctoritatiua
+            spi<lb ed="#S" n="76" break="no"/>ritus sanctus nullam personam diuinam mittit.
+            <lb ed="#S" n="77"/>immo nec seipsam. Patet. quia nulli personae
+            di<lb ed="#S" n="78" break="no"/>uinae: neque sibi: auctoritatem tribuit. Nam ab
+            <lb ed="#S" n="79"/>eo est auctoritas et potestas: a quo persona habet esse.
+            <lb ed="#S" n="80"/>spiritus autem sanctus nulli personae dat esse. nec etiam
+            <lb ed="#S" n="81"/>sibiipsi. quare etc.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e842">
+            ¶ Quarta conclusio. Etiam
+            <lb ed="#S" n="82"/>filius non auctoritatiue seipsum mittit. Patet. quia
+            <lb ed="#S" n="83"/>non est a seipso. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a34rox-Dd1e851">
+          <head xml:id="mdiqss-a34rox-Hd1e853">Articulus 3</head>
+          <head xml:id="mdiqss-a34rox-Hd1e855" type="question-title">Quorum sit mitti</head>
+          <p xml:id="mdiqss-a34rox-d1e858">
+            <lb ed="#S" n="84"/>Quo ad tercium est
+            <lb ed="#S" n="85"/>conclusio haec. Sola persona in diuinis: quae est ab
+            <lb ed="#S" n="86"/>alia: potest mitti. Patet ex diffinitione missio
+            <lb ed="#S" n="87"/>nis. quia missio est datio vel manifestatio
+            per<lb ed="#S" n="88" break="no"/>sonae: quae est ab alia. igitur quae non est ab alia:
+            ne<lb ed="#S" n="89" break="no"/>quitur mitti.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e874">
+            ¶ Secunda conclusio. Quaelibet
+            per<lb ed="#S" n="90" break="no"/>sona quae est ab alia in diuinis potest initti. Patet
+            <lb ed="#S" n="91"/>quia missionis diffinitio ei conuenit. vt patet ex
+            <lb ed="#S" n="92"/>ea quo ad omnes eius partes.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e883">
+            ¶ Correlarie
+            seque<lb ed="#S" n="93" break="no"/>tur: quod pater in diuis: non dicitur mitti. patet per
+            con<lb ed="#S" n="94" break="no"/>clusionem primam: quia non ab alio est. Hoc
+            correla<lb ed="#S" n="95" break="no"/>rium est beati Augustini. iiii. li. de tri. ca. liiii. seu
+            <lb ed="#S" n="96"/>vltimo. Si pater dignatus esset assumere
+            creatu<lb ed="#S" n="97" break="no"/>ram visibilem: adhuc absurdissime diceretur
+            mis<lb ed="#S" n="98" break="no"/>sus.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e900">
+            ¶ Correlarium secundum. tam filius quam spiritus sanctus
+            <lb ed="#S" n="99"/>potest mitti. patet ex conclusione secunda. Quia quaelibet
+            <lb ed="#S" n="100"/>earum est ab alia: habet quoque ab alia auctoritatem
+            <lb ed="#S" n="101"/>quae in creatura. effectum sibi congruum facere
+            po<lb ed="#S" n="102" break="no"/>test. Hoc detercio.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a34rox-Dd1e912">
+          <head xml:id="mdiqss-a34rox-Hd1e914">Articulus 4</head>
+          <p xml:id="mdiqss-a34rox-d1e916">
+            <lb ed="#S" n="103"/>Quo ad quartum
+            <pb ed="#S" n="79-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>articulum incidunt quaedam dubia. Primum. quia
+            <lb ed="#S" n="2"/>secundum dicta idem mittit seipsum: et sic non est
+            distin<lb ed="#S" n="3" break="no"/>ctio neque ordo inter mittentem et missum.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e932">
+            ¶
+            Se<lb ed="#S" n="4" break="no"/>cundum: quare non aeque bene cuilibet personae
+            con<lb ed="#S" n="5" break="no"/>uenit mitti sicut mittere. cum tamen actio
+            <lb ed="#S" n="6"/>reciproca cuilibet conuenit. vt intelligere se
+            <lb ed="#S" n="7"/>et intelligi a se. diligere se et diligi a se. et
+            hu<lb ed="#S" n="8" break="no"/>iusmodi videtur esse actio missionis cum
+            perso<lb ed="#S" n="9" break="no"/>na: iuxta dicta in articulo praecedente quae
+            mit<lb ed="#S" n="10" break="no"/>tit seipsam. praesertim quia beetus Augustinus dicit
+            quar<lb ed="#S" n="11" break="no"/>to de trini. ca. xxiiii quod filius mitti dicitur ex eo
+            <lb ed="#S" n="12"/>quod a cuiusquam mente ex tempore percipitur. Modo
+            <lb ed="#S" n="13"/>hoc adeo bene competit patri. quia etiam a
+            men<lb ed="#S" n="14" break="no"/>te percipitur.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e958">
+            ¶ Tercium. nunquid tota trinitas
+            <lb ed="#S" n="15"/>potest mitti? Et videtur quod sic. quia spiritus
+            san<lb ed="#S" n="16" break="no"/>ctus mittitur. et ipse est essentia: quae est trinitas.
+            <lb ed="#S" n="17"/>quare ergo illa non mitteretur. Item percipitur
+            il<lb ed="#S" n="18" break="no"/>labi menti non minus quam filius. qui (vt ante
+            <lb ed="#S" n="19"/>dictum est) ex hoc dicitur mitti.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e971">
+            ¶ Quarto: vtrum
+            <lb ed="#S" n="20"/>tota trinitas possit mittere? Et quod non: quia
+            <lb ed="#S" n="21"/>missio personae dicitur esse ab illo a quo est. Sed
+            <lb ed="#S" n="22"/>nulla persona a trinitate est: cum tota trinitas
+            <lb ed="#S" n="23"/>non generet nec generetur.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e983">
+            ¶ Quinto vtrum
+            mis<lb ed="#S" n="24" break="no"/>sio filii vel spiritus sancti inuisibilis sit solum secundum
+            <lb ed="#S" n="25"/>dona gratiae gratum facientis? Et videtur quod non.
+            <lb ed="#S" n="26"/>quia Rabanus dicit spiritum sanctum datum esse ad
+            <lb ed="#S" n="27"/>miraculorum operationem. et ita stabit absque
+            gra<lb ed="#S" n="28" break="no"/>tia gratum faciente.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e996">
+            ¶ Item factus est spiritus domini
+            <lb ed="#S" n="29"/>malus in Saul. primi Regum xix. Et postea
+            <lb ed="#S" n="30"/>in eodem. Et factus est etiam super eum spiritus domini
+            <lb ed="#S" n="31"/>et ambulauit ingrediens et prophetabat: vsque
+            <lb ed="#S" n="32"/>dum veniret in Naioth in ramatha. Idem
+            vi<lb ed="#S" n="33" break="no"/>detur de filio. quia mitti dicitur quando fit
+            occul<lb ed="#S" n="34" break="no"/>torum reuelatio. et illa potest fieri philosophis
+            genti<lb ed="#S" n="35" break="no"/>libus.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1014">
+            ¶ Sextum dubium. vtrum secundum eadem
+            do<lb ed="#S" n="36" break="no"/>na mittantur filius et spiritus sanctus? Quod non. quia
+            <lb ed="#S" n="37"/>ipsae personae dantur cum mittuntur. vt determinat
+            ma<lb ed="#S" n="38" break="no"/>gister in littera. Modo vna persona non est alia.
+            er<lb ed="#S" n="39" break="no"/>go non mittuntur secundum eadem dona. Secundo. quia non
+            <lb ed="#S" n="40"/>secundum eadem visibilia missi sunt. Alter enim in
+            car<lb ed="#S" n="41" break="no"/>ne: alius in igne: nube: vel columbae specie
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1030">
+            <lb ed="#S" n="42"/>¶ Septimum. vtrum possit spiritus sanctus
+            diui<lb ed="#S" n="43" break="no"/>sim mitti absque suis donis et econtra?
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1037">
+            ¶
+            Octa<lb ed="#S" n="44" break="no"/>uum et vltimum: vtrum possit vna persona mitti
+            si<lb ed="#S" n="45" break="no"/>ne alia. vel dari absque alia?
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1044">
+            ¶ Ad primum
+            di<lb ed="#S" n="46" break="no"/>catur. quod in missione auctoritatiua missio debet
+            <lb ed="#S" n="47"/>esse inter distinctas personas. Sed in
+            missi<lb ed="#S" n="48" break="no"/>one determinatiua non oportet. Sicut cum
+            <lb ed="#S" n="49"/>vna communitas mittit aliquem de ea
+            existen<lb ed="#S" n="50" break="no"/>tem: auctoritatiua missio est inter
+            communita<lb ed="#S" n="51" break="no"/>tem auctoritatem habentem: et personam missam.
+            <lb ed="#S" n="52"/>Et determinatiua missio est personae a seipsa:
+            <lb ed="#S" n="53"/>inquantum cum communitate se mittit: et se
+            deter<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>minat ad executionem voluntatis mittentis.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1068">
+            <lb ed="#S" n="55"/>¶ Ad secundum dicitur. quod quia mittere quo ad
+            <lb ed="#S" n="56"/>connotatum est notionale: denotans esse ab alio.
+            <lb ed="#S" n="57"/>et ideo quia persona patris non est ab alio:
+            er<lb ed="#S" n="58" break="no"/>go ei non conuenit mitti. Mittere autem
+            po<lb ed="#S" n="59" break="no"/>test: quia habet auctoritatem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1081">
+            ¶ Ad rationes in
+            <lb ed="#S" n="60"/>contrarium. Licet mittere quandoque dicatur
+            reci<lb ed="#S" n="61" break="no"/>proce: passiue tamen quando auctoritatiue
+            di<lb ed="#S" n="62" break="no"/>citur: non dicitur reciproce. quia eadem persona non
+            se<lb ed="#S" n="63" break="no"/>ipsam mittit auctoritatiue. sicut neque est a se
+            <lb ed="#S" n="64"/>sed aliam mittit. Et ideo persona quae non est ab
+            <lb ed="#S" n="65"/>alia: non potest dici mitti.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1097">
+            ¶ Ad secundam:
+            ad<lb ed="#S" n="66" break="no"/>mitti non sufficit quod persona a mente percipiatur
+            <lb ed="#S" n="67"/>nisi cum hoc ab alia sit. seu ab alia esse eius
+            <lb ed="#S" n="68"/>aliquo modo percipiatur. Ideo in eodem ca. de
+            pa<lb ed="#S" n="69" break="no"/>tre dicit. Pater cum ex tempore a quoquam
+            cogno<lb ed="#S" n="70" break="no"/>scitur: ideo dicitur missus. Subdit causam. Non
+            <lb ed="#S" n="71"/>enim habet de quo sit: aut ex quo procedit.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1113">
+            ¶ Ad
+            <lb ed="#S" n="72"/>tercium. Cum trinitas non sit ab alio: ipsa non potest
+            <lb ed="#S" n="73"/>mitti: sicut nec pater nec essentia.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1120">
+            ¶ Ad
+            rati<lb ed="#S" n="74" break="no"/>onem motam in contrarium. Licet spiritus sanctus
+            mitta<lb ed="#S" n="75" break="no"/>tur: non tamen omne quod est spiritus sanctus mittitur. non enim
+            <lb ed="#S" n="76"/>mittitur essentia.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1129">
+            ¶ Si obiiciatur. quod omnia in diuinis
+            <lb ed="#S" n="77"/>sint idem: praeter ingenerationem: generationem et
+            <lb ed="#S" n="78"/>processionem. Modo talis missio non videtur esse
+            ali<lb ed="#S" n="79" break="no"/>quod istorum. Respondeo quod missio includit processum
+            <lb ed="#S" n="80"/>ab alio. et ergo non est simile de trinitate.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1141">
+            ¶ Ad
+            se<lb ed="#S" n="81" break="no"/>cundum. non sufficit quod percipitur esse praesens menti: nisi
+            <lb ed="#S" n="82"/>cum hoc percipiatur esse ab alio. vel sit saltem ab
+            <lb ed="#S" n="83"/>alio. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1150">
+            ¶ Ad quartum dubium: quod
+            to<lb ed="#S" n="84" break="no"/>ta trinitas non aliquam personam mittit
+            aucto<lb ed="#S" n="85" break="no"/>ritatiue. eo quod nullam habet auctoritatem a
+            to<lb ed="#S" n="86" break="no"/>ta trinitate.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1159">
+            ¶ Secundo dicatur: quod tota
+            trini<lb ed="#S" n="87" break="no"/>tas mittat determinatiue filium vel spiritum
+            san<lb ed="#S" n="88" break="no"/>ctum. quia determinato consilio voluntatis totius
+            tri<lb ed="#S" n="89" break="no"/>nitatis: missa persona effectum facit in creatura
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1168">
+            <lb ed="#S" n="90"/>¶ Ad rationem in contrarium. quod missio determinatiua
+            <lb ed="#S" n="91"/>non solum dicitur esse eius a quo persona est. sed cuius
+            volunta<lb ed="#S" n="92" break="no"/>te fit: vel est missio. vel etiam effectus ad quem
+            <lb ed="#S" n="93"/>est missus. Nam dictum est quod persona seipsam
+            mit<lb ed="#S" n="94" break="no"/>tat. Item quod filius mittatur a spiritu sancto.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1181">
+            ¶ Ad
+            quin<lb ed="#S" n="95" break="no"/>tum dubium. Quidam dicunt quod filius qui est sapientia
+            <lb ed="#S" n="96"/>patris possit mitti: inquantum facit sapere. Et spiritus
+            <lb ed="#S" n="97"/>sanctus dicitur mitti: inquantum dat dona prophetiae
+            <lb ed="#S" n="98"/>vel miraculorum. et sic vtriusque missio potest esse
+            <lb ed="#S" n="99"/>per dona gratiae gratis datae absque gratia gratum
+            <lb ed="#S" n="100"/>faciente.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1197">
+            ¶ Alio modo filius sapientia patris mittitur
+            <lb ed="#S" n="101"/>inquantum sapientia dicitur a sapore viuificante. et
+            <lb ed="#S" n="102"/>spiritus inquantum sanctus. et hoc modo mittitur per gratiam
+            gra<lb ed="#S" n="103" break="no"/>tum facientem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1207">
+            ¶ Sed hanc distinctionem reprehendit
+            <lb ed="#S" n="104"/>Bonauentu. et bene. Quia dum sic datur secundum istos
+            <lb ed="#S" n="105"/>absque gratia gratum faciente: tunc vtique non
+            inhabi<lb ed="#S" n="106" break="no"/>tat: qualis ergo est haec missio.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1216">
+            ¶ Secundo. quia sic
+            <pb ed="#S" n="79-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>roset dici: quod etiam in aliis gratis datis mitteretur
+            <lb ed="#S" n="2"/>Et ergo secundum eum oupliciter intelligitur mitti filium
+            <lb ed="#S" n="3"/>vel spiritum sanctum. scilicet vel simpliciter vel quo
+            <lb ed="#S" n="4"/>ad hoc.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1232">
+            ¶ Datur autem tunc simpliciter: quando datur non
+            <lb ed="#S" n="5"/>solum quo ad vsum: sed quo ad fructum. quod
+            con<lb ed="#S" n="6" break="no"/>tingit solum per dona gratiae gratum facientis. Et ergo
+            <lb ed="#S" n="7"/>sic lolum mittitur: et datur simplciter filius vel spiritus
+            san<lb ed="#S" n="8" break="no"/>ctus.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1243">
+            ¶ Secundo dicitur dari qua ad hoc. quando non ad
+            <lb ed="#S" n="9"/>fructum sed ad auxilium seu ad aliquem vsum aliquae
+            <lb ed="#S" n="10"/>dona dantur. quod contingit cum donantur solum dona
+            <lb ed="#S" n="11"/>gratiae gratis datae.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1252">
+            ¶ Ad rationes in contrarium dicatur.
+            <lb ed="#S" n="12"/>quod Rabanus non vult per illa verba. quod concesso spiritu
+            <lb ed="#S" n="13"/>sancto ad miraculorum factionem: quod sit datus simpliciter
+            <lb ed="#S" n="14"/>sed solum quo ad hoc. quand scilicet fit absque gratia.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1261">
+            ¶ Eodem
+            <lb ed="#S" n="15"/>modo dicatur ad secundum. quod fuit factus super saul quo
+            <lb ed="#S" n="16"/>ad hoc. non simpliciter in Saul vel ad saul. scilicet vt
+            <lb ed="#S" n="17"/>prophetaret cum aliis. et vt electus Dauid ab eius
+            <lb ed="#S" n="18"/>persecutione eo tempore liberaretur. non autem fuit datus
+            <lb ed="#S" n="19"/>sim pliciter.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1275">
+            ¶ Datur autem quandoque prophetia: quia
+            <lb ed="#S" n="20"/>spiritus datur simplciter. prout in ea datur futurorum
+            cog<lb ed="#S" n="21" break="no"/>nitio secundum idoneitatem suscipientis: et secundum
+            pieta<lb ed="#S" n="22" break="no"/>tem exequentis. sicut datus fuit Eachariae Lu. i.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1284">
+            <lb ed="#S" n="23"/>¶ Ad tercium contrarium: quod filius non simpliciter dicitur
+            <lb ed="#S" n="24"/>mitti in omni reuelatione secretorum. Fit enim
+            sae<lb ed="#S" n="25" break="no"/>pe reuelatio per angeli missionem. Sed hoc
+            di<lb ed="#S" n="26" break="no"/>ctum intelligitur: quod scilicet filius mittatur per
+            reuelati<lb ed="#S" n="27" break="no"/>onem occultorum. in qua est illustratio animae per
+            erg<lb ed="#S" n="28" break="no"/>tiam.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1300">
+            ¶ Ad sextum dubium cum quaeritur. vtrum
+            eis<lb ed="#S" n="29" break="no"/>dem donis mittantur filius et spiritus sanctus?
+            Pri<lb ed="#S" n="30" break="no"/>mo dicendum quod quantum ad data increata: de
+            qui<lb ed="#S" n="31" break="no"/>bus fortassis non quaeritur: alim sunt dati: sicut aliae
+            <lb ed="#S" n="32"/>sunt personae datae. Sed quantum ad dona creata: de
+            <lb ed="#S" n="33"/>quibus videtur principaliter quaeri: primo praemittitur pro
+            fun<lb ed="#S" n="34" break="no"/>damento: quod in missione inuisibili est illorum donorum
+            <lb ed="#S" n="35"/>collatio: in quibus est manifestatio et inhabitatio
+            <lb ed="#S" n="36"/>personae missae. Et de illis possumus loqui
+            tripli<lb ed="#S" n="37" break="no"/>citer. scilicet vel quantum ad illorum radicem. vel quantum ad
+            <lb ed="#S" n="38"/>habitum. vel quantum ad actum consequentem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1324">
+            ¶ Quo
+            <lb ed="#S" n="39"/>praemisso dicatur: quod quia vna est gratia gratum faciens
+            <lb ed="#S" n="40"/>per quam inhabitat filius et spiritus sanctus. quod sic
+            ea<lb ed="#S" n="41" break="no"/>dem dona in radice dantur et mittantur.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1333">
+            ¶ Sed quo ad
+            <lb ed="#S" n="42"/>habitum: aliqui sunt habitus pure affectiui. quidam
+            <lb ed="#S" n="43"/>pure cognitiui vt scientia. quidam medii: In
+            habi<lb ed="#S" n="44" break="no"/>tibus affectiuis datur vel mittitur spiritus scus. quia
+            <lb ed="#S" n="45"/>huiusmodi dona appropriantur ei. In habitibus
+            pu<lb ed="#S" n="46" break="no"/>re cognitiuis non proprie datur vel mittitur spiritus
+            san<lb ed="#S" n="47" break="no"/>ctus. quia illi stare possunt absque gratia gratum faciente.
+            <lb ed="#S" n="48"/>Sed in habitibus partinm affectiuis et partim
+            cogniti<lb ed="#S" n="49" break="no"/>uis: vt in sapientia sapida. scilicet celestis dulcedinis secundum
+            <lb ed="#S" n="50"/>diuersa dicuntur simil mitti et filius et spiritus sciuns. Nam
+            <lb ed="#S" n="51"/>vt cognitiui ducunt in cognitionem verbi. vt
+            <lb ed="#S" n="52"/>affectiui in manifestationem spiritus sancti.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1359">
+            ¶ Si
+            <lb ed="#S" n="53"/>vro loquamur quo ad actus consequentes: filius
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>mittitur illuminatione intellectus. et spiritus sectams
+            <lb ed="#S" n="55"/>innammatione affectus. et sic quo ad haec mittuntur
+            <lb ed="#S" n="56"/>aliis et aliis donis. Sed qunom ista in radice
+            cha<lb ed="#S" n="57" break="no"/>ritatis coniuncta sunt: ideo eisdem donis dicuntur
+            <lb ed="#S" n="58"/>mitti filius et spiritus sanctus.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1378">
+            ¶ Ad motiua in
+            <lb ed="#S" n="59"/>contrarium dicatur. Ad primum: quod personae diuisae sunt
+            <lb ed="#S" n="60"/>diuersa dona increata. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1385">
+            ¶ Ad. ii.
+            <lb ed="#S" n="61"/>quod non sit simile de missione sensibili: de qua dicetur in
+            <lb ed="#S" n="62"/>tercio: respectu filii. et de missione inuisibili.
+            <lb ed="#S" n="63"/>Non enim ita vnita et connexa sensibilia sunt
+            si<lb ed="#S" n="64" break="no"/>gna exteriora: in quibus possunt apparere: sicut
+            <lb ed="#S" n="65"/>dona interiora.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1398">
+            ¶ Ad septimum dubium
+            dica<lb ed="#S" n="66" break="no"/>tur. quod spiritus sanctus uodo datur absque suis donis
+            <lb ed="#S" n="67"/>creatis secundum legem currentem vel ordinatam. Patet.
+            <lb ed="#S" n="68"/>quia spiritus sanctus inhabitat eum ad quem mittitur. et
+            <lb ed="#S" n="69"/>non inhabitat absque charitate creata
+            actua<lb ed="#S" n="70" break="no"/>li: vt in vtentibus ratione. vel habituali vt in puulis
+            <lb ed="#S" n="71"/>baptisatis. Unde ad Ro. v. Charitas dei
+            dif<lb ed="#S" n="72" break="no"/>fusa est r cordibus nostris per spiritum sanctum qui
+            <lb ed="#S" n="73"/>datus est nobis.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1418">
+            ¶ Secundo dicatur quod secundum potentiam
+            <lb ed="#S" n="74"/>dei absolutam possit dari spiritus sanctus absquam
+            do<lb ed="#S" n="75" break="no"/>no suo creato animae. Potest enim approbare animam
+            <lb ed="#S" n="76"/>ad aeternam vitam. et eam inhabitare de nouo: sine hoc
+            <lb ed="#S" n="77"/>quod aliquod donum creatum ei infundat. quia vtique hoc
+            <lb ed="#S" n="78"/>donum deus libere infundit.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1431">
+            ¶ Tercio dicatur. quod
+            eti<lb ed="#S" n="79" break="no"/>am sit possibile de potentia absoluta dari
+            do<lb ed="#S" n="80" break="no"/>na: et non dari spirietun sanctum Patet. quia depotentia
+            <lb ed="#S" n="81"/>dei absoluta staret quod charitatem daret: et tamen
+            <lb ed="#S" n="82"/>non inhabitaret animam: approbando eam ad vitam
+            <lb ed="#S" n="83"/>aeternam. quia hoc libere facit. potest ergo dare donum
+            crea<lb ed="#S" n="84" break="no"/>tum: et non dare seipsum. Potest etiam dare seipsum
+            <lb ed="#S" n="85"/>absque dono creato.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1449">
+            ¶ Ad octauum dubium.
+            <lb ed="#S" n="86"/>vtrum vna persona possit dari sine alia. Patet
+            <lb ed="#S" n="87"/>primo: quod vna possit mitti alicui: lice non
+            quae<lb ed="#S" n="88" break="no"/>libet mittatur ei. Patet. quia pater numquam mittitur.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1459">
+            <lb ed="#S" n="89"/>¶ Secundo patet. quod nunquam vna persona alicui mit
+            <lb ed="#S" n="90"/>tatur missione inuisibili: quin ei omnes dentur
+            <lb ed="#S" n="91"/>siue quin omnes ad eum veniant. quia numquam aliqua
+            <lb ed="#S" n="92"/>earum mittitur sine gratia gratum faciente. Modo in
+            <lb ed="#S" n="93"/>quo est gratia in eodem sunt omnes personae. iuxta
+            <lb ed="#S" n="94"/>illud Iohannis. xiiii. Si quis diligit me: sermo
+            <lb ed="#S" n="95"/>nem meum seruabit. et pater meus diliget eum: et ad
+            <lb ed="#S" n="96"/>eum veniemus etc. Item inseperabiles sunt quo ad
+            <lb ed="#S" n="97"/>esse et quo ad operari ad extra. sunt enim vna essm
+            <lb ed="#S" n="98"/>tia. ideoque dixit. Ego in patre etc.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1483">
+            ¶ Forte
+            di<lb ed="#S" n="99" break="no"/>ces: quomodo omnes veniunt: et tamen non omnes
+            mit<lb ed="#S" n="100" break="no"/>tuntur: Respondetur facile. quia missio (vt dictum
+            <lb ed="#S" n="101"/>est) dicit emanationem ab alia. quam aduentus
+            <lb ed="#S" n="102"/>vel datio non importat. Potest enim pater
+            da<lb ed="#S" n="103" break="no"/>re seipsum creaturae rationali ex sua liberalitate.
+            <lb ed="#S" n="104"/>et sic venire ad eam. mitti autem non potest.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1499">
+            ¶ Ex
+            <lb ed="#S" n="105"/>dictis patet volenti considerare. quod de hac
+            ma<lb ed="#S" n="106" break="no"/>teria iste propositiones sunt semper falsae. Pate
+            <pb ed="#S" n="80-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>mittit seipsum. essentia mittit seipsam. trinitas
+            <lb ed="#S" n="2"/>mittit seipsam. filius mittit patrem. spiritus
+            san<lb ed="#S" n="3" break="no"/>ctus mirtit patrem. Sic enim nullo modo
+            pos<lb ed="#S" n="4" break="no"/>sunt mitti: nec auctoritatiue nec determina
+            <lb ed="#S" n="5"/>tiue. quia non sunt ab alio.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1521">
+            ¶ Secundo patet. quod hae
+            <lb ed="#S" n="6"/>sunt omnino verae. Ptr mittit filium. filius mattem
+            <lb ed="#S" n="7"/>tit spiritum sanctum. quia illae sunt verae auctoritatiue
+            <lb ed="#S" n="8"/>et determinatiue.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1530">
+            ¶ Sed istae. scilicet filius mittit
+            seip<lb ed="#S" n="9" break="no"/>sum. spiritus sanctus mittit seipsum. spiritus scuns mittic
+            <lb ed="#S" n="10"/>filium auctoritatiue: sunt falsae: sed determinatiue
+            <lb ed="#S" n="11"/>sunt verae. Et eodem modo videtur mihi de istis:
+            <lb ed="#S" n="12"/>essentia mittit filium vel spiritum sanctum. vel
+            trini<lb ed="#S" n="13" break="no"/>tas mittit filium vel spiritum sanctum. determinati
+            <lb ed="#S" n="14"/>ue enim verae videntur. quia tota trinitas sua
+            vo<lb ed="#S" n="15" break="no"/>luntate determinat ad missionem temporalem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1548">
+            <lb ed="#S" n="16"/>¶ Sed auctoritatiue videntur falsae. cum
+            trini<lb ed="#S" n="17" break="no"/>tas vel essentia nullam personam producant. et
+            <lb ed="#S" n="18"/>ideo auctoritatiue non mittunt. Hoc de quarto
+            <lb ed="#S" n="19"/>articulo.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1560">
+            ¶ Ad rationes principales. Ad primam
+            <lb ed="#S" n="20"/>contra suppositum. negetur antecedens. et ad probationem
+            di<lb ed="#S" n="21" break="no"/>catur. quod angelus mitti nequit proprie nisi per aliqualem
+            <lb ed="#S" n="22"/>sui mutationem. quae assistentibus non conuenit
+            pro<lb ed="#S" n="23" break="no"/>pter dignitatem. Personae autem diuinae cum vbique
+            <lb ed="#S" n="24"/>sint: mitti non possunt per mutationem: sed per illapsum
+            <lb ed="#S" n="25"/>gratuitum: vel noui effectus operationem et manifesta
+            <lb ed="#S" n="26"/>tionem. et boc bonitati diuinae conuenit ex
+            immensita<lb ed="#S" n="27" break="no"/>te suae pietatis. Huiusmodi etia effectus respectu quo
+            <lb ed="#S" n="28"/>rum dicuntur mitti: sunt immediate ab ipsis. et ideo
+            <lb ed="#S" n="29"/>nullam dicunt imperfectionem in persona missa.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1584">
+            <lb ed="#S" n="30"/>¶ Dicitur etiam quod angeli superiores agunt circa
+            <lb ed="#S" n="31"/>nos: illuminando inferiores qui immediate
+            <lb ed="#S" n="32"/>agunt circa nos. et respectu talium effectuum quos
+            <lb ed="#S" n="33"/>per se agunt circa nos per causas medias: non
+            di<lb ed="#S" n="34" break="no"/>cuntur ad nos mitti.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1597">
+            ¶ Ad secundum. negetur
+            lantece<lb ed="#S" n="35" break="no"/>dens. Et ad probationem conceditur quod christus
+            obe<lb ed="#S" n="36" break="no"/>dit patri non nisi secundum quod homo. quia obedientia
+            <lb ed="#S" n="37"/>inferioritatem importat. sed missio non dicit in
+            <lb ed="#S" n="38"/>ferioritatem: sed emanationem personae missae a mit
+            <lb ed="#S" n="39"/>tente: si sit missio auctoritatiua: quae
+            ema<lb ed="#S" n="40" break="no"/>natio nullam inferioritatem importatur.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1613">
+            ¶ Ad
+            <lb ed="#S" n="41"/>terciam. Illud quod vbique est non
+            potestmitti<lb ed="#S" n="42" break="no"/>per loci mutationem. quia hoc diuinis personis
+            <lb ed="#S" n="43"/>maxime derogaret. sed bene per noui effectus
+            ma<lb ed="#S" n="44" break="no"/>nifestationem: vel mentis illapsum.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1624">
+            ¶ Ad
+            con<lb ed="#S" n="45" break="no"/>firmationem dicatur. Hieronymus loquitur de
+            <lb ed="#S" n="46"/>missione corporalis creaturae. quae non potest
+            mit<lb ed="#S" n="47" break="no"/>ti nisi per separationem a mittentre per motum localem:
+            <lb ed="#S" n="48"/>Et de illa non est ad praesens.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1635">
+            ¶ Ad quartam: concesso
+            <lb ed="#S" n="49"/>antecedente negetur consequentia. Ad probationem. concedatur
+            <lb ed="#S" n="50"/>quod sint aequales. sed illa quae non est ab alia non
+            <lb ed="#S" n="51"/>mittitur vt dictum est. eo quod missio in formali
+            si<lb ed="#S" n="52" break="no"/>gnificatione denotat emanationem.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1647">
+            ¶ Ad qui
+            <lb ed="#S" n="53"/>tam. patet ex vltima dubitatione. Cuicunque enim
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>mittitur vna persona ad illum veniunt omnes. non tamen
+            <lb ed="#S" n="55"/>omnes mittuntur: quia non omnes sunt ab alio.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1658">
+            <lb ed="#S" n="56"/>¶ Ad rationes arguentes contra quaesitum. Ad
+            pri<lb ed="#S" n="57" break="no"/>mam: concesso antecedente negetur consequentia. Et ad
+            <lb ed="#S" n="58"/>probationem dicatur: quod non sit simile. quia in missione
+            <lb ed="#S" n="59"/>determinatiua sufficit: quod persona quae mittitur sit
+            <lb ed="#S" n="60"/>ab alia. et quod alia persona sua voluntate cooperetur
+            <lb ed="#S" n="61"/>ad id ad quod fit missio a missione
+            auctorita<lb ed="#S" n="62" break="no"/>tiua. Modo hoc filio conuenit respectu
+            spiritussan<lb ed="#S" n="63" break="no"/>cti passiue. et ideo ab eo mittitur. Pater autem
+            <lb ed="#S" n="64"/>quia ab alio non est: nullo modo dicitur mitti
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1680">
+            ¶ Ad
+            <lb ed="#S" n="65"/>secundam negetur antecedens. Et ad probationem
+            di<lb ed="#S" n="66" break="no"/>catur. quod beatus Aug. loquitur ibi de missione
+            au<lb ed="#S" n="67" break="no"/>ctoritatiua. Et hoc modo filius non mittitur a spiritu
+            san<lb ed="#S" n="68" break="no"/>cto.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1691">
+            ¶ Ad terciam rspon. quod persona quae non est ab alia
+            <lb ed="#S" n="69"/>non potest se mittere. quia (vt dictum est missio
+            praesup<lb ed="#S" n="70" break="no"/>ponit notionale in suo connotato.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1698">
+            ¶ Secundo quod
+            per<lb ed="#S" n="71" break="no"/>sona quae est ab alia non potest se mittere
+            auctori<lb ed="#S" n="72" break="no"/>tatiue
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1705">
+            ¶ Tercio: quod bene determinatiue se
+            mit<lb ed="#S" n="73" break="no"/>tere potest: vt dictum est. et contra hoc non arguit ratio.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1711">
+            <lb ed="#S" n="74"/>¶ Ad secundam probationem. quod magister vult quod homines
+            <lb ed="#S" n="75"/>nequeunt dare spiritum scunum auctoritatiue: quia ab
+            <lb ed="#S" n="76"/>eis non procedit. Nec determinatiue: quia non est in
+            <lb ed="#S" n="77"/>eorum potestate vt ad aliquem veniat spiritus sanctus
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1722">
+            <lb ed="#S" n="78"/>¶ Secus est de spiritusancato vel de patre. non enim
+            au<lb ed="#S" n="79" break="no"/>ctoritatiue potest se mittere: eo quod a se non
+            proce<lb ed="#S" n="80" break="no"/>dat. sed potest pater bene se dare gratuite: vel etiam
+            <lb ed="#S" n="81"/>spiritus sanctus. quia ipse est in sua potestate. Potest
+            <lb ed="#S" n="82"/>enim se dare cui vult. quia spiritus vbi vult spirat
+            <lb ed="#S" n="83"/>Ioh. iii. Potest etiam eodem modo persona quae est ab
+            <lb ed="#S" n="84"/>alio determinatiue se mittere.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1740">
+            ¶ Ad terciam. quod
+            <lb ed="#S" n="85"/>missio passiua ponit exitum a mittente: illo. scilicet
+            <lb ed="#S" n="86"/>a quo est auctoritatiue per emanationem. sed
+            mis<lb ed="#S" n="87" break="no"/>siondererminatiua non: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a34rox-d1e1749">
+            ¶ Ad
+            quar<lb ed="#S" n="88" break="no"/>tam probationem antecedentis. quod nulla persona sit a se
+            <lb ed="#S" n="89"/>sed bene datur a se. vel mittitur a se persona quae est
+            <lb ed="#S" n="90"/>ab alia. Nec hoc est ponere distinctionem
+            eius<lb ed="#S" n="91" break="no"/>dem ad seipsum. prout patet ex dictis. Ratio post
+            <lb ed="#S" n="92"/>oppositum auctoritate magistri est pro dictis.
+            <lb ed="#S" n="93"/>Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

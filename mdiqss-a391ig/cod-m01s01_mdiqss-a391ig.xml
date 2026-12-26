@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 21</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 21</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="87-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a391ig"><!-- l1q21 -->
+        <head xml:id="mdiqss-a391ig-Hd1e101">Quaestio 21</head>
+        <head xml:id="mdiqss-a391ig-Hd1e103" type="question-title">Utrum Spiritus Sanctus sit donum proprie quo alia dona donantur</head>
+        <p xml:id="mdiqss-a391ig-d1e106">
+          <lb ed="#S" n="31"/>UIcesimopri<lb ed="#S" n="32" break="no"/>mo quaeritur circa distinctionem
+          <lb ed="#S" n="33"/>decimamoctauam: vtrum spiritus
+          san<lb ed="#S" n="34" break="no"/>ctus sit donum proprie: quo alia dona
+          donan<lb ed="#S" n="35" break="no"/>tur? In qua quaestione vnum quasi
+          supposi<lb ed="#S" n="36" break="no"/>tum praemittitur: an scilicet spiritus sanctus sit
+          pro<lb ed="#S" n="37" break="no"/>prie donum. Secundo quaeritur. vtrum eo alia
+          do<lb ed="#S" n="38" break="no"/>na donentur.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e126">
+          ¶ Contra suppositum arguitur
+          <lb ed="#S" n="39"/>sic. Esse donum conuenit filio. ergo non est
+          pro<lb ed="#S" n="40" break="no"/>prium spiritu s sancti. Consequentia nota est. et
+          <lb ed="#S" n="41"/>antecedens patet Esa. ix. Filius datus est
+          no<lb ed="#S" n="42" break="no"/>bis.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e137">
+          ¶ Secundo sic confirmatur hoc. Quia
+          <lb ed="#S" n="43"/>exquo filius datus est ex tempore: vel ab
+          aeter<lb ed="#S" n="44" break="no"/>no erat ad hoc abilis. et sic ab aeterno non
+          mi<lb ed="#S" n="45" break="no"/>nus erat donum quam spiritus sanctus. Tenet
+          conse<lb ed="#S" n="46" break="no"/>quentia. quia ideo ab aeterno dicitur spiritus sanctus
+          do<lb ed="#S" n="47" break="no"/>num: quia ab aeterno donabilis
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e151">
+          ¶ Uel non erat
+          <lb ed="#S" n="48"/>ab eterno donabilis. quod non: quia quomodo
+          <lb ed="#S" n="49"/>esset datus nisi fuisset conabilis.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e158">
+          ¶ Item ab
+          <lb ed="#S" n="50"/>aeterno processit: vt esset missibilis: vt dictum
+          <lb ed="#S" n="51"/>est prius. Sed si mittitur: donatur. ergo
+          pro<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>cessit vt donabilis.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e168">
+          ¶ Secundo arguitur. quia
+          <lb ed="#S" n="53"/>nullus respectus dictus ad creaturam est
+          pro<lb ed="#S" n="54" break="no"/>prius. Sed esse donum est respectus dictus
+          <lb ed="#S" n="55"/>ad creaturam. ergo non est spirituisancto proprius
+          <lb ed="#S" n="56"/>Maior patet. quia omne conueniens
+          crea<lb ed="#S" n="57" break="no"/>turis a deo: est commune omnibus personis.
+          eo<lb ed="#S" n="58" break="no"/>quod opera trinitatis ad extra sint indiuisa. Et
+          <lb ed="#S" n="59"/>minor patet. quia magister dicit: quod non
+          di<lb ed="#S" n="60" break="no"/>catur donum: nisi quia creaturae donari potest.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e188">
+          <lb ed="#S" n="61"/>¶ Lercio. Donum est commune toti trinitati.
+          <lb ed="#S" n="62"/>igitur. Consequentia nota est. Et antedenedens
+          proba<lb ed="#S" n="63" break="no"/>tur. quia cum donum dicat habitum: et datum actum
+          <lb ed="#S" n="64"/>cuicumque conuenit esse datum: eidem conuenit esse
+          <lb ed="#S" n="65"/>donum. Sed toti trinitati conuenit esse datum
+          <lb ed="#S" n="66"/>quia tota trinitas se dat.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e204">
+          ¶ Quarto. Quia
+          <lb ed="#S" n="67"/>donum dicit respectum ad dantem: et etiam ad
+          <lb ed="#S" n="68"/>recipientem. Si itaque est proprium
+          spirituisan<lb ed="#S" n="69" break="no"/>cto: vel hoc est in ordine ad dantem: et hoc
+          <lb ed="#S" n="70"/>non. quia pater dat se. Immo etiam dedit
+          fili<lb ed="#S" n="71" break="no"/>um. ad Ronn. viii. Proprio filio suo non
+          pe<lb ed="#S" n="72" break="no"/>percit deus etc. Ergo in ordine ad dantem non
+          <lb ed="#S" n="73"/>est proprium. Si secundum. contra. Equaliter vel
+          <lb ed="#S" n="74"/>saltem non minus filius nobis datus est quam
+          spiritus<lb ed="#S" n="75" break="no"/>sanctus. ergo adhuc non est proprium.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e226">
+          ¶ Contra
+          <lb ed="#S" n="76"/>quaesitum arguitur sic. Qultis donantur dona
+          qui<lb ed="#S" n="77" break="no"/>bus spiritus sanctus non donatur. ergo non omnia dona
+          <lb ed="#S" n="78"/>donantur ipso. Consequentia nota. Antecedens est
+          <lb ed="#S" n="79"/>Isidori: dicentis. Multis spiritusancto indignis
+          <lb ed="#S" n="80"/>dantur dona spiritus sancti.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e240">
+          ¶ Secundo. aliqua
+          do<lb ed="#S" n="81" break="no"/>na sunt filio appropriata. ergo non omnia
+          dan<lb ed="#S" n="82" break="no"/>tur spiritu sancto. loquendo appropriate. Anstece
+          <lb ed="#S" n="83"/>dens patet de donis illustratiuis intellectus
+          <lb ed="#S" n="84"/>sicut sunt sapientia: scientia: intellectus.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e251">
+          ¶
+          Ter<lb ed="#S" n="85" break="no"/>cio. quod dat aliud videtur habere auctoritatem
+          <lb ed="#S" n="86"/>in id. Sed spiritus sanctus in filium auctoritatem non
+          <lb ed="#S" n="87"/>habet ergo filius non est datus per spiritum sanctum.
+          Ma<lb ed="#S" n="88" break="no"/>ior videtur nota. quia dans munus auctoritatem
+          vi<lb ed="#S" n="89" break="no"/>detur habere super munus. Minor notaes.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e264">
+          ¶
+          Quar<lb ed="#S" n="90" break="no"/>to. Secluso ad imaginationem spiritu sancto.
+          <lb ed="#S" n="91"/>adhuc manerent dona. ergo non omnia dona
+          do<lb ed="#S" n="92" break="no"/>nantur eo Consequentia nota. probatur antecedens: quia
+          <lb ed="#S" n="93"/>eo secluso adhuc pater et filius essent liberales.
+          <lb ed="#S" n="94"/>ergo adhuc essent donatores. Qo autem ad
+          <lb ed="#S" n="95"/>huc liberales essent: patet. quia alis spiritusancto
+          li<lb ed="#S" n="96" break="no"/>berales essent.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e282">
+          ¶ Confirmatur. quia doni non est
+          <lb ed="#S" n="97"/>donum: sicut nec generationis est generatio.
+          <lb ed="#S" n="98"/>Si ergo spiritus sanctus donum fuerit: ipse non
+          <lb ed="#S" n="99"/>erit doni. ergo eo non alia dona donantur.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e291">
+          ¶ Sed
+          <lb ed="#S" n="100"/>pro parte affirmatiua suppositi: est
+          auctori<lb ed="#S" n="101" break="no"/>tas magistri in littera. videtur enim velle: quod
+          <lb ed="#S" n="102"/>relatio constitutiua spiritus sancti intelligaturi
+          <lb ed="#S" n="103"/>hoc quod sit donum. et non in hoc quod est spiritus
+          san<lb ed="#S" n="104" break="no"/>ctus. Unde et ca. ii. ad hoc allegat beatum
+          <pb ed="#S" n="88-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>Augustinum. ergo donum est ei proprium. Tenet
+          <lb ed="#S" n="2"/>consequentia. quia relatio constitutiua
+          supposi<lb ed="#S" n="3" break="no"/>ti semper est propria.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e315">
+          ¶ Ad idem est beatus
+          Au<lb ed="#S" n="4" break="no"/>gustinus. v. de tri. dicens. quod si cut in trinitate non
+          <lb ed="#S" n="5"/>est verbum nisi filius. ita nec donum nisi spiritus
+          san<lb ed="#S" n="6" break="no"/>ctus. Et donum videtur dicere emanationem per
+          <lb ed="#S" n="7"/>modum liberalitatis voluntatis: quod non
+          ni<lb ed="#S" n="8" break="no"/>si spiritui sancto conuenit.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e329">
+          ¶ Sed pro parte
+          affir<lb ed="#S" n="9" break="no"/>matiua quaesiti est textus apostoli prime Corin.
+          <lb ed="#S" n="10"/>xii. Diuisiones gratiarum sunt: idem autem
+          spi<lb ed="#S" n="11" break="no"/>ritus diuidens singulis prout vult.
+        </p>
+        <p xml:id="mdiqss-a391ig-d1e338">
+          ¶ Et
+          bea<lb ed="#S" n="12" break="no"/>tus Aug. v. de tri. dicit. per donum quod est spiritus samn
+          <lb ed="#S" n="13"/>ctus: commune omnibus menbris christi: propria
+          <lb ed="#S" n="14"/>quibusque dona diuiduntur. Et ideo ad hoc est
+          <lb ed="#S" n="15"/>cum spiritus sanctus sit primum donum: ad ipsum
+          meri<lb ed="#S" n="16" break="no"/>to reducenda sunt omnia posteriora.
+          <lb ed="#S" n="17"/>In hac questione
+          <lb ed="#S" n="18"/>erunt tres articuli. In primo videbitur de
+          <lb ed="#S" n="19"/>quaestionis supposito. Secundo de quaesito.
+          <lb ed="#S" n="20"/>Et tercio mouebuntur quaedam dubia de hoc
+          <lb ed="#S" n="21"/>proposito.
+        </p>
+        <div xml:id="mdiqss-a391ig-Dd1e362">
+          <head xml:id="mdiqss-a391ig-Hd1e364">Articulus 1</head>
+          <p xml:id="mdiqss-a391ig-d1e366">
+            ¶ Pro primo notandum. quod
+            differen<lb ed="#S" n="22" break="no"/>tia est inter haec nomina dicta de diuinis
+            per<lb ed="#S" n="23" break="no"/>sonis. scilicet commune siue essentiale: proprium et
+            <lb ed="#S" n="24"/>appropriatum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e375">
+            ¶ Commune enim dicitur seu
+            essen<lb ed="#S" n="25" break="no"/>tiale: quod singulis personis et etiam essentiae
+            <lb ed="#S" n="26"/>conuenit. vt li deus vel omnipotens.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e382">
+            ¶ Sed
+            pro<lb ed="#S" n="27" break="no"/>prium nominatur quod vni soli personae
+            conue<lb ed="#S" n="28" break="no"/>nit: aut saltem non singulis: atque essentiae. vt
+            <lb ed="#S" n="29"/>pater. filius. generare. filiatio. spiratio.
+            spi<lb ed="#S" n="30" break="no"/>rare actiue conuenit patri et filio: non autem
+            <lb ed="#S" n="31"/>spiritui sancto.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e395">
+            ¶ Inuenitur etiam disiunctum: quod
+            <lb ed="#S" n="32"/>non essentiae: sed singulis personis conuenit.
+            <lb ed="#S" n="33"/>quod vt sicut: potest dici proprium personarum. vt
+            <lb ed="#S" n="34"/>hoc disiunctum: scilicet producens vel productum
+            <lb ed="#S" n="35"/>singulis personis conuenit: non autem essentiae.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e407">
+            <lb ed="#S" n="36"/>¶ A ppropriatum vero dicitur aliquod commune
+            <lb ed="#S" n="37"/>tribus: sed ratione alicuius conditionis aut
+            ali<lb ed="#S" n="38" break="no"/>cuius imaginabilis in persona: vel apud
+            in<lb ed="#S" n="39" break="no"/>tellectum secludendi de persona: vni personae
+            ma<lb ed="#S" n="40" break="no"/>gis attributum est quam aliis. vt potentia patri
+            <lb ed="#S" n="41"/>ne ratione auctoritatis quae apud ipsum
+            in<lb ed="#S" n="42" break="no"/>uenitur: senex putetur vel immpotens.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e425">
+            ¶
+            Sapi<lb ed="#S" n="43" break="no"/>entia filio: ne ratione filiationis iuuenis
+            cre<lb ed="#S" n="44" break="no"/>datur vel ignarus.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e432">
+            ¶ Clementia vel
+            boni<lb ed="#S" n="45" break="no"/>tas spiritui sancto. ne ratione spirationis
+            ve<lb ed="#S" n="46" break="no"/>hemens videatur vel austerus.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e439">
+            ¶ Quaerit
+            igi<lb ed="#S" n="47" break="no"/>tur quaestio: vtrum donum proprie sit
+            spiritus<lb ed="#S" n="48" break="no"/>sanctus. hoc est an ei conueniat: et nulli
+            alte<lb ed="#S" n="49" break="no"/>ri personae vel essentiae esse donum?
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e448">
+            ¶ Secundo
+            <lb ed="#S" n="50"/>notandum. quod spiritui sancto proprium est:
+            pro<lb ed="#S" n="51" break="no"/>cedere per modum liberalitatis et amoris. Hoc
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>prius dictum est. procedit enim per modum
+            volunta<lb ed="#S" n="53" break="no"/>tis et perfectae liberalitatis patris ad filium. et
+            <lb ed="#S" n="54"/>econtrario.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e464">
+            ¶ Tercio notandum. Datum in
+            <lb ed="#S" n="55"/>diuinis capitur vno modo pro eo quod est
+            con<lb ed="#S" n="56" break="no"/>municatum alicui alteri ex liberalitate. et sic
+            <lb ed="#S" n="57"/>conuenit essentiae et toti trinitati.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e474">
+            ¶ Secundo
+            <lb ed="#S" n="58"/>modo dicitur communicatum alteri ex liberalitate
+            <lb ed="#S" n="59"/>et auctoritate. et sic non conuenit patri: sed
+            fi<lb ed="#S" n="60" break="no"/>lio et spiritui sancto. qui patris dantur
+            auctorita<lb ed="#S" n="61" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e485">
+            ¶ Tercio modo dicitur communicatum ex
+            li<lb ed="#S" n="62" break="no"/>beralitate et auctoritate. et productum per
+            mo<lb ed="#S" n="63" break="no"/>dum amoris. et hoc modo non conuenit esse
+            <lb ed="#S" n="64"/>datum nisi spiritui sancto. Nulla enim alia
+            perso<lb ed="#S" n="65" break="no"/>na per amoris modum procedit.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e496">
+            ¶ Sed
+            dubi<lb ed="#S" n="66" break="no"/>tatur. an spiritus sanctus sit datus solum ex tempore? Et
+            <lb ed="#S" n="67"/>dicit magister quod sic. est tamen ab aeterno donum
+            <lb ed="#S" n="68"/>Et ad hoc allegat magister ca. iiii. praesentis di. tex
+            <lb ed="#S" n="69"/>tum Augs. v. li. de trini. ca. xxxv. vbi dicitur. quia
+            <lb ed="#S" n="70"/>sic procedebat vt esset donabile. iam donum
+            <lb ed="#S" n="71"/>erat antequam esset cui daretur. Et post
+            pauca<lb ed="#S" n="72" break="no"/>Sempiterne ergo spiritus est douum.
+            tempali<lb ed="#S" n="73" break="no"/>ter autem donatum. Et in hoc fere doctores
+            <lb ed="#S" n="74"/>omnes beatum Augustinum sequuntur atque
+            ma<lb ed="#S" n="75" break="no"/>gistrum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e520">
+            ¶ Occam tamen singulariter vider
+            <lb ed="#S" n="76"/>velle hic. quod spiritus sanctus ab aeterno datus
+            di<lb ed="#S" n="77" break="no"/>ci possit vel donatus. capiendo datum pro
+            pro<lb ed="#S" n="78" break="no"/>ducto virtute amoris alicuius obiecti. quod
+            <lb ed="#S" n="79"/>tali modo vt producitur: non habet rationem similis
+            respe<lb ed="#S" n="80" break="no"/>ctus obiecti amati. Et hoc modo dicit:
+            capien<lb ed="#S" n="81" break="no"/>do datum vel donatum. quod aeternaliter pater
+            produ<lb ed="#S" n="82" break="no"/>cendo spiritum sanctum det eum filio donum gratissimum
+            <lb ed="#S" n="83"/>et econuerso.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e540">
+            ¶ Et allegat beatum Aug. v. de tri.
+            <lb ed="#S" n="84"/>assignantem rationem: quare spiritus sanctus non
+            di<lb ed="#S" n="85" break="no"/>catur filius. ca. xvii. dicentem. quod non exiit quasi
+            <lb ed="#S" n="86"/>natus: sed quasi datus. ideoque non dicitur filius.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e549">
+            <lb ed="#S" n="87"/>¶ Item per Richar. de san. vi. quod pater amorem
+            im<lb ed="#S" n="88" break="no"/>pendit filio. et filius rependit. et in hoc dicit:
+            <lb ed="#S" n="89"/>pater dat spiritum sanctum filio. et econtrario.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e559">
+            ¶ Haec
+            <lb ed="#S" n="90"/>opinio est singularis. et auctoritates non
+            con<lb ed="#S" n="91" break="no"/>cludunt. Augustin. enim non vult nisi quod processerit
+            <lb ed="#S" n="92"/>vt datus: id est per modum voluntatis libere
+            pro<lb ed="#S" n="93" break="no"/>ducentis complacentis. et non per modum
+            intelle<lb ed="#S" n="94" break="no"/>ctus seu naturae. Dicit autem datum quasi
+            do<lb ed="#S" n="95" break="no"/>nabilem.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e575">
+            ¶ Alia auctoritas Richardi scilicet:
+            in<lb ed="#S" n="96" break="no"/>telligitur de mutua spiratione: qua pater
+            <lb ed="#S" n="97"/>spirat amorem quo filium amat: infinite bonum
+            <lb ed="#S" n="98"/>et econtrario. Non autem ibi est datio propria:
+            <lb ed="#S" n="99"/>praesertim cum doctores hoc non ponant
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e586">
+            ¶
+            Quar<lb ed="#S" n="100" break="no"/>to notandum. quia donum secundum beatum aug. non videtur
+            <lb ed="#S" n="101"/>distingui a dato vel donato: nisi quia datum
+            <lb ed="#S" n="102"/>significat communicationern factam creaturae ex
+            <lb ed="#S" n="103"/>tempore. Donum autem dicit eandem communicationem
+            <lb ed="#S" n="104"/>prout est possibilis fieri. ideo rete e eut date
+            <pb ed="#S" n="88-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>tripliciter dicitur: ita quoque et donum. Unde primo modo
+            <lb ed="#S" n="2"/>conum dicitur illud quod ex liberalitate communicabile
+            <lb ed="#S" n="3"/>est alteri. sicut datum communicatum alicui ex
+            li<lb ed="#S" n="4" break="no"/>beralitate. et hoc modo esse deum <sic>aest</sic> donabile
+            si<lb ed="#S" n="5" break="no"/>ue donum. secundum illud apostoli Phili. ii. et donauit
+            il<lb ed="#S" n="6" break="no"/>li nomen. quod est super omne nomen. Glo. id
+            <lb ed="#S" n="7"/>est esse deum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e621">
+            ¶ Secundo modo significat
+            commu<lb ed="#S" n="8" break="no"/>nicabilitatem alteri ex liberalitate et
+            auctori<lb ed="#S" n="9" break="no"/>tate. sicut etiam esse datum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e628">
+            ¶ Tercio modo
+            <lb ed="#S" n="10"/>esse communicabile ex liberalitate auctorita.
+            <lb ed="#S" n="11"/>te. Et quia procedit per modum amoris: sicut
+            <lb ed="#S" n="12"/>etiam esse datum. Illa tria important in actu:
+            <lb ed="#S" n="13"/>vt in notabili praedicto dictum est.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e639">
+            ¶ Quibus
+            <lb ed="#S" n="14"/>tribus modis tres descriptiones possunt
+            as<lb ed="#S" n="15" break="no"/>signari. Nam primo modo donum in diuinis
+            <lb ed="#S" n="16"/>potest sic describi. est aliquod in diuinis
+            con<lb ed="#S" n="17" break="no"/>municabile creaturis ex liberalitate diuina.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e651">
+            <lb ed="#S" n="18"/>¶ Secundum aliam acceptionem sic describitur.
+            <lb ed="#S" n="19"/>Donum est aliquid in diuinis communicabile
+            <lb ed="#S" n="20"/>creature ex liberalitate et auctoritate. Secundum
+            <lb ed="#S" n="21"/>terciam potest sic describi. est aliquid in diuinis
+            <lb ed="#S" n="22"/>communicabile creaturae: ex liberalitate et
+            au<lb ed="#S" n="23" break="no"/>ctoritate procedens per modum amoris.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e667">
+            ¶
+            Qui<lb ed="#S" n="24" break="no"/>bus praemissis sit haec conclusio prima. Primo
+            <lb ed="#S" n="25"/>modo esse donum aeternaliter conuenit diuinae
+            <lb ed="#S" n="26"/>essentiae: et cuilibet personae diuinae. Patet. quaam
+            <lb ed="#S" n="27"/>tam essentia quam etiam quaelibet personarum:
+            <lb ed="#S" n="28"/>aeternaliter potuit communicari creaturae ex
+            li<lb ed="#S" n="29" break="no"/>beralitate diuina. quia tam pater potuit se
+            <lb ed="#S" n="30"/>liberaliter donare seu communicare creaturae:
+            <lb ed="#S" n="31"/>quam etiam essentia.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e687">
+            ¶ Secunda conclusio. Eo.
+            <lb ed="#S" n="32"/>dem modo scilicet primo capiendo datum: commune
+            <lb ed="#S" n="33"/>est in diuinis esse datum ex tempore. Patet. quia
+            <lb ed="#S" n="34"/>ex tempore singulae personae et etiam essentia
+            con<lb ed="#S" n="35" break="no"/>municatae sunt creaturae rationali. Iuxta
+            il<lb ed="#S" n="36" break="no"/>lud Iohannis. xiiii. Pater meus diliget eum. et
+            <lb ed="#S" n="37"/>ad eum veniemus: et mansionem apud eum
+            faci<lb ed="#S" n="38" break="no"/>emus.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e705">
+            ¶ Correlarium. Sic esse donum vel
+            da<lb ed="#S" n="39" break="no"/>tum est commune vel essentiale. non notionale.
+            <lb ed="#S" n="40"/>Patet ex conclusionibus. quia quodlibet eorum
+            con<lb ed="#S" n="41" break="no"/>uenit tam essentie quam singulis personis. Tale
+            au<lb ed="#S" n="42" break="no"/>tem vt dictum est vocatur essentiale.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e716">
+            ¶ Tercia
+            con<lb ed="#S" n="43" break="no"/>clusio. Sumendo donum secundo modo: ipsum non
+            <lb ed="#S" n="44"/>conuenit nisi filio et spiritui sancto. Patet. quia sic
+            <lb ed="#S" n="45"/>importat esse communicabile ex auctoritate.
+            <lb ed="#S" n="46"/>quod non conuenit patri nec essentiae. cum non
+            <lb ed="#S" n="47"/>sint ab alio.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e729">
+            ¶ Quarta conclusio Similiter
+            <lb ed="#S" n="48"/>capiendo datum secundo modo. ipsum ex tempore non
+            <lb ed="#S" n="49"/>conuenit nisi filio et spiritui sancto. Patet sicut
+            <lb ed="#S" n="50"/>praecedens.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e739">
+            ¶ Correlarium. Hoc modo donum
+            <lb ed="#S" n="51"/>vei datum non est essentiale neque commune: sed
+            <lb ed="#S" n="52"/>magis notionale. tanquam ille terminus
+            pro<lb ed="#S" n="53" break="no"/>ductus vel persona producta: missus vel
+            mii<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>sa. Patet ex conclusionibus.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e751">
+            ¶ Quinta
+            con<lb ed="#S" n="55" break="no"/>clusio et responsalis. Capiendo donum tercio
+            <lb ed="#S" n="56"/>modo: spiritus sanctus dicitur proprie donum.
+            Pa<lb ed="#S" n="57" break="no"/>tet. quia sic importat per modum amoris
+            procede<lb ed="#S" n="58" break="no"/>re: quod nulli suppositorum diuinorum
+            conue<lb ed="#S" n="59" break="no"/>nit nisi spiritui sancto. Et sic intelligitur illud
+            di<lb ed="#S" n="60" break="no"/>ctum beati Augs. v. de trini. Sicut in
+            trinita<lb ed="#S" n="61" break="no"/>te non est verbum nisi filius: ita nec donum nisi
+            <lb ed="#S" n="62"/>spiritussanctus.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e771">
+            ¶ Sexta conclusio. Simili modo
+            capien<lb ed="#S" n="63" break="no"/>do datum: ipsum est proprium spiritui sancto. sic quod
+            ex<lb ed="#S" n="64" break="no"/>tempoe ei soli conueniat. Patet per idem. et per dicta in
+            <lb ed="#S" n="65"/>tercio notabili.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e780">
+            ¶ Correlarium. Hoc modo
+            su<lb ed="#S" n="66" break="no"/>mendo donum ipsum est verum notionale et vere
+            pro<lb ed="#S" n="67" break="no"/>prium spirituisancto. sicut esse verbum est vere proprium
+            <lb ed="#S" n="68"/>filii. Patet ex conclusione quinta. Hoc de primo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a391ig-Dd1e790">
+          <head xml:id="mdiqss-a391ig-Hd1e792">Articulus 2</head>
+          <head xml:id="mdiqss-a391ig-Hd1e794" type="question-title">Utrum Spiritu Sancto omnia dona donentur</head>
+          <p xml:id="mdiqss-a391ig-d1e797">
+            <lb ed="#S" n="69"/>Quantum ad
+            secun<lb ed="#S" n="70" break="no"/>dum: de quaesito scilicet videndum restat. vtrum
+            <lb ed="#S" n="71"/>spiritu sancto omnia dona donentur.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e806">
+            ¶ Pro quo
+            <lb ed="#S" n="72"/>aduertendum. quod illud quaesitum potest intelligi
+            <lb ed="#S" n="73"/>dupliciter. Uno modo sic. Utrum cum detur aliquod
+            <lb ed="#S" n="74"/>donum: semper pariter et simul detur spiritus sanctus.
+            Se<lb ed="#S" n="75" break="no"/>cundo modo sic. vtrum cum detur spiritus sanctus: simul et
+            pari<lb ed="#S" n="76" break="no"/>ter donentur omnia dona.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e819">
+            ¶ Secundo notandum. quod
+            <lb ed="#S" n="77"/>idem titulus in secundo sensu adhuc
+            aequiuo<lb ed="#S" n="78" break="no"/>cus sit. quia vel intelligitur. quod cum datur spus sanctus:
+            <lb ed="#S" n="79"/>simul concomitanter dentur omnia dona. Uel cum
+            da<lb ed="#S" n="80" break="no"/>tur spiritus sanctus: ipse creat omnia dona in eo
+            <lb ed="#S" n="81"/>cui datur. Quod iterum vlterius potest intelligi. vel quod
+            <lb ed="#S" n="82"/>sit causa generaliter cum patre et filio. vel quod sit ca
+            <lb ed="#S" n="83"/>specialiter aliquo modo appropriato: quo
+            <lb ed="#S" n="84"/>non creat dona pater vel filius.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e840">
+            ¶ Tercio
+            no<lb ed="#S" n="85" break="no"/>tandum. quod dona sint duplicia ipsius spiritus
+            san<lb ed="#S" n="86" break="no"/>cti. Aliqua. scilicet gratum facientia. vt timor filia
+            <lb ed="#S" n="87"/>lis. vera sapientia. charitas. et haec nunquam sunt
+            <lb ed="#S" n="88"/>absque gratia gratum faciente. Alia sunt quae
+            <lb ed="#S" n="89"/>numquam stant cum gratia gratum faciente vt timor serui
+            <lb ed="#S" n="90"/>lis. Alia quae quandoque cum ea stant. et quandoque sine
+            <lb ed="#S" n="91"/>ea inueniuntur. vt donum prophetiae. scientiae.
+            in<lb ed="#S" n="92" break="no"/>tellectus. et huiusmodi.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e860">
+            ¶ Quibus premissis patet
+            <lb ed="#S" n="93"/>quid dicendum sit ad primum sensum ex
+            supra<lb ed="#S" n="94" break="no"/>dictis de missione spiritus sancti inuisibili.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e867">
+            ¶
+            Pri<lb ed="#S" n="95" break="no"/>ma enim propositio est. Saepe datur donum
+            gra<lb ed="#S" n="96" break="no"/>tis datum. et tamen non datur spiritus sanctus. Patet. quia
+            <lb ed="#S" n="97"/>ipse non dicitur dari nisi per inhabitationem
+            gratui<lb ed="#S" n="98" break="no"/>tam: quam non oportet concurrere in quolibet dono gratis
+            <lb ed="#S" n="99"/>dato. sicut in faciendo miracula. vel in dono prophilophiae.
+            <lb ed="#S" n="100"/>Nam etsi ceciderit spiritus sanctus super saul et prophilosophua
+            <lb ed="#S" n="101"/>uerit: vt habetur. i. Reg. ix. non tamen fuit spiritus
+            san<lb ed="#S" n="102" break="no"/>ctus inhabitans protunc gratuite ipsum saulum. quamuis
+            <lb ed="#S" n="103"/>ergo donum prophetiae acceperit: non tamen spiritum scntum. etsed hoc
+            <lb ed="#S" n="104"/>procedit auctoritas Isid. allegata ad. i. rationem quaesiti
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e891">
+            <pb ed="#S" n="89-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>¶ Secunda propositio. Cuicunque datur donum
+            gra<lb ed="#S" n="2" break="no"/>tum faciens de lege communi: simul datur spiritus sanctus.
+            <lb ed="#S" n="3"/>quae prius dicta sunt: ideo nunc procedo illud praete
+            <lb ed="#S" n="4"/>reundo.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e907">
+            ¶ Tercia propositio dem secundo sensu: de quo
+            <lb ed="#S" n="5"/>principaliter videtur intelligi quaestio. Nam
+            opor<lb ed="#S" n="6" break="no"/>tet illi cui datur spiritus sanctus: simul actu vel
+            <lb ed="#S" n="7"/>habitu concomitante dari omnia dona. Patet
+            <lb ed="#S" n="8"/>prime Corinth. xii. Unicuique datur
+            manifesta<lb ed="#S" n="9" break="no"/>tio spiritusiatim ad vtilitatem. Non enim oportet quod
+            da<lb ed="#S" n="10" break="no"/>tus spiritus sanctus simul omnia dona in singulis
+            tri<lb ed="#S" n="11" break="no"/>buat. sed diuidit singulis prout vult: ibidem.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e925">
+            <lb ed="#S" n="12"/>¶ Quarta propositio. Iuxta legem ordinatam cui
+            <lb ed="#S" n="13"/>cunque datur spiritu s sanctus simul actu vel habitu
+            <lb ed="#S" n="14"/>dantur per concomitantiam dona. sine quibus homo non
+            <lb ed="#S" n="15"/>est gratus deo. sicut charitas est: et timor
+            fi<lb ed="#S" n="16" break="no"/>lialis et huiusmodi. Patet. quia cui ipse datur: hunc
+            <lb ed="#S" n="17"/>ipse inhabitat per gratiam gratum facientem. Hoc
+            <lb ed="#S" n="18"/>autem esse non posset: nisi charitas et timor
+            fi<lb ed="#S" n="19" break="no"/>lialis essent in eodem: aut actu: aut habitu:
+            <lb ed="#S" n="20"/>vt patet per clemen. ad hoc in quaestione di.
+            prae<lb ed="#S" n="21" break="no"/>cedentis allegatam.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e950">
+            ¶ Dicitur noranter. actu vel
+            ha<lb ed="#S" n="22" break="no"/>bitu propter paruulos: in quibus non est actu
+            ti<lb ed="#S" n="23" break="no"/>mor filialis.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e957">
+            ¶ Quinta propositio. Cum datur
+            <lb ed="#S" n="24"/>spiritus sanctus: dona quae eo dantur causaliter sunt
+            <lb ed="#S" n="25"/>a tribus personis. Patet. quia opera trinitas sunt
+            in<lb ed="#S" n="26" break="no"/>diuisa ad extra.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e966">
+            ¶ Sexta propositio. Cum datur
+            <lb ed="#S" n="27"/>spiritus sanctus: quae dona ipso dantur: sunt a filio et a
+            <lb ed="#S" n="28"/>spiritu sancto causaliter et subauctoritatiue. et non
+            <lb ed="#S" n="29"/>a patre: vel essentia seu trinitate. Patet. quia sic
+            <lb ed="#S" n="30"/>sunt ab illis in quibus est subauctoritas. haec
+            <lb ed="#S" n="31"/>autem est in filio et in spiritu sancto. non autem in
+            pa<lb ed="#S" n="32" break="no"/>tre: cum ipse non sit ab alio
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e982">
+            ¶ Eodem modo
+            declara<lb ed="#S" n="33" break="no"/>ri potest: quod nec sic ab essentia sint seu a trinita
+            <lb ed="#S" n="34"/>te. quia nec in ipsis est subauctoritas: cum non
+            <lb ed="#S" n="35"/>sint ab alio.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e991">
+            ¶ Septima propositio. Omnia
+            <lb ed="#S" n="36"/>dona quae dantur: dantur causaliter: subauctori
+            <lb ed="#S" n="37"/>tatiue et exemplariter a spiritu sancto. et non ab
+            <lb ed="#S" n="38"/>essentia. nec a patre: nec a filio. Patet. quia
+            <lb ed="#S" n="39"/>dona exemplariter ab eo solo dautur: quod est
+            <lb ed="#S" n="40"/>proprie primum donum. Modo proprie primum
+            <lb ed="#S" n="41"/>donum est spiritus sanctus. igitur Patet maior. quia omnis
+            <lb ed="#S" n="42"/>donatio recta et gratuita est a prima donatione
+            li<lb ed="#S" n="43" break="no"/>berali. a qua tanquam a priori et a causa eius
+            ex<lb ed="#S" n="44" break="no"/>emplari sumit rationem doni. Miuor patet
+            <lb ed="#S" n="45"/>ex articulo praecedente.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1015">
+            ¶ Ad hanc conclusionem
+            <lb ed="#S" n="46"/>est textus apostoli primae Corinth. xii. dicens post
+            <lb ed="#S" n="47"/>enumerationem donorum. Haec omnia opatur
+            <lb ed="#S" n="48"/>vnus et idem spiritus: diuidens singulis prout
+            <lb ed="#S" n="49"/>vult. Et beatus Aug. xv. de tri. dicit.
+            Perdo<lb ed="#S" n="50" break="no"/>num quod est spiritus sanctus commune omnibus menbris
+            pro<lb ed="#S" n="51" break="no"/>pria cuiusque dona diuiduntur. Sed diceres.
+            <lb ed="#S" n="52"/>dantur ne etiam spiritu sancto dona gratis data: in
+            qui<lb ed="#S" n="53" break="no"/>bus spiritus sanctus non datur. Ridndo. quod sic. hoc modo
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>scilicet causaliter et subauctoritatiue et
+            exempla<lb ed="#S" n="55" break="no"/>riter. A filio subauctoritatiue. Et a patre et
+            <lb ed="#S" n="56"/>ab essentia causaliter. quia vtique deus facit
+            <lb ed="#S" n="57"/>ea his quibus ea donat. Haec de secundo
+            ar<lb ed="#S" n="58" break="no"/>ticulo
+          </p>
+        </div>
+        <div xml:id="mdiqss-a391ig-Dd1e1049">
+          <head xml:id="mdiqss-a391ig-Hd1e1051">Articulus 3</head>
+          <p xml:id="mdiqss-a391ig-d1e1053">
+            <lb ed="#S" n="59"/>Quantum ad
+            terci<lb ed="#S" n="60" break="no"/>um articulum sunt quaedam dubia. Pri: num vtrum
+            <lb ed="#S" n="61"/>spiritus sanctus sit donum ab aeterno vel ex tempore? Et
+            <lb ed="#S" n="62"/>videtur quod ex tempore. eo enim quo dat: his quibus
+            <lb ed="#S" n="63"/>datur donum est: vt vult Augustin. xv. de tri.
+            Mo<lb ed="#S" n="64" break="no"/>do datur ex tempore. igitur. Et. v. de tri. dicit. Eo
+            do<lb ed="#S" n="65" break="no"/>num dicitur quo daturus erat ipsum deus. sed
+            <lb ed="#S" n="66"/>daturus erat illud ex tempore.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1073">
+            ¶ Secundum
+            du<lb ed="#S" n="67" break="no"/>bium. vtrum dicatur: ex quo nobis datur spiritus noster?
+            <lb ed="#S" n="68"/>Quod sic. quia dixit dominus Moysi. Tollam de spiritu
+            <lb ed="#S" n="69"/>tuo Nunm. xi. Qo non. quia filius etiam nobis est
+            <lb ed="#S" n="70"/>datus: et tamen non dicitur filius noster.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1084">
+            ¶ Tercium
+            <lb ed="#S" n="71"/>dubium. vtrum spiritus sanctus sit eo donum quo spiritus:
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1089">
+            <lb ed="#S" n="72"/>¶ Quarto. vtrum sit eo spiritus vel donum quo
+            de<lb ed="#S" n="73" break="no"/>us?
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1097">
+            ¶ Ad primum dicatur. quod prout donum
+            di<lb ed="#S" n="74" break="no"/>cit aptitudinem ad dandum. sic spiritus sanctus non est
+            <lb ed="#S" n="75"/>donum ext tempore: sed aeternaliter. Nam esse donum
+            <lb ed="#S" n="76"/>est proprium spiritui sancto: et notionale. vt dictum
+            <lb ed="#S" n="77"/>est in primo articulo. Nihil autem tale est ex tempore
+            <lb ed="#S" n="78"/>Et haec est mens beati Aug. v. de tri. dicentis
+            <lb ed="#S" n="79"/>spiritum sanctum sempiterne donum esse: temporaliter
+            ve<lb ed="#S" n="80" break="no"/>ro dari.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1115">
+            ¶ Ueruntamen quandoque donum dicitur per
+            <lb ed="#S" n="81"/>respectum ad actum. et sic potest concedi quod spiritus
+            san<lb ed="#S" n="82" break="no"/>ctus sit donum ex tempore: et sit actu datus ex
+            <lb ed="#S" n="83"/>tempore. Et sic loquebatur Augs. in prima
+            au<lb ed="#S" n="84" break="no"/>ctoritate adducta: in proponendo dubium
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1126">
+            ¶ Item
+            <lb ed="#S" n="85"/>dicit Bonauem. quod possit dici donum: secundum
+            habi<lb ed="#S" n="86" break="no"/>tudinem futuram. et sic dicitur donum: quia donandus.
+            <lb ed="#S" n="87"/>quomodo etiam ab aeterno erat donum: quia ab
+            aeter<lb ed="#S" n="88" break="no"/>no erat donandus.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1137">
+            ¶ Ad obiectiones. Ad
+            pri<lb ed="#S" n="89" break="no"/>mam auctoritatem iam dictum est. quod beatus Augs.
+            <lb ed="#S" n="90"/>loquatur ibi de dono: prout respectum dicat ad
+            <lb ed="#S" n="91"/>actum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1146">
+            ¶ Ad secundam. quamuis daturus ipsum
+            <lb ed="#S" n="92"/>erat ex tempore. quia tamen ab aeterno futurum erat. ideo
+            <lb ed="#S" n="93"/>adhuc uodo sic dicitur donum ex tempore: sed ab
+            aeter<lb ed="#S" n="94" break="no"/>no.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1155">
+            ¶ Ad secundum dubium dicatur. quod hoc esse meum
+            <lb ed="#S" n="95"/>vel nostrum potest intelligi tripliciter.
+            pro<lb ed="#S" n="96" break="no"/>ut possessio tripliciter importatur.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1163">
+            ¶ Uno
+            <lb ed="#S" n="97"/>modo dicitur aliquid esse meum vel tuum vel
+            <lb ed="#S" n="98"/>nostrum quasi per modum informantis. vt albedo
+            <lb ed="#S" n="99"/>dicitur parietis. quia informat parietem: Tale
+            im<lb ed="#S" n="100" break="no"/>portant nomina abstractiua: vt essentia patris
+            <lb ed="#S" n="101"/>generatio filii: et caetera. Et quia diuina non
+            <lb ed="#S" n="102"/>dicuntur de nobis per modum informationis. ideo
+            <lb ed="#S" n="103"/>abstracta diuina non praedicantur de nobis cum his
+            <lb ed="#S" n="104"/>additis. scilicet meus vel noster. Unde non dicitur
+            dei<pb ed="#S" n="89-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tas nostra vel nostra diuina essentia.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1187">
+            ¶
+            Se<lb ed="#S" n="2" break="no"/>cundo modo dicitur aliquid meum vel nostrum
+            <lb ed="#S" n="3"/>secundum quendam habitudinem causalitatis: secundum quam
+            <lb ed="#S" n="4"/>nomina exprimentia actum dei circa nos praedicantur
+            <lb ed="#S" n="5"/>de deo: cum his additis meus vel noster. sic enim
+            <lb ed="#S" n="6"/>deus dicitur rector noster: creator noster etc.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1200">
+            ¶
+            Ter<lb ed="#S" n="7" break="no"/>cio dicitur aliquid esse meum vel nostrum per
+            mo<lb ed="#S" n="8" break="no"/>dum cuiusdam relationis. et si relatio dicat
+            <lb ed="#S" n="9"/>habitudinem personae ad personam: vt sic non
+            dica<lb ed="#S" n="10" break="no"/>tur meus vel noster. Unde filius non dicitur
+            no<lb ed="#S" n="11" break="no"/>ster filius. ne credamur eum genuisse Nec pater
+            <lb ed="#S" n="12"/>dicitur pater noster generatione. quia hoc est proprium
+            <lb ed="#S" n="13"/>filii naturalis. quamuis adoptione pater noster dicatur:
+            <lb ed="#S" n="14"/>eo quod simus filii eius adoptiui. Ioh i.
+            De<lb ed="#S" n="15" break="no"/>dit eis potestatem filios dei fieri etc. Si vero
+            re<lb ed="#S" n="16" break="no"/>latio dicat habitudinem personae vel essentiae ad
+            <lb ed="#S" n="17"/>creaturam: bene de eo noster dicetur: vel meus. vt
+            <lb ed="#S" n="18"/>dominus noster vel magister noster seu meus. Unde
+            <lb ed="#S" n="19"/>cum li spiritus dicat respectum ad eum cui inspiratur
+            <lb ed="#S" n="20"/>vel inspirabilis est. et cum nobis a deo
+            inspi<lb ed="#S" n="21" break="no"/>rari possit: bene dicitur spiritus noster.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1235">
+            ¶ Similiter et
+            de<lb ed="#S" n="22" break="no"/>us noster dicitur. quia deus secundum Dama. imponitur
+            <lb ed="#S" n="23"/>ab actu quem exercet circa nos. ideo dicitur
+            de<lb ed="#S" n="24" break="no"/>us noster. Unde dicitur deus: quasi dans vitam
+            aeter<lb ed="#S" n="25" break="no"/>nam suis.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1246">
+            ¶ Ad formam igitur dubii potest dici. quod
+            <lb ed="#S" n="26"/>ab actu quem connotat li spiritus dicatur spiritus noster.
+            <lb ed="#S" n="27"/>Et ab actuali datione similiter. Non autem a donabi
+            <lb ed="#S" n="28"/>litate quae notionalis est: et dicit respectum personae
+            <lb ed="#S" n="29"/>ad personam.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1257">
+            ¶ Ad tercium dubium dicatur quod sic.
+            <lb ed="#S" n="30"/>quia sicut in diuinis est idem generatio et
+            pro<lb ed="#S" n="31" break="no"/>ductio verbi: ita donatio aeterna et spiratio.
+            <lb ed="#S" n="32"/>et ex consequenti donum proprie et spiratum proprie. eo
+            <lb ed="#S" n="33"/>igitur est spiritus quo donum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1269">
+            ¶ Ad quartum. Cum in
+            <lb ed="#S" n="34"/>diuinis omnia idem sint essentialiter. Dicendum
+            <lb ed="#S" n="35"/>quod eodem intrinsece est spiritus quo deus. non enim
+            <lb ed="#S" n="36"/>est diuersitas entium in spiritu sancto: quorum vno
+            <lb ed="#S" n="37"/>habeat esse deus: et alio spiritus sanctus.
+            Forma<lb ed="#S" n="38" break="no"/>liter tamen alio spiritus est. scilicet propria personalitate: et
+            <lb ed="#S" n="39"/>alio deus: puta diuina essentia. Quod autem
+            essen<lb ed="#S" n="40" break="no"/>tia formaliter distinguatur a persona: dictum est
+            <lb ed="#S" n="41"/>superius in questione: vtrum cum trinitate
+            personali<lb ed="#S" n="42" break="no"/>tatis sit simplicitas essentiae. Hoc de tercio
+            ar<lb ed="#S" n="43" break="no"/>ticulo.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1293">
+            ¶ Ad rationes. Ad primam: quod esse donum
+            <lb ed="#S" n="44"/>lecundo modo expreso in quarto notabili primi
+            ar<lb ed="#S" n="45" break="no"/>ticuli conuenit filio. et sic esse datus dicitur. vel
+            <lb ed="#S" n="46"/>etiam primo modo. Sed esse donum tercio modo
+            <lb ed="#S" n="47"/>non: vt dictum est in eodem articulo.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1304">
+            ¶ Ad
+            secun<lb ed="#S" n="48" break="no"/>dam. scilicet ad confirmationem patet per hoc idem. quia
+            <lb ed="#S" n="49"/>ab aeterno abilis fuit filius vt esset. donum
+            pri<lb ed="#S" n="50" break="no"/>mo vel secundo modo. Et ideo illis modis est
+            <lb ed="#S" n="51"/>vonum. sed non fuit abilis vel datus vt donum
+            <lb ed="#S" n="52"/>tercio modo. eo quod non per modum amoris procedat
+            <lb ed="#S" n="53"/>ot dictum est.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1320">
+            ¶ Ad secundam prucipalem dicitur:
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>quod quamuis respectus quo fit creaturae a deo fit ab
+            <lb ed="#S" n="55"/>omnibus personis. aliquis tamen ratione notionis
+            <lb ed="#S" n="56"/>qua circunstantionatur fit proprius. vt licet redem
+            <lb ed="#S" n="57"/>ptiouem humani generis tota trinitas
+            opera<lb ed="#S" n="58" break="no"/>ta sit. esse tamen redemptorem est proprium filio: vel
+            incar<lb ed="#S" n="59" break="no"/>natum esse. Sic similiter in proposito: licet donatio
+            <lb ed="#S" n="60"/>non fiat creaturae nisi a tribus personis. esse tamen
+            do<lb ed="#S" n="61" break="no"/>nabile donatione liberali procedente per modum
+            <lb ed="#S" n="62"/>amoris: ratione circumstantiae quae importatur in hoc
+            <lb ed="#S" n="63"/>quod donum datur vt per modum amoris procedens est
+            pro<lb ed="#S" n="64" break="no"/>prium spiritui sancto. Unde ad formam maior est
+            fal<lb ed="#S" n="65" break="no"/>sa. licet enim a tota fiat trinitate id quod connota
+            <lb ed="#S" n="66"/>tur fieri in creatura. taliter tamen dari potest esse
+            pro<lb ed="#S" n="67" break="no"/>prium personae.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1355">
+            ¶ Ad terciam: conceditur quod esse donum
+            <lb ed="#S" n="68"/>primo modo expresso in eodem notabili est trinita
+            <lb ed="#S" n="69"/>tis. sed non secundo vel tercio modo.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1362">
+            ¶ Ad
+            quar<lb ed="#S" n="70" break="no"/>tam patet. quod esse donum est notionale tercio modo
+            <lb ed="#S" n="71"/>dictum: per respectum ad dantem donum liberale a
+            <lb ed="#S" n="72"/>se per modum amoris productum. Ad
+            improbati<lb ed="#S" n="73" break="no"/>onem dicatur. quod pater dedit se primo modo: filium secundo
+            <lb ed="#S" n="74"/>modo accipiendo donum. Solum autem tercio modo potest
+            <lb ed="#S" n="75"/>dare spiritum sanctum: qui procedit vt donum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1379">
+            ¶ Ad
+            <lb ed="#S" n="76"/>rationes quae fiunt contra quaesitum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1384">
+            ¶ Ad primam.
+            con<lb ed="#S" n="77" break="no"/>ceditur quod dona gratis datura dentur. et non detur
+            spiritus<lb ed="#S" n="78" break="no"/>sanctus: sicut dicit Isidorus. et est pro prima
+            <lb ed="#S" n="79"/>conclusione. Huiusmodi tamen dona causaliter dantur
+            <lb ed="#S" n="80"/>a patre: filio et spiritu sancto. et exemplariter a
+            <lb ed="#S" n="81"/>spiritu sancto: eo quod ipse est primum donum quo pater omnia
+            <lb ed="#S" n="82"/>disposuit se daturum. sicut in filio omnia dixit qua
+            <lb ed="#S" n="83"/>dicere disposuit.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1402">
+            ¶ Ad secundum. Cum dicitur quod
+            ali<lb ed="#S" n="84" break="no"/>qua dona appropriantur filio. Dicendum quod
+            dedo<lb ed="#S" n="85" break="no"/>nis possumus loqui dupliciter. Uno modo in ordine
+            <lb ed="#S" n="86"/>ad rem quae datur. Et sic dona respicientia
+            intelle<lb ed="#S" n="87" break="no"/>ctum: sicut sapientia: intellectus etc. appropriantur filio.
+            <lb ed="#S" n="88"/>et dona respicientia affectum: vt charitas et
+            pie<lb ed="#S" n="89" break="no"/>tas et similia: appropriantur spiritui sancto.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1418">
+            ¶ Alio modo
+            <lb ed="#S" n="90"/>possumus loqui ad modum donationis: quo pater
+            dispo<lb ed="#S" n="91" break="no"/>suit se ea daturum. et hoc secundo modo omnia dona
+            ap<lb ed="#S" n="92" break="no"/>propriantur spiritui sancto. sicut omnia verba creata verbo increa
+            <lb ed="#S" n="93"/>do. Nam sicut vno verbo suo omnia verba creanda
+            di<lb ed="#S" n="94" break="no"/>xit: ita vno dono suo. scilicet spirituscon omnia donandado
+            <lb ed="#S" n="95"/>nare disposuit.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1434">
+            ¶ Ad. iii. quod filius non sit datus
+            ni<lb ed="#S" n="96" break="no"/>si secundum quod huiusmod scilicet secundum humanam naturam. et secundum
+            <lb ed="#S" n="97"/>hanc spiritus sanctus habet auctoritatem.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1441">
+            ¶ Etiam potest dici quod
+            <lb ed="#S" n="98"/>maior non sit vera. cum pater seipsum det. et tota
+            trini<lb ed="#S" n="99" break="no"/>tas seipsam.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1449">
+            ¶ Posset etiam dici quod non omnis
+            da<lb ed="#S" n="100" break="no"/>tio sit auctoritatiua. Unde si spiritus sanctus det filium:
+            <lb ed="#S" n="101"/>sufficiet quod filius sit ab alio et quod spiritus sanctus simil opera
+            <lb ed="#S" n="102"/>tus sit ipsius incarnationem. Quod autem filius datus sit
+            <lb ed="#S" n="103"/>a spiritusancto prius dictum est. Quia datus est per
+            amo<lb ed="#S" n="104" break="no"/>rem. iuxta illud Ioh. iii. Sic deus dilexit
+            mun<lb ed="#S" n="105" break="no"/>dum: vt filium suum vnigenitum daret
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1465">
+            ¶ Ad
+            quar<lb ed="#S" n="106" break="no"/>tum. quod circumscripto spiritusancto per intellectum:
+            <pb ed="#S" n="90-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>adhuc deus intelligitur donare per liberalem datgm
+            <lb ed="#S" n="2"/>et per subauctoritatem. sed non per exemplaritatem
+            pri<lb ed="#S" n="3" break="no"/>mi busni. eo quod non intelligitur in deo processus
+            amo<lb ed="#S" n="4" break="no"/>ns: quo disposuit omnia se daturum. Modo sic esse
+            <lb ed="#S" n="5"/>donum: proprium est spiritus sancti.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1485">
+            ¶ Ad confirmationem quod
+            <lb ed="#S" n="6"/>spiritus sctuns est donum. et quod ipse sit donum doni: et
+            om<lb ed="#S" n="7" break="no"/>nium donorum primum et excrlar
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1492">
+            ¶ Et quando obiicitur. quod
+            <lb ed="#S" n="8"/>motus non sit motus etc. neque relationis relatio
+            <lb ed="#S" n="9"/>ex consequenti. Rde. quod licet de per se vnus motus non
+            ter<lb ed="#S" n="10" break="no"/>minetur ad alium motum. nec relatio ad relationem
+            <lb ed="#S" n="11"/>tamen effectiue motus vnus motum alium facit. vt
+            <lb ed="#S" n="12"/>motus primus caeteros inferiores. sic etiam primum
+            <lb ed="#S" n="13"/>donum est causa aliorum donorum causatiua et
+            ex<lb ed="#S" n="14" break="no"/>emplaris. Etiam donum non solum dicit
+            relati<lb ed="#S" n="15" break="no"/>onem sed hypostasim. scilicet terciam personam in diuinis
+            <lb ed="#S" n="16"/>et huiusmodi bene est esse donum: et esse causam et
+            exem<lb ed="#S" n="17" break="no"/>plar donorum.
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1516">
+            ¶ Ratio post oppositum pro
+            sup<lb ed="#S" n="18" break="no"/>posito scilicet: auctoritates volunt quod spiritus sanctus
+            <lb ed="#S" n="19"/>sit proprie donum tercio modo
+          </p>
+          <p xml:id="mdiqss-a391ig-d1e1523">
+            ¶ Auctoritates
+            eti<lb ed="#S" n="20" break="no"/>am allegatae pro parte opposita quaesiti volunt
+            <lb ed="#S" n="21"/>vltimam conclusionem. quod scilicet spiritus sanctus sit quo omnia
+            <lb ed="#S" n="22"/>dona donentur causaliter: subauctoritatiue et
+            <lb ed="#S" n="23"/>exemplariter. Hoc de quaestione
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

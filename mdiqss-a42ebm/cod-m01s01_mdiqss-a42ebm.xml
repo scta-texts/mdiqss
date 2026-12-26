@@ -1,0 +1,2214 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 2, Quaestio 7</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 2, Quaestio 7</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="228-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a42ebm"><!-- l2q7 -->
+        <head xml:id="mdiqss-a42ebm-Hd1e101">Quaestio 7</head>
+        <head xml:id="mdiqss-a42ebm-Hd1e103" type="question-title">Utrum sicut superiores angeli cognoscunt per concreatas sibi species, sic loquendo secundum illas valeant purgare inferiores et ad quos mittuntur homines</head>
+        <p xml:id="mdiqss-a42ebm-d1e106">
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>COnsequenter
+          <lb ed="#S" n="55"/>quaeritur septimo circa
+          distinctio<lb ed="#S" n="56" break="no"/>nes nonam. decimam et vndecimam.
+          <lb ed="#S" n="57"/>vtrum sicut superiores angeli cognoscunt per
+          concre<lb ed="#S" n="58" break="no"/>atas sibi species: sic loquendo secundum illas valeant
+          <lb ed="#S" n="59"/>purgare inferiores et ad quos mittuntur homines
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e124">
+          <lb ed="#S" n="60"/>¶ Quae quaestio tria supponit: et quartum quaerit
+          <lb ed="#S" n="61"/>supponit enim primo quod angeli intelligant per species
+          <lb ed="#S" n="62"/>concreatas.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e133">
+          ¶ Contra quod arguitur sic. Angeli
+          in<lb ed="#S" n="63" break="no"/>telligunt per suam essentiam. ergo non per species concreatas.
+          <lb ed="#S" n="64"/>Consequentia nota est. Anedens probatur primo auctoritate
+          <lb ed="#S" n="65"/>b. Dionym. vii. ca. de di. no. dicentis. quod
+          angeli<lb ed="#S" n="66" break="no"/>sciunt ea quae sunt in terra secundum propriam mentis
+          natu<lb ed="#S" n="67" break="no"/>ram. Modo idem est natura mentis angeli et eius substantia.
+          <lb ed="#S" n="68"/>igitur.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e150">
+          ¶ Secundo auctoritate philosophi. iii. de anima. et. xi. meta
+          <lb ed="#S" n="69"/>phloso. dicentis. quod in separatis a materia idem est
+          intelli<lb ed="#S" n="70" break="no"/>gere et quod intelligitur. illud autem quod intelligitur est
+          <lb ed="#S" n="71"/>idem in telligenti ratione eius quo intelligitur. vbi vult
+          <lb ed="#S" n="72"/>quod in talibus est idem quod intelligitur: et id quo intelligitur
+          <lb ed="#S" n="73"/>ergo vult quod talia quae sunt sine materia:
+          intelli<lb ed="#S" n="74" break="no"/>gunt se sua essentia: et cum angelus sit sine
+          ma<lb ed="#S" n="75" break="no"/>teria: habetur intentum.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e168">
+          ¶ Tercio. quia. xii.
+          me<lb ed="#S" n="76" break="no"/>taph. ca. vi. vult. quod intelligentiae quae sunt
+          an<lb ed="#S" n="77" break="no"/>geli: secundum eum sunt omnimode simplices et
+          im<lb ed="#S" n="78" break="no"/>mobiles. Modo hoc non videtur verum: si non
+          in<lb ed="#S" n="79" break="no"/>telligunt per essentias suas. ergo etc. Patet
+          ma<lb ed="#S" n="80" break="no"/>ior. vi. ca. xii. metaphysicae. Patet minor. quia
+          <lb ed="#S" n="81"/>si intelligunt per species receptas a rebus: tunc
+          mu<lb ed="#S" n="82" break="no"/>tantur. si per concreatas: tunc sunt compositi illis
+          <lb ed="#S" n="83"/>speciebus: et informati suis intellectionibus.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e188">
+          <lb ed="#S" n="84"/>¶ Quarto probatur antecedens ratione. Angelus se
+          <lb ed="#S" n="85"/>ipsum cognoscit per suam essentiam. et omnia alia
+          intel<lb ed="#S" n="86" break="no"/>ligit in eadem. ergo etc. Consequentia nota est. et antecedens
+          <lb ed="#S" n="87"/>pro prima parte apparet. quia essentia angeli estsi
+          <lb ed="#S" n="88"/>bi summe praesens. et de natura sua
+          intellectu<lb ed="#S" n="89" break="no"/>alis: et angelus est natus se intelligere. ergo facit
+          <lb ed="#S" n="90"/>sibiipsi intelleccionem. Consequentia tenet ex eo
+          <lb ed="#S" n="91"/>quia quand intelligibile praesens est potentiae intellectiuae
+          <lb ed="#S" n="92"/>maxime tunc intelligitur. et antecedens pro quaelibet
+          pr<lb ed="#S" n="93" break="no"/>te notum est.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e212">
+          ¶ Et confirmatur. quia vel essentia
+          ange<lb ed="#S" n="94" break="no"/>li est medium immediatum quo angelus
+          intelli<lb ed="#S" n="95" break="no"/>git se. et habetur propositum: vel aliquid aliud. et hoc
+          <lb ed="#S" n="96"/>non. quia nihil aliud videtur posse ita adaequate
+          <lb ed="#S" n="97"/>repraesentare angelo suam essentiam sicut ipsa
+          se<lb ed="#S" n="98" break="no"/>ipsam. et ergo si aliquod est angelo medium
+          <lb ed="#S" n="99"/>cognoscendi seipsum. maxime hoc faciet sua
+          es<lb ed="#S" n="100" break="no"/>sentia.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e230">
+          ¶ Item si aliquod est medium quo angelus
+          <lb ed="#S" n="101"/>intelligit seipsum: sit b. quaeritur an angelus
+          in<lb ed="#S" n="102" break="no"/>telligat b. vel non: si dicas quod non: irationabilee
+          <lb ed="#S" n="103"/>quia angelus intelligit media quibus cognoscit
+          <lb ed="#S" n="104"/>Si dicis quod sic: quaro vtrum intelligatb per seipsmen et
+          <pb ed="#S" n="229-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>eadem ratione poterat suam essentiam per seipsam
+          intel<lb ed="#S" n="2" break="no"/>ligere. Uel intelligit b per aliud vt per c. et sic
+          <lb ed="#S" n="3"/>erit processus in infinitum. vel deuenietur ad aliquid
+          <lb ed="#S" n="4"/>quod erit angelo medium seipsum cognoscendi.
+          <lb ed="#S" n="5"/>et si sic: eadem ratione debebat hoc dici in primo: scilicet
+          <lb ed="#S" n="6"/>quod angelus se sua essentia intelligit: et hoc fuit
+          <lb ed="#S" n="7"/>maior. Modo probo minorem. quia in sua essentia
+          <lb ed="#S" n="8"/>intelligit omnia inferiora: eo quod omnia
+          inferio<lb ed="#S" n="9" break="no"/>ra in se includit: sicut numerus supior omnes
+          nume<lb ed="#S" n="10" break="no"/>ros inferiores. et ideo si perfecte cognoscit suam
+          essen<lb ed="#S" n="11" break="no"/>tiam in ea cognoscit omnia inferiora. Item in ea etiam
+          <lb ed="#S" n="12"/>cognoscit omnia superiora: eo quod illorum in se gerit
+          <lb ed="#S" n="13"/>quandam participatam similitudinem. in
+          inferiori<lb ed="#S" n="14" break="no"/>bus enim relucent superiora sicut in effectu suae
+          cau<lb ed="#S" n="15" break="no"/>sae. Unde beatus Diony. iiii. de di. no. dicitur. quod
+          de<lb ed="#S" n="16" break="no"/>us tota in totis congregat. id est omnia in
+          omni<lb ed="#S" n="17" break="no"/>bus. ergo aliquo modo omnia includuntur
+          essen<lb ed="#S" n="18" break="no"/>tiae angeli. et ergo ea perfecta omnia in se cognoscit
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e285">
+          <lb ed="#S" n="19"/>¶ Item. intellectus angeli intelligit: recipiendo
+          <lb ed="#S" n="20"/>species a rebus cognitis. igitur non per species
+          concre<lb ed="#S" n="21" break="no"/>atas. Consequentia tenet. quia frustra <sic>ponaerentur</sic>
+          <lb ed="#S" n="22"/>duplices species eiusdem intelligibilis in eodem
+          intel<lb ed="#S" n="23" break="no"/>lectum. Antecedens probatur. quia alis angelus
+          intellige<lb ed="#S" n="24" break="no"/>ret res a qualibet distantia. et sic frustra
+          mo<lb ed="#S" n="25" break="no"/>ueretur ad res. et patet consequentia. quia ita habet speciem
+          rei<lb ed="#S" n="26" break="no"/>distantis sicut propinquae.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e308">
+          ¶ Secundo. quia nisi sic:
+          <lb ed="#S" n="27"/>seper omnia intelligeret. et sicut nihil de nouo
+          cogno<lb ed="#S" n="28" break="no"/>scere valeret: nec surgeret in eo noua
+          compla<lb ed="#S" n="29" break="no"/>centia vel displicentia. immo omnia futura
+          vide<lb ed="#S" n="30" break="no"/>ret. quia vtique videbit ea postquam facta sunt: et
+          si<lb ed="#S" n="31" break="no"/>non de nouo: ergo antea ea nouit. et ideo patet
+          falsi<lb ed="#S" n="32" break="no"/>tas consequentis. et consequentia tenet. quia semper omnium species
+          <lb ed="#S" n="33"/>in se haberet: nec aliquas nouas a rebus vnquam
+          <lb ed="#S" n="34"/>reciperet.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e328">
+          ¶ Tercio probatur antecedens auctoritate beati
+          <lb ed="#S" n="35"/>Aug. xii. de tri. ca. vii. dicentis. Deus non ad
+          <lb ed="#S" n="36"/>tempus videt: nec aliquid noui fit in eius
+          visio<lb ed="#S" n="37" break="no"/>ne atque scientia: cum aliquid temporaliter geritur: sicut in
+          <lb ed="#S" n="38"/>de afficiuntur sensus: carnalium. animalium et hominum
+          <lb ed="#S" n="39"/>et etiam caelestes angelorum. vbi manifeste vult
+          <lb ed="#S" n="40"/>quod ex effectu nouo de nouo afficiuntur mentes
+          an<lb ed="#S" n="41" break="no"/>gelicae. quod nequit esse nisi recipiendo a rebus
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e346">
+          ¶
+          Ter<lb ed="#S" n="42" break="no"/>cio principaliter sic. angelus cognoscit singularia
+          <lb ed="#S" n="43"/>et non potest illa cognoscere per species concreatas. ergo etc.
+          consequen<lb ed="#S" n="44" break="no"/>tia nota est. et patet maior. quia angeli agunt vt
+          cu<lb ed="#S" n="45" break="no"/>stodes hominum: sicut dicit magistrdi. xi. secundi
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e357">
+          ¶ Item
+          <lb ed="#S" n="46"/>mouent motu singulari intellectu et voluntate
+          <lb ed="#S" n="47"/>vt vult philosophus. xii. metaph. modo actiones semper sunt
+          <lb ed="#S" n="48"/>circa singularia: vt patet in prologo eiusdem meta
+          <lb ed="#S" n="49"/>phlosoph. Minor patet. quia singularia contrahunt ad trsts
+          <lb ed="#S" n="50"/>et ad locum singulariter exesentia. quae in angelis non
+          <lb ed="#S" n="51"/>videntur esse Tum quia sunt super tmus. tum etiam species quae
+          <lb ed="#S" n="52"/>repraesentaret antichristum pure: nunc et in hoc loco
+          <lb ed="#S" n="53"/>esset falsa. et tercio. quia oporteret quod infinitas
+          ha<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>beret specis. cum infinita sunt singularia propter
+          <lb ed="#S" n="55"/>infinitas partes continui.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e382">
+          ¶ Confirmatur. quia vel
+          <lb ed="#S" n="56"/>vnica specie concreata cognoscit omnes homines. et sic
+          <lb ed="#S" n="57"/>illa erit communis in repraesentando. et sic non
+          cognosce<lb ed="#S" n="58" break="no"/>ret per eam singulariter: vel cognoscit alium et alium
+          <lb ed="#S" n="59"/>hominem alia et alia specie. et si sic: tunc oportebit quod
+          <lb ed="#S" n="60"/>sint infinitae species in mente angeli propter infinita
+          <lb ed="#S" n="61"/>tem hominum possibilium. Item propter infinitas partes
+          ten<lb ed="#S" n="62" break="no"/>poris per quas vnus homo viuit. nisi forte dicatur quod
+          so<lb ed="#S" n="63" break="no"/>lum erunt finiti homines. et quod angeli omnium illorum
+          ha<lb ed="#S" n="64" break="no"/>bent similitudines. Sed hoc non videtur valere. quia si
+          <lb ed="#S" n="65"/>sic: tunc si deus produceret vnum hominem qui non
+          gene<lb ed="#S" n="66" break="no"/>rabitur: sed potest generari. illum angelus non
+          cognosce<lb ed="#S" n="67" break="no"/>ret saltem indiuidualiter. patet consequentia. quia simlitudi
+          <lb ed="#S" n="68"/>nem eius non accepisset
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e413">
+          ¶ Quarto principaliter. si
+          an<lb ed="#S" n="69" break="no"/>gelus per species concreatas cognosceret: omnia futura
+          <lb ed="#S" n="70"/>praeuideret. Falsitas patet. quia hoc est proprium dei.
+          iux<lb ed="#S" n="71" break="no"/>ta illud Esa. xli. Annunciate quae ventura sunt in
+          <lb ed="#S" n="72"/>futurum: et sciemus quia dii estis vos. consequentia tamen
+          pro<lb ed="#S" n="73" break="no"/>batur. quia omnia illa noscit quorum species habet in
+          intelle<lb ed="#S" n="74" break="no"/>ctu suo. sed omnium futurorum haberet species in intellectu
+          <lb ed="#S" n="75"/>suo. igitur. patet maior. quia praesentia speciei cum intellectu
+          <lb ed="#S" n="76"/>sufffxiunt ad formandam cognitionem. Minor patet
+          <lb ed="#S" n="77"/>per aduersarium.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e436">
+          ¶ Sed in oppositum istius partis et
+          <lb ed="#S" n="78"/>pro supposito arguitur sic. quia angelus cognoscit
+          <lb ed="#S" n="79"/>res: et non per species receptas a rebus. nec per suam
+          <lb ed="#S" n="80"/>essentiam formaliter. igitur per species concreatas. Tenm
+          <lb ed="#S" n="81"/>consequentia. et patet maior. quia dicit magister quod vnus
+          illumi<lb ed="#S" n="82" break="no"/>nat alium: quod non esset nisi cognosceret.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e449">
+          ¶ Item
+          <lb ed="#S" n="83"/>Mat. xix. dicitur. quod semper vident faciem patris. sed minor.
+          <lb ed="#S" n="84"/>quod non recipiunt arcbus species: illa est b. Diony. vii
+          <lb ed="#S" n="85"/>de di. no. dicentis. quod angeli non congregant
+          di<lb ed="#S" n="86" break="no"/>uinam cognitionem a rebus diuisibilibus aut a
+          <lb ed="#S" n="87"/>sensibilibus.
+        </p>
+        <p xml:id="mdiqss-a42ebm-d1e462">
+          ¶ Item non minore perfectione produ
+          <lb ed="#S" n="88"/>cti sunt angeli quam primus homo Sed primus homo
+          ha<lb ed="#S" n="89" break="no"/>buit scientiam rerum per species concreatas. ergo a fortiori
+          <lb ed="#S" n="90"/>angelus. Patet maior. quia angelus est nobilior
+          crea<lb ed="#S" n="91" break="no"/>tura quam homo: et minor patet per illud Gent. ii. quia
+          im<lb ed="#S" n="92" break="no"/>posuit omnibus rebus nomina: et ex quo nomina debent
+          <lb ed="#S" n="93"/>conformari rebus: singulas res nouit. et non per
+          do<lb ed="#S" n="94" break="no"/>ctrinam. ergo per scientiae infusionem. et ex consequenti per
+          spe<lb ed="#S" n="95" break="no"/>cies concreatas.
+          <lb ed="#S" n="96"/>Huius questionis
+          <lb ed="#S" n="97"/>erunt quattuor articuli: quos diuisim tracta
+          <lb ed="#S" n="98"/>re volo: vt minor fiat confusto. Quorum primus est
+          <lb ed="#S" n="99"/>de cognitione angelorum: de qua nunc dicetur. et sic
+          <lb ed="#S" n="100"/>procedam quod primo praemittam aliquas suppositiones
+          <lb ed="#S" n="101"/>Secundo probabiles conclusiones. quia modi
+          loquen<lb ed="#S" n="102" break="no"/>di doctorum valde hic sunt diuersi.
+        </p>
+        <div xml:id="mdiqss-a42ebm-Dd1e497">
+          <head xml:id="mdiqss-a42ebm-Hd1e499">Articulus 1</head>
+          <head xml:id="mdiqss-a42ebm-Hd1e501" type="question-title">De cognitione angelorum</head>
+          <p xml:id="mdiqss-a42ebm-d1e504">
+            ¶ Quo
+            igi<lb ed="#S" n="103" break="no"/>tur ad primam partem est prima suppositio.
+            Angeli<lb ed="#S" n="104" break="no"/>cognoscunt. haec in lumine naturali conceditur
+            <pb ed="#S" n="229-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>a philosopho et suo commentatore. xii. metaph. qui
+            vo<lb ed="#S" n="2" break="no"/>lunt quod intelligentiae mouentes mouent per
+            intelle<lb ed="#S" n="3" break="no"/>ctum et voluntatem. et in sacro canone est pluries
+            ex<lb ed="#S" n="4" break="no"/>pressa.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e524">
+            ¶ Secunda suppositio. quod essentia angeli
+            <lb ed="#S" n="5"/>siue angelus est omnino incorporeus. Patet. quia est
+            <lb ed="#S" n="6"/>spiritus: per illud pt. cxxxii. Qui facis angelos
+            <lb ed="#S" n="7"/>suos spiritus. Spiritus autem carnem et ossa non habet
+            <lb ed="#S" n="8"/>Ioh. xx. et a fortiori non habet aliam molem
+            <lb ed="#S" n="9"/>corporis. quae est minus nobilis. Et philosophus hoc
+            <lb ed="#S" n="10"/>vult. xii. menta philosoph. quod in lumine naturali
+            con<lb ed="#S" n="11" break="no"/>cluderetur ex simplicitate motus et regularita
+            <lb ed="#S" n="12"/>te qua mouent. Item hoc exigit ordo vniuersi:
+            <lb ed="#S" n="13"/>vt non solum sit ens dependens per se existens
+            fup<lb ed="#S" n="14" break="no"/>positaliter corporeum: sed etiam incorporeum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e548">
+            <lb ed="#S" n="15"/>¶ Correlarie sequitur. quod angelus non sentit
+            pro<lb ed="#S" n="16" break="no"/>prie. Patet. quia hoc est proprium corporeorum
+            <lb ed="#S" n="17"/>Unde auctoritates dicentes angelos videre vel
+            sen<lb ed="#S" n="18" break="no"/>tire debent exponi per similitudinem: vt sit sensus.
+            pro<lb ed="#S" n="19" break="no"/>portionabiliter intellectu certitudinaliter
+            cog<lb ed="#S" n="20" break="no"/>noscunt: sicut nos cum videmus vel sentimus
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e565">
+            <lb ed="#S" n="21"/>¶ Tercia suppositio. angelus non intelligit
+            inspici<lb ed="#S" n="22" break="no"/>endo phantasmata sua. patet ex praecedente quia
+            <lb ed="#S" n="23"/>phantasmata praesupponunt sensum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e574">
+            ¶
+            Correla<lb ed="#S" n="24" break="no"/>rie. ad minus angeli non proportionabiliter
+            intelli<lb ed="#S" n="25" break="no"/>gunt sicut nos intelligimus in vita praesente. patet. quia nos
+            <lb ed="#S" n="26"/>non intelligimus sine phantasmatibus vt dicit
+            <lb ed="#S" n="27"/>philosophus. iii. de anima: et experimur in nobis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e585">
+            ¶
+            Quar<lb ed="#S" n="28" break="no"/>ta supposit. Res corporeae non possunt vi naturae suae
+            <lb ed="#S" n="29"/>multiplicare suas species in angelos: nisi hoc
+            fue<lb ed="#S" n="30" break="no"/>rit aliquo spiili adminculo dei. Hec est b.
+            Au<lb ed="#S" n="31" break="no"/>gustini. ii. super Ben. ad literam. ca. xix. de puis
+            <lb ed="#S" n="32"/>dicentis. Nec sane putandum est facere aliquid
+            <lb ed="#S" n="33"/>corpus in spiritum. patet. tum quia secundum virtutes suas
+            <lb ed="#S" n="34"/>non agunt nisi extense. non est autem angelus
+            na<lb ed="#S" n="35" break="no"/>tus recipere nisi extense: cum sic incorporeus: vt
+            di<lb ed="#S" n="36" break="no"/>cit secunda suppositio.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e607">
+            ¶ Secundo etiam. quia omnis
+            dis<lb ed="#S" n="37" break="no"/>positio quam recipit angelus est necessario
+            indiui<lb ed="#S" n="38" break="no"/>sibilis. et tale quaed in virtute sua nequit facere vis
+            <lb ed="#S" n="39"/>corporea.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e616">
+            ¶ Dico notanter sine spili adminculo
+            <lb ed="#S" n="40"/>dei. quia cum creatura obediat creatori: deus cum
+            ig<lb ed="#S" n="41" break="no"/>ne infernali proportionabiliter ingerit angelis
+            <lb ed="#S" n="42"/>malis dolorem: ac si corporales essent. De qui alis
+            <lb ed="#S" n="43"/>plus poterit dici.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e627">
+            ¶ Primum correlarium.
+            ange<lb ed="#S" n="44" break="no"/>li proprie cognoscunt: non ex eo quodres corporeae in eorum
+            <lb ed="#S" n="45"/>essentiis generant suas similitudines. patet. quia res
+            <lb ed="#S" n="46"/>corporeae in eos non agunt vt dicit supposit praecedens
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e637">
+            <lb ed="#S" n="47"/>¶ Ad istam rationem primam suppositis respondent llli quae sunt
+            <lb ed="#S" n="48"/>de alia opinione. quod verum est quod non agunt in eos
+            acti<lb ed="#S" n="49" break="no"/>one reali: sed actione spirituali. Sed salua eorum
+            re<lb ed="#S" n="50" break="no"/>uerentia istud non soluit. quia siue sit actio realis
+            <lb ed="#S" n="51"/>siue spiritualis agentis corpei: semper est extensa: sicut
+            <lb ed="#S" n="52"/>lumen in medio: quamuis sit actio spiritualis lucis.
+            <lb ed="#S" n="53"/>est tamen expansum per totum medium. eodem modo de
+            specie<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>bus caloris et aliorum sensibilium. non enim dicuntur
+            <lb ed="#S" n="55"/>spirituales quia indiuisibiles. sicut veri spiritus vel
+            <lb ed="#S" n="56"/>sicut scientia in anima: sed potius quia insensibiles: sicut
+            <lb ed="#S" n="57"/>adhuc remotius ventus vocatur spiritus: adhuc
+            re<lb ed="#S" n="58" break="no"/>motiori transsumptione: eo quod insensibilis
+            avi<lb ed="#S" n="59" break="no"/>su. sicut de hoc patet. ii. metheororum. et haec ex
+            <lb ed="#S" n="60"/>philosophia satis sunt manifesta.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e671">
+            ¶ Quinta
+            suppot<lb ed="#S" n="61" break="no"/>quod angelus cognoscit seipsum. patet per Aug. ii. super
+            <lb ed="#S" n="62"/>Ben. ad literam dicentem. quod angelus in sua
+            confir<lb ed="#S" n="63" break="no"/>matione cognouit seipsum. et per confirmationem
+            intelli<lb ed="#S" n="64" break="no"/>git naturalem illuminationem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e682">
+            ¶ Item cognoscit omnes
+            <lb ed="#S" n="65"/>alios angelos. patet per auctorem de cause: dicentem
+            <lb ed="#S" n="66"/>quod omnis intelligentia scit res quae non
+            corrumpru<lb ed="#S" n="67" break="no"/>tur. Et Aug. ii. super Gen. ad literam. vult quod
+            an<lb ed="#S" n="68" break="no"/>gelus cognoscit per impressionem dei omnium natu
+            <lb ed="#S" n="69"/>ras: et corporalium et spiritualium.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e695">
+            ¶ Item tercio
+            cogno<lb ed="#S" n="70" break="no"/>scunt angeli ex naturalibus suis deum. patet. quia
+            ho<lb ed="#S" n="71" break="no"/>mines ex naturalibus suis possunt cognoscere deum
+            <lb ed="#S" n="72"/>sicut dicitur ad Ro. i. Inuisibilia dei etc. ergo et
+            ange<lb ed="#S" n="73" break="no"/>li.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e706">
+            ¶ Item quarto. angeli cognoscunt singulariter res
+            <lb ed="#S" n="74"/>materiales: et perfecte in suo genere. Patet primo. quia
+            <lb ed="#S" n="75"/>hoc possunt homines: quare non angeli:
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e713">
+            ¶ Et si dicatur. quod
+            <lb ed="#S" n="76"/>intellectus est vniuersalium: sensus singularium:
+            an<lb ed="#S" n="77" break="no"/>geli carent sensu. Patet quod ratio non concludit. quia
+            intel<lb ed="#S" n="78" break="no"/>lectus primo cognoscit singulariter. quia sic primo
+            re<lb ed="#S" n="79" break="no"/>praesentat ei sensus. scilicet rest cum proprietatibus accnentalibus
+            <lb ed="#S" n="80"/>sed cognoscit singulariter conceptu singulari
+            <lb ed="#S" n="81"/>non determinato. scilicet Socratis vel Platonis
+            <lb ed="#S" n="82"/>cum tales in sensu non sint cognitiones. quia non
+            co<lb ed="#S" n="83" break="no"/>gnoscit nisi cum accidentibus indiuidualibus.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e734">
+            <lb ed="#S" n="84"/>¶ Auctoritas igitur philosophi in. i. physicorum. et
+            commentato<lb ed="#S" n="85" break="no"/>ris consimilis. iii. de anima. et omnes quotquot ta
+            <lb ed="#S" n="86"/>les sunt: intelliguntur quod intellectus est vlium
+            <lb ed="#S" n="87"/>sic quod non sensus. sed sensus est singularium. non
+            <lb ed="#S" n="88"/>tamen per exclusionem intellectus.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e747">
+            ¶ Haec etiam pars
+            <lb ed="#S" n="89"/>suppositionis patet. quia angeli deputantur custodes
+            <lb ed="#S" n="90"/>hominum singularium: vt dicitur Mat. xix. et magister di.
+            <lb ed="#S" n="91"/>xi. et quomodo bene custodirent id: quod non distincte
+            <lb ed="#S" n="92"/>cognoscerent. Est etiam philosophi. xii. metaph.
+            volen<lb ed="#S" n="93" break="no"/>tis. quod intelligentiae mouent per intellectum et
+            volun<lb ed="#S" n="94" break="no"/>tatem: et quomodo aliter singulare per intellectum
+            <lb ed="#S" n="95"/>mouerent nisi ipsum cognoscerent: et vellent per
+            vo<lb ed="#S" n="96" break="no"/>luntatem moueri.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e767">
+            ¶ Uidetur mihi quod hae
+            suppo<lb ed="#S" n="97" break="no"/>sitiones sint verae: et tam in lumine naturali
+            <lb ed="#S" n="98"/>quam etiam sacrae scientiae concedendae.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e774">
+            ¶ Sexto
+            prae<lb ed="#S" n="99" break="no"/>mitto pro inquirendo modum quo angeli
+            praedi<lb ed="#S" n="100" break="no"/>cta etiam ex suis naturalibus cognoscere possenter quod
+            <lb ed="#S" n="101"/>de hoc possemus imaginari tripliciter quantum
+            mi<lb ed="#S" n="102" break="no"/>hi occurrit. Primo quod omnia cognoscerent per suam
+            <lb ed="#S" n="103"/>essentiam: licet minus perfecte.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e787">
+            ¶ Secundo modo sic. quod
+            <lb ed="#S" n="104"/>omnia cognoscerent per cognitiones superadditas
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e792">
+            <lb ed="#S" n="105"/>¶ Tercio modo sic. quod aliqui vt seipsos cognosceren
+            <lb ed="#S" n="106"/>per suam essentiam: et omnia alia cognoscerent per
+            cogni<pb ed="#S" n="230-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tionem superadditam. quem modum tangitili. Tho.
+            <lb ed="#S" n="2"/>prima parte summe. q. lvi. articulo. ii. in corpore
+            <lb ed="#S" n="3"/>illius articuli.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e809">
+            ¶ Item si secundo vel tercio modo
+            di<lb ed="#S" n="4" break="no"/>catur. quod intelligant per species superadditas: hoc
+            du<lb ed="#S" n="5" break="no"/>pliciter possumus ad huc imaginari.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e816">
+            ¶ Uno
+            <lb ed="#S" n="6"/>modo quod per species quas in ipsis produxerunt actione sua
+            <lb ed="#S" n="7"/>res intelligibiles ad extra.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e823">
+            ¶ Alio modo quod per
+            spe<lb ed="#S" n="8" break="no"/>cies non productas a rebus ad extra communiter: et hoc ite
+            <lb ed="#S" n="9"/>rum dupliciter
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e830">
+            ¶ Uno modo quod omnia intelligunt per species
+            <lb ed="#S" n="10"/>sibi a natura concreatas.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e835">
+            ¶ Alio modo quod per species
+            <lb ed="#S" n="11"/>concreatas. scilcetquae vocantur naturale lumen angeli
+            <lb ed="#S" n="12"/>vel sicut placuerit eas nominare. et per actus
+            ali<lb ed="#S" n="13" break="no"/>quos additos. quos in se producunt ex praesentia
+            <lb ed="#S" n="14"/>rerum cum illo naturali lumine.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e846">
+            ¶ Item si taercio
+            <lb ed="#S" n="15"/>modo dicatur. quod aliqua intelligunt per suam essentiam
+            <lb ed="#S" n="16"/>et aliqua per superaddita: hoc potest intelligi
+            du<lb ed="#S" n="17" break="no"/>pliciter. Uno modo sic quod solum seipsos intelligunt
+            <lb ed="#S" n="18"/>per suam essentiam. et omnia alia per intellectiones ad
+            <lb ed="#S" n="19"/>ditas. qui est beati Thomae. Alio modo sic quod omnia
+            <lb ed="#S" n="20"/>superiora vel aequalia intelligunt per intellectio
+            <lb ed="#S" n="21"/>nes additas: sed seipsos et omnia inferiora per
+            su<lb ed="#S" n="22" break="no"/>am essentiam: eo quod essentia eorum clare cognita:
+            <lb ed="#S" n="23"/>est repraesentatiuum sufficiens omnium inferiorum: quia
+            emi<lb ed="#S" n="24" break="no"/>nenter omnia illa continet: sicut numerus superior
+            <lb ed="#S" n="25"/>oenes numeros inferiores. et fortassis aliis
+            a<lb ed="#S" n="26" break="no"/>cutioribus alii modi subtiliores occurrerent.
+            <lb ed="#S" n="27"/>mibi autem non videntur alim in genere pro nunc.
+            <lb ed="#S" n="28"/>Haee de prima parte huius articuli
+            <lb ed="#S" n="29"/>Quantum ad
+            secun<lb ed="#S" n="30" break="no"/>dam partem videndum est: quis istorum modorum
+            <lb ed="#S" n="31"/>sit probabilior: solum probabiliter procedendo in
+            <lb ed="#S" n="32"/>omnibus subiiciendo me determinationi
+            ec<lb ed="#S" n="33" break="no"/>clesiae: si aliquid super his determinaret: et aliorum
+            <lb ed="#S" n="34"/>melius dicentium: sit prima conclusio haec Non
+            <lb ed="#S" n="35"/>videtur probabile: loquendo catholice. quod
+            ange<lb ed="#S" n="36" break="no"/>lus omnia cognoscat formaliter per suam essentiam.
+            <lb ed="#S" n="37"/>Probatur sic primo. quia sic in cognoscendo essent
+            <lb ed="#S" n="38"/>aeque simplices sicut deus. quod male sonat.
+            <lb ed="#S" n="39"/>et consequentia probatur. quia cognitio eorum non plus super
+            <lb ed="#S" n="40"/>adderet eorumessentiae quam cognitio diuina
+            essen<lb ed="#S" n="41" break="no"/>tiae diuinae.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e908">
+            ¶ Secundo sicut. quia si sua essentia
+            for<lb ed="#S" n="42" break="no"/>maliter cognoscerent: tunc etiam sua
+            <sic>essaen<lb ed="#S" n="43" break="no"/>tia</sic> formaliter diligerent vel odirent. Patet consequentia
+            <lb ed="#S" n="44"/>quia vbi actus intellectus non addit super potentiam
+            <lb ed="#S" n="45"/>intellectiuam: etiam actus voluntatis non addit super
+            <lb ed="#S" n="46"/>voluntatem sicut dei dilectio qua se diligit est
+            de<lb ed="#S" n="47" break="no"/>us. aeque bene sicut eius cognitio est deus: et in
+            na<lb ed="#S" n="48" break="no"/>turalibus ita desiderium naturale grauis est sua
+            <lb ed="#S" n="49"/>forma: sicut sua intentio qua intendit suum
+            <lb ed="#S" n="50"/>quodnum. Modo falsitas consequentis apparet. quia sic
+            <lb ed="#S" n="51"/>ege erret eo arrttro argettur et sumus arstous vdl
+            su<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>um odium.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e939">
+            ¶ Quod autem hoc falsum sit patet primo.
+            <lb ed="#S" n="53"/>quia natura prior est in omnibus creatis cognitio
+            vo<lb ed="#S" n="54" break="no"/>luntatis quam amor: idem autem non est prius seipso.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e946">
+            ¶
+            Se<lb ed="#S" n="55" break="no"/>cundo: quia tunc odium angeli non posset augeri vel
+            <lb ed="#S" n="56"/>minui. contra illud ps. Superbia eorum qui
+            <lb ed="#S" n="57"/>te oderunt ascendit semper. Et patet consequentia. quia
+            <lb ed="#S" n="58"/>eorum essentia vtique non potest augeri nec
+            minui<lb ed="#S" n="59" break="no"/>cum sit indiuisibilis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e959">
+            ¶ Et tercio ad conclusionem
+            <lb ed="#S" n="60"/>quia cum in locutione angeli manifestetur eius
+            <lb ed="#S" n="61"/>intellectio: omnis locutio angeli idem haberet pro
+            <lb ed="#S" n="62"/>fundamento quod exprimeret: et sic non videtur quomodo
+            <lb ed="#S" n="63"/>alius angelus illam perfecte et distincte
+            intelli<lb ed="#S" n="64" break="no"/>gere valeat. Patet tamen consequentia. quia omnis cognitio
+            <lb ed="#S" n="65"/>quam locutio exprimeret esset simplex essentia
+            <lb ed="#S" n="66"/>angeli
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e977">
+            ¶ Forte dices. quod in locutione angelus
+            <lb ed="#S" n="67"/>aliquem conceptum distinctum in se vel in alio
+            for<lb ed="#S" n="68" break="no"/>maret quo distincte sua intentio per alium intelis
+            <lb ed="#S" n="69"/>ligi posset. placet. quia tunc hoc concesso angelus
+            <lb ed="#S" n="70"/>per aliquid aliud formale additum suae essentiae
+            in<lb ed="#S" n="71" break="no"/>telliget. et sic non omnia intelligit formaliter per suam
+            <lb ed="#S" n="72"/>essentiam: quod est conclusio.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e993">
+            ¶ Quarto. quia sic
+            cogni<lb ed="#S" n="73" break="no"/>tio angeli non videtur aliquid de nouo posse
+            ad<lb ed="#S" n="74" break="no"/>discere: et sic superior non posset inferiorem
+            illumi<lb ed="#S" n="75" break="no"/>nare. quod falsum est: vt post dicetur. et magister dicit in
+            <lb ed="#S" n="76"/>litera. et patet consequentia. quia essentiae nihil potest addi secundum
+            <lb ed="#S" n="77"/>se. Si ergo omnis cognitio angeli est sua essentia:
+            <lb ed="#S" n="78"/>nulla poterit sibi cognitio noua addi
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1010">
+            ¶ Quin
+            <lb ed="#S" n="79"/>to. malus angelus non posset mentiri: sed necessario
+            <lb ed="#S" n="80"/>staret in veritate. Falsitas patet Ioh. viii. fuit enim
+            <lb ed="#S" n="81"/>mendax ab initio. et non stetit in veritate. et patet
+            consequen<lb ed="#S" n="82" break="no"/>tia. quia essentia eius necessario tante est veritas quante
+            <lb ed="#S" n="83"/>est entitas: cum entitas. veritas et bonitas neccsa
+            <lb ed="#S" n="84"/>rio conuertantur: et ergo ipsa secundum se nequit esse signum
+            fal<lb ed="#S" n="85" break="no"/>si.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1028">
+            ¶ Sexto. non posset angelus inferior
+            cogno<lb ed="#S" n="86" break="no"/>scere superiorem. probatio consequentiae. quia essentia
+            inferio<lb ed="#S" n="87" break="no"/>ris non includit perfectionem superioris: nec etiam
+            <lb ed="#S" n="88"/>ab ea dependet tanquam a sua causa: et ergo nullo modo est
+            <lb ed="#S" n="89"/>eius signum proprium: ergo cognitione propria
+            ange<lb ed="#S" n="90" break="no"/>lus inferior superiorem non cognosceret.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1041">
+            ¶
+            Septi<lb ed="#S" n="91" break="no"/>mo. angelus solum seipsum possit singulariter
+            <lb ed="#S" n="92"/>cognoscere. consequens est contra suppositionem quintam. patet
+            <lb ed="#S" n="93"/>consequentia. quia eius essentia non est signum alicuius
+            sin<lb ed="#S" n="94" break="no"/>gularis determinatum. Nisi forte dicas. quod via
+            <lb ed="#S" n="95"/>causae: sicutdeus omnia cognoscit singulariters: eo quod
+            <lb ed="#S" n="96"/>omnia singularia disstinctissime producere potest. sed
+            il<lb ed="#S" n="97" break="no"/>lud non habet locum in angelo: quia rerum aliarum non est
+            <lb ed="#S" n="98"/>caua: aut si sit causa: hoc est paucarum: quomodo ergo ad aliorum
+            <lb ed="#S" n="99"/>quorum non est causa: determinaretur ad singularem cognitionem
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1063">
+            <lb ed="#S" n="100"/>¶ QOctauo. dilectio beatifica est essentiae
+            angeli<lb ed="#S" n="101" break="no"/>superaddita. quia est ex gratia: vt prius dictum est. ergo et
+            di<lb ed="#S" n="102" break="no"/>lectio naturalis. consequentia tenet. quia non videtur
+            di<lb ed="#S" n="103" break="no"/>lectio beatifica minus intima rei quam eius
+            natura<lb ed="#S" n="104" break="no"/>lis dilectio sequens voluntatem: eo quod intimius
+            <pb ed="#S" n="230-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>perficit voluntatem: et vltra. ergo et cognitio
+            an<lb ed="#S" n="2" break="no"/>geli. Tenet consequentia. quia eadem est ratio.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1085">
+            ¶ In hac
+            <lb ed="#S" n="3"/>conclusione notanter additur formaliter. quia non est
+            ne<lb ed="#S" n="4" break="no"/>gandum angelum cognoscere quae cognoscit per suam
+            <lb ed="#S" n="5"/>essentiam subiectiue. Et credo conclusionem esse
+            proba<lb ed="#S" n="6" break="no"/>bilem. quia quod aliquid sit sibiipsi formalis
+            cogni<lb ed="#S" n="7" break="no"/>tio: videtur mihi <sic>essae</sic> proprium dei: quamuis contrarium
+            <lb ed="#S" n="8"/>posset probabiliter teneri. Et haec conclusio est
+            <lb ed="#S" n="9"/>de mente b. Diony. iiii. de di. no. dicentis. quod
+            an<lb ed="#S" n="10" break="no"/>geli illuminantur rationibus rerum id est speciebus rerum
+            <lb ed="#S" n="11"/>superadditis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1109">
+            ¶ Secunda conclusio ponitur. quod
+            ange<lb ed="#S" n="12" break="no"/>lus seipsum non cognoscit formaliter per suam
+            <lb ed="#S" n="13"/>essentiam. persuadetur sic. Ainia hominis non cognoscit
+            <lb ed="#S" n="14"/>seipsam per suam essentiam. ergo nec angelus. Probatur
+            <lb ed="#S" n="15"/>consequentia. quia videtur quod anima separata eo modo
+            cogno<lb ed="#S" n="16" break="no"/>scat se sicut angelus: vel modo proportionabili.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1123">
+            <lb ed="#S" n="17"/>¶ Et ex alio. quia si omni angelo esset naturale
+            cog<lb ed="#S" n="18" break="no"/>noscere se per suam essentiam: tunc se videre per
+            essen<lb ed="#S" n="19" break="no"/>tiam videretur seque naturam rationalem spiritus. et ex
+            consequen<lb ed="#S" n="20" break="no"/>ti ita conueniret homini sicut angelo.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1134">
+            ¶ Et tercio
+            <lb ed="#S" n="21"/>quia licet omnes angeli conditi sint superiores
+            na<lb ed="#S" n="22" break="no"/>turaliter: hodie tamen non videtur implicare quod deus
+            <lb ed="#S" n="23"/>produceret creaturam rationalem per se exenentem minus
+            per<lb ed="#S" n="24" break="no"/>fectam: quam esset anima hominis. si ergo illa per suam
+            essen<lb ed="#S" n="25" break="no"/>tiam se intelligeret. quare non anima hominis? Antecedens est
+            <lb ed="#S" n="26"/>philosophi. iii. de anima ca. i. quia anima non cognoscit se
+            ni<lb ed="#S" n="27" break="no"/>si aliis praecognitis. et per discursum ex illis: vt
+            ibi<lb ed="#S" n="28" break="no"/>dem vult philosophus.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1154">
+            ¶ Et ex alio. quia si per suam essentiam
+            <lb ed="#S" n="29"/>se intelligeret: tunc ad minus facile se
+            intelli<lb ed="#S" n="30" break="no"/>geret. cuius contrarium experimur. et oppositum est
+            ar<lb ed="#S" n="31" break="no"/>ticulus damnatus parisius.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1163">
+            ¶ Secundo. quia nihil
+            di<lb ed="#S" n="32" break="no"/>ligit se dilectione voluntatis per suam essentiam
+            for<lb ed="#S" n="33" break="no"/>maliter. ergo nec cognoscit. Consequentia tenm
+            <lb ed="#S" n="34"/>quia est eadem ratio. Et antecedens deductum fuit in secunda
+            <lb ed="#S" n="35"/>ratione facta pro conclusione prima
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1174">
+            ¶ Item tercio. quia vtique
+            <lb ed="#S" n="36"/>dilectio beatifica (vt dictum fuit)est ibi
+            superaddi<lb ed="#S" n="37" break="no"/>ta: et quaere non eodem modo naturalis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1181">
+            ¶ Quarto quia
+            <lb ed="#S" n="38"/>dilectio inordinata sui fuit primo angelo
+            oc<lb ed="#S" n="39" break="no"/>casio damnationis: vt prius dictum fuit. et natura
+            <lb ed="#S" n="40"/>non fuit sibi formaliter causa damnationis. quia tunc
+            cre<lb ed="#S" n="41" break="no"/>atus fuisset danatus.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1193">
+            ¶ Corre. nihil cognoscit
+            an<lb ed="#S" n="42" break="no"/>gelus per suam essentiam formaliter. probatur. quia non
+            se<lb ed="#S" n="43" break="no"/>ipsum. ergo nihil aliud. ergo nihil. vltima consequentia
+            no<lb ed="#S" n="44" break="no"/>ta est. et prima probatur. quia si essentia angeli deberet
+            <lb ed="#S" n="45"/>esse formalis cognitio ipsi angelo: maxime esset sui
+            <lb ed="#S" n="46"/>Antecedens est conclusio.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1206">
+            ¶ Et si dicatur quod licet Tho. dicit
+            contra<lb ed="#S" n="47" break="no"/>rium. Dicitur quod hoc dicat probabiliter et opinatiue:
+            <lb ed="#S" n="48"/>non autem oportet in omnibus eum tenerer: vbi alia pars
+            <lb ed="#S" n="49"/>esset magis probabilis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1215">
+            ¶ Tercia conclusio sequitur ex
+            <lb ed="#S" n="50"/>his duabus. quod omnia quae angelus intelligit
+            intelle<lb ed="#S" n="51" break="no"/>ctione superaddita. patet ex correlario conclusionis
+            praece<lb ed="#S" n="52" break="no"/>dentis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1224">
+            ¶ Sed contra dices tu. quia philosophus. xii.
+            me<lb ed="#S" n="53" break="no"/>taph. probat primo. quod motor perpetuus est omnino
+            sim<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>plex. sic quod in eo est idem delectatio et vita. Et post
+            <lb ed="#S" n="55"/>in ca. vi. querit: vtrum sit vnus talis vel
+            mul<lb ed="#S" n="56" break="no"/>ti. Et concludit quod sunt tot tales quit sunt motus
+            <lb ed="#S" n="57"/>caelestes. ergo videtur velle. quod in quolibet angelo
+            <lb ed="#S" n="58"/>saltem motore sit omnimoda simplicitaisi. ergo non
+            <lb ed="#S" n="59"/>intellectio superaddita
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1243">
+            ¶ Re quod in metaphysica
+            <lb ed="#S" n="60"/>Aristo. quam habemus transiatam: parum est de hac
+            <lb ed="#S" n="61"/>materia expressum. et ergo non bene scimus quid
+            <lb ed="#S" n="62"/>fuerit suae intentionis de cognitionibus
+            intelli<lb ed="#S" n="63" break="no"/>gentiarum mouentium: tamen ad formam rationis
+            <lb ed="#S" n="64"/>dicitur. quod philosophus in ca. iiii. et. v. duodecimi
+            mul<lb ed="#S" n="65" break="no"/>ta probat quae sunt propria deo: vt quod ab eo
+            depen<lb ed="#S" n="66" break="no"/>det caelum et tota natura. quod est ens optimum. quod
+            de<lb ed="#S" n="67" break="no"/>lectatio et vita sunt deus etc. quae non vult
+            ali<lb ed="#S" n="68" break="no"/>cui alteri motori siue secundo ascribi. Et ita
+            eti<lb ed="#S" n="69" break="no"/>am est de omnimoda simplicitate. numquam enim
+            vo<lb ed="#S" n="70" break="no"/>luit philosophus ( vtaestimo) quod motores dependentes
+            <lb ed="#S" n="71"/>essent adeo simplices sicut motor primus Sed
+            <lb ed="#S" n="72"/>quia probanit quod esset sempiternus: et seper moueret: et
+            <lb ed="#S" n="73"/>huiusmodi alia: quo ad illa quant: vtrum solus sit vnus
+            <lb ed="#S" n="74"/>motor sempiternus etc.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1278">
+            ¶ Quarta conclusio. quod
+            an<lb ed="#S" n="75" break="no"/>gelus non intelligit intellectione vel specie quam in
+            <lb ed="#S" n="76"/>ipso produxerunt res intelligibiles corporeae
+            <lb ed="#S" n="77"/>ad extra. Patet per suppositionem quartam. quia
+            il<lb ed="#S" n="78" break="no"/>lae sua propria vi nequeunt agere in angelum.
+            <lb ed="#S" n="79"/>Quinta conclusio <sic>saequitur</sic>. quod omnia quae angelus
+            intel<lb ed="#S" n="80" break="no"/>ligit: intelligit per species superadditas sibi
+            concre<lb ed="#S" n="81" break="no"/>atas: vel per species quas in se facit ipsemet vel
+            ali<lb ed="#S" n="82" break="no"/>us angelus siue spiritus. vel his simul. Patet quod per
+            <lb ed="#S" n="83"/>additas per conclusionem terciam. Sed quod per conerea
+            <lb ed="#S" n="84"/>tas: vel ab angelo in eo productas etc. patet per
+            praece<lb ed="#S" n="85" break="no"/>dentem. quia res corporeae nullam in eo sufficiunt
+            produ<lb ed="#S" n="86" break="no"/>cere specim.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1310">
+            ¶ Sexta conclusio. verisimile est deum
+            produ<lb ed="#S" n="87" break="no"/>xisse angelum cum plena cognitione rerum
+            con<lb ed="#S" n="88" break="no"/>grua suae naturae. probatur sic. quia angelus cogno
+            <lb ed="#S" n="89"/>uit ex initio suae creationis res corporales et
+            infe<lb ed="#S" n="90" break="no"/>riores. ergo conclusio est vera. consequentia nota est. quia si est
+            con<lb ed="#S" n="91" break="no"/>ditus cum cognitione inferiorum: a fortiori
+            condi<lb ed="#S" n="92" break="no"/>tus est cum cognitione superiorum. quia in illam minus
+            po<lb ed="#S" n="93" break="no"/>tuit ex suis naturalibus Antecedens habetur a b. Augin.
+            <lb ed="#S" n="94"/>ii. super Gen. ad literam dicentem. Caetera quae infra
+            an<lb ed="#S" n="95" break="no"/>gelos sunt: ita creantur vt prius fiant in cognitione
+            <lb ed="#S" n="96"/>rationali creaturae. ac deinde in genere suo.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1334">
+            ¶
+            Se<lb ed="#S" n="97" break="no"/>cundo. quia homo conditus est cum cognitione sua suae
+            na<lb ed="#S" n="98" break="no"/>turae congrua. ergo et angelus. consequentia tenet. quia non
+            <lb ed="#S" n="99"/>minus perfecte creauit deus creaturas superiores
+            <lb ed="#S" n="100"/>quam inferiores. et antecedens patet Gen. ii. quia nisi
+            per<lb ed="#S" n="101" break="no"/>fectus fuisset homo conditus: non habuisset
+            sa<lb ed="#S" n="102" break="no"/>pientiam congruis nominibus singula nominandi.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1350">
+            <lb ed="#S" n="103"/>¶ Tercio quia supremus angelus fuit productus
+            <lb ed="#S" n="104"/>cum plenitudine sapientiae congrue suis
+            natu<lb ed="#S" n="105" break="no"/>ralibus. ergo et singuli cum sapientia suis naturalibus
+            <lb ed="#S" n="106"/>congrua. Consequentia tenet. quia non est potior ratio
+            <pb ed="#S" n="231-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>vno quam de alio. Antecedens habetur ex illo Ezech.
+            <lb ed="#S" n="2"/>xviii. Tu signaculum similitudins plenus sapientia et
+            <lb ed="#S" n="3"/>nfectus decore. sequitur: perfectus in viis tuis a die
+            <lb ed="#S" n="4"/>odicionis: donec inuenta est in te iniquitas: si erat
+            <lb ed="#S" n="5"/>plenus sapientia: si perfectus in viis suis: propositum
+            ha<lb ed="#S" n="6" break="no"/>betur. Nisi dicatur quod haec auctoritas loquatur de
+            sta<lb ed="#S" n="7" break="no"/>tu quem habuit post principium sui esse. et non in
+            ip<lb ed="#S" n="8" break="no"/>so. et hoc non est rationabile. quia numquam fuit ei
+            ap<lb ed="#S" n="9" break="no"/>posita gratia gratum faciens: et ergo dona quae
+            habu<lb ed="#S" n="10" break="no"/>it: ab ipso initio accaepit. et hoc sonat secunda pars
+            <lb ed="#S" n="11"/>auctoritatis. a die condicionis tuae id est a principio sui
+            <lb ed="#S" n="12"/>esse.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1392">
+            ¶ Item opinio sancti Thomae et suorum ponit
+            <lb ed="#S" n="13"/>eos creatos in gratia gratum faciete: et a fortiori
+            <lb ed="#S" n="14"/>cum his cognitionibus perficientibus naturam secundum suam
+            <lb ed="#S" n="15"/>propriam virtutem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1401">
+            ¶ Sed est bene dubium: in quibus
+            con<lb ed="#S" n="16" break="no"/>sistebat hic angelorum cognitio: vtrum in omnium
+            <lb ed="#S" n="17"/>actuali cognitione: vel aliquorum et aliquorum non.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1408">
+            <lb ed="#S" n="18"/>¶ Et pro illorum meliori intellectu est conclusio
+            septi<lb ed="#S" n="19" break="no"/>ma. Sapientia angelo concreata licet dei et omnium
+            <lb ed="#S" n="20"/>producibilium habuerit generalem cognitionem: tamen
+            <lb ed="#S" n="21"/>non omnium habuit cognitionem singularem et
+            deter<lb ed="#S" n="22" break="no"/>minatam. Patet prima pars. quia cognitionem vielem rerum
+            <lb ed="#S" n="23"/>accaepit vt scientiam et sapientiam: vt allegatum est.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1425">
+            <lb ed="#S" n="24"/>¶ Patet et secunda. quia sic sciuisset futura contingentia
+            <lb ed="#S" n="25"/>i propria et singulari eorum cognitione. scilicet qualitersfet
+            <lb ed="#S" n="26"/>quando fuissent futura. hoc autem non conuenit
+            an<lb ed="#S" n="27" break="no"/>gelo: saltem de rebus secundum se. quamuis poterant
+            vi<lb ed="#S" n="28" break="no"/>dere eas in suis causis: hae tamen erant
+            impedi<lb ed="#S" n="29" break="no"/>biles.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1441">
+            ¶ Item futurorum contingentium extra semper et
+            <lb ed="#S" n="30"/>frequenter euenientium: angelus nec in se nec
+            <lb ed="#S" n="31"/>i suis causis habuit cognitionem: eo quod talium
+            <lb ed="#S" n="32"/>non sunt causae determinatae.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1450">
+            ¶ Item venerabilis
+            <lb ed="#S" n="33"/>Anselmus de casu diaboli dicit. quod angelus
+            <lb ed="#S" n="34"/>nesciuit suum casum. et eodem modo est verifimile. quod
+            <lb ed="#S" n="35"/>nec angeli boni praesciuerunt illum casum: nec
+            su<lb ed="#S" n="36" break="no"/>ambeatitudinem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1461">
+            ¶ Item ex praecedenti quaestione non
+            no<lb ed="#S" n="37" break="no"/>scunt in singulari cogitationes mentium.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1466">
+            ¶
+            Octa<lb ed="#S" n="38" break="no"/>ua conclusio: quod verisimile est quod quilibet eorum cogno
+            <lb ed="#S" n="39"/>uerit deum per speciem concreatam: et singulas res
+            to<lb ed="#S" n="40" break="no"/>tales corporeas cognouerunt actu productas. et
+            <lb ed="#S" n="41"/>singula supposita incorporea. ac singuli suos
+            <lb ed="#S" n="42"/>habitus actu vel habitu: et distincte ac singula
+            <lb ed="#S" n="43"/>ritur. patet de primo. quia als non fuisset plenus sapientia: si
+            <lb ed="#S" n="44"/>incognitione dei defecisset. Et quod corporea: dictum est
+            <lb ed="#S" n="45"/>quaestione praecedente. Sed quod supposita
+            incor<lb ed="#S" n="46" break="no"/>porea: apparet. quia quocumque talium
+            praeposi<lb ed="#S" n="47" break="no"/>to sibi ipsum et naturam eius cognouisset primus
+            an<lb ed="#S" n="48" break="no"/>gelus ex concreato sibi lumine: et eadem est ratio in
+            inferi<lb ed="#S" n="49" break="no"/>oribus iuxta modum suae naturae.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1495">
+            ¶ Dico notam
+            <lb ed="#S" n="50"/>ter actu vel habitu. quia non oporteruit quod omnium
+            praedi<lb ed="#S" n="51" break="no"/>ctorum actualem distinctam haberet cognitionem: cum propter
+            <lb ed="#S" n="52"/>multitudinem: immo infinitatem partium continui non
+            <lb ed="#S" n="53"/>erat possibile: sed sufficit quod habitu. puta quod quae
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>libet haberet concreatum sibi lumenintelleetuale: quo
+            pro<lb ed="#S" n="55" break="no"/>posito sibi corpore vel angelo inferiore. sciuisset
+            <lb ed="#S" n="56"/>singulariter et distincte eius virtutem at que naturam
+            <lb ed="#S" n="57"/>et quod de superiori sciuissed etiam singularitur eius
+            di<lb ed="#S" n="58" break="no"/>gnitatem: licet non ita perfecte sicut de inferiori. quia
+            <lb ed="#S" n="59"/>eius naturalem capacitatem excedebat: recte
+            si<lb ed="#S" n="60" break="no"/>cut Adam singulorum animalium per deum sibi addu
+            <lb ed="#S" n="61"/>ctorum: ex concreato sibi lumine virtutem
+            cognosce<lb ed="#S" n="62" break="no"/>bat: a qua et illis nomen dedit. non tamen opertuit
+            <lb ed="#S" n="63"/>quod actualiter omnium distinctas in se haberet cognitio
+            <lb ed="#S" n="64"/>nes singulares propter finitatem intellectus quam
+            eti<lb ed="#S" n="65" break="no"/>am in eo statu parum ad talia seconuertebat
+            pro<lb ed="#S" n="66" break="no"/>pter iustitiam originalem ad superiora trahentem
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1538">
+            <lb ed="#S" n="67"/>¶ Nona conclusio. quod angeli quiottidie: pus et
+            ho<lb ed="#S" n="68" break="no"/>die nouas recipiunt cognitiones de rebus
+            singu<lb ed="#S" n="69" break="no"/>laribus. Patet. quia vt dictum fuit in conclusione. vii. non
+            <lb ed="#S" n="70"/>habuerunt singularem cognitionem de multis
+            fu<lb ed="#S" n="71" break="no"/>turis. et praesertim de illis quae a suis voluntatibus
+            <lb ed="#S" n="72"/>et libera voluntate aliena dependebant: vt de suo
+            <lb ed="#S" n="73"/>casu. de eorum beatitudine. de hominum operibus etc. de
+            <lb ed="#S" n="74"/>quibus post singulares noticias actualeslac
+            <lb ed="#S" n="75"/>caeperunt.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1560">
+            ¶ Forte dicetur. quod si angeli recipiunt
+            <lb ed="#S" n="76"/>nouas cognitiones. ergo corpora aegerunt in
+            an<lb ed="#S" n="77" break="no"/>gelos: quod est contra quartam suppositionem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1567">
+            <lb ed="#S" n="78"/>¶ Secundo. quia boni angeli vident omnia in verbo
+            <lb ed="#S" n="79"/>quomodo itaque accipiunt nouas cognitiones etc.
+            <lb ed="#S" n="80"/>Ad primum dicatur. quod angeli a corporalibus
+            crea<lb ed="#S" n="81" break="no"/>turis nouas singulares cognitiones recipiunt
+            <lb ed="#S" n="82"/>et etiam de aliis. non quia corporalia in ea agant:
+            <lb ed="#S" n="83"/>sed quia suo lumine intellectuali de re posita in
+            <lb ed="#S" n="84"/>esse singularem cognitionem in se formant:
+            viden<lb ed="#S" n="85" break="no"/>tes eam iam positam in esse: quae antea eos
+            <lb ed="#S" n="86"/>latebat: an fieret. Sic enim secundum tempus in se
+            <lb ed="#S" n="87"/>habent alias et alias cognitiones singulares
+            <lb ed="#S" n="88"/>successiue. Unde beatus Augi. octauo libro
+            <lb ed="#S" n="89"/>super Gen. ad literam dicit. quod deus mouet
+            spiritu<lb ed="#S" n="90" break="no"/>alem creaturam per tempus. Quod exponens
+            bea<lb ed="#S" n="91" break="no"/>tus Thomas prima parte sum. q. v. arti. iii. in
+            <lb ed="#S" n="92"/>solutione secundaerationis. dicit. quod quamuis angelus
+            <lb ed="#S" n="93"/>non sit sub tempore nostro. scilicet motu caeli. tamen
+            <lb ed="#S" n="94"/>tempus fuit in mente angeli per successionem
+            cog<lb ed="#S" n="95" break="no"/>nitionum in eadem. Non enim suntomnia ei
+            prae<lb ed="#S" n="96" break="no"/>sentia quae successiue fiunt in tempore. vr dicit
+            ibi<lb ed="#S" n="97" break="no"/>dem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1613">
+            ¶ Ad secundam. quod licet angeli videant
+            <lb ed="#S" n="98"/>verbum: et ea quae sunt spectantia ad eorum salutem
+            <lb ed="#S" n="99"/>tamen non oportet quod videant futura
+            contingen<lb ed="#S" n="100" break="no"/>tia in eodem. saltem secundum naturas rerum in se
+            <lb ed="#S" n="101"/>nisi inquantum verbum vellet hoc reuelare
+            ip<lb ed="#S" n="102" break="no"/>sis. Et adhuc supposito quod vidissent res in vier
+            <lb ed="#S" n="103"/>bo: possent habere de eis cognitionem
+            sequen<lb ed="#S" n="104" break="no"/>temnanturam talium secundum suum proprium genus: sicut
+            <lb ed="#S" n="105"/>etiam anima saluatoris. quamuis omnia videat in verbo
+            <lb ed="#S" n="106"/>nn etiam cognitiones sensus et intellectus recepit
+            <pb ed="#S" n="231-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>de his rebus in proprio genere: iuxta illud apostoli
+            <lb ed="#S" n="2"/>ad Hebtur. v. Didicit ex his quae passus est
+            obe<lb ed="#S" n="3" break="no"/>dientiam.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1646">
+            ¶ Correlarie sequitur ex conclusione. quod
+            <lb ed="#S" n="4"/>parum valent motiua illorum qui volunt quod angeli
+            re<lb ed="#S" n="5" break="no"/>cipiant species a rebus corporalibus: sic quod corporalia
+            <lb ed="#S" n="6"/>multiplicent species ad angelos: et quod sic ab eis
+            <lb ed="#S" n="7"/>recipiant per receptas species nouas cognitiones
+            <lb ed="#S" n="8"/>nouas. patet ex dictis. quia sine huiusmodi speciebus
+            suffi<lb ed="#S" n="9" break="no"/>cit lumen angelo connaturale producere in ipso
+            <lb ed="#S" n="10"/>cognitionem rei positae in esse. et ex hoc non oportet
+            pone<lb ed="#S" n="11" break="no"/>re aliquam actionem agentis corporei extendere se ad
+            <lb ed="#S" n="12"/>angelum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1668">
+            ¶ Sed contra dicetur. quia vel res noua
+            <lb ed="#S" n="13"/>posita in esse agit in angelum: cum angelus eam
+            <lb ed="#S" n="14"/>singulariter cognoscit. et si sic habetur propositum
+            <lb ed="#S" n="15"/>vel non agit in angelum: et si sic: tunc angelus
+            <lb ed="#S" n="16"/>posset sine ea in se formare eius cognitionem
+            <lb ed="#S" n="17"/>et sic non requireretur eius praesentia. quod falsum est.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1682">
+            ¶ Et
+            <lb ed="#S" n="18"/>confirmatur. quia tunc moueretur a seipso primo. ageret
+            <lb ed="#S" n="19"/>enim illius rei cognitionem: et reciperet ipsam.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1689">
+            ¶
+            Se<lb ed="#S" n="20" break="no"/>cundo. quia si nihil agit in angelum: tunc angelus
+            <lb ed="#S" n="21"/>posset eam singulariter videre siue cognoscere in
+            <lb ed="#S" n="22"/>qualibet distantia. quod falsum est. Probatur consequentia
+            <lb ed="#S" n="23"/>quia exquo angelus non determinat sibi
+            distan<lb ed="#S" n="24" break="no"/>tiam certam pro sui operatione: quare si res in eum
+            ni<lb ed="#S" n="25" break="no"/>hil agat requireretur eius propinquaetas.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1705">
+            ¶ Tercio
+            <lb ed="#S" n="26"/>sequeretur quod angelus videret rem: et non videret eam. vel
+            <lb ed="#S" n="27"/>videret eam antequam videret eam. Falsitas patet.
+            pro<lb ed="#S" n="28" break="no"/>batur consequentia. quia inspiciens rem nouam praesentem:
+            forma<lb ed="#S" n="29" break="no"/>ret in se cognitionem eius. ergo inspectio rei est causa
+            pro<lb ed="#S" n="30" break="no"/>ductionis cognitionis rei. sed inspectio rei est
+            cog<lb ed="#S" n="31" break="no"/>nitio rei. ergo cognitio singularis rei est antequam est
+            <lb ed="#S" n="32"/>cognitio singularis rei
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1723">
+            ¶ Quarto. quia species rei
+            <lb ed="#S" n="33"/>corporalis manet in angelo. et illa non est nata
+            pro<lb ed="#S" n="34" break="no"/>duci nisi ab ipsa. quia non potest vna res producere
+            <lb ed="#S" n="35"/>signum naturaliter raterpraesentatiuum alterius. igitur. patet:
+            na<lb ed="#S" n="36" break="no"/>ior. quia als non recordaretur angelus de re iam corrupta
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1734">
+            <lb ed="#S" n="37"/>¶ Quinto. quia vtique corporalia agunt in
+            intelle<lb ed="#S" n="38" break="no"/>ctum. quare ergo non in angelum. Patet antecedens. quiae
+            phan<lb ed="#S" n="39" break="no"/>tasmata mouent intellectum: vt habetur in. iii. de
+            <lb ed="#S" n="40"/>anima.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1745">
+            ¶ Sexto. quia vel isto lumine angelus
+            neces<lb ed="#S" n="41" break="no"/>sitaretur ad videndum corporalia praesentia. vel
+            libe<lb ed="#S" n="42" break="no"/>re produceret cum eo in se noticiam rei corporalis. si
+            <lb ed="#S" n="43"/>necessario: ergo necessitatur angelus ad videndum
+            <lb ed="#S" n="44"/>turpitudines corporalium. si sibere: ergo rem praesentem
+            <lb ed="#S" n="45"/>potest non cognoscere. Ad haec respondetur
+            prordi<lb ed="#S" n="46" break="no"/>nem. Ad primam dicitur. quod res nihil agit in
+            ange<lb ed="#S" n="47" break="no"/>lum si sit corporea. Et negetur consequentia. Quod
+            <lb ed="#S" n="48"/>ergo possit sine ea: nam ipsa habet se per modum
+            ob<lb ed="#S" n="49" break="no"/>iecti circa quod est actio angeli: et sine quo non
+            <lb ed="#S" n="50"/>esset: vnde <sic>angaelus</sic> materiae primae approximatus:
+            <lb ed="#S" n="51"/>eius determinatam singularem cognitionem in se
+            <lb ed="#S" n="52"/>format. cognoscit enim eam differre a caelo vel a
+            <lb ed="#S" n="53"/>forma substantiali. non tamen agit materia ist angelum:
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>cum non sit nata agere: sed est obiectum circa quod in
+            <lb ed="#S" n="55"/>angelo lumen eius format cognitionem. Et est simile
+            <lb ed="#S" n="56"/>secundum antiquam perspectiuorum opinionem. ponantium
+            <lb ed="#S" n="57"/>quod visio fiat extramittendo. nam secundum illam diceretur
+            <lb ed="#S" n="58"/>quod visibile non agit in visum. sed est obiectum
+            radi<lb ed="#S" n="59" break="no"/>orum visualium: ad quod terminati faciunt in
+            <lb ed="#S" n="60"/>oculo visionem. quod non dico eo quod ita sit. sed
+            <lb ed="#S" n="61"/>vt videatur quod non est inconueniens aliquid se
+            ha<lb ed="#S" n="62" break="no"/>bere obiectiue respectu alicuius cognitionis
+            pro<lb ed="#S" n="63" break="no"/>ducibilis: licet ipsum nihil agat in potentiam
+            <lb ed="#S" n="64"/>cognoscentem:
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1805">
+            ¶ Ad confirmationem negando
+            con<lb ed="#S" n="65" break="no"/>sequentiam. quia lumen naturale concurrit ad
+            agen<lb ed="#S" n="66" break="no"/>dum. et non ad patiendum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1812">
+            ¶ Ad secundam dicit b.
+            <lb ed="#S" n="67"/>Tho. prima parte sum. q. cvii. arti. iiii. quod
+            distan<lb ed="#S" n="68" break="no"/>tia localis siue pearua siue magna: in locutio
+            <lb ed="#S" n="69"/>ne vnius angeli ad alium uihil facit. Et
+            cre<lb ed="#S" n="70" break="no"/>do quod verum dicat. quia angelus pro sui locutione vel
+            <lb ed="#S" n="71"/>interiori operatione non eget corpore. vnde si nulla
+            <lb ed="#S" n="72"/>corpora essent: adhuc angelus posset loqui
+            an<lb ed="#S" n="73" break="no"/>gelo. et ita si angelus esset in centro terrae ad
+            <lb ed="#S" n="74"/>imaginationem: et destrueretur intermedium: et
+            de<lb ed="#S" n="75" break="no"/>us produceret corpus pedale in contactu lunae
+            <lb ed="#S" n="76"/>angelus non minus posset formare in se eius
+            <lb ed="#S" n="77"/>cognitionem singularem quam si intermedium esset.
+            <lb ed="#S" n="78"/>Uerum qui vellet posset negare consequentiam.
+            <lb ed="#S" n="79"/>et dicere. quod sicut angelus natus est certo vel
+            de<lb ed="#S" n="80" break="no"/>terminato spacio finito toti coexistere: ita
+            in<lb ed="#S" n="81" break="no"/>fra illud posito corpore nouo posset in se eius
+            cog<lb ed="#S" n="82" break="no"/>nitionem producere: et non ad maiorem distantia
+            <lb ed="#S" n="83"/>sed prima solutio beati Thomae est melior
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1851">
+            ¶ Si
+            <lb ed="#S" n="84"/>forte dicatur quod tunc angelus non egeret se mouere
+            <lb ed="#S" n="85"/>de loco ad locum. Negetur consequentia. quia licet non
+            pro<lb ed="#S" n="86" break="no"/>pter cognoscere: tamen eget propter effectus
+            effice<lb ed="#S" n="87" break="no"/>re in materia exteriori.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1862">
+            ¶ Ad terciam negetur
+            consequen<lb ed="#S" n="88" break="no"/>tia. Et ad probationem dicitur. quod inspiciens rem
+            no<lb ed="#S" n="89" break="no"/>uam format in se visionem ad hunc intellectum. quod i
+            <lb ed="#S" n="90"/>eodem instanti est in eo visio noua. et inspectio rei
+            <lb ed="#S" n="91"/>nouae: non quod eam prius videat: et postea visionem
+            <lb ed="#S" n="92"/>formet: sicut intelligens intellectus contemplatur
+            <lb ed="#S" n="93"/>phantasmata idest in eodem instanti est intellectio et
+            <lb ed="#S" n="94"/>praesentia phantasmatis siue actus sensus communis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1880">
+            <lb ed="#S" n="95"/>¶ Si petatur: vtrum visio noua sit causa quare angelus
+            <lb ed="#S" n="96"/>videt vel econtrario? Rpdo quod visio est cas formalis
+            <lb ed="#S" n="97"/>qua angelus videt: et angelus cum lumine est causa
+            effi<lb ed="#S" n="98" break="no"/>ciens visionis. et angelum videre est causa
+            fina<lb ed="#S" n="99" break="no"/>lis visionis. sunt tamen causae sibiinuicem causae:
+            <lb ed="#S" n="100"/>vt dicitur. ii. phisicorum et. v. metaph.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1896">
+            ¶ Ad
+            quar<lb ed="#S" n="101" break="no"/>tam. vocando speciem aliquid multiplicatum ab
+            <lb ed="#S" n="102"/>obiecto praecedens actualem angeli cognitionem.
+            <lb ed="#S" n="103"/>quo ipsa cognitio noua formatur. negatur antecedens. quia
+            <lb ed="#S" n="104"/>talis nunquam est in angelo: sed in eius memoria
+            <lb ed="#S" n="105"/>manet habitus actualis cognitionis: quo
+            <lb ed="#S" n="106"/>cum vult: memoratur de re prius cognita. vnde
+            <pb ed="#S" n="232-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>patet quod probatio fundatur in falso fundamento.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1919">
+            ¶ Ad
+            <lb ed="#S" n="2"/>quintam dicit bTho. prima parte sum. quaesti. lv.
+            ar<lb ed="#S" n="3" break="no"/>ti. ii. in corpore articuli. quod non est simile de
+            intelle<lb ed="#S" n="4" break="no"/>ctu qua inhaeret corpori: et habet multas operationes
+            <lb ed="#S" n="5"/>communes cum corpore. et ideo ibi non est inconueniens. quod
+            <lb ed="#S" n="6"/>mediantibus speciebus in corpore receptis
+            intelli<lb ed="#S" n="7" break="no"/>gat. Secus de intellectu angeli: qui nihil
+            commu<lb ed="#S" n="8" break="no"/>ne habet cum corpore. Unde in solutione secunde rationis
+            <lb ed="#S" n="9"/>dicit. quod quantuncunque potens sit inteliectus
+            ange<lb ed="#S" n="10" break="no"/>licus: ipse nequit reducere formas materiales
+            <lb ed="#S" n="11"/>ad formas intellectuales: nisi prius eas
+            redu<lb ed="#S" n="12" break="no"/>cat ad esse imaginatiuum: eo quod hoc est quasi medium
+            <lb ed="#S" n="13"/>inter materiale et intellectuale: et non est transitus de
+            <lb ed="#S" n="14"/>extremo in extremum nisi permedium. et est satis bene
+            <lb ed="#S" n="15"/>dictum. Sed quicquid sit de hoc ego non credo quod
+            <lb ed="#S" n="16"/>phantasmata vel alia corpora agant in
+            intelle<lb ed="#S" n="17" break="no"/>ctum. sed quod habent se solum respectu intellectionis
+            <lb ed="#S" n="18"/>obiectiue: sic quod nihil agant in eum: sed quod
+            praesenti<lb ed="#S" n="19" break="no"/>bus phantasmatibus innato sibi lumine quo
+            eti<lb ed="#S" n="20" break="no"/>am intelligit separatus a corpore: in se naturaliter
+            <lb ed="#S" n="21"/>format intellectionem. abstractionem. compositionem.
+            di<lb ed="#S" n="22" break="no"/>uisionem. et alia huiusmodi opera. et ideo negetur quod
+            assu<lb ed="#S" n="23" break="no"/>mitur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1969">
+            ¶ Ad. vi. potest dici. quod intellectus angeli
+            necssi<lb ed="#S" n="24" break="no"/>tatur ad intellectionis actualis formationem: praesente
+            <lb ed="#S" n="25"/>obiecto nouo: cuius cognitionem ante singularem non
+            <lb ed="#S" n="26"/>habuit: necessitate naturalis inculinationis ad
+            cog<lb ed="#S" n="27" break="no"/>noscere: sicut intellectus noster praesentibus phantasma
+            <lb ed="#S" n="28"/>tibus: siue etiam cognitis praemissis: et stante scientiade
+            <lb ed="#S" n="29"/>bonitate consequentiae ad assentiendum consequenti. Ad
+            im<lb ed="#S" n="30" break="no"/>probationem. quod cognoscere turpitudines
+            cor<lb ed="#S" n="31" break="no"/>aalium nullam dicit imperfectionem: cum deus necessario
+            <lb ed="#S" n="32"/>onia illa sciat: qui tamen simpliciter perfectus est. verum est quod
+            <lb ed="#S" n="33"/>potest se diuertere de cognitione formata libere.
+            <lb ed="#S" n="34"/>et conuertere ad eam quam vult.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e1995">
+            ¶ Decima
+            conclu<lb ed="#S" n="35" break="no"/>sio. Huiusmodi lumen in angelisequitur naturam sui
+            in<lb ed="#S" n="36" break="no"/>tellectus secundum cursum ordinatum. patet. quia non perditur per
+            <lb ed="#S" n="37"/>peccatum. igitur. tenet consequentia. quia si non sequitur naturam
+            <lb ed="#S" n="38"/>esset auferibile: et maxime per peccatum. et antecedens est magistri
+            <lb ed="#S" n="39"/>vii. ca. di. vii. et. viii. ca. Unde dicit quod
+            daemo<lb ed="#S" n="40" break="no"/>nes viuaci sensu non penitus sunt priuati. verum est
+            <lb ed="#S" n="41"/>quod ex auersione non dirigunt illud lumen nisi in
+            <lb ed="#S" n="42"/>malum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2015">
+            ¶ Undecima conclusio. quod illud
+            lumen<lb ed="#S" n="43" break="no"/>est in perfectioribus maius: et in minus perfectis
+            <lb ed="#S" n="44"/>minus. haec est de mente beati Diouy. xii. ca.
+            angeli<lb ed="#S" n="45" break="no"/>cae hierar. dicentis. quod superiores angeli
+            partici<lb ed="#S" n="46" break="no"/>pant scientiam magis in vili. Quod exponens b.
+            Tho<lb ed="#S" n="47" break="no"/>mas prima parte sum. q. lv. ar. iii. in solutione
+            ra<lb ed="#S" n="48" break="no"/>tionis secundae. dicit. quod per lumen magis vniuersale
+            intelli<lb ed="#S" n="49" break="no"/>gitur medium sufficiens aa plurium perfectam vel
+            per<lb ed="#S" n="50" break="no"/>fectiorem cognitionem: sicut est vna prudentia
+            vni<lb ed="#S" n="51" break="no"/>uersalis omnium virtutum moralium: quae tamen perfecte
+            re<lb ed="#S" n="52" break="no"/>git in singularum operationibus virtutum. Nion enim est
+            <lb ed="#S" n="53"/>redendum quod voluerit dicere. quod minus distincte
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>cognoscant superiores. sed quod eorum scientia est velrior et
+            <lb ed="#S" n="55"/>perfectior in cognoscendo res. et etiam in
+            cognoscen<lb ed="#S" n="56" break="no"/>do intensiones. remissiones. et cetera huiusmodi
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2050">
+            ¶
+            Se<lb ed="#S" n="57" break="no"/>cundo. quia haec sequi videtur ex conclusione praecedenti. quia
+            <lb ed="#S" n="58"/>cum sequatur naturam angeli: ideo veliter sequitur maius
+            <lb ed="#S" n="59"/>naturam magis perfectam.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2059">
+            ¶ Duodecima conclusio.
+            <lb ed="#S" n="60"/>Non estconcedendum quod huiusmodi lumen sit idem quod iusti
+            <lb ed="#S" n="61"/>cia originalis: patet. quia illa erat donum
+            superaddi<lb ed="#S" n="62" break="no"/>tum naturae gratis datum: et ablatum per peccatum. et
+            <lb ed="#S" n="63"/>non sequens naturam. secus est de isto lumine quod
+            ne<lb ed="#S" n="64" break="no"/>quit auferri de lege ordinata. hoc de secunda
+            per<lb ed="#S" n="65" break="no"/>te huius articuli.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2076">
+            ¶ Quibus praemissis respondetur
+            <lb ed="#S" n="66"/>ad rationes principales Ad primam negando
+            ante<lb ed="#S" n="67" break="no"/>cedens. Ad beatum Dionysium. quod intelligat quod per
+            <lb ed="#S" n="68"/>suam essentiam intelligunt subiectiue: sed non
+            for<lb ed="#S" n="69" break="no"/>maliter. Et est alio modo solubile. quod intelligat
+            <lb ed="#S" n="70"/>quod cognoscunt per substantiam cum suis donis
+            na<lb ed="#S" n="71" break="no"/>turalibus creatam: non recipiendo ab inferioribus
+            <lb ed="#S" n="72"/>sicut nos in cognoscendo: non tamen sine speciebus
+            <lb ed="#S" n="73"/>concreatis vel lumine concreato.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2096">
+            ¶ Ad secundam
+            <lb ed="#S" n="74"/>quod philosophus non vult plus per illas auctoritates: nisi quod
+            si<lb ed="#S" n="75" break="no"/>mul intelligitur intelligibile: et intellectio
+            ipsi<lb ed="#S" n="76" break="no"/>us intellectus: eo quod in separatis a materia simil fit
+            <lb ed="#S" n="77"/>praesentatio rei et eius apprehensio. non enim est mora
+            me<lb ed="#S" n="78" break="no"/>dians. Unde cum dicir. Id autem quod
+            intelli<lb ed="#S" n="79" break="no"/>gitur est idem intelligenti rationem eius quo intelligitur
+            <lb ed="#S" n="80"/>intelligit quod simul sunt intellectus actu
+            in<lb ed="#S" n="81" break="no"/>telligens et intelligibile secundum eam rationem qua
+            in<lb ed="#S" n="82" break="no"/>telligitur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2118">
+            ¶ Ad terciam soluta est in rationibus
+            <lb ed="#S" n="83"/>factis contra terciam conclusionem. quia non in
+            <lb ed="#S" n="84"/>tendit philosophus eandem simplicitatem in
+            intelligen<lb ed="#S" n="85" break="no"/>tiis dependentibus et in deo.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2127">
+            ¶ Ad quartam
+            prin<lb ed="#S" n="86" break="no"/>cipalem: quae est prima rationum negetur antecedens
+            <lb ed="#S" n="87"/>pro vtraque parte minoris. Et ad probationem
+            pri<lb ed="#S" n="88" break="no"/>mae partis dicitur. quod licet essentia sit angelo sum
+            <lb ed="#S" n="89"/>me praesens et intelligibilis: tamen non est nata
+            <lb ed="#S" n="90"/>esse sibi forma intellectionis. et ergo oportet quod
+            <lb ed="#S" n="91"/>sit species recepta quae sit eius signum quo
+            intel<lb ed="#S" n="92" break="no"/>ligatur. Nulla enim essentia est sibi nata esse
+            <lb ed="#S" n="93"/>forma intellectionis nisi sola prima.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2147">
+            ¶ Ad
+            con<lb ed="#S" n="94" break="no"/>firmationem dicitur. quod suam essentiam intelligit
+            <lb ed="#S" n="95"/>angelus per intellectionem superadditam.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2154">
+            ¶
+            Se<lb ed="#S" n="96" break="no"/>cundo quod illam intellectionem intelligit seipsa. quia
+            <lb ed="#S" n="97"/>exquo est formaliter cognitio. et in separatis a
+            ma<lb ed="#S" n="98" break="no"/>teria nhil prohibet quod sit cognitio sui. Et quando
+            <lb ed="#S" n="99"/>dicitur quod eadem ratione debebat hoc dici de
+            essen<lb ed="#S" n="100" break="no"/>tia. Negetur similitudo. quia in limitatis et fiuitis
+            <lb ed="#S" n="101"/>non est idem forma sui. Unde materia et
+            for<lb ed="#S" n="102" break="no"/>ma nunquam coincidunt: vt probatum fuit
+            pri<lb ed="#S" n="103" break="no"/>us in conclusione prima.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2175">
+            ¶ Ad secundam.
+            nege<lb ed="#S" n="104" break="no"/>antecedens. Ad probationem. conceditur quod angelus tr
+            <lb ed="#S" n="105"/>intelligit res a quacumque distantia: et quare
+            <lb ed="#S" n="106"/>mouetur: dictum est iu solutione secundae
+            ratio<pb ed="#S" n="232-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>nis factae contra correlarium. ix. conclusionis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2188">
+            ¶ Ad
+            se<lb ed="#S" n="2" break="no"/>cundam probationem negetur consequentia cum in fertur quod
+            ni<lb ed="#S" n="3" break="no"/>si sic: semper omnia intelligeret. Ad probationem
+            consequen<lb ed="#S" n="4" break="no"/>tie dicitur. quod non habet semper omnium proprias specis. sed
+            lu<lb ed="#S" n="5" break="no"/>mem connaturale quo praesentibus obiectis actuales
+            <lb ed="#S" n="6"/>de eis format cognitiones. Ad terciam probationem
+            <lb ed="#S" n="7"/>quod de nouo afficiuntur mentes non per receptionem
+            a<lb ed="#S" n="8" break="no"/>rebus: sed per nouae intellectionis formationem quam
+            <lb ed="#S" n="9"/>facit angelus in se mediante suo naturali
+            lu<lb ed="#S" n="10" break="no"/>mine.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2210">
+            ¶ Per idem patet ad terciam. quia angelus ea
+            <lb ed="#S" n="11"/>cognoscit singulari lumine vt dictum est: in se
+            for<lb ed="#S" n="12" break="no"/>mado eis praesentibus cognitionem. et contra hoc non
+            <lb ed="#S" n="13"/>est ratio.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2219">
+            ¶ Ad quartam patet quid dicendum. quia
+            ve<lb ed="#S" n="14" break="no"/>rum est quod angelus non de facto cognoscit omnia
+            sin<lb ed="#S" n="15" break="no"/>gularia. nec vna specie nec diuersis: sed
+            lumen<lb ed="#S" n="16" break="no"/>concreatum habet quo de quolibet singulari sibi
+            prae<lb ed="#S" n="17" break="no"/>sente potest in se formarecognitionem: et contra hoc
+            <lb ed="#S" n="18"/>non militant rationes.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2232">
+            ¶ Ad rationes pus opr
+            posi<lb ed="#S" n="19" break="no"/>tum dicitur. quod angelus multa cognoscit per species
+            concre<lb ed="#S" n="20" break="no"/>atas.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2239">
+            ¶ Secundo quod ea quae non in propria forma
+            <lb ed="#S" n="21"/>cognoscit distincte per spees concreatas: incipit
+            <lb ed="#S" n="22"/>sic distincte cognoscere: formando in se eorum
+            <lb ed="#S" n="23"/>actuales cognitiones mediante lumine
+            concre<lb ed="#S" n="24" break="no"/>ato. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a42ebm-Dd1e2251">
+          <head xml:id="mdiqss-a42ebm-Hd1e2253">Articulus 2</head>
+          <head xml:id="mdiqss-a42ebm-Hd1e2255" type="question-title">Utrum angeli valeant loqui secundum suas species alteri angelo</head>
+          <p xml:id="mdiqss-a42ebm-d1e2258">
+            <lb ed="#S" n="25"/>Quantum ad
+            secun<lb ed="#S" n="26" break="no"/>dum. videlicet secundum suppositum in quaestione quod est
+            <lb ed="#S" n="27"/>quod angeli valeant loqui secundum suas species sine
+            cogni<lb ed="#S" n="28" break="no"/>tiones alteri angelo.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2269">
+            ¶ Contra quod arguitur sic
+            <lb ed="#S" n="29"/>Locutio angeli ad angelum esset frustra: ergo
+            <lb ed="#S" n="30"/>non est possibilis. Patet consequentia. quia in illa caelesti
+            <lb ed="#S" n="31"/>ciuitate nihil potest esse frustra Probatur
+            antece<lb ed="#S" n="32" break="no"/>dens. quia quilibet scit omnia quae sunt in mente
+            <lb ed="#S" n="33"/>alterius. ergo frustra loqueretur alteri. Probatur
+            ante<lb ed="#S" n="34" break="no"/>cedens per dictum Grego. xviii. moralium
+            dicen<lb ed="#S" n="35" break="no"/>tis. quod in statu resurrectionis vniuscuiusque
+            men<lb ed="#S" n="36" break="no"/>tem ab alterius oculis membrorum corpulentia
+            <lb ed="#S" n="37"/>non abscondit. ergo si in hominibus erunt manifesta
+            <lb ed="#S" n="38"/>secreta mentium. plus hoc videtur de mentibus
+            <lb ed="#S" n="39"/>angelorum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2295">
+            ¶ Secundo sic. In angelo non sunt
+            in<lb ed="#S" n="40" break="no"/>strumenta necessaria locutioni. ergo. Consequentia
+            <lb ed="#S" n="41"/>nota est. et antecedens patet. quia ad locutionem
+            requi<lb ed="#S" n="42" break="no"/>runtur membra corporea quae in angelo non sunt.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2305">
+            ¶
+            Ter<lb ed="#S" n="43" break="no"/>cio. quia vel vno loquente omnes alii angeli
+            au<lb ed="#S" n="44" break="no"/>dirent. et hoc non. quia sic secretum nihil exprimere
+            <lb ed="#S" n="45"/>posset: vel vnus et non alter. et hoc non. quia non
+            <lb ed="#S" n="46"/>videtur quomodo posset intentum suum vni exprimere et
+            <lb ed="#S" n="47"/>simul facere vt alii non percipiant: sicut enim
+            vo<lb ed="#S" n="48" break="no"/>cem clare prolatam omnes praesentes audiunt: ita etiam
+            lo<lb ed="#S" n="49" break="no"/>cutionem angeli mentalem si sit clara: alii
+            praesen<lb ed="#S" n="50" break="no"/>tes pecipient.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2325">
+            ¶ Confirmatur. quia angelus in
+            loquen<lb ed="#S" n="51" break="no"/>do secretum fuum aperit. et non videtur quan quando aliquid
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>luci exponitur ipsum indaeenter ab omnibus praesentibus
+            <lb ed="#S" n="53"/>videatur: vt experientia docet.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2336">
+            ¶ Quarto. quia
+            an<lb ed="#S" n="54" break="no"/>gelus nequit alium angelum excitare ad
+            audien<lb ed="#S" n="55" break="no"/>dum. ergo. Consequentia nota est. quia loquens excitat
+            <lb ed="#S" n="56"/>alium ad audiendum. Antecedens patet. quia non videtur
+            <lb ed="#S" n="57"/>per quid.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2347">
+            ¶ Quinto. quia vel loquens angelus est
+            si<lb ed="#S" n="58" break="no"/>mul cum angelo cui loquitur. et sic vnus illabere
+            <lb ed="#S" n="59"/>tur alteri: vel est distans ab eo. et sic ei loqui non
+            <lb ed="#S" n="60"/>potest: eo quod omnis actio fit per contactum: saltem
+            vir<lb ed="#S" n="61" break="no"/>tualem: vt habetur. i. de generatione.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2358">
+            ¶ Sed
+            pro<lb ed="#S" n="62" break="no"/>supposito est textus apostoli. i. ad Corin. xiii. Si
+            <lb ed="#S" n="63"/>linguis hominum loquar vel angelorum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2365">
+            ¶ Item
+            <lb ed="#S" n="64"/>vnus angelus exprimit suum secretum alteri cum
+            <lb ed="#S" n="65"/>illuminat alium: vt habetur a beato Dionysio in
+            <lb ed="#S" n="66"/>de celesti hierarchia. Huiusmodi autem illuminatio
+            <lb ed="#S" n="67"/>vel expressio secreti vocatur loqui angelicum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2377">
+            ¶
+            Pro<lb ed="#S" n="68" break="no"/>isto articulo quie dependet ex praecedenti: est
+            aduerten<lb ed="#S" n="69" break="no"/>dum. quod loquendo de locutione quae fit per organa
+            <lb ed="#S" n="70"/>corporea: et cum formali factione aeris non est
+            quae<lb ed="#S" n="71" break="no"/>stio: talis enim non est in angelo: quamuis in
+            assum<lb ed="#S" n="72" break="no"/>pto corpore possit formare vocem: non per organa
+            <lb ed="#S" n="73"/>sua: sed per organa corporis assumpti vel
+            pos<lb ed="#S" n="74" break="no"/>sessi. vnde cum indiuisibilis sit: organis
+            corpore<lb ed="#S" n="75" break="no"/>is in se vocem non facit.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2397">
+            ¶ Secundo. quod angelum loqui
+            <lb ed="#S" n="76"/>habemus ex multis locis sacrae scripturae. Quod ei
+            <lb ed="#S" n="77"/>loquatur deo: habetur Tt ach. i. vuni habet sic. Respon
+            <lb ed="#S" n="78"/>dit angelus deo et dixit. Demine exercituum vsque
+            <lb ed="#S" n="79"/>quo non misereberis Hierusalem?
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2408">
+            ¶ Item quod
+            an<lb ed="#S" n="80" break="no"/>gelus loquatur angelo: habetur ibidem ca. ii. vbi
+            <lb ed="#S" n="81"/>dicitur sic. Ecce angelus qui loquebatur in
+            me<lb ed="#S" n="82" break="no"/>egrediebatur. et alius angelus egrediebatur in
+            <lb ed="#S" n="83"/>occursum eius: et dixit ad eum. Curre et loquere
+            <lb ed="#S" n="84"/>ad puerum istum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2421">
+            ¶ Tercio. quod loqui possnt
+            superio<lb ed="#S" n="85" break="no"/>ribus: habetur a beato Diony. vii. c. angelicae
+            hie<lb ed="#S" n="86" break="no"/>rarchiae vbi dicit: inferiores locutos
+            superio<lb ed="#S" n="87" break="no"/>ribus: interrogasse. quis est iste rex gloriae
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2430">
+            ¶
+            Oeti<lb ed="#S" n="88" break="no"/>am angelus loquatur homini: habetur Tach. i. et
+            <lb ed="#S" n="89"/>ii. vbi dicitur. Angelus qui loquebatur in me Et
+            <lb ed="#S" n="90"/>Apoca. i. et in multis locis sacrae scripturae.
+            Im<lb ed="#S" n="91" break="no"/>mo secundum beatum Aug. in libro de cura pro
+            mortu<lb ed="#S" n="92" break="no"/>is agenda: dicentem sic. Pssnt et ab angelis qui
+            <lb ed="#S" n="93"/>rebus quae aguuturhic: praesto sunt: audire aliquid
+            <lb ed="#S" n="94"/>mortui. quod vnumnquemque illorum audire debere
+            iu<lb ed="#S" n="95" break="no"/>dicat: cui cuncta subiecta sunt. patet quod angeli
+            <lb ed="#S" n="96"/>possunt loqui animabus defunctorum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2452">
+            ¶ Etiam est
+            notan<lb ed="#S" n="97" break="no"/>dum. quod haec angeli spiritualis locutio: non est nisi
+            pro<lb ed="#S" n="98" break="no"/>prie metis per spiritualia signa eis nota
+            mani<lb ed="#S" n="99" break="no"/>festatio: quae quomodo fiat: solum principaliter
+            dubi<lb ed="#S" n="100" break="no"/>tatur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2464">
+            ¶ Pro quo quarto est notandum. quod vt
+            di<lb ed="#S" n="101" break="no"/>ctum est in praecedenti articulo. angelus omnia
+            vi<lb ed="#S" n="102" break="no"/>det lumine naturali in eo comproducto. quae
+            <lb ed="#S" n="103"/>publica sunt in rerum natura. Concaeptus enim
+            <lb ed="#S" n="104"/>aiae et secreta eius: vel alterius angeli non
+            vi<pb ed="#S" n="233-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>det: nisi inquantum sibi voluerit reuelare.
+            conna<lb ed="#S" n="2" break="no"/>ta est enim creaturae rationali virtus: qua conceptus
+            <lb ed="#S" n="3"/>quae sunt in memoria sua alius non videt: nisi
+            ve<lb ed="#S" n="4" break="no"/>lit: vel occasionaliter de eo quem actu percipit ad
+            <lb ed="#S" n="5"/>eum introducatur. vt si forte cogitaret de dulci:
+            <lb ed="#S" n="6"/>et ex hoc actuaretur conceptus de melle: vt ad eum
+            ali<lb ed="#S" n="7" break="no"/>quo modo fieret aduertens: quanto magis est eis
+            <lb ed="#S" n="8"/>connata virtus occultandi concaeptus suos aliis
+            <lb ed="#S" n="9"/>creaturis rationalibus: quibus non sic sicut sibi
+            conce<lb ed="#S" n="10" break="no"/>ptus sui sunt praesentes.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2499">
+            ¶ Quinto videtur mihi quod
+            <lb ed="#S" n="11"/>etiam eis est connata virtus: qua vni angelo possuent
+            <lb ed="#S" n="12"/>secreta sua intimare: non manifestando ea
+            praesen<lb ed="#S" n="13" break="no"/>tibus aliis. Probatur sic quia ita videtur esse de animabus
+            <lb ed="#S" n="14"/>hominum: quire non potius de angelis: et antecedens patet de
+            fa<lb ed="#S" n="15" break="no"/>scinatione oculorum: vbi vir vel mulier signo
+            <lb ed="#S" n="16"/>oculi publice facto vnum allicit: et alium praesentem in
+            <lb ed="#S" n="17"/>nullo mouet. signum tamen illud aeque bene
+            viden<lb ed="#S" n="18" break="no"/>tem: immo etiam alius saepe nescit quid illo
+            si<lb ed="#S" n="19" break="no"/>gno notat.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2521">
+            ¶ Uerisimile est itaque quod huiusmodi nutus
+            <lb ed="#S" n="20"/>sint inter angelos: quibus factis et omnibus
+            parenti<lb ed="#S" n="21" break="no"/>bus. vnus cui loquitur illo nutu: per interiorem
+            conce<lb ed="#S" n="22" break="no"/>ptum angeli apprehendit et intelligit quid velit:
+            <lb ed="#S" n="23"/>quamuis alii eundem nutum videntes forte hoc non intel
+            <lb ed="#S" n="24"/>ligant.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2534">
+            ¶ Et confirmatur. quia quod non deberet creatura
+            <lb ed="#S" n="25"/>spiritualis habere potentiam secrete alteri manifestandi
+            <lb ed="#S" n="26"/>mentem suam sicut corporalis valde absonum videretur
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2541">
+            <lb ed="#S" n="27"/>¶ Sexto. ex his videtur. quod angeli locutio
+            spiritu<lb ed="#S" n="28" break="no"/>alis fiat per hunc modum: quod loquens actu signo
+            <lb ed="#S" n="29"/>directiuo dirigat conceptum mentalem: ad
+            insinu<lb ed="#S" n="30" break="no"/>andum eum alteri creaturae spirituali: et sic dirigens
+            <lb ed="#S" n="31"/>eum occulte vni vel pluribus: illi vel illis loquitur
+            <lb ed="#S" n="32"/>quod est in potestate eius: per spriles nutus ad hoc
+            <lb ed="#S" n="33"/>sibi indios quibus hoc videt: ille cui loquitur vel
+            <lb ed="#S" n="34"/>illi si pluribus loquatur. si autem publice
+            manife<lb ed="#S" n="35" break="no"/>stet intentionem suam: omnes praesentes vident et
+            intel<lb ed="#S" n="36" break="no"/>ligunt: nisi alis intenti. maioribus motibus
+            prae<lb ed="#S" n="37" break="no"/>pediti forsitan non attendant. Uerumetiam spiritus
+            <lb ed="#S" n="38"/>sibi loqui dicitur: cum habitum in eo existentem actu
+            perpeci<lb ed="#S" n="39" break="no"/>dit. hoc autem soli deo patet: nisi velit hoc aliis
+            ma<lb ed="#S" n="40" break="no"/>nifestare deus: vel loquens: vel nisi ex signis
+            <lb ed="#S" n="41"/>cognoscatur
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2576">
+            ¶ Alius modus audiendi loquaelam
+            <lb ed="#S" n="42"/>alterius angeli: est in se actuare conceptum eius
+            in<lb ed="#S" n="43" break="no"/>tentionis expressiuum. Dictum est enim quod angelis
+            <lb ed="#S" n="44"/>connatum est lumen naturale quo res nouas
+            <lb ed="#S" n="45"/>distinctissime cognoscunt: cum productae sunt
+            sup<lb ed="#S" n="46" break="no"/>positaliter illae substantiae
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2590">
+            ¶ Secundo etiam dictum fuit in
+            <lb ed="#S" n="47"/>alia quaestione. quod angeli non cognoscunt
+            secre<lb ed="#S" n="48" break="no"/>ta mentis alterius angeli nisi in signis: vel nisi
+            <lb ed="#S" n="49"/>vnus eorum alteri velit exprimere suum secretum. et ideo
+            <lb ed="#S" n="50"/>statim cum vnus angelus complexe vel incomplexe
+            <lb ed="#S" n="51"/>suae mentis aperit secretum. ille vel illi cui vel
+            qui<lb ed="#S" n="52" break="no"/>bus aperit. ex connaturali sibi lumine format
+            <lb ed="#S" n="53"/>vel formant in se conceptus: mentis alterius ex
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>praessiuos: sicut visus corporalis praesentato colore
+            <lb ed="#S" n="55"/>format in se visionem illius.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2614">
+            ¶ Quibus praemissis
+            <lb ed="#S" n="56"/>est conclusio responsalis. quod vnus angelus potest loqui
+            al<lb ed="#S" n="57" break="no"/>teri angelo. patet per auctoritates allegatas in secundo
+            no<lb ed="#S" n="58" break="no"/>tabili quo ad hoc quod ita est: sed quo ad modum quo hoc
+            <lb ed="#S" n="59"/>fit. patet per dicta in. vi. et in. vii. notabilibus.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2625">
+            ¶ Sed
+            <lb ed="#S" n="60"/>merito dubitatur quomodo differat loqui angeli ab
+            <lb ed="#S" n="61"/>eius videre: vel etiam eius audire ab eius
+            vi<lb ed="#S" n="62" break="no"/>dere.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2634">
+            ¶ Secundo. exquo angeli loquuntur inter se:
+            <lb ed="#S" n="63"/>quo idiomate loquatur. Tercio. si animae
+            separa<lb ed="#S" n="64" break="no"/>tae quarum vna non nouit nisi gallicum et alia
+            ale<lb ed="#S" n="65" break="no"/>manicum: possint loqui vna alteri: et quo
+            idio<lb ed="#S" n="66" break="no"/>mate? Quarto. vtrum angeli nouerint omnes
+            lin<lb ed="#S" n="67" break="no"/>guas vocales. Quinto vtrum anima separata noue
+            <lb ed="#S" n="68"/>rit alias linguas quam illas quas sciuit exntenes in vira
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2650">
+            <lb ed="#S" n="69"/>¶ Ista sunt occulta: et ideo dicam probabiliter quod
+            <lb ed="#S" n="70"/>occurret. Unde ad primam videtur mihi. quod cum
+            au<lb ed="#S" n="71" break="no"/>ditus sit sensus disciplinae: vt habetur in de sensu
+            <lb ed="#S" n="72"/>et sensato: tunc angelus dicitur audire: cum sibi
+            ali<lb ed="#S" n="73" break="no"/>quid spirituali locutione interius signatur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2663">
+            ¶ Secundo
+            <lb ed="#S" n="74"/>quod tunc etiam dicitur videre concaeptus et intentionem
+            <lb ed="#S" n="75"/>quam alius sibi loquitur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2671">
+            ¶ Unde taercio dico. quod
+            <lb ed="#S" n="76"/>omne audire spirituale est videre spirituale. Unde
+            bea<lb ed="#S" n="77" break="no"/>tus Augst. dicit. quod in talibus audire et videre
+            <lb ed="#S" n="78"/>idem sunt.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2680">
+            ¶ Quarto. quod non omne videre
+            ange<lb ed="#S" n="79" break="no"/>li debet dici audire. patet. quia videt seipsum: videt
+            <lb ed="#S" n="80"/>deum lumine beatifico. videt substantiam aliorum
+            ange<lb ed="#S" n="81" break="no"/>lorum: quorum nullum proprie est audire: eo quod in his
+            <lb ed="#S" n="82"/>nihil sibi per alium signatur: sed connato sibi lumt
+            <lb ed="#S" n="83"/>ne cognoscit has res: etiam nihil sibi sprtiliter
+            <lb ed="#S" n="84"/>exprimentes: recte sicut nos videmus corpa
+            co<lb ed="#S" n="85" break="no"/>lorata quae non audimus. audimus autem sonum
+            vel<lb ed="#S" n="86" break="no"/>loquentem aliquid nobis exprimentem sicut suo
+            <lb ed="#S" n="87"/>modo in angelis: cum alterius concaeptum quem eis
+            ex<lb ed="#S" n="88" break="no"/>primit cognoscunt: dicuntur audire et videre.
+            vi<lb ed="#S" n="89" break="no"/>dent e: iam res nihil exprimentes ipsis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2706">
+            ¶ Ex quo
+            se<lb ed="#S" n="90" break="no"/>quitur quinto. quod videre spirituale est communius quam
+            audi<lb ed="#S" n="91" break="no"/>re.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2713">
+            ¶ Sexto. quod videri est communius quam audiri. vider
+            <lb ed="#S" n="92"/>enim secundum suam essentiam: sed non auditur nisi in expressione
+            <lb ed="#S" n="93"/>secretorum suae mentis: quae cum exprimit: ab eo cui
+            ex<lb ed="#S" n="94" break="no"/>primit auditur. et etiam illud secretum eius ab alio
+            <lb ed="#S" n="95"/>angelo cui loquitur videtur. omne ergo audiri est
+            vi<lb ed="#S" n="96" break="no"/>deri: sed non oportet omne videri esse audiri
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2726">
+            ¶ Ad
+            <lb ed="#S" n="97"/>secundam. quod angeli et animae separatae loquuntur per signa
+            <lb ed="#S" n="98"/>naturalia mentibus suis indita. non per signa
+            vo<lb ed="#S" n="99" break="no"/>cum ad placitum institutarum. quia esset circuitus:
+            <lb ed="#S" n="100"/>oporteret enim percipere similitudinem vocis. et per illam
+            <lb ed="#S" n="101"/>recurrere super similitudinem rei: directius autem est
+            <lb ed="#S" n="102"/>immediata similitudine rei mentem suam exprimere
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2742">
+            <lb ed="#S" n="103"/>¶ Ex quo patet ad terciam. quod cum loquantur per
+            conce<lb ed="#S" n="104" break="no"/>ptus naturales quae sunt idem apud omnes: vt
+            di<lb ed="#S" n="105" break="no"/>cit philosophus in. i. perihermenias: animae separatae posunt
+            <lb ed="#S" n="106"/>inuicem loqui: et se mutuo intelligere per eosdem
+            <pb ed="#S" n="233-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>dato quod idem idioma vocale nescirent.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2761">
+            ¶ Ad
+            <lb ed="#S" n="2"/>quartam de bonis angelis videtur quod habeant hoc pro vno
+            <lb ed="#S" n="3"/>dono gratis dato. quod omnes linguas sciant et
+            intelli<lb ed="#S" n="4" break="no"/>gant. De malis verisimise est. quod sciant ex
+            habilita<lb ed="#S" n="5" break="no"/>te suorum naturalium. Uel posset dici quod forte est
+            <lb ed="#S" n="6"/>vna lingua possibilis quae ab omnibus intelligitur.
+            cre<lb ed="#S" n="7" break="no"/>ditur enim apostolos vna lingua expressisse euangelium
+            <lb ed="#S" n="8"/>saltem primo mane in die sancto penthecostes: qua ab
+            <lb ed="#S" n="9"/>omnibus auditoribus intelligebantur: vt dicit
+            quae<lb ed="#S" n="10" break="no"/>dam glo. super illud Actuum ii. Caeperunt loqui
+            va<lb ed="#S" n="11" break="no"/>riis linguis. et quod hanc angeli aouerunt:
+            loquen<lb ed="#S" n="12" break="no"/>tes autem intelligunt inspiciendo conceptus quis
+            expri<lb ed="#S" n="13" break="no"/>munt.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2790">
+            ¶ Ad quintam: vtrum anima separata nouerit
+            <lb ed="#S" n="14"/>alias linguas? Nescio. tamen probabile est si sit
+            be<lb ed="#S" n="15" break="no"/>ata: quod sic. si sit in purgatorio vel in inferno. ve.
+            <lb ed="#S" n="16"/>risimile est quod non. quia est donum gratis datum. quod
+            <lb ed="#S" n="17"/>non est de essentia beatitudinis. quod tamen
+            ha<lb ed="#S" n="18" break="no"/>bebant fideles in primitiua ecclesia. et verisimile est
+            <lb ed="#S" n="19"/>quod conceditur beatis. aliis autem non video vnde
+            ve<lb ed="#S" n="20" break="no"/>niret. hoc de dubiis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2808">
+            ¶ Ad rationes factas in
+            contra<lb ed="#S" n="21" break="no"/>rium. Ad primam. quod dictum Grego. est verum. sed quod hoc
+            <lb ed="#S" n="22"/>erit per miraculosam dei reuelationem: vt
+            appa<lb ed="#S" n="23" break="no"/>reat rectitudo illius iudicii: fiunt manifestae
+            <lb ed="#S" n="24"/>omnium intentiones. sed hoc non est nunc sic in
+            spiriti<lb ed="#S" n="25" break="no"/>bus separatis: vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2821">
+            ¶ Ad secundam dictum est
+            <lb ed="#S" n="26"/>in primo nota bili. quod non loquuntur voce corporea.
+            <lb ed="#S" n="27"/>quia menbris carent: sed voce spirituali. quae est apertio
+            se<lb ed="#S" n="28" break="no"/>creti cordis facta alteri. Unde Greg. ii. mortr.
+            <lb ed="#S" n="29"/>dicit. Dignum est vt mens nostra qualitatem corporeae
+            <lb ed="#S" n="30"/>locutionis excedens: ad sublimes atque
+            incogni<lb ed="#S" n="31" break="no"/>tos modos loeutionis intime suspendatur ad
+            in<lb ed="#S" n="32" break="no"/>telligendum qualiter vnus angelus alii loquatur
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2839">
+            <lb ed="#S" n="33"/>¶ Ad terciam. quod hoc est in peatate loquentis. habent enim
+            <lb ed="#S" n="34"/>connata signa. quibus possunt secrete loqui vni. et quod hoc
+            <lb ed="#S" n="35"/>alii non percipiant. sicut hoc habent homines in
+            cor<lb ed="#S" n="36" break="no"/>paralibus. etsubtilius habent hoc spiritualia. et ideo non est
+            <lb ed="#S" n="37"/>simile de voce clare prolata. et angeli loquaela
+            se<lb ed="#S" n="38" break="no"/>creta. quia habet posse loqui publice omnibus. et
+            secre<lb ed="#S" n="39" break="no"/>te sibi vel vni: propter latentiam suc expressionis
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2857">
+            <lb ed="#S" n="40"/>¶ Si quaeritur. qualibus nutibus potest sic secrete
+            lo<lb ed="#S" n="41" break="no"/>qui? Dicitur quod secreti sunt nobis: verisimile tamen est
+            <lb ed="#S" n="42"/>quod sint.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2867">
+            ¶ Ad quartam negetur antecedens. et ad
+            proba<lb ed="#S" n="43" break="no"/>tionem dicitur. quod hoc facit per expressionem suae intentionis
+            <lb ed="#S" n="44"/>quam expressionem spirituali nutu alteri facit
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2874">
+            ¶ Ad
+            <lb ed="#S" n="45"/>quintam iuxta prius dicta. quod quamuis plures
+            ange<lb ed="#S" n="46" break="no"/>li essent in eodem loco: non propter hoc vnus eorum
+            <lb ed="#S" n="47"/>esset in alio. quia hoc soli deo conuenit illabi spiritui
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2883">
+            <lb ed="#S" n="48"/>¶ Secundo quod distantia localis (vt dictum fuit in
+            pri<lb ed="#S" n="49" break="no"/>mo arti.)nihil facit ad locutionem angelorum.
+            <lb ed="#S" n="50"/>quia non per spacia media species multiplicant. sicut
+            <lb ed="#S" n="51"/>fit in sensatione: sed habent se ac si nihil mediaret
+            in<lb ed="#S" n="52" break="no"/>ter eos. Sicut enim superficiei aeris lumen
+            im<lb ed="#S" n="53" break="no"/>pressum immediate imprimit simile ipsi aquae
+            immedia<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>te: ita recte est de de angelis: vbicunque sint et
+            quan<lb ed="#S" n="55" break="no"/>tacumque distantia media sit: tamen ipsi habent se ac si
+            <lb ed="#S" n="56"/>in nullo distarent. quia in mutua locutione vel illit
+            <lb ed="#S" n="57"/>minatione nihil agit spacium. Unde si ad
+            ima<lb ed="#S" n="58" break="no"/>ginationem vnus esset in oriente: et alius in
+            occi<lb ed="#S" n="59" break="no"/>dente. et eis in eodem situ imaginario
+            remanenti<lb ed="#S" n="60" break="no"/>bus: destrueret deus omnia corpa. constat quod tunc inter
+            <lb ed="#S" n="61"/>eos nihil mediaret. et post aequaliter vnus
+            vide<lb ed="#S" n="62" break="no"/>ret alium: sicut quando spacium erat: et ideo aequaliter
+            audi<lb ed="#S" n="63" break="no"/>ret alium: si alius ei exprimeret suum secretum. Est
+            <lb ed="#S" n="64"/>enim grossa imaginatio: credere quod angeli in
+            eo<lb ed="#S" n="65" break="no"/>rum actionibus spiritualibus suum statum concernentibust
+            <lb ed="#S" n="66"/>loco egeant vel spacio: quod potius eget
+            ip<lb ed="#S" n="67" break="no"/>sis quam econtra.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2930">
+            ¶ Auctorites post oppositum sunt
+            pro<lb ed="#S" n="68" break="no"/>conclusione. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a42ebm-Dd1e2936">
+          <head xml:id="mdiqss-a42ebm-Hd1e2938">Articulus 3</head>
+          <head xml:id="mdiqss-a42ebm-Hd1e2940" type="question-title">Utrum angeli mittantur ad angelos et ad homines</head>
+          <p xml:id="mdiqss-a42ebm-d1e2943">
+            <lb ed="#S" n="69"/>Tercio supponit
+            <lb ed="#S" n="70"/>quaestio nostra. quod angeli mittuntur ad angelos
+            <lb ed="#S" n="71"/>et ad homines. Contra quod arguitur sic. Angeli non
+            <lb ed="#S" n="72"/>possunt moueri. ergo nec mitti. consequentia tenet. quia
+            vi<lb ed="#S" n="73" break="no"/>detur quod missus moueatur localiter ad eum ad quem
+            <lb ed="#S" n="74"/>mittitur. Antecedens apparet. i. per beatum Aug. viii.
+            su<lb ed="#S" n="75" break="no"/>per Gen. ad literam. ca. xxix. dicentem. Corporalis
+            <lb ed="#S" n="76"/>creatura mouetur per thritus et per locum: spiritualis per
+            tem<lb ed="#S" n="77" break="no"/>pus et non per locum. creator autem ipse neque per thmas
+            <lb ed="#S" n="78"/>neque per locum
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2967">
+            ¶ Secundo. quia sunt indiuisibiles. et
+            <lb ed="#S" n="79"/>tales nequeunt moueri: vt philosophus nititur
+            declara<lb ed="#S" n="80" break="no"/>re in. vi. physicorum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2974">
+            ¶ Et tercio. quia vel moue
+            <lb ed="#S" n="81"/>rentur successiue. et hoc non. quia non habent resistem
+            <lb ed="#S" n="82"/>tiam: cum corporale non resistat spirituali: vel
+            instan<lb ed="#S" n="83" break="no"/>tanee. et nullus motus est in instanti: vt demonstratur
+            <lb ed="#S" n="84"/>vi. physicorum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2986">
+            ¶ Secundo sic. quia si mitterentur: vdtur
+            <lb ed="#S" n="85"/>omnes essent nati mitti. et hoc non: per beatum
+            Dio<lb ed="#S" n="86" break="no"/>nysium in caelesti hierarchia dicentem. quod illi
+            qui<lb ed="#S" n="87" break="no"/>praeeminent: vsum exterioris: officii nunquam
+            ha<lb ed="#S" n="88" break="no"/>bent
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e2997">
+            ¶ Item in de ecclesiastica hierarchia dicit.
+            <lb ed="#S" n="89"/>quod lex diuinitatis est per prima media. et per
+            me<lb ed="#S" n="90" break="no"/>dia postrema inducere. ergo superiores nunquam
+            vi<lb ed="#S" n="91" break="no"/>dentur mitti ad nos. cum infimi simus inter
+            crea<lb ed="#S" n="92" break="no"/>turas rationales. Uel aliqui mitterentur et aliqui non.
+            <lb ed="#S" n="93"/>et hoc non. quia apostolus dicit. quod omnes sunt
+            admin<lb ed="#S" n="94" break="no"/>stratorii spiritus in ministerium missi. ad Hebre i est
+            <lb ed="#S" n="95"/>Item vnus de seraphin est missus. vt patet Esa.
+            <lb ed="#S" n="96"/>vi. et ille est ordo supremus. ergo a fortiori omnes
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3017">
+            <lb ed="#S" n="97"/>¶ Item ex nomine omnes vocantur angeli: quod est
+            no<lb ed="#S" n="98" break="no"/>men officii vel missionis. ergo nullo modorum potest
+            <lb ed="#S" n="99"/>dici. ergo non videtur mitti.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3026">
+            ¶ Sed quod angeli mit
+            <lb ed="#S" n="100"/>tantur ad alios angelos: patet Lacha. ii. vbi
+            di<lb ed="#S" n="101" break="no"/>citur sic. Ecce angelus qui loquebatur in me: egredi
+            <lb ed="#S" n="102"/>ebatur. et alius angelus egrediebatur in occursum
+            <lb ed="#S" n="103"/>eius. ergo vnus fuit missus ad alium
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3037">
+            ¶ Sed quod mit
+            <lb ed="#S" n="104"/>tuntur ad homines: habetur in multis locis sacrae scriptu
+            <pb ed="#S" n="234-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>rem: vt Thob. iii. Luce. i. Mat. vltr. Ioh. xx.
+            <lb ed="#S" n="2"/>etc.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3050">
+            ¶ Hunc articulum diuidere volo in duas
+            par<lb ed="#S" n="3" break="no"/>tes. In prima volo videre: an angeli possint
+            <lb ed="#S" n="4"/>moueri localiter. Secundo an omnes nati sint
+            mit<lb ed="#S" n="5" break="no"/>ti.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3060">
+            ¶ Quo ad primam est prima conclusio. Non
+            repu<lb ed="#S" n="6" break="no"/>gnat spiritibus angelicis posse se mutare de
+            <lb ed="#S" n="7"/>loco ad locum in instanti. scilicet pro libito suae voluntatis
+            <lb ed="#S" n="8"/>Probatur sic. Uirtus motiua quae non habet
+            resi<lb ed="#S" n="9" break="no"/>stentiam potest se subito mutare de loco ad locum.
+            <lb ed="#S" n="10"/>ita est de angelo. igitur. Patet maior per philsophumm. iiii.
+            <lb ed="#S" n="11"/>physicorum. quia si medium non resisteret: graue
+            <lb ed="#S" n="12"/>simplex non moueretur in eo successiue. Patet
+            mi<lb ed="#S" n="13" break="no"/>nor. quia angelo nihil resistit.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3080">
+            ¶ Correlarium.
+            ni<lb ed="#S" n="14" break="no"/>hil prohibet aliquid mutari de extremo in
+            extre<lb ed="#S" n="15" break="no"/>mum: tamen numquam esse in medio. Patet per conclusionem. quia
+            an<lb ed="#S" n="16" break="no"/>gelus subito se posset mutare de oriente ad
+            occi<lb ed="#S" n="17" break="no"/>dens. et non esset tunc vnquam in medio. vnde in hoc
+            ca<lb ed="#S" n="18" break="no"/>su est idem primum instans exetentiae angeli in
+            occiden<lb ed="#S" n="19" break="no"/>te et non exestentiae suae in oriente
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3096">
+            ¶ Secunda propositio
+            <lb ed="#S" n="20"/>Angelus in assumpto corpore saepe mouetur
+            suc<lb ed="#S" n="21" break="no"/>cessiue. et videtur habere resistentiam. patet. quia Actce.
+            <lb ed="#S" n="22"/>xii. habetur. quod Petrus exiens sequebatur angelum
+            <lb ed="#S" n="23"/>scilicet successiue eum praecedentem: vt habetur ibidem.
+            <lb ed="#S" n="24"/>vnde nesciebat quia verum est quod per angelum
+            fi<lb ed="#S" n="25" break="no"/>ebat: sed quod cum resistentia. patet. quia corpus
+            assum<lb ed="#S" n="26" break="no"/>ptum habet resistentiam respectu medii
+            diuiden<lb ed="#S" n="27" break="no"/>di.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3116">
+            ¶ Forte dicetur. quod tunc angelus moueret cum
+            <lb ed="#S" n="28"/>paena. Patet consequentia. quia cum resistentia. Respondetur.
+            ne<lb ed="#S" n="29" break="no"/>gando consequentiam. quia corpus assumptum non
+            a<lb ed="#S" n="30" break="no"/>git in angelum. nec medium resistens illi corpori
+            <lb ed="#S" n="31"/>eo quod angelus illi corpori non inhaeret: sed per
+            intel<lb ed="#S" n="32" break="no"/>lectum et voluntatem mouet. et in talia non cadit
+            <lb ed="#S" n="33"/>fatigatio. licet enim forma inhaerens patiatur per
+            <lb ed="#S" n="34"/>accidens siue per modum sequelae ad passionem
+            <lb ed="#S" n="35"/>corporis si sit cognoscens. tamen forma solum
+            coexi<lb ed="#S" n="36" break="no"/>stens non.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3138">
+            ¶ Tercia conclusio. angelus etiam potest
+            mo<lb ed="#S" n="37" break="no"/>ueri successiue localiter in natura propria: videtur
+            <lb ed="#S" n="38"/>patere ex auctoritate Esa. vi. dicente. Uolauit ad
+            <lb ed="#S" n="39"/>me vnus de seraphin. volare autem est moueri.
+            <lb ed="#S" n="40"/>Super qua auctoritate dicit b. Ambro. in librode
+            <lb ed="#S" n="41"/>spiritu sancto. et allegatur a magistro lib. i. di. xxxvii.
+            <lb ed="#S" n="42"/>Et spiritus quidem sanctus missus dicitur. et
+            seraphaini<lb ed="#S" n="43" break="no"/>missus. sed seraphim ad vnum spiritus sanctus ad
+            <lb ed="#S" n="44"/>omnes. seraphim mittitur in ministerio: spiritus
+            san<lb ed="#S" n="45" break="no"/>ctus operatur ministerium. seraphim de loco
+            tran<lb ed="#S" n="46" break="no"/>sit ad locum. ecce propositum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3162">
+            ¶ Quarta conclusio:
+            <lb ed="#S" n="47"/>videtur probabile quod siue in assumpto corpore.
+            <lb ed="#S" n="48"/>siue sine corpore assumpto angelus moueatur.
+            <lb ed="#S" n="49"/>quod moueatur ea velocitate qua vult quod sic
+            mo<lb ed="#S" n="50" break="no"/>ueatur: quando mouetur sine corpore. Manifestum est quod
+            <lb ed="#S" n="51"/>sic posset se subito mutare: vt dictum est in
+            con<lb ed="#S" n="52" break="no"/>clusione prima: sed quod etiam motus in assum
+            <lb ed="#S" n="53"/>pato corpore patet. quia cum angeli dominentur
+            corpori<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>bus. videtur quod quacumque proportione voluerit
+            di<lb ed="#S" n="55" break="no"/>uidere medium quod ea ipsum diuidat.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3186">
+            ¶ Quinta
+            <lb ed="#S" n="56"/>propositio. Cum angelus mouetur sine
+            assum<lb ed="#S" n="57" break="no"/>pto corpore localiter: tunc non commensuratur
+            spa<lb ed="#S" n="58" break="no"/>cio per quod mouetur. Patet. quia indiuisibile non
+            <lb ed="#S" n="59"/>potest commensurari diuisibili. Hoc de prima parte
+            <lb ed="#S" n="60"/>articuli.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3199">
+            ¶ Quantum ad secundam partem articuli: est
+            <lb ed="#S" n="61"/>notandum. quod magister de hac materia ponit in di.
+            <lb ed="#S" n="62"/>x. tres opiniones. Quarum duae sunt extremae
+            <lb ed="#S" n="63"/>et tercia quasi media inter illas. Prima ponit
+            <lb ed="#S" n="64"/>quod omnes nati sunt mitti. et habent pro se auctorates
+            al<lb ed="#S" n="65" break="no"/>legatas pro illa parte in secunda ratione anted
+            oppo<lb ed="#S" n="66" break="no"/>situm. Et isti respondent ad auctoritatem
+            bea<lb ed="#S" n="67" break="no"/>ti Dionysii. quod communiter non mittuntur nisi illi qui
+            <lb ed="#S" n="68"/>sunt de inferiori hierarchia. tamen in
+            speciali<lb ed="#S" n="69" break="no"/>bus casibus nihil prohibet mitti illos de
+            su<lb ed="#S" n="70" break="no"/>periori.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3223">
+            ¶ Secunda opinio dicit. quod solum mittantur
+            <lb ed="#S" n="71"/>ad annunciandas res extra: illi qui sunt de
+            infi<lb ed="#S" n="72" break="no"/>ma hierarchia. Et haec habet pro se auctoritates
+            alle<lb ed="#S" n="73" break="no"/>gatas pro ista parte in secund a ratione huius arti. Unde
+            <lb ed="#S" n="74"/>numquam ponit ista mitti illos: de media vel
+            su<lb ed="#S" n="75" break="no"/>prema hierarchia. Et haec respondet ad auctoritatem
+            <lb ed="#S" n="76"/>Esaiae. quod ille angelus missus Esaiae fuerit de
+            <lb ed="#S" n="77"/>inferiori: sed ab officio dicitur seraphim: eo quod
+            pro<lb ed="#S" n="78" break="no"/>phetam in dei amore inflammauit et sordes peccato
+            <lb ed="#S" n="79"/>rum eius exarsit. et abstersit vel mundauit.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3245">
+            ¶ Ad
+            <lb ed="#S" n="80"/>apostolum dicunt. quod omnes sunt administratorii spiritus
+            <lb ed="#S" n="81"/>quod hoc intelligitur restricte: omnes inferioris
+            hierar<lb ed="#S" n="82" break="no"/>chiae
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3254">
+            ¶ Alia et tercia opinio mediat inter istas
+            <lb ed="#S" n="83"/>Dicit enim quod omnes mittantur ad intra. scilicet supremi
+            <lb ed="#S" n="84"/>ad medios. et medii ad infimos
+            illuminan<lb ed="#S" n="85" break="no"/>dum. infimi solum ad extra. et sic omnes mittantur
+            pro<lb ed="#S" n="86" break="no"/>pter nos: sed non ad nos. Unde propter dictum
+            <lb ed="#S" n="87"/>apostoli dicunt. quod omnes mittantur: sed non ad extra.
+            <lb ed="#S" n="88"/>et propter opinionem beati Dionysii dicunt. quod solum
+            <lb ed="#S" n="89"/>infimae hierarchiae mittuntur ad extra.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3272">
+            ¶
+            Pri<lb ed="#S" n="90" break="no"/>ma opinio dicit Michaelem. Gabrielem
+            Ra<lb ed="#S" n="91" break="no"/>phaelem fuisse de supremo ordine. Secunda et tercia
+            <lb ed="#S" n="92"/>dicunt. quod fuerunt de infima hierarchia: et forte
+            <lb ed="#S" n="93"/>archangeli.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3284">
+            ¶ Comparare has opiniones et quae sit
+            <lb ed="#S" n="94"/>vera: nouit ille quae angelos creauit.
+            disposu<lb ed="#S" n="95" break="no"/>it. regit et mittit: hic tamen videtur auctoritas Diony.
+            <lb ed="#S" n="96"/>valde magna: eo quod ea quae posuit a magistro suo
+            <lb ed="#S" n="97"/>beato Paulo didicit. qui ea quae reuelauit in
+            ra<lb ed="#S" n="98" break="no"/>ptu creditur peruidisse. Uerum est quod auctoiatas b.
+            pau<lb ed="#S" n="99" break="no"/>li videtur sonare contrarium opinionis Dionysum
+            <lb ed="#S" n="100"/>super quo se fundat opinio prima Tercia sine
+            <lb ed="#S" n="101"/>dubio vera est. quo ad hoc quod supremi medios
+            <lb ed="#S" n="102"/>et medii infimos habent illumminare. de quo in
+            <lb ed="#S" n="103"/>quarto articulo dicetur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3308">
+            ¶ Sed vtrum quandoque ad
+            ex<lb ed="#S" n="104" break="no"/>tra mittantur superiores vel medi: dicunt quidem
+            <lb ed="#S" n="105"/>quod sic.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3315">
+            ¶ Ego autem nihil asserendo reputo
+            proba<lb ed="#S" n="106" break="no"/>bile. quod quandoque et ad magna possunt de qualibet
+            hie<pb ed="#S" n="234-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>rarchia mitti. eo quod filius missus est: saltem per
+            car<lb ed="#S" n="2" break="no"/>nis assumptionem: quare non et angeli mitti
+            pos<lb ed="#S" n="3" break="no"/>sent per localem mutationem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3328">
+            ¶ Quod confirmatur. quia
+            <lb ed="#S" n="4"/>non videtur quod congruerit tantae salutis nuncium non
+            <lb ed="#S" n="5"/>esse de supremo ordine angelorum: praesertim cum
+            <lb ed="#S" n="6"/>credatur. quod post missionem virgo fuerit
+            Gabrieli<lb ed="#S" n="7" break="no"/>semper commissa: non autem videtur quod reginae caeli et
+            <lb ed="#S" n="8"/>matri dei custos immediatus de inferiori sit
+            as<lb ed="#S" n="9" break="no"/>signatus.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3344">
+            ¶ Et ex alio. quia etiam domino ascendente
+            <lb ed="#S" n="10"/>post apertam ianuam paradisi. et redemptionem
+            hu<lb ed="#S" n="11" break="no"/>mani generis: adhuc latuit incarnatio
+            infe<lb ed="#S" n="12" break="no"/>riores. Dicebant enim: quis est iste qui venit de Edon
+            <lb ed="#S" n="13"/>etc. Esa. lxiii. quod non esset verisimile si nun
+            <lb ed="#S" n="14"/>cius huius mysterii fuisset de inferiori
+            hicrar<lb ed="#S" n="15" break="no"/>chia. et ergo mihi placeret opinio prima:
+            ne<lb ed="#S" n="16" break="no"/>scio tamen si sit vera.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3362">
+            ¶ Contra conclusionem instatur
+            <lb ed="#S" n="17"/>QOens assistunt: ergo nulli mittuntur. consequentia tenet. quia
+            <lb ed="#S" n="18"/>assistentes distinguuntur contra missos inm
+            ministeri<lb ed="#S" n="19" break="no"/>um. Anteceedens patet de Raphaele quae est
+            archange<lb ed="#S" n="20" break="no"/>lus: vt dicitur Thob. xii qui tamen dicit se assistere
+            <lb ed="#S" n="21"/>ante deum: ibidem. ergo etiam inferior hierarchia
+            <lb ed="#S" n="22"/>assistit.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3379">
+            ¶ Secundo supremi et medii non mittuntur. ergo
+            <lb ed="#S" n="23"/>falsa est conclusio. Ultra probatur antecedens. quia nomina
+            eo<lb ed="#S" n="24" break="no"/>rum supremorum omnia dicuntur ab assistendo. scilicet ardere in
+            <lb ed="#S" n="25"/>deo. scire secreta dei: esse sedem dei iudicantis. haee
+            <lb ed="#S" n="26"/>omnia videntur dicta ab assistendo
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3390">
+            ¶ Item in media
+            <lb ed="#S" n="27"/>hierarchia dominationibus repugnat ministrare.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3395">
+            <lb ed="#S" n="28"/>¶ Item tercio. frustra mitteret deus angelos ad
+            <lb ed="#S" n="29"/>ministerium. ergo etc. Consequentia nota est. quia dominus
+            ni<lb ed="#S" n="30" break="no"/>hil facit frustra. Antecedens probatur. quia dominus vbique est
+            <lb ed="#S" n="31"/>praesens: ad quid ergo mitteret alicubi nuncium.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3406">
+            ¶ Item
+            <lb ed="#S" n="32"/>dominus omnia potest per seipsum: ad quid ergo mittit
+            a<lb ed="#S" n="33" break="no"/>lium in ministerium: videtur quod superflue.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3413">
+            ¶
+            Respon<lb ed="#S" n="34" break="no"/>detur ad primam. quod assistere secundum beatum Grego. est in
+            <lb ed="#S" n="35"/>tima contemplatione perfrui. Sed actus
+            contempla<lb ed="#S" n="36" break="no"/>tionis est duplex. Unus quo videtur clare facies
+            <lb ed="#S" n="37"/>diuina inquantum est beatifica. et hic actus est
+            omni<lb ed="#S" n="38" break="no"/>bus communis. quia omnes etiam ad extra missi semper sunt
+            <lb ed="#S" n="39"/>beati. et ergo hoc modo omnes assistunt. Alio modo est
+            vl<lb ed="#S" n="40" break="no"/>tra contemplationem beatificam in deo cognoscere
+            <lb ed="#S" n="41"/>seu contemplari immediate rationem agendorum. et
+            <lb ed="#S" n="42"/>istud est proprium superiori hierarchiae: a quibus
+            <lb ed="#S" n="43"/>per illuminationem deriuatur in dediam. Unde nec
+            <lb ed="#S" n="44"/>illi communiter ad exteriora mittuntur: sed etiam
+            assi<lb ed="#S" n="45" break="no"/>stentes sunt. Et in hoc est ratio soluta. quia
+            da<lb ed="#S" n="46" break="no"/>niel loquitur de assistentia secundo modo dicta
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3444">
+            ¶ Ad
+            <lb ed="#S" n="47"/>secundam nego antecedens. Et ad probationem. quod
+            <lb ed="#S" n="48"/>iuxta suorum nominium proprietates communiter non mit
+            <lb ed="#S" n="49"/>tuntur. quandoque tamen in magnis. scilicetotam ecclesiam
+            con<lb ed="#S" n="50" break="no"/>cernentibus. vel humani generis salutem: non
+            vi<lb ed="#S" n="51" break="no"/>detur verum. creduntur enim omnes occurrisse domino
+            ascemn<lb ed="#S" n="52" break="no"/>denti. et etiam virgini ad solium suum
+            deducen<lb ed="#S" n="53" break="no"/>dae: immo etiam omnes in iudicio comparebunt
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3463">
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>¶ Sed communiter verum est: non mittuntur nisi
+            in<lb ed="#S" n="55" break="no"/>feriores. ordinant enim dominationes vt architecti
+            <lb ed="#S" n="56"/>quae in diuinis rebus agenda sunt: principatus
+            <lb ed="#S" n="57"/>sub deo aptos ministros: ad perficieudum
+            diffici<lb ed="#S" n="58" break="no"/>lia mittunt. Ordo per tantum prohibet
+            impedimen<lb ed="#S" n="59" break="no"/>ta malorum spirituum coertione. virtutes magna
+            <lb ed="#S" n="60"/>faciunt. archangeli principes prouinciarum.
+            angeli<lb ed="#S" n="61" break="no"/>custodes hominum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3485">
+            ¶ Ad terciam. quod licet deus
+            vbi<lb ed="#S" n="62" break="no"/>que sit per praesentiam. tamen non est vbique praesens per gratiam. et
+            <lb ed="#S" n="63"/>ideo mittit nuncios suos pro reductione
+            creatu<lb ed="#S" n="64" break="no"/>rae rationalis: vt auersa reducatur: et non frustra
+            <lb ed="#S" n="65"/>Item quamuis per se omnia possit. et per se iustificet
+            in<lb ed="#S" n="66" break="no"/>pium. tamen non superfluit ministerium angelorum.
+            dis<lb ed="#S" n="67" break="no"/>ponunt enim et admonent peccatores ad paenitentiam
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3501">
+            <lb ed="#S" n="68"/>¶ Item ordinis est: vt vbi dominus disposuit sua
+            do<lb ed="#S" n="69" break="no"/>na donare: vt ibi sui familiares recepturos
+            <lb ed="#S" n="70"/>ad ea habeant praeparare.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3510">
+            ¶ Item in hoc
+            appa<lb ed="#S" n="71" break="no"/>ret conformitas angelorum missorum a deo.
+            appa<lb ed="#S" n="72" break="no"/>ret etiam nobilitas creaturae: cui dominus tales
+            <lb ed="#S" n="73"/>mittit sollicitatores. et sic non fit istud frustra.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3519">
+            <lb ed="#S" n="74"/>¶ Ad rationes factas a principio articuli. Ad
+            <lb ed="#S" n="75"/>primam. nogetur antecedens. mouentur enim augeli. verum est
+            <lb ed="#S" n="76"/>etiam quod missio angeli posset esse sine motu loca
+            <lb ed="#S" n="77"/>li.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3530">
+            ¶ Ad auctoritatem beati Aug. dicitur. quod velit quod
+            corpora<lb ed="#S" n="78" break="no"/>lis creatura mouetur per tempus et per locum
+            con<lb ed="#S" n="79" break="no"/>mensuratiue se habendo ad locum. et sic
+            an<lb ed="#S" n="80" break="no"/>gelus non mouetur in natura propria. scilicet
+            commensura<lb ed="#S" n="81" break="no"/>tiue. mouetur tamen secundum locum non circumscriptiue:
+            <lb ed="#S" n="82"/>quo ad dimensiones loci de loco ad locum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3544">
+            <lb ed="#S" n="83"/>¶ Ad philosophum in. vi. prohysicorum dicitur. quod loquatur
+            <lb ed="#S" n="84"/>et probet hoc de indiuisibili: habente positionem in
+            <lb ed="#S" n="85"/>continuo: et de illis demonstrat. sed si applicetur ad
+            <lb ed="#S" n="86"/>angelos. aliqua rationum: non valebit. quia
+            an<lb ed="#S" n="87" break="no"/>gelus numquam est in loco sibi aequali: nec vnquam tramn
+            <lb ed="#S" n="88"/>sit spacium sibi aequale.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3560">
+            ¶ Ad secundam patet quid sit
+            di<lb ed="#S" n="89" break="no"/>cendum ex secunda parte articuli secundum diuersas
+            operi<lb ed="#S" n="90" break="no"/>niones et diuersos modos dicendi earum
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3567">
+            ¶ Ad
+            <lb ed="#S" n="91"/>terciam patet quid sit dicendum ex prima parte articuli
+            <lb ed="#S" n="92"/>quia possunt moueri simul vel successiue. Ron post
+            <lb ed="#S" n="93"/>oppositum est pro dictis. Hoc de tercio articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a42ebm-Dd1e3578">
+          <head xml:id="mdiqss-a42ebm-Hd1e3580">Articulus 4</head>
+          <head xml:id="mdiqss-a42ebm-Hd1e3582" type="question-title">Utrum unus angelus purget alium angelum</head>
+          <p xml:id="mdiqss-a42ebm-d1e3585">
+            <lb ed="#S" n="94"/>Quantum ad
+            quar<lb ed="#S" n="95" break="no"/>tum articulum est sciendum. quod quaestio quaerit: vtrum vnus
+            <lb ed="#S" n="96"/>angelus purget alium angelum? Uidetur quod non
+            <lb ed="#S" n="97"/>quia in angelis nihil est immundum. ergo non possent
+            <lb ed="#S" n="98"/>purgari. consequentia nota est. quia purgare est ab aliqua
+            <lb ed="#S" n="99"/>immundicia mundare. Antecedens est beati Diony. de
+            <lb ed="#S" n="100"/>angelica hierarchia dicentis quod sunt specula
+            <lb ed="#S" n="101"/>pura mundissima.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3605">
+            ¶ Confirmatur. quia videtur quod
+            <lb ed="#S" n="102"/>creatura intellectualis non possit purgari
+            ni<lb ed="#S" n="103" break="no"/>si per gratiam. modo angelus non potest dare gratiam.
+            igi<lb ed="#S" n="104" break="no"/>tur.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3614">
+            ¶ Secundo sic. Angelus non illuminat alium
+            <pb ed="#S" n="235-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>angelum. ergo nec purgat. Consequentia tenet. quia
+            <lb ed="#S" n="2"/>eorum purgatio non potest fieri nisi per
+            illuminati<lb ed="#S" n="3" break="no"/>onem. Antecedens apparet. quia cum omnes sint beati: omnes
+            <lb ed="#S" n="4"/>sine medio vident obiectum beatificum. et ex consequenti
+            <lb ed="#S" n="5"/>lumen gloriae immediate habent omnes a deo. ergo vnus
+            eo<lb ed="#S" n="6" break="no"/>rum non illuminat alium.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3635">
+            ¶ Et confirmatur. quia dicit
+            <lb ed="#S" n="7"/>b. Aug. li. lxxxiii. q. quod dei proprium est illuminare.
+            <lb ed="#S" n="8"/>non ergo conuenit angelis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3642">
+            ¶ Secundo principaliter probatur
+            <lb ed="#S" n="9"/>antecedens. quia si illuminant vel lumen creant in his quos
+            <lb ed="#S" n="10"/>illuminant. et hoc non. quia angeli non sunt
+            crea<lb ed="#S" n="11" break="no"/>tores: vt dicit magister in littera: vel receptum in se
+            lu<lb ed="#S" n="12" break="no"/>men in alios fundunt. et hoc non. quia non videtur quod
+            <lb ed="#S" n="13"/>esset medium transfundendi
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3655">
+            ¶ Sed pro quaesito est
+            bea<lb ed="#S" n="14" break="no"/>tus Dionysius in libro de caelesti hierarchia
+            <lb ed="#S" n="15"/>dicens. quod tres sunt actus hierarchici. scilicet
+            pur<lb ed="#S" n="16" break="no"/>gare. illuminare et perficere. Et dicit quod
+            superio<lb ed="#S" n="17" break="no"/>res hos tres actus exercent respectu inferiorum.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3666">
+            <lb ed="#S" n="18"/>¶ Notandum est primo circa istam materiam. quod vt
+            <lb ed="#S" n="19"/>vult beatus Diony. in lib. de caelesti hierarchia
+            <lb ed="#S" n="20"/>tres sunt hierarchiae caelestes: vt magister dicit in
+            <lb ed="#S" n="21"/>littera dis. ix. scilicet suprema. infima et media. Sicut
+            <lb ed="#S" n="22"/>enim in terreni imperatoris imperio. aliqui sunt regi
+            <lb ed="#S" n="23"/>immediate assistentes. alii negociis regiis
+            prae<lb ed="#S" n="24" break="no"/>sidentes: et tercii negocia regia opere perficientes.
+            <lb ed="#S" n="25"/>sic etiam in illa supersancta caelesti hierusalem:
+            <lb ed="#S" n="26"/>sunt tres sacri principatus: qui vocantur tres
+            hie<lb ed="#S" n="27" break="no"/>rarchiae. Prima est familiariter regi assistentium
+            <lb ed="#S" n="28"/>Secunda est imperialiter regiis negociis praesidentium
+            <lb ed="#S" n="29"/>Et tercia legaliter decreta regis in subditis
+            exe<lb ed="#S" n="30" break="no"/>quentium.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3697">
+            ¶ Pro prima sciendum est. quod ad
+            familia<lb ed="#S" n="31" break="no"/>rem supremi regis assistentiam tria requiruntur.
+            Pri<lb ed="#S" n="32" break="no"/>mum ardentissima dilectio. ecce seraphin.
+            inter<lb ed="#S" n="33" break="no"/>praetantur enim ardens. Secundum limpidissima
+            cog<lb ed="#S" n="34" break="no"/>nitio. ecce cherubin: quae plenitudo scientiae
+            <lb ed="#S" n="35"/>intelliguntur. Et tercium quietissima conuersatio
+            <lb ed="#S" n="36"/>ne aliqua regi assit turbatio. ecce thronos:
+            <lb ed="#S" n="37"/>in quibus deus vt in quietissimis sedibus sedens
+            <lb ed="#S" n="38"/>aequissima discernens iudicia: beneplacitum
+            vo<lb ed="#S" n="39" break="no"/>luntatis suae per ipsos docet inferiores
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3719">
+            ¶ Pro
+            se<lb ed="#S" n="40" break="no"/>cunda est notandum. quod ad imperiales negociis
+            <lb ed="#S" n="41"/>regis praesidentes etiam tria requiruntur. Primum
+            <lb ed="#S" n="42"/>vt decreta regia valeant aliis iniungere: quod
+            <lb ed="#S" n="43"/>est dominationum. Secundum exercitus ad
+            executio<lb ed="#S" n="44" break="no"/>nem dirigere: quod est principatuum: secundum
+            Gre<lb ed="#S" n="45" break="no"/>gorium. qui ponit principatus in media hierarchia
+            <lb ed="#S" n="46"/>et virtutes in infima. Dionysius tamen in de
+            cae<lb ed="#S" n="47" break="no"/>lesti hierarchia ponit virtutes in media et
+            prin<lb ed="#S" n="48" break="no"/>cipatus in infima. Tercium est potestates
+            resisten<lb ed="#S" n="49" break="no"/>tes executioni negociorum regiorum: ne
+            impedi<lb ed="#S" n="50" break="no"/>ant coercere: quod est ordinis potestatis: qui
+            <lb ed="#S" n="51"/>virtute diuina sibi collata aereas compescunt
+            <lb ed="#S" n="52"/>potestates: ne regia negocia valeant impedire.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3751">
+            <lb ed="#S" n="53"/>¶ Pro tercia. scilicet ad legalem executionem etiam
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>tria requiruntur. Primum enim requiritur debita
+            ex<lb ed="#S" n="55" break="no"/>ecutio in prouincia vel regno. et ad hoc
+            depu<lb ed="#S" n="56" break="no"/>tati sunt spiritus de ordine virtutum secundum
+            ordinati<lb ed="#S" n="57" break="no"/>onem beati Gregorii: vel principatus secundum
+            mo<lb ed="#S" n="58" break="no"/>dum Dionysii: qui sunt deputati prouinciis.
+            re<lb ed="#S" n="59" break="no"/>gnis. imperiis. ciuitatibus et communitatibus
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3771">
+            ¶
+            Secun<lb ed="#S" n="60" break="no"/>dum debita gubernatio in praesidente vel domino
+            <lb ed="#S" n="61"/>Isti deputati sunt archangeli. scilicet principales
+            an<lb ed="#S" n="62" break="no"/>geli. Et tercium debita directio in quolibet
+            sub<lb ed="#S" n="63" break="no"/>seruiente vel famulo. et istud competit angelis
+            <lb ed="#S" n="64"/>quorum singuli singulis hominibus (vt creditur)
+            de<lb ed="#S" n="65" break="no"/>putati sunt.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3787">
+            ¶ Secundo est notandum. quod secundum b.
+            Di<lb ed="#S" n="66" break="no"/>ony. libro quo supra. semper superior respectu
+            inferi<lb ed="#S" n="67" break="no"/>oris habet triplicem actum. scilicet purgare. illuminare et
+            per<lb ed="#S" n="68" break="no"/>ficere. quae tria et quodlibet eorum est diuinae
+            scien<lb ed="#S" n="69" break="no"/>tiae assumptio. Unde b. Diony. vii. ca.
+            angeli<lb ed="#S" n="70" break="no"/>cae hierarchiae dicit. quod purgatio. illuminatio:
+            <lb ed="#S" n="71"/>et perfectio: est diuinae scientiae assumptio. et ergo iste
+            a<lb ed="#S" n="72" break="no"/>ctus hierarchicus principaliter consistit in infusione
+            <lb ed="#S" n="73"/>vel inductione scientiae. qua inferior caret. in qua
+            <lb ed="#S" n="74"/>inductione remouetur ignorantia scientiae
+            opposi<lb ed="#S" n="75" break="no"/>ta. et sic ipsa dicitur esse purgatio. non enim
+            purga<lb ed="#S" n="76" break="no"/>tur angelus ab aliqua faeditate vel malicia
+            <lb ed="#S" n="77"/>sed ignorantia negationis: quando sibi illud quod
+            <lb ed="#S" n="78"/>ante sibi est dubium: fit per reuelationem notum.
+            Se<lb ed="#S" n="79" break="no"/>cundo lumen ingeritur: quo res fit clare visa. vel
+            <lb ed="#S" n="80"/>quod praefuit acuitur: vt prius dubia reddantur
+            si<lb ed="#S" n="81" break="no"/>bi nota. et haec vocatur illuminatio.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3824">
+            ¶ Et tercio
+            a<lb ed="#S" n="82" break="no"/>ctualis cognitio perfecta de re quae prius fuit
+            in<lb ed="#S" n="83" break="no"/>cognita: et vocatur perfectio. Nec est credendum quod
+            <lb ed="#S" n="84"/>licet isti tres sint actus hierarchici in ratione
+            <lb ed="#S" n="85"/>differentes: quod propter hoc semper oporteat quod re
+            diffe<lb ed="#S" n="86" break="no"/>rant. Expulsio enim ignorantiae non videtur esse
+            ali<lb ed="#S" n="87" break="no"/>ud quam perfectio scientiae: nisi quod in ratione diuersae
+            <lb ed="#S" n="88"/>sunt. Uerum est quod illuminatio quandoque posset esse
+            <lb ed="#S" n="89"/>vnio luminis angeli: et debita habitudo atque
+            <lb ed="#S" n="90"/>directio eius in deum: mediante quo fieret
+            no<lb ed="#S" n="91" break="no"/>tum quod prius fuit incognitum: et perfectio illa est
+            <lb ed="#S" n="92"/>actualis cognitio. Et sic essent illuminatio
+            <lb ed="#S" n="93"/>et perfectio actus distincti. quandoque autem
+            illumina<lb ed="#S" n="94" break="no"/>tio est immediata instructio prius dubii: et tunc a
+            <lb ed="#S" n="95"/>perfectione non videtur differre nisi ratione.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3857">
+            ¶
+            Qui<lb ed="#S" n="96" break="no"/>bus praemissis sit prima conclusio. Nulli angelo
+            <lb ed="#S" n="97"/>etiam de suprema hierarchia repugnat
+            illumi<lb ed="#S" n="98" break="no"/>natio. purgatio vel perfectio passiua.
+            Pro<lb ed="#S" n="99" break="no"/>batur. quia quilibet potest purgari ab ignorantia.
+            illu<lb ed="#S" n="100" break="no"/>minari: et in cognitione perfici. ergo conclusio vera. consequentia
+            <lb ed="#S" n="101"/>nota est ex dictis. et antecedens patet. quia nullus tantum scit quin
+            <lb ed="#S" n="102"/>aliqua scire possit quae nescit: cum sint eorum scientiae
+            fini<lb ed="#S" n="103" break="no"/>tae. potest enim deus aliqua eis reuelare quae nesciunt:
+            <lb ed="#S" n="104"/>et facit de die in diem. scilicet de euentibus futurorum
+            <lb ed="#S" n="105"/>contingentium. Uerum est quod in talibus est ordo.
+            <lb ed="#S" n="106"/>quia supremi immediate a deo recipiunt. et
+            <pb ed="#S" n="235-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>lumen vel scientiam receptam ordinature ad
+            intrae<lb ed="#S" n="2" break="no"/>ros tramsmittunt.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3892">
+            ¶ Secunda conclusio est. Angeli
+            <lb ed="#S" n="3"/>superiores nati sunt purgare inferiores. Patet
+            <lb ed="#S" n="4"/>quia pnut eorum ignorantias de pellere. ergo conclusio
+            ve<lb ed="#S" n="5" break="no"/>ra. Consequentia nota est. et antecedens patet. quia receptam
+            <lb ed="#S" n="6"/>cognitionem a supioribus vel a deo possunt aliis
+            com<lb ed="#S" n="7" break="no"/>municare. Sed dicet quis quomodo fit haec
+            bur<lb ed="#S" n="8" break="no"/>gatio? Respondetur conformirerex praedictis. quod hoc fit
+            lo<lb ed="#S" n="9" break="no"/>cutione superiorum ad inferiores: qua locutione vel
+            <lb ed="#S" n="10"/>instruunt eos in cognitione veritatis prius eis in
+            <lb ed="#S" n="11"/>cognitae: immediate repraesentando locutione sua
+            <lb ed="#S" n="12"/>veritatem quam angelus inferior prius
+            ignora<lb ed="#S" n="13" break="no"/>uit. Uel docent quomodo lumen suum concreatum
+            <lb ed="#S" n="14"/>in deum dirigere debeant: vt in verbo videant
+            <lb ed="#S" n="15"/>veritatem prius eis ignotam.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3924">
+            ¶ Tercia
+            conclu<lb ed="#S" n="16" break="no"/>sio. Haec purgatio in re est illuminatio. Patet.
+            <lb ed="#S" n="17"/>quia non est aliud: experulsio ignorantiae quam
+            intro<lb ed="#S" n="18" break="no"/>ductio scientiae: sicut in corporalibus non est
+            ali<lb ed="#S" n="19" break="no"/>ud expulsio tenebrarum: quam introductio
+            lumi<lb ed="#S" n="20" break="no"/>nis: similiter est perfectio quia est additio cognitionis
+            no<lb ed="#S" n="21" break="no"/>uae: quam intellectus ante non habuit. Hoc de
+            <lb ed="#S" n="22"/>quaesito.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3942">
+            ¶ Quibus praemissis respondetur ad rationes
+            </p>
+          <p xml:id="mdiqss-a42ebm-d1e3944">
+            <lb ed="#S" n="23"/>¶ Ad primam dictum est. quod angelus non dicitur
+            pur<lb ed="#S" n="24" break="no"/>gari ab immundicia: sed ab ignorantia
+            nega<lb ed="#S" n="25" break="no"/>tionis.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3953">
+            ¶ Ad secundam. scilicet confirmationem. dicitur.
+            <lb ed="#S" n="26"/>quod purgatio a peccato fit per gratiam: quam solus
+            fa<lb ed="#S" n="27" break="no"/>cit dominus: et non habet locum in angelis. Sed
+            pur<lb ed="#S" n="28" break="no"/>gatio ab ignorantia fit per doctrinam: et hanc potest
+            <lb ed="#S" n="29"/>facere angelus: sicut magister respectu discipuli
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3964">
+            <lb ed="#S" n="30"/>¶ Ad secundam principalem negetur antecedens Et ad
+            <lb ed="#S" n="31"/>probationem. quod licet omnes lumen gloriae habeant
+            imme<lb ed="#S" n="32" break="no"/>diate a deo. tamen lumen agendorum respectu
+            fu<lb ed="#S" n="33" break="no"/>turorum possunt ab alio recipere scilicet ab angelo
+            superio<lb ed="#S" n="34" break="no"/>ri: si cut ignorans a sciente.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e3977">
+            ¶ Ad
+            confirmati<lb ed="#S" n="35" break="no"/>onem dicitur. quod illuminare per noui luminis infusi
+            <lb ed="#S" n="36"/>onem: hoc est dei proprium. sed illuminare per
+            in<lb ed="#S" n="37" break="no"/>structionem ostendendo veritatem notam: vel
+            di<lb ed="#S" n="38" break="no"/>rigendo lumen a deo infusum: ad
+            cognoscen<lb ed="#S" n="39" break="no"/>dum aliquid prius ignotum: hoc potest facere
+            an<lb ed="#S" n="40" break="no"/>gelus superior respectu inferioris: deo tamen
+            princi<lb ed="#S" n="41" break="no"/>paliter dirigente. Uel posset dici. quod
+            illumina<lb ed="#S" n="42" break="no"/>re principaliter est proprium dei. sed infirumentalitet
+            <lb ed="#S" n="43"/>potest conuenire angelo vel magistro instruenti.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e4000">
+            <lb ed="#S" n="44"/>¶ Ad secundam probationem antecedentis dicitur. quod non
+            cre<lb ed="#S" n="45" break="no"/>ant: secundo quod nec tranffundunt per medium. quia in
+            ta<lb ed="#S" n="46" break="no"/>libus <sic>maedium</sic> non requiritur. sed sufficit ordo
+            supei<lb ed="#S" n="47" break="no"/>oritatis. quia quod est situs in corporalibus: hoc est ordo in
+            <lb ed="#S" n="48"/>spiritualibus. vnde per modum locutionis veritatem
+            de<lb ed="#S" n="49" break="no"/>monstrant. vel secundum alios ad modum speculi
+            re<lb ed="#S" n="50" break="no"/>praesentant: vel loquendo et instruendo lumen
+            ange<lb ed="#S" n="51" break="no"/>li inferioris in deum sic ordinant: vt in eo nouam
+            <lb ed="#S" n="52"/>percipiat veritatem.
+          </p>
+          <p xml:id="mdiqss-a42ebm-d1e4024">
+            ¶ Auctoritas b. Dionysii est pro
+            <lb ed="#S" n="53"/>dictis. Hoc de quaestione
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

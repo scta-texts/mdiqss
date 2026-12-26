@@ -1,0 +1,2322 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Quaestio 9</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Quaestio 9</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s02">Strasbourg, 1501, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="547-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-b2xm1b"><!-- l4q9 -->
+        <head xml:id="mdiqss-b2xm1b-Hd1e101">Quaestio 9</head>
+        <head xml:id="mdiqss-b2xm1b-Hd1e103" type="question-title">Utrum sicut in hoc sacramento accidentia sine subiecto sunt, ita mysteria huius sacramenti saepius sumpta prosint</head>
+        <p xml:id="mdiqss-b2xm1b-d1e106">
+          <lb ed="#S" n="94"/>NOno queritur
+          <lb ed="#S" n="95"/>circa distinctionem. xii. et. xiii.
+          <lb ed="#S" n="96"/>Utrum sicut in hoc sacramento
+          acciden<lb ed="#S" n="97" break="no"/>tia sine subiecto sunt: ita
+          my<lb ed="#S" n="98" break="no"/>steria huius sacramenti saepius
+          <lb ed="#S" n="99"/>sumpta prosint Quae quaestio praesupponit quod
+          ac<lb ed="#S" n="100" break="no"/>cidentia quae sunt hoc sacramentum siue in eo sine
+          sub<lb ed="#S" n="101" break="no"/>iecto sint.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e126">
+          ¶ Contra quod arguitur sic. Implicat
+          <lb ed="#S" n="102"/>esse accidens sine subiecto. ergo consequentia nota est
+          <lb ed="#S" n="103"/>et antecedens probatur sic. quia sequitur. accidens est. ergo quod
+          <lb ed="#S" n="104"/>accidit est. tunc vltra. quod accidit est. ergo id
+          <pb ed="#S" n="547-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>cui accidit est quia dato opposito consequentis.
+          sequi<lb ed="#S" n="2" break="no"/>tur oppositum antecedentis. quia sequitur. Ibi nihil est:
+          <lb ed="#S" n="3"/>cui aliquid accidat. ergo quod accidit non est. tunc
+          <lb ed="#S" n="4"/>sequitur vltra. Illud cui accidit est. ergo subiectum
+          <lb ed="#S" n="5"/>est: per quid nominis. Et subiectum non est: quia ponitur
+          <lb ed="#S" n="6"/>esse sine subiecto. ergo idem est et non est. ecce
+          con<lb ed="#S" n="7" break="no"/>tradictoria. Quod autem prima consequentia valeat.
+          pa<lb ed="#S" n="8" break="no"/>tet quia in omnibus similibus ita sequitur. vt currens est. ergo
+          <lb ed="#S" n="9"/>quod currit est. secans est. ergo quod secat est. Nec
+          in<lb ed="#S" n="10" break="no"/>uenietur instantia: vbi posito esse participii praesentis
+          <lb ed="#S" n="11"/>temporis: non sequeretur esse sui verbi de praesenti. Idem
+          <lb ed="#S" n="12"/>enim adequate significant: currit et est currens
+          <lb ed="#S" n="13"/>accidit et est accidens.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e168">
+          ¶ Secundo sic. Cuius
+          na<lb ed="#S" n="14" break="no"/>tura est in esse: hoc sine subiecto nequit esse. sed
+          <lb ed="#S" n="15"/>accidentis est inesse. ergo sicut prius. patet maior
+          <lb ed="#S" n="16"/>quia implicat rem esse et non esse eius naturam.
+          Mi<lb ed="#S" n="17" break="no"/>nor patet per philosophum. vii. metaph.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e180">
+          ¶ Tertio
+          sequere<lb ed="#S" n="18" break="no"/>tur quod definitum posset esse sine definitione id est quod
+          <lb ed="#S" n="19"/>aliquid diceretur de definito quod non verificaretur de
+          <lb ed="#S" n="20"/>definitione. falsitas consequentis patet. Et probatur consequentia
+          <lb ed="#S" n="21"/>quia accidens definitur per subiectum vt in porphirio
+          <lb ed="#S" n="22"/>patet dicente quod accidens est quod adest et abest
+          prae<lb ed="#S" n="23" break="no"/>ter subiecti corruptionem. Da ergo quod de
+          acciden<lb ed="#S" n="24" break="no"/>te vere praedicetur esse sine subiecto. patet quod hoc idem
+          <lb ed="#S" n="25"/>non praedicabitur de definitione accidentis Haec enim
+          <lb ed="#S" n="26"/>non est vera. quod adest et abest subiecto praeter
+          cor<lb ed="#S" n="27" break="no"/>ruptionem subiecti: est sine subiecto. si enim
+          ad<lb ed="#S" n="28" break="no"/>est subiecto: non est sine subiecto.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e206">
+          ¶ Quarto
+          <lb ed="#S" n="29"/>sic. quia accidens non potest esse substantia. ergo non potest esse
+          <lb ed="#S" n="30"/>sine subiecto. probatio consequentiae. quia da
+          opposi<lb ed="#S" n="31" break="no"/>tum. accidens potest esse sine subiecto. ergo potest esse
+          <lb ed="#S" n="32"/>per se. Et vltra. cum omne per se existens sit substantia.
+          sequi<lb ed="#S" n="33" break="no"/>tur quod accidens posset esse substantia. quod est
+          opposi<lb ed="#S" n="34" break="no"/>tum antecedentis. Antecedens notum est.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e222">
+          ¶ Quinto. in
+          es<lb ed="#S" n="35" break="no"/>sentialiter ordinatis posterius non potest esse sine
+          <lb ed="#S" n="36"/>priori vt risibile non potest esse sine homine. eo quod
+          po<lb ed="#S" n="37" break="no"/>sterius sit homine. et ponitur a philosopho. v. metha.
+          mo<lb ed="#S" n="38" break="no"/>do accidens est natura posterius subiecto: sicut
+          <lb ed="#S" n="39"/>philosophus dicit. vii. metha. c. ii. Substantia enim prior
+          <lb ed="#S" n="40"/>est accidente: natura definitione et tempore: vt dicitur
+          <lb ed="#S" n="41"/>ibidem.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e240">
+          ¶ Sexto. deus non potest substantiam separare ab
+          <lb ed="#S" n="42"/>omni accidente. ergo nec accidens ab omni subiecto.
+          <lb ed="#S" n="43"/>probatio consequentiae. quia magis videtur quod substantia
+          <lb ed="#S" n="44"/>possit esse sine accidente quam accidens sine substantia
+          <lb ed="#S" n="45"/>Antecedens patet. quia deus non potest facere quod substantia creata
+          <lb ed="#S" n="46"/>maneat sine dependentia: quae videtur esse
+          acci<lb ed="#S" n="47" break="no"/>dens. quia de praedicamento ad aliquid. Item nec
+          si<lb ed="#S" n="48" break="no"/>ne conseruatione. quae est accidens. vt videtur. quia de
+          <lb ed="#S" n="49"/>praedicamento actionis.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e260">
+          ¶ Septimo. quia si
+          acci<lb ed="#S" n="50" break="no"/>dentia possint esse sine subiecto: tunc possent
+          <lb ed="#S" n="51"/>esse perfectiora quam substantiae compositae.
+          Falsi<lb ed="#S" n="52" break="no"/>tas consequentis supponitur. Et consequentia probatur. quia cum
+          <lb ed="#S" n="53"/>diuina perfectio consistat in simplicitate per se
+          <cb ed="#S" n="b"/>
+          <lb ed="#S" n="54"/>existente. videtur quod tanto aliquid sit perfectius
+          <lb ed="#S" n="55"/>quanto per se existendo fuerit diuinae
+          simplici<lb ed="#S" n="56" break="no"/>tati similius. sed accidens sine subiecto positum
+          <lb ed="#S" n="57"/>esset diuinae simplicitati similius. Igitur.
+          Ma<lb ed="#S" n="58" break="no"/>ior nota videtur. Et minor patet. quia ex quo sine
+          <lb ed="#S" n="59"/>subiecto esset: per se existeret. et non componeretur
+          <lb ed="#S" n="60"/>ex partibus diuersarum rationum sicut substantia
+          composi<lb ed="#S" n="61" break="no"/>ta.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e291">
+          ¶ Octauo sic. Albedo in sacramento
+          al<lb ed="#S" n="62" break="no"/>taris non est sine subiecto. ergo nec alia. consequentia
+          <lb ed="#S" n="63"/>tenet. quia non videtur potior ratio de albedine
+          <lb ed="#S" n="64"/>quam de aliis accidentibus absolutis. Et antecedens
+          pro<lb ed="#S" n="65" break="no"/>batur. quia albedo est in quantitate continua:
+          <lb ed="#S" n="66"/>vtputa in superficie. vt patet per philosophum in
+          praedi<lb ed="#S" n="67" break="no"/>camento quantitatis. Quanta enim superficies
+          <lb ed="#S" n="68"/>fuerit. tantum album esse dicis. Antecedens est
+          magi<lb ed="#S" n="69" break="no"/>stri Thomae de argentina. dis. xii. q. i. arti. ii
+          <lb ed="#S" n="70"/>Et probat sic. Quia omne extensum: vel est
+          <lb ed="#S" n="71"/>extensum essentialiter: vel accidentaliter.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e316">
+          <lb ed="#S" n="72"/>¶ Albedo est in sacramento extensa: vt
+          do<lb ed="#S" n="73" break="no"/>cet sensus. et non essentialiter. quia hoc est
+          <lb ed="#S" n="74"/>proprium quantitatis. ergo est ibi extensa
+          acciden<lb ed="#S" n="75" break="no"/>taliter.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e327">
+          ¶ Uel ergo quia quantitas inhaeret
+          <lb ed="#S" n="76"/>ei. et hoc non. quia sola substantia est
+          imme<lb ed="#S" n="77" break="no"/>diate subiectum quantitatis.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e334">
+          ¶ Uel quia
+          al<lb ed="#S" n="78" break="no"/>bedo inhaeret cum quantitate vni tertio. scilicet
+          sub<lb ed="#S" n="79" break="no"/>stantiae? Quod hic non est. quia conuersa
+          <lb ed="#S" n="80"/>est substantia in corpus domini.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e343">
+          ¶ Uel quia ipsa inhaeret
+          <lb ed="#S" n="81"/>quantitati siue dimensioni: et habetur propositum
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e348">
+          <lb ed="#S" n="82"/>¶ Confirmatur magis ad mentem suam. quia
+          ali<lb ed="#S" n="83" break="no"/>quid est essentialiter extensum. et hoc non est
+          albe<lb ed="#S" n="84" break="no"/>do sed sola quantitas continua.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e357">
+          ¶ Aliud est
+          exten<lb ed="#S" n="85" break="no"/>sum accidentaliter. et hoc non potest contingere secundum
+          <lb ed="#S" n="86"/>eum: nisi vel quia recipit in se essentialiter
+          ex<lb ed="#S" n="87" break="no"/>tensum. Et hoc albedini non conuenit: sed soli
+          <lb ed="#S" n="88"/>materiae: cui secundum commentatorem sunt coaeternae
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e369">
+          <lb ed="#S" n="89"/>¶ Uel recipitur in essentialiter extenso? et habetur
+          <lb ed="#S" n="90"/>propositum: cum albedo extensa sit? et nullo
+          primo<lb ed="#S" n="91" break="no"/>rum duorum modorum. ergo est extensa tertio modo
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e378">
+          <lb ed="#S" n="92"/>¶ Deinde quaestio quaerit Utrum mysteria huius
+          <lb ed="#S" n="93"/>sacramenti sepius sumpta prosint? Pro
+          cu<lb ed="#S" n="94" break="no"/>ius parte affirmatiua arguitur sic. quia ita in
+          pri<lb ed="#S" n="95" break="no"/>mitiua ecclesia fuit. Omnes enim omni die
+          com<lb ed="#S" n="96" break="no"/>municabant. Igitur. consequentia tenet. quia quod illi
+          fa<lb ed="#S" n="97" break="no"/>ciebant: doctrina apostolorum christi agebant. qui non
+          <lb ed="#S" n="98"/>docebant nisi quod erat vtile. Antecedens patet
+          Actu<lb ed="#S" n="99" break="no"/>um. ii. vbi dicitur. quod credentes erant
+          perseueran<lb ed="#S" n="100" break="no"/>tes in doctrina apostolorum. et communione
+          fracti<lb ed="#S" n="101" break="no"/>onis panis.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e402">
+          ¶ Secundo. quia dominus docet nos
+          <lb ed="#S" n="102"/>quottidie sumere. Igitur etc. consequentia nota est.
+          Ante<lb ed="#S" n="103" break="no"/>cedens patet Lu. xi. vbi docens nos orare
+          <lb ed="#S" n="104"/>dicit. quod orare debeamus quottidie: panem
+          super<lb ed="#S" n="105" break="no"/>substantialem. Et Mat. vi. docet nos petere
+          <lb ed="#S" n="106"/>Panem nostrum quottidianum da nobis hodie
+          <pb ed="#S" n="548-r"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>In quo pane quottidiano corpus christi
+          intel<lb ed="#S" n="2" break="no"/>ligitur.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e424">
+          ¶ Tertio sic quottidiano existente
+          <lb ed="#S" n="3"/>morbo: quottidiana opus est medicina. sed
+          <lb ed="#S" n="4"/>morbus cuius hoc sacramentum est medicina
+          <lb ed="#S" n="5"/>est quottidianus. ergo quottidie est
+          communican<lb ed="#S" n="6" break="no"/>dum. Maior nota est. Et minor patet. quia
+          <lb ed="#S" n="7"/>hoc sacramentum sumptum debite: delet
+          veni<lb ed="#S" n="8" break="no"/>alia: quae vitare non possumus quin ea
+          quotti<lb ed="#S" n="9" break="no"/>die committamus.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e442">
+          ¶ Quarto. quia quottidie
+          de<lb ed="#S" n="10" break="no"/>bet homo in se augere fidem et charitatem. sed hoc
+          <lb ed="#S" n="11"/>maxime fit hoc sacramento. ergo quottidie est
+          <lb ed="#S" n="12"/>hoc sacramento vtendum. Maior non est. quia
+          <lb ed="#S" n="13"/>ad hoc viuimus hic et laborainus Minor
+          pa<lb ed="#S" n="14" break="no"/>tet per illud Ioh. vi. Nisi manducaueritis
+          <lb ed="#S" n="15"/>carnem filii hominis et biberitis eius sanguinem
+          <lb ed="#S" n="16"/>non habebitis vitam in vobis. Uita autem
+          spi<lb ed="#S" n="17" break="no"/>ritualis: sunt fides et charitas: sicut scriptum
+          <lb ed="#S" n="18"/>est. Iustus autem ex fide viuit. ad Roma. i.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e464">
+          <lb ed="#S" n="19"/>¶ Sed pro supposito est magister in principio. xii.
+          <lb ed="#S" n="20"/>dis. Hoc etiam dicit Basilius in hexamerato
+          <lb ed="#S" n="21"/>sub his verbis. Cum deus possit plus facere
+          <lb ed="#S" n="22"/>quam intellectus intelligere. et intellectus intel
+          <lb ed="#S" n="23"/>ligat accidens praeter subiectum. potest ergo deus hoc
+          fa<lb ed="#S" n="24" break="no"/>cere quod accidens sit sine subiecto. Et de conse.
+          <lb ed="#S" n="25"/>dis. ii. c. omnia quaecumque. Et est Ambrosius.
+          <lb ed="#S" n="26"/>Dicit canon sic. Licet figura panis et vini
+          <lb ed="#S" n="27"/>videatur: nihil tamen aliud quam caro christi et
+          san<lb ed="#S" n="28" break="no"/>guis post consecrationem ibi credenda sunt. ergo
+          <lb ed="#S" n="29"/>si figura est ibi in subiecto: opus est vt sit in
+          <lb ed="#S" n="30"/>corpore christi. cum ibi nihil aliud substantiale
+          <lb ed="#S" n="31"/>sit secundum canonem.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e496">
+          ¶ Sed pro parte negatiua
+          quae<lb ed="#S" n="32" break="no"/>siti videtur esse beatus Augustinus in li. de
+          <lb ed="#S" n="33"/>ecclesiasticis dogmatibus. c. xxv. et sumitur a
+          <lb ed="#S" n="34"/>magistro in litera dis. xii c. vlti. et de conse. dis. ii.
+          <lb ed="#S" n="35"/>ca. quottidie. dicens. Quotidie eucharistiam
+          <lb ed="#S" n="36"/>accipere: nec laudo nec vitupero. Sed si
+          pro<lb ed="#S" n="37" break="no"/>desset: laudaret.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e512">
+          ¶ Secundo. quia nulla
+          vide<lb ed="#S" n="38" break="no"/>tur esse vtilitas sacramentalis accaeptionis.
+          <lb ed="#S" n="39"/>Igitur etc. patet antecedens. de conse. dis. ii. c. quid paras
+          <lb ed="#S" n="40"/>Et est Augustini dicentis. Quid paras
+          de<lb ed="#S" n="41" break="no"/>tes et ventrem. crede tantum et manducasti.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e523">
+          ¶ Rone
+          <lb ed="#S" n="42"/>probatur hoc idem. quia in dubiis quod est tutum:
+          <lb ed="#S" n="43"/>est praeeligendum. Scriptum est enim. Tene quod
+          <lb ed="#S" n="44"/>certum est: dimitte incertum. modo tutius est
+          <lb ed="#S" n="45"/>sacramentaliter tantum manducare. Igitur etc
+          <lb ed="#S" n="46"/>Probatur minor. quia etiam si credens se
+          man<lb ed="#S" n="47" break="no"/>ducasse sacramentaliter: esset indignus: non
+          <lb ed="#S" n="48"/>esset periculum. sed si indigne manducaret
+          sa<lb ed="#S" n="49" break="no"/>cramentaliter: dictum est quod periculum esset.
+        </p>
+        <p xml:id="mdiqss-b2xm1b-d1e543">
+          ¶ Se
+          <lb ed="#S" n="50"/>cuudo etiam. quia melius est preferre gloriam
+          <lb ed="#S" n="51"/>dei nostro commodo. modo qui abstinet
+          sem<lb ed="#S" n="52" break="no"/>per propter reuerentiam solum: videtur
+          magnifican<lb ed="#S" n="53" break="no"/>do gloriam dei praedicare. qui autem
+          frequen<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tat eius efficaciam inspiciendo: suum videtur
+          com<lb ed="#S" n="55" break="no"/>modum affectare. ergo melius est omnimode
+          <lb ed="#S" n="56"/>abstinere.
+          <lb ed="#S" n="57"/>In hac questione
+          <lb ed="#S" n="58"/>erunt quattuor articuli. In primo videnda
+          <lb ed="#S" n="59"/>est vna opinio de supposito. Secundo de illius n
+          <lb ed="#S" n="60"/>parte opposito. Et tertio de quaesito proposito.
+          <lb ed="#S" n="61"/>Et quarto de dubio vario consequenter proposito.
+        </p>
+        <div xml:id="mdiqss-b2xm1b-Dd1e573">
+          <head xml:id="mdiqss-b2xm1b-Hd1e575">Articulus 1</head>
+          <p xml:id="mdiqss-b2xm1b-d1e577">
+            <lb ed="#S" n="62"/>Quantum ad
+            pri<lb ed="#S" n="63" break="no"/>mum est notandum. quod fuit vna antiqua
+            opi<lb ed="#S" n="64" break="no"/>nio: quam sequitur magister Thomas de Argentina
+            <lb ed="#S" n="65"/>quod accidentium de genere qualitatis: saltem in
+            <lb ed="#S" n="66"/>primis tribus speciebus duplex sit subiectum scilicet
+            pri<lb ed="#S" n="67" break="no"/>mum. ethoc sit substantia: siue materia prima
+            <lb ed="#S" n="68"/>secundum aliquos. siue compositum secundum alios. Aliud
+            <lb ed="#S" n="69"/>sit eorum subiectum proximum. et hoc secundum eos sit
+            quanti<lb ed="#S" n="70" break="no"/>tas continua. quia dicunt quod qualitates quae
+            requi<lb ed="#S" n="71" break="no"/>runt extensionem in subiecto: sint in exteusio
+            <lb ed="#S" n="72"/>ne tanquam in subiecto suo proximo. et mediante
+            <lb ed="#S" n="73"/>extensione insint substantiae: vt colores in
+            su<lb ed="#S" n="74" break="no"/>perficie: sapores: odores in profunditate.
+            <lb ed="#S" n="75"/>Ad quod videtur facere opinio et auctoritas
+            <lb ed="#S" n="76"/>philosophi in praedicamento quantitatis cum dicit
+            Quan<lb ed="#S" n="77" break="no"/>ta superficies fuerit: tantum album esse dicis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e614">
+            <lb ed="#S" n="78"/>¶ Quae opinio duo dicit de supposito.
+            Pri<lb ed="#S" n="79" break="no"/>mum quod accidentia post consecrationem sint sine
+            sub<lb ed="#S" n="80" break="no"/>iecto primo. Patet. quia cum nihil quod fuerit de
+            <lb ed="#S" n="81"/>substantia panis remaneat: vt dictum est in
+            pro<lb ed="#S" n="82" break="no"/>xima quaestione. non apparet aliqua
+            substan<lb ed="#S" n="83" break="no"/>tia in qua accidentia per inhaesionem dicere
+            pos<lb ed="#S" n="84" break="no"/>simus remanere: vt notum est. Licet enim ipsa
+            <lb ed="#S" n="85"/>accidentia sint in aere circundante ea.
+            tamen<lb ed="#S" n="86" break="no"/>hoc non est vt in subiecto: prout est cuilibet
+            no<lb ed="#S" n="87" break="no"/>tum: cum sint in alio situ respectu illius aeris.
+            <lb ed="#S" n="88"/>Accidens autem et suum subiectum semper sunt in
+            eo<lb ed="#S" n="89" break="no"/>dem situ. sed magis sunt in eo vt contentum
+            <lb ed="#S" n="90"/>in continente: vel vt locatum in loco.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e645">
+            ¶ Secunda
+            <lb ed="#S" n="91"/>conclusio est quod dempta sola quantitate:
+            nul<lb ed="#S" n="92" break="no"/>lum aliud accidens est ibi sine subiecto
+            proxi<lb ed="#S" n="93" break="no"/>mo. Qod autem quantitas non sit ibi in
+            subie<lb ed="#S" n="94" break="no"/>cto proximo probant. quia ipsa non est nata
+            <lb ed="#S" n="95"/>inesse nisi materiae. De qua dicit
+            commenta<lb ed="#S" n="96" break="no"/>tor. quod dimensiones sint coaeternae materiae. ideo
+            <lb ed="#S" n="97"/>idem est subiectum primum et proximum respectu
+            <lb ed="#S" n="98"/>eius. et ita sicut est sine subiecto primo: sic
+            <lb ed="#S" n="99"/>est et ibi sine proximo.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e667">
+            ¶ Sed quod alia
+            acciden<lb ed="#S" n="100" break="no"/>tia non sint sine subiecto proximo: probant ipsi
+            <lb ed="#S" n="101"/>quia insint materiae mediante quantitate. Igitur in
+            <lb ed="#S" n="102"/>sunt quantitati concteninuae vt subiecto. ergo nou
+            <pb ed="#S" n="548-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>sint ibi sine subiecto proximo. Ultima consequentia
+            <lb ed="#S" n="2"/>nota est. Et prima potest probari sic. quia quod
+            in<lb ed="#S" n="3" break="no"/>est alicui mediante alio: prius inest illi alteri:
+            <lb ed="#S" n="4"/>vt patet ex communi animi conceptione. Antecedens declaratur
+            <lb ed="#S" n="5"/>quia si materia esset sine extensione: nullam de
+            ta<lb ed="#S" n="6" break="no"/>libus formis esset nata recipere. vnde dicunt quod
+            co<lb ed="#S" n="7" break="no"/>lores insint superficiei: similiter et figurae.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e697">
+            ¶ Secundo
+            <lb ed="#S" n="8"/>arguitur sic. quia ad sensum albedo in sacramento
+            al<lb ed="#S" n="9" break="no"/>taris est extensa. vel ergo est extensa essentialiter?
+            <lb ed="#S" n="10"/>et hoc non. quia tunc esset extensio. Uel est
+            acci<lb ed="#S" n="11" break="no"/>dentaliter extensa. scilicet extentione essentiali: quae
+            <lb ed="#S" n="12"/>non est ipsa: Uel ergo hoc est quia in se recipitu
+            <lb ed="#S" n="13"/>illud quod est essentialiter extensum: scilicet
+            ex<lb ed="#S" n="14" break="no"/>tensionem. et hoc non conuenit albedini sed
+            <lb ed="#S" n="15"/>materiae vel substantiae. vel quia recipitur in ea quod est
+            <lb ed="#S" n="16"/>essentialiter extensum. et habetur propositum. Haec
+            <lb ed="#S" n="17"/>autem opinio cui placuerit quasi sit probabilis
+            <lb ed="#S" n="18"/>videat quomodo eam conuenienter sustineat. Mihi
+            <lb ed="#S" n="19"/>enim videtur quod nequeat sustineri sine magno in
+            <lb ed="#S" n="20"/>conuenienti. Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2xm1b-Dd1e729">
+          <head xml:id="mdiqss-b2xm1b-Hd1e731">Articulus 2</head>
+          <p xml:id="mdiqss-b2xm1b-d1e733">
+            <lb ed="#S" n="21"/>Quantum ad
+            se<lb ed="#S" n="22" break="no"/>cundum articulum suppono primo. quod sine mira
+            <lb ed="#S" n="23"/>culo non possit accidens transire de vno
+            subie<lb ed="#S" n="24" break="no"/>cto qui inhaeret in aliud subiectum inhaesionis
+            <lb ed="#S" n="25"/>adaequate. Illud est philosophi. vii. metha. Sicut
+            <lb ed="#S" n="26"/>enim sine miraculo nequit esse nisi in subiecto.
+            <lb ed="#S" n="27"/>ita etiam nequit vnum subiectum dimittere et aliud
+            <lb ed="#S" n="28"/>intrare.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e753">
+            ¶ Secunda suppositio. quod in rarefactio
+            <lb ed="#S" n="29"/>ne possit manere eadem qualitas in raro quae
+            fu<lb ed="#S" n="30" break="no"/>int in denso: sine additione vel ablatione. patet
+            <lb ed="#S" n="31"/>quia cum quis moueatur per aerem: aer anterior
+            conden<lb ed="#S" n="32" break="no"/>satur et posterior rarefit. et non oportet ex hoc:
+            <lb ed="#S" n="33"/>quod caliditas vel humiditas aeris aliquo
+            mo<lb ed="#S" n="34" break="no"/>do mutetur intensiue.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e769">
+            ¶ Et docet experientia quod
+            <lb ed="#S" n="35"/>si vas fuerit semiplenum aqua: et pro alia
+            medie<lb ed="#S" n="36" break="no"/>tate plenum aere. magnam partem aquae posse
+            ex<lb ed="#S" n="37" break="no"/>trahi vase sic obstructo quod aer ab extra
+            neque<lb ed="#S" n="38" break="no"/>at ingredi. Cum itaque vas semper plenum
+            permane<lb ed="#S" n="39" break="no"/>at: oportet quod quantum quantitatis aquae
+            ex<lb ed="#S" n="40" break="no"/>tractione fiat minor: quod tanto rarefactione
+            quan<lb ed="#S" n="41" break="no"/>titas aeris vacuum prohibentis fiat maior. et tamen
+            <lb ed="#S" n="42"/>in hoc non intenditur eius caliditas. cum aqua
+            <lb ed="#S" n="43"/>non habeat eam intendere. Nec etiam remittitur:
+            <lb ed="#S" n="44"/>per illum motum localem aquae vel per
+            rarefactio<lb ed="#S" n="45" break="no"/>nem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e795">
+            ¶ Et si dicas quod remittatur a frigiditate
+            <lb ed="#S" n="46"/>aquae: tunc arguatur de humiditate acris: illam
+            <lb ed="#S" n="47"/>aqua non remittit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e803">
+            ¶ Et valde mirabile
+            fo<lb ed="#S" n="48" break="no"/>ret quod cum corpora nostra in aestate rarefiant:
+            <lb ed="#S" n="49"/>vel aqua quaedam calefiat. quod nulla eadem quae
+            <lb ed="#S" n="50"/>litas partialis vel totalis remaneret. puta
+            <lb ed="#S" n="51"/>quod continue esset tota alia caliditas. manet
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>enim in alteratione proprie dicta: pars prior cum
+            <lb ed="#S" n="53"/>posteriore parte qualitatis quae acquiritur
+            <lb ed="#S" n="54"/>sicut haec solent probari in. iii. phlospysicorum
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e823">
+            ¶ Et
+            <lb ed="#S" n="55"/>in remissione summae caliditatis licet iustam
+            <lb ed="#S" n="56"/>tanee desinat esse summa. tamen essentia erus
+            <lb ed="#S" n="57"/>gradualis desinit esse successiue: sic quod
+            vna<lb ed="#S" n="58" break="no"/>pars intensionis prius corrumpatur: et alia
+            po<lb ed="#S" n="59" break="no"/>sterius. alis nullius esset resistentiae: nec
+            ma<lb ed="#S" n="60" break="no"/>ioris durationis quam alia quantumlibet
+            remis<lb ed="#S" n="61" break="no"/>sa. quae omnia suntur absurda
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e841">
+            ¶ Tertia
+            suppo<lb ed="#S" n="62" break="no"/>sitio. quod supposita opinione quae ponit quod
+            exten<lb ed="#S" n="63" break="no"/>sio qua extenditur substantia sit res distincta
+            <lb ed="#S" n="64"/>a substantia. in rarefactione vel condensatio
+            <lb ed="#S" n="65"/>ne extensio que erat in termino a quo: nullo
+            <lb ed="#S" n="66"/>tempore manet. Probatur sic. quia si maneret: vt cum
+            <lb ed="#S" n="67"/>aer bipedalis per rarefactionem fiat tripedalis
+            <lb ed="#S" n="68"/>sequeretur quod accidens migraret de subiecto in
+            sub<lb ed="#S" n="69" break="no"/>iectum. consequens est contra suppositionem primam.
+            <lb ed="#S" n="70"/>consequentia probatur demonstratiue: meo iudicio.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e863">
+            <lb ed="#S" n="71"/>¶ Sit materia quam extendat pedale nouum
+            <lb ed="#S" n="72"/>per aduersarium qui ponit quantitatem
+            bipeda<lb ed="#S" n="73" break="no"/>lem termini a quo remanere et sibi
+            superaddi<lb ed="#S" n="74" break="no"/>pedale nouum extensionis adueniens a.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e874">
+            <lb ed="#S" n="75"/>¶ Tunc arguitur sic. A materia quae nunc ex
+            <lb ed="#S" n="76"/>tenditur pedali nouo: antea fuit extensa per
+            ex<lb ed="#S" n="77" break="no"/>tensionem bipedalem: quae fuit in termino a quo
+            <lb ed="#S" n="78"/>Ergo illa extensio ei venl tota vel in parte
+            inhae<lb ed="#S" n="79" break="no"/>sit. et nunc non inhaeret ei. quia iam extenditur
+            peda<lb ed="#S" n="80" break="no"/>li nouo. Ergo si illa extensio mansit: transiuit
+            <lb ed="#S" n="81"/>accidens de vno subiecto in aliud scilicet
+            quan<lb ed="#S" n="82" break="no"/>titas quae extendebat a prius quae manet. et
+            <lb ed="#S" n="83"/>iam non extendit a. ergo cum maneat in subiecto:
+            <lb ed="#S" n="84"/>intrauit subiectum nouum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e898">
+            ¶ Confirmatur sic
+            <lb ed="#S" n="85"/>Quantitas quae extendebat materiam quam
+            <lb ed="#S" n="86"/>nunc extendit peda ie nouum quod aduenit
+            <lb ed="#S" n="87"/>manet. per aduersarium. Uel ergo manet in
+            <lb ed="#S" n="88"/>a. vel non. Si in a. tunc a. extenderetur
+            dua<lb ed="#S" n="89" break="no"/>bus extensionibus: scilicet noua dimensione ad
+            <lb ed="#S" n="90"/>ueniente: et dimensione quam habuit antea
+            <lb ed="#S" n="91"/>Si non maneat in a. sed tamen maneat. ergo vel
+            <lb ed="#S" n="92"/>omnino manet sine subiecto. et tunc erit
+            acci<lb ed="#S" n="93" break="no"/>dens per viam naturae: et non in subiecto. vel
+            <lb ed="#S" n="94"/>manet in alio subiecto. et habetur propositum:
+            <lb ed="#S" n="95"/>quod videlicet dimiserit subiectum a. et
+            intraue<lb ed="#S" n="96" break="no"/>rit aliud.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e928">
+            ¶ Confirmatur tertio. quia in
+            qua<lb ed="#S" n="97" break="no"/>libet parte corporis quod rarefit secundum se totum:
+            ge<lb ed="#S" n="98" break="no"/>neratur quantitas noua. ergo corrumpitur
+            quan<lb ed="#S" n="99" break="no"/>titas antiqua tota. patet consequentia. quia alis in
+            ea<lb ed="#S" n="100" break="no"/>dem parte manerent simul: quantitas noua et
+            anti<lb ed="#S" n="101" break="no"/>qua. et sic duae extensiones. Antecedens patet. quia cum per
+            to<lb ed="#S" n="102" break="no"/>tum rarefiat non est potior ratio quaere in vna parte
+            gene<lb ed="#S" n="103" break="no"/>raretur quantitas noua quam in quaelibet alia
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e946">
+            ¶ Exhis
+            <lb ed="#S" n="104"/>sequitur prima conclusio. quod qualitates materiales a
+            se<pb ed="#S" n="549-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tum corpore quod rarefit vel condensatur: nullo modo
+            <lb ed="#S" n="2"/>sunt in ipsa extensione. probatur sic. Illa que
+            <lb ed="#S" n="3"/>manent corrupta extensione: non sunt in
+            ex<lb ed="#S" n="4" break="no"/>tensione vt in subiecto. sed qualitates
+            ma<lb ed="#S" n="5" break="no"/>nent corrupta extensione. ergo non sunt in
+            <lb ed="#S" n="6"/>ea tanquam in subiecto. maior patet per
+            sup<lb ed="#S" n="7" break="no"/>positionem primam. quia quod in aliquo est: vt insub
+            <lb ed="#S" n="8"/>iecto est accnenes: hoc corrumpitur corrupto
+            sub<lb ed="#S" n="9" break="no"/>iecto. aliter transiret de subiecto in
+            subie<lb ed="#S" n="10" break="no"/>ctum. Et ergo quod erat in extensione vt in subiecto:
+            <lb ed="#S" n="11"/>hoc cum extensionis corruptione
+            corum<lb ed="#S" n="12" break="no"/>peretur. Et minor patet. quia in rarefactione vel
+            <lb ed="#S" n="13"/>condensatione quantitas erat in termino
+            <lb ed="#S" n="14"/>a quo uon manet. vt dicit supposit tertia. et
+            <lb ed="#S" n="15"/>tamen qualitates alique vt caliditas vel
+            frigi<lb ed="#S" n="16" break="no"/>ditas grauitas et leuitas continue manent
+            <lb ed="#S" n="17"/>etiam post rarefactionem: vt dicit suppositi
+            se<lb ed="#S" n="18" break="no"/>cunda.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e992">
+            ¶ Correlarie sequitur. quod nec in aliquo
+            <lb ed="#S" n="19"/>corpore qualitates sint in dimensione
+            di<lb ed="#S" n="20" break="no"/>stincte contra substantiam. sequitur ex conclusione. quia si
+            <lb ed="#S" n="21"/>non sint in corpore quod rarefit: vt dicit
+            conclu<lb ed="#S" n="22" break="no"/>sio. ergo nec in rarefactibili. ergo nec in
+            condensa<lb ed="#S" n="23" break="no"/>bili. ergo in nullo materiali. quia in omnibus est
+            ea<lb ed="#S" n="24" break="no"/>dem ratio. et ergo in nullo simpliciter. Et hoc est
+            <lb ed="#S" n="25"/>conforme dictis philosophi. iiii. metaphysice:
+            dicen<lb ed="#S" n="26" break="no"/>tis. quod accens non accidat accidenti: nisi quia
+            <lb ed="#S" n="27"/>ambo accidunt eidem tertio. Idem etiam in
+            <lb ed="#S" n="28"/>quinto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1016">
+            ¶ Correlarium secundum. Accidentia
+            quae<lb ed="#S" n="29" break="no"/>litatiua in substantia sunt: non mediante
+            <lb ed="#S" n="30"/>quantitate. sic quod primo in sunt quantitati. et
+            <lb ed="#S" n="31"/>deinde cum quantitate insint materie: sicut
+            <lb ed="#S" n="32"/>scientia est in corpore: mediante anima. quia est in
+            <lb ed="#S" n="33"/>anima que est in corpore. patet ex conclusione.
+            <lb ed="#S" n="34"/>quia non sunt in extensione.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1032">
+            ¶ Quod etiam ex alio
+            <lb ed="#S" n="35"/>probatur. quia in eo suntr de cuius ponentia educi possunt
+            <lb ed="#S" n="36"/>Quis autem diceret quod accnenens educeretur de
+            quanti<lb ed="#S" n="37" break="no"/>tate continua. cum commentator in quarto physi
+            <lb ed="#S" n="38"/>corum dicat. quod quantitas non sit de potentiis
+            <lb ed="#S" n="39"/>actiuis: nec passiuis. igitur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1045">
+            ¶ Secundo: quia non
+            <lb ed="#S" n="40"/>minus forma substantialis que educitur: sicut anima
+            <lb ed="#S" n="41"/>bouis vel plante: posset dici in quantitate
+            <lb ed="#S" n="42"/>continua: quam qualitates. sed absurdum esset
+            di<lb ed="#S" n="43" break="no"/>cere: quod anima esset in acctente tanquam in subiecto
+            <lb ed="#S" n="44"/>ergo etiam hoc non debet dici de qualitatibus: tenet
+            <lb ed="#S" n="45"/>consequentia. Et maior patet. quia non minus anima
+            bru<lb ed="#S" n="46" break="no"/>ti vel plante: presupponit subiectum
+            exten<lb ed="#S" n="47" break="no"/>sum: quam albedo vel caliditas. cum de natura
+            <lb ed="#S" n="48"/>anime sit: quod sit actus corporis organici. sicut
+            <lb ed="#S" n="49"/>dicitur. ii. de anima in principio. Et ex consequenti
+            corpo<lb ed="#S" n="50" break="no"/>ris extensi. quia corpus inextensum non est
+            or<lb ed="#S" n="51" break="no"/>ganicum. Et minor patet. quia si anima esset in
+            ex<lb ed="#S" n="52" break="no"/>tensione que est accidens: vt in subiecto: tunc
+            <lb ed="#S" n="53"/>bos componeretur: ex anima corpore et
+            accntente<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>scilicet extensione cui immediate inhereret sua
+            ani<lb ed="#S" n="55" break="no"/>ma. Et sic bos non esset substantia. quia aggregatum
+            <lb ed="#S" n="56"/>ex substantiis et accidente non est
+            substan<lb ed="#S" n="57" break="no"/>tia. Immo non esset aliquod vnum. quia ex
+            substan<lb ed="#S" n="58" break="no"/>tia et accntente non fit vnum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1091">
+            ¶ Secunda conclusio.
+            si<lb ed="#S" n="59" break="no"/>cut facta consecratione accnentia sunt sine
+            sub<lb ed="#S" n="60" break="no"/>iecto primo. ita sunt sine subiecto simpliciter.
+            <lb ed="#S" n="61"/>sequitur ex praecedente. quia si in aliquo subiecto
+            <lb ed="#S" n="62"/>forent: maxime quia essent in quantitate
+            con<lb ed="#S" n="63" break="no"/>tinua remanente: facta transsubstantiatione
+            pa<lb ed="#S" n="64" break="no"/>nis. sed in illa non sunt. ergo in nullo subiecto
+            <lb ed="#S" n="65"/>sunt. Patet maior. quia cum totus panis
+            desie<lb ed="#S" n="66" break="no"/>rit esse: vt dictum est in quaestione praecedente.
+            acci<lb ed="#S" n="67" break="no"/>dentia non poterunt esse in aliqua
+            substan<lb ed="#S" n="68" break="no"/>tia quae fuerat ipsius panio. Et ergo si debeat
+            po<lb ed="#S" n="69" break="no"/>ni in aliquo subiecto: hoc erit in extenfione
+            <lb ed="#S" n="70"/>remanente: vt dicit opinio in precedenti
+            ar<lb ed="#S" n="71" break="no"/>ticulo recitata. Sed quod in illa non sint: patet. quia
+            <lb ed="#S" n="72"/>non erant in quantitate: quando fuerant in substantia
+            <lb ed="#S" n="73"/>panis. vt dicit conclusio prima: et eius
+            correla<lb ed="#S" n="74" break="no"/>ria. Et per hoc quod panis transsubstantiatur:
+            ac<lb ed="#S" n="75" break="no"/>cidentia non incipiunt esse in nouo subiecto
+            <lb ed="#S" n="76"/>quamuis desinant esse in subiecto in quo
+            fue<lb ed="#S" n="77" break="no"/>rant. Hoc enim esset maius miraculum: quam quod
+            <lb ed="#S" n="78"/>sine subiecto manerent. scilicet quod aliud subiectum
+            <lb ed="#S" n="79"/>introirent: in quo ante non fuissent. et
+            preser<lb ed="#S" n="80" break="no"/>tim tale: quod nec est natum agere nec pati.
+            si<lb ed="#S" n="81" break="no"/>cut est quantitas continua. que iuxta
+            di<lb ed="#S" n="82" break="no"/>ctum commentatoris non est de virtutibus
+            acti<lb ed="#S" n="83" break="no"/>uis vel passiuis. vt habetur. iiii. physicut.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1148">
+            ¶ Ex
+            <lb ed="#S" n="84"/>hac conclusione sequitur correlarium responsale ad
+            <lb ed="#S" n="85"/>propositum quod facta consecratione accententia omni
+            <lb ed="#S" n="86"/>no sine subiecto sunt. patet ex conclusione. Sed
+            <lb ed="#S" n="87"/>contra hec dicta fortiter poterit instari.
+            pri<lb ed="#S" n="88" break="no"/>mo contra fundamentum. scilicet contra tertiam
+            sup<lb ed="#S" n="89" break="no"/>positionem. qua dictum est: quod extensio que est
+            <lb ed="#S" n="90"/>in termino a quo in rarefactione: nullo
+            tem<lb ed="#S" n="91" break="no"/>pore maneat. per rationes quas contra illud feci:
+            <lb ed="#S" n="92"/>in abbreuiatis. iiii. physicorum. in notabili
+            <lb ed="#S" n="93"/>de rarefactione. Quia sequitur primo: quod esset
+            da<lb ed="#S" n="94" break="no"/>re vltimum instans rei permanentis inesse.
+            con<lb ed="#S" n="95" break="no"/>sequens videtur esse contra philosophum. viii. physi.
+            <lb ed="#S" n="96"/>dicentem quod instans transmutationis
+            instan<lb ed="#S" n="97" break="no"/>tanee sit attribuendum posteriori passioni:
+            <lb ed="#S" n="98"/>et termino ad quem. ergo cum mutatio rei
+            perma<lb ed="#S" n="99" break="no"/>nentis de esse in non esse sit instantanea. non
+            <lb ed="#S" n="100"/>sit attribuendum ei vltimum instans esse. sed primum
+            <lb ed="#S" n="101"/>instans non esse. consequentia tamen tet: per suppositionem. quia in
+            termi<lb ed="#S" n="102" break="no"/>no a quo inciperet rarefactio: illa
+            quanti<lb ed="#S" n="103" break="no"/>tas esset: et nunquam post. et patet: quod sit res
+            perma<lb ed="#S" n="104" break="no"/>nens
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1196">
+            ¶ Secundo sequeretur: quod illa quantitas
+            nul<lb ed="#S" n="105" break="no"/>lius esset virtutis in resistendo: patet falsitas
+            <lb ed="#S" n="106"/>quia cum sit forma: vtique aliquam virtutem
+            de<pb ed="#S" n="549-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>bet habere. patet consequentia. quia a quolibet quantum
+            <lb ed="#S" n="2"/>libet peruo rarefaciente tota desineret esse.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1209">
+            <lb ed="#S" n="3"/>¶ Tertio idem de per se desineret esse: ad
+            <lb ed="#S" n="4"/>actiones recte contrarias. consequens videtur
+            incon<lb ed="#S" n="5" break="no"/>ueniens. quia si vnum contrariorum aliquod corrum
+            <lb ed="#S" n="6"/>pit per se: hoc aliud conseruat. vel si
+            corrum<lb ed="#S" n="7" break="no"/>pit: de per accidens facit hoc. patet consequentia. quia tam
+            <lb ed="#S" n="8"/>rarefaciens quam condensans corrumperet
+            quan<lb ed="#S" n="9" break="no"/>titatem que esset in termino a quo. vt
+            frigi<lb ed="#S" n="10" break="no"/>ditas in infrigidando. et caliditas in
+            cale<lb ed="#S" n="11" break="no"/>faciendo.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1231">
+            ¶ Quarto tempore rarefactionis:
+            cor<lb ed="#S" n="12" break="no"/>pus quod rarefit: esset quantum. et tamen nulla
+            quan<lb ed="#S" n="13" break="no"/>titate esset quantum. probatur consequentia. primo nanque
+            <lb ed="#S" n="14"/>quod quantum esset notum est. quia est sensibile. Sed
+            <lb ed="#S" n="15"/>quod nulla quantitate patet peraduersarium. quia
+            <lb ed="#S" n="16"/>nulla quantitas ibi aliquo tempore remanet.
+            <lb ed="#S" n="17"/>Et patet falsitas consequentis. quia si aliqua
+            quanti<lb ed="#S" n="18" break="no"/>tate esset quantum: vel illa maneret per tempus: et
+            <lb ed="#S" n="19"/>hoc non. per suppositionem. vel per solum instans:
+            <lb ed="#S" n="20"/>et hoc non quia quod per solum instans est. hoc
+            nul<lb ed="#S" n="21" break="no"/>lo toto tempore est. Igitur per illam: nullo tempore esset
+            <lb ed="#S" n="22"/>quantum. quare nec tempore rarefactionis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1257">
+            ¶ Et
+            <lb ed="#S" n="23"/>confirmatur. quia si per solum instans esset ibi data
+            <lb ed="#S" n="24"/>quantitas. tunc oporteret successiue essetot
+            <lb ed="#S" n="25"/>quantitates penitus diuersas in nullo
+            communi<lb ed="#S" n="26" break="no"/>cantes: quot essent instantia in toto tempore. et
+            <lb ed="#S" n="27"/>sic per infinitas quantitates successiue esset
+            <lb ed="#S" n="28"/>quantum: sicut infinita sunt instantia in
+            to<lb ed="#S" n="29" break="no"/>to tempore. et sic transeundo nunquam videretur esse
+            con<lb ed="#S" n="30" break="no"/>pletus transitus. quomodo enim transiretur
+            mut<lb ed="#S" n="31" break="no"/>titudo actu infinita?
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1280">
+            ¶ Quinto. quod
+            rarefie<lb ed="#S" n="32" break="no"/>ret de bipedali ad quadrupedale: nunquam
+            <lb ed="#S" n="33"/>esset tripedale. falsitas patet. quia non est transi
+            <lb ed="#S" n="34"/>tus de extremo in extremum: nisi per medium
+            <lb ed="#S" n="35"/>Et patet consequentia. vt prius. quia si esset aliquo tempore
+            tri<lb ed="#S" n="36" break="no"/>pedale. stante continua rarefactione. tunc
+            <lb ed="#S" n="37"/>aliqua quantitas maneret per tempus totum
+            <lb ed="#S" n="38"/>rarefactionis. quod est contra suppositionem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1298">
+            ¶
+            Se<lb ed="#S" n="39" break="no"/>xto. In calefactione manet pars posterior
+            ca<lb ed="#S" n="40" break="no"/>liditatis intensiue: secundum opinionem communiorem:
+            <lb ed="#S" n="41"/>cum parte priore. et quare non in
+            rarefacti<lb ed="#S" n="42" break="no"/>one: cum non magis mansiua sit qualitas:
+            <lb ed="#S" n="43"/>quam quantitas: manebit pnos quantitatis
+            ac<lb ed="#S" n="44" break="no"/>cedens cum parte praecedente.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1314">
+            ¶ Septimo.
+            rare<lb ed="#S" n="45" break="no"/>faciens est natum quantitatem generare. ergo non
+            <lb ed="#S" n="46"/>corrumpere.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1321">
+            ¶ Confirmatur. quia conseruat
+            quan<lb ed="#S" n="47" break="no"/>titatem equalem post rarefactionem: quare
+            er<lb ed="#S" n="48" break="no"/>go non istam? patet assumptum. quia conseruat
+            <lb ed="#S" n="49"/>maiorem: quare et equalem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1330">
+            ¶ Deinde
+            argui<lb ed="#S" n="50" break="no"/>tur contra conclusionem secundam. quia ad
+            experienti<lb ed="#S" n="51" break="no"/>am albedo est extensa. vel ergo per suam
+            <sic>aessenti<lb ed="#S" n="52" break="no"/>am</sic>? et si sic. tunc erit essentialiter quantitas.
+            <lb ed="#S" n="53"/>cuius contrarium supponitur hic. vel per extensionem
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>ab essentia sua distinctam? et hoc non potest
+            <lb ed="#S" n="55"/>esse. nisi quia vel illa extensio ei inhereat: ex hoc
+            <lb ed="#S" n="56"/>nullus diceret. vel quod inhereat extensioni. et
+            <lb ed="#S" n="57"/>hoc est contra conclusionem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1355">
+            ¶ Respondetur ad hec
+            <lb ed="#S" n="58"/>que satis acuta sunt. primo premittendo: quod
+            <lb ed="#S" n="59"/>qui vellet dicere: quod substantia extensa sit sua
+            exten<lb ed="#S" n="60" break="no"/>sio. nullam haberet in his difficultatem. quia stc
+            <lb ed="#S" n="61"/>hec omnia essent ei vel pro sua opinione: vel
+            <sic>im<lb ed="#S" n="62" break="no"/>paertinentia</sic>. Sed quia de illa opinione non
+            <lb ed="#S" n="63"/>sum. puta enim quod extensio substantie: sit
+            quod<lb ed="#S" n="64" break="no"/>dam accidens eius: superadditum ei. ideo
+            relpo<lb ed="#S" n="65" break="no"/>deo ad hec: iuxta illam opinionem per ordinem
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1379">
+            <lb ed="#S" n="66"/>¶ Ad primam quod consequentes non sit inconueniens. Ad
+            <lb ed="#S" n="67"/>philosophum. viii. physicorum: quod loquatur de rebus
+            ha<lb ed="#S" n="68" break="no"/>bentibus virtutem restrictiuam. que propter
+            resi<lb ed="#S" n="69" break="no"/>stentiam sine miraculo nequeant subito
+            de<lb ed="#S" n="70" break="no"/>sinere esse. Secus est de his que talem
+            vir<lb ed="#S" n="71" break="no"/>tutem non habent sicut quantitas
+            conti<lb ed="#S" n="72" break="no"/>nua. Etiam nullo modo est inconueniens: quod
+            <lb ed="#S" n="73"/>in talibus per miraculum aliquod in hoc instanti
+            <lb ed="#S" n="74"/>esset: et quod nunquam postea foret. vt si deus
+            po<lb ed="#S" n="75" break="no"/>stea ipsum non amplius conseruaret
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1403">
+            ¶ Ex quo
+            <lb ed="#S" n="76"/>correlarie concedendum est: quod de nullo mnisi
+            <lb ed="#S" n="77"/>de solo deo: hec consequentia valeat. hoc in isto
+            in<lb ed="#S" n="78" break="no"/>stanti est. ergo post illud in stans erit. quamuis
+            <lb ed="#S" n="79"/>in lumine naturali multe tales consequentiae
+            con<lb ed="#S" n="80" break="no"/>cedantur. eo quod in illo lumine non videatur
+            con<lb ed="#S" n="81" break="no"/>trarium.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1419">
+            ¶ Lu dices. Immo sequitur. Iste
+            mo<lb ed="#S" n="82" break="no"/>tus nunc est. ergo immediate post hoc erit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1424">
+            ¶
+            Re<lb ed="#S" n="83" break="no"/>spondetur sic arguenti. quia aut vult: quod li nunc
+            <lb ed="#S" n="84"/>significet presens tempus diuisibile. tunc patet quod
+            <lb ed="#S" n="85"/>consequentia non valeat. non enim oportet quod illud quod
+            <lb ed="#S" n="86"/>in tempore aliquo diuisibili fuerit: quod illud idem
+            <lb ed="#S" n="87"/>etiam post illud christus sit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1437">
+            ¶ Uel quod significet in
+            <lb ed="#S" n="88"/>stans indiuisibile: et si sic. vel est determi.
+            <lb ed="#S" n="89"/>natio subiecti. vt sit sensus. Illud quod est iste
+            <lb ed="#S" n="90"/>motus nunc: id est quod est iste motus in in
+            <lb ed="#S" n="91"/>diuisibili: est. et illud antecedens implicat. Et
+            er<lb ed="#S" n="92" break="no"/>go vt sic valebit consequentia. in indiuisibili enim
+            ne<lb ed="#S" n="93" break="no"/>quit esse motus.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1453">
+            ¶ Uel est determinatio ev
+            <lb ed="#S" n="94"/>pule. et est sensus. iste motus est nunc. id est in
+            in<lb ed="#S" n="95" break="no"/>stanti indiuisibili. sicut comedit bodie. iUet
+            <lb ed="#S" n="96"/>comedit in hoc die. Et tunc iterum
+            antece<lb ed="#S" n="97" break="no"/>dens est impossibile. quia in instanti
+            indiui<lb ed="#S" n="98" break="no"/>sibili nullo modo possibile est esse motum
+            <lb ed="#S" n="99"/>Nam motus includit prius et posterius.
+            <lb ed="#S" n="100"/>quae in instanti indiuisibili esse non possunt
+            <lb ed="#S" n="101"/>Et ergo iterum valebit consequentia. sed antecedens est
+            im<lb ed="#S" n="102" break="no"/>possibile.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1476">
+            ¶ Ex quibus patet. quod omns iste false
+            <lb ed="#S" n="103"/>sint. in omni sensu proprie eis debito. motus nunc
+            <lb ed="#S" n="104"/>est. vel hec mutatio successiua nunc est. vel
+            <lb ed="#S" n="105"/>alteratio nunc est. intelligendo per nunc
+            ali<lb ed="#S" n="106" break="no"/>quid indiuisibile. quia quicquid determinat
+            h<pb ed="#S" n="550-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>nune: seper est implicatio falsi
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1492">
+            ¶ Tales ant. homo
+            <lb ed="#S" n="2"/>nunc mouetur. sol nunc oritur: in vno sensu vere
+            <lb ed="#S" n="3"/>sunt. puta prout li nunc determinat subiectum
+            <lb ed="#S" n="4"/>quia sensus est. illud quod nunc est homo: mouetur.
+            <lb ed="#S" n="5"/>In alio false sunt scilicet homo mouetur in nunc. Et
+            <lb ed="#S" n="6"/>si dicatur. sequitur. homo mouetur. ergo immediate
+            <lb ed="#S" n="7"/>post hoc mouebitur. igitur aliquae huiusmodi consequentia crit
+            <lb ed="#S" n="8"/>bona.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1510">
+            ¶ Respondetur. primo. quod non sit ad
+            proposi<lb ed="#S" n="9" break="no"/>tum. quia ibi non predicatur esse in antecedente.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1515">
+            ¶ Secundo
+            <lb ed="#S" n="10"/>quod si homo moueatur: tunc in tempore
+            moue<lb ed="#S" n="11" break="no"/>tur. et ergo bene sequitur. quod immediate post hoc
+            <lb ed="#S" n="12"/>instans moueatur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1524">
+            ¶ Sed sic dubium est antecedens:
+            <lb ed="#S" n="13"/>habendo respectum: ad solum instans quod nunc
+            <lb ed="#S" n="14"/>est. quia nescit arguens: an vnquam post huiusmodi
+            <lb ed="#S" n="15"/>instans futurum sit moueri. Et sic pro. isto
+            in<lb ed="#S" n="16" break="no"/>stante nescit: an verum sit quod moueatur. sed bene
+            <lb ed="#S" n="17"/>verum est: quod motus sit in tempore praeterito. Non autem
+            <lb ed="#S" n="18"/>sequitur. quod moueatur post hoc tempus: quod suo
+            mo<lb ed="#S" n="19" break="no"/>tui correspondet. Sophismata sunt hec.
+            idcir<lb ed="#S" n="20" break="no"/>co dimittantur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1544">
+            ¶ Et si queratur. nonne illa communit
+            <lb ed="#S" n="21"/>conceditur. motus caeli nunc est. Similiter et illa. scilicet
+            <lb ed="#S" n="22"/>nunc est dies lune etc.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1552">
+            ¶ Respondetur quod tales
+            lo<lb ed="#S" n="23" break="no"/>cutiones loquendo de nunc indiuisibili:
+            <lb ed="#S" n="24"/>sunt false de vi vocis. sed conceduntur ad hunc
+            <lb ed="#S" n="25"/>intellectum: quod hec propositio. caelum mouetur: sit
+            ve<lb ed="#S" n="26" break="no"/>ra in isto nunc indiuisibili. sed non
+            verifi<lb ed="#S" n="27" break="no"/>catur pro ipso. quia pro ipso nullus motus est: nec esse
+            <lb ed="#S" n="28"/>potest.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1568">
+            ¶ Ad secundam: conceditur quod infertur. quia
+            <lb ed="#S" n="29"/>quantitas non est de virtutibus actiuis vel
+            <lb ed="#S" n="30"/>passiuis: vt prius allegatum est. Ad
+            probati<lb ed="#S" n="31" break="no"/>onem conceditur: quod sit forma. quia figurat et
+            ex<lb ed="#S" n="32" break="no"/>tendit substantiam. Et sic habet virtutem in
+            pre<lb ed="#S" n="33" break="no"/>parando passiue. scilicet disponendo ad
+            recepti<lb ed="#S" n="34" break="no"/>onem forme: que exigit extensionem in
+            sub<lb ed="#S" n="35" break="no"/>iecto. sed virtutem actiuam: receptiuam: resisti
+            <lb ed="#S" n="36"/>tiuam virtutibus actiuis non habet.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1588">
+            ¶ Et si dicatur:
+            <lb ed="#S" n="37"/>quod resistat penetrationi. vt plenum resistit
+            re<lb ed="#S" n="38" break="no"/>ceptioni alterius corporis: nisi forte corpus
+            <lb ed="#S" n="39"/>quo repletum fuerit: possit condensari in se:
+            <lb ed="#S" n="40"/>vel possit cedere. vt experientia docet. Et
+            <lb ed="#S" n="41"/>vter plenus aere resistit comprimentibus. quod
+            <lb ed="#S" n="42"/>non alterius gratia videtur esse: nisi ratione
+            ex<lb ed="#S" n="43" break="no"/>tensionis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1606">
+            ¶ Respondetur ad talia: quod hec non sint
+            <lb ed="#S" n="44"/>ratione virtutis resistitiue. que proprie sit in
+            quan<lb ed="#S" n="45" break="no"/>titate. Quod sic patet. quia tunc maior
+            sexten<lb ed="#S" n="46" break="no"/>sio magis resisteret. et sic in magnum vas
+            re<lb ed="#S" n="47" break="no"/>pletum aere per equale foramen minus
+            pos<lb ed="#S" n="48" break="no"/>set infundi aqua quam per paruum. quia maior
+            <lb ed="#S" n="49"/>extensio aeris multi magis resisteret in
+            ma<lb ed="#S" n="50" break="no"/>gno quam parua extensio aeris pauci in
+            par<lb ed="#S" n="51" break="no"/>uo. quod totum per contrarium esse docet
+            ex<lb ed="#S" n="52" break="no"/>perientia.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1628">
+            ¶ Et ideo dicendum est. quod extensio
+            <lb ed="#S" n="53"/>dicitur resistere penetrationi: non quia
+            cone<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>tur in contrarium de sui natura. sed quia natura
+            <lb ed="#S" n="55"/>rerum est talis. vt plures dimensiones sine
+            mi<lb ed="#S" n="56" break="no"/>raculo non sint simul.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1640">
+            ¶ Et ita dimensio vte
+            <lb ed="#S" n="57"/>ri repleti dicitur resistere: vel vterus ratione
+            dimen<lb ed="#S" n="58" break="no"/>sionis. quia nature rerum repugnat:. quod plenus
+            <lb ed="#S" n="59"/>vna dimensione: aliam in se sumat: nisi
+            pri<lb ed="#S" n="60" break="no"/>or abscedat.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1652">
+            ¶ Hanc autem naturam indidit
+            <lb ed="#S" n="61"/>deus mediantibus causis vniuersalibus scilicet
+            <lb ed="#S" n="62"/>mediante communi influxu caeli. Et plura
+            <lb ed="#S" n="63"/>huiusmodi habet modus loquendi. vt
+            opaci<lb ed="#S" n="64" break="no"/>tas dicitur lumini resistere: non quia proprie
+            re<lb ed="#S" n="65" break="no"/>sistat. sed quia opacum minus lumen ex sua
+            <lb ed="#S" n="66"/>natura recipere natum sit. Sic hebetudo
+            <lb ed="#S" n="67"/>ingenii resistit scientie receptioni.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1670">
+            ¶ Ad
+            ter<lb ed="#S" n="68" break="no"/>tiam cum infertur. quod idem de per se desineret esse
+            <lb ed="#S" n="69"/>ad actiones recte contrarias. si li de per se
+            re<lb ed="#S" n="70" break="no"/>feratur ad agens: siue ad intentionem
+            agen<lb ed="#S" n="71" break="no"/>tis. vt sit sensus. quod contraria agentia
+            pro<lb ed="#S" n="72" break="no"/>prie intenderent primo et principaliter
+            ean<lb ed="#S" n="73" break="no"/>dem extensionem corrumpere. sic consequentia non
+            va<lb ed="#S" n="74" break="no"/>let. quia nullum agens de perse intendit
+            cor<lb ed="#S" n="75" break="no"/>ruptionem. sed solum secundario. inquantum
+            <lb ed="#S" n="76"/>non potest producere suum effectum nisi alia forma
+            <lb ed="#S" n="77"/>que preest in subiecto corrumpatur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1694">
+            ¶ Et sic
+            <lb ed="#S" n="78"/>est. quia corruptio inquantum corruptio non
+            ha<lb ed="#S" n="79" break="no"/>bet rationem boni. omne autem agens agit
+            pro<lb ed="#S" n="80" break="no"/>pter bonum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1703">
+            ¶ Si autem li de per se dicat
+            necessi<lb ed="#S" n="81" break="no"/>tatem consequentie. vt sit sensus. hec consequentia
+            <lb ed="#S" n="82"/>est bona. hoc corpus rarefit. ergo prior
+            quan<lb ed="#S" n="83" break="no"/>titas eius desinit esse. Et eodem modo idem
+            <lb ed="#S" n="84"/>inferendo ex condensatione. sic conceditur
+            con<lb ed="#S" n="85" break="no"/>sequentia et consequens. quia praecedens quantitas non
+            <lb ed="#S" n="86"/>potest manere. cum alicuius eorum effectu.
+            <lb ed="#S" n="87"/>eo quod rarefaciens inducit extensionem
+            ma<lb ed="#S" n="88" break="no"/>iorem: condensans minorem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1723">
+            ¶ Ad hoc autem
+            <lb ed="#S" n="89"/>quod dicitur: vnum contrariorum non de per se
+            cor<lb ed="#S" n="90" break="no"/>rumpat idem quod aliud corrumpit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1730">
+            ¶
+            Re<lb ed="#S" n="91" break="no"/>spondetur quod hoc sit verum: primo modo
+            loquen<lb ed="#S" n="92" break="no"/>do de perseitate. quia contraria agentia habent
+            <lb ed="#S" n="93"/>contrarias intentiones proprias. Sed
+            loquen<lb ed="#S" n="94" break="no"/>do de perseitate secundo modo. sic non oportet
+            <lb ed="#S" n="95"/>quia omne agens debens producere terminum
+            <lb ed="#S" n="96"/>ad quem: deiicit terminum a quo illi incom
+            <lb ed="#S" n="97"/>possibilem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1749">
+            ¶ Et ergo siue fiat extensius: siue
+            <lb ed="#S" n="98"/>minus extensum quam erat in termino a quor
+            <lb ed="#S" n="99"/>desinit esse quantitas termini a quo.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1756">
+            ¶ Ad
+            <lb ed="#S" n="100"/>quartam quod consequens non sit
+            inconueni<lb ed="#S" n="101" break="no"/>ens: loquendo de quantitate
+            determina<lb ed="#S" n="102" break="no"/>ta. sicut illud quod mouetur localiter recte:
+            quan<lb ed="#S" n="103" break="no"/>uis sit in loco. tamen non est in aliquo loco
+            for<lb ed="#S" n="104" break="no"/>mali aliquo toto tempore. quia nullo tototem
+            <lb ed="#S" n="105"/>pore seruat eundem situm: fixum ad
+            ali<lb ed="#S" n="106" break="no"/>quod quiescens. Nec aliquo tempore
+            to<pb ed="#S" n="550-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>to est in loco materiali sibi equali. quia si sic:
+            <lb ed="#S" n="2"/>tunc per illud idem tempus haberet se similiter
+            <lb ed="#S" n="3"/>ad locum et ex consequenti quiesceret. Sic in eo quod
+            <lb ed="#S" n="4"/>rarefit. verum est: quod sit quantum. sed tamen nulla de
+            <lb ed="#S" n="5"/>terminata quantitate est quantum. quia
+            null<lb ed="#S" n="6" break="no"/>lo toto tempore sub eadem perseuerat. sed
+            con<lb ed="#S" n="7" break="no"/>tinue est sub maiori.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1791">
+            ¶ Unde
+            concedende<lb ed="#S" n="8" break="no"/>sunt hae. Aliquid est quantum: et tamen nulla
+            de<lb ed="#S" n="9" break="no"/>terminata quantitatem est quantum quia nullam
+            <lb ed="#S" n="10"/>aliquo toto tempore seruat. Sicut aliquid est in loco.
+            <lb ed="#S" n="11"/>et tamen in nullo determinato loco aliquo
+            to<lb ed="#S" n="12" break="no"/>to tempore. Prima patet de eo quod rarefit vel
+            con<lb ed="#S" n="13" break="no"/>densatur. Secunda de eo quod mouetur motu
+            re<lb ed="#S" n="14" break="no"/>cto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1809">
+            ¶ Ad hoc quod obiicitur. Quia sequitur bene.
+            <lb ed="#S" n="15"/>hoc est quantum. ergo est quantitate quam
+            <lb ed="#S" n="16"/>tum. Respondetur. verum est: in his que nec
+            augen<lb ed="#S" n="17" break="no"/>tur nec minuuntur. sed de his que sunt in
+            mo<lb ed="#S" n="18" break="no"/>tu quantitatis non sequitur nisi quod sint
+            quan<lb ed="#S" n="19" break="no"/>ta ista vel ista quantitate. et sic de singulis:
+            <lb ed="#S" n="20"/>quas recipiunt in motu. quia non manent
+            fi<lb ed="#S" n="21" break="no"/>xa sub vna.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1827">
+            ¶ Ad confirmationem dicatur.
+            nul<lb ed="#S" n="22" break="no"/>la quantitas determinata est ibi actu. sed
+            <lb ed="#S" n="23"/>infinite sunt in potentia: sicut quantitate
+            <lb ed="#S" n="24"/>que erit in termino ad quem: infinite possunt
+            <lb ed="#S" n="25"/>esse minores. quarum tamen quelibet est maior
+            <lb ed="#S" n="26"/>quam quantitas que fuit in termino a quo. sed
+            <lb ed="#S" n="27"/>nulla earum est ibi aliquo tempore in actu.
+            fuis<lb ed="#S" n="28" break="no"/>set autem ibi actu: si rarefactio ad ipsam
+            ter<lb ed="#S" n="29" break="no"/>minata fuisset. sicut quod mouetur motu recto
+            <lb ed="#S" n="30"/>in infinitis locis formalibus est in
+            poten<lb ed="#S" n="31" break="no"/>tia. in nullo eorum actu: nisi in illo in quo
+            <lb ed="#S" n="32"/>quiescit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1853">
+            ¶ Ad illud quod adducitur: quod tot
+            es<lb ed="#S" n="33" break="no"/>sent quantitates quot instantia. Respondetur.
+            <lb ed="#S" n="34"/>hoc est verum in potentia. sed nulla talium
+            <lb ed="#S" n="35"/>est in actu quia nullo tempore est. nec aliquo
+            <lb ed="#S" n="36"/><sic>taempore</sic> mobile sub ea
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1866">
+            ¶ Secundo dicitur
+            <lb ed="#S" n="37"/>quod ex illis quantitatibus non componitur
+            mo<lb ed="#S" n="38" break="no"/>tus rarefactionis. quia est quidam fluxus ad
+            ter<lb ed="#S" n="39" break="no"/>minum ad quem. scilicet ad quantitatem que de
+            <lb ed="#S" n="40"/>relinquitur: rarefactione completa. sicut.
+            mo<lb ed="#S" n="41" break="no"/>tus rectus non componitur ex momentis. qua
+            <lb ed="#S" n="42"/>bus mobile est in loco sibi equali. nec
+            tem<lb ed="#S" n="43" break="no"/>pus ex instantibus. et ideo non est necesse:
+            <lb ed="#S" n="44"/>quod ipsa transeantur sub ratione infinitatis sicut
+            <lb ed="#S" n="45"/>non transitur tempus: partranseundo
+            insfan<lb ed="#S" n="46" break="no"/>tia. nec magnitudo transeundo puncta.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1890">
+            <lb ed="#S" n="47"/>¶ Ad quintam conceditur consequens stante
+            <lb ed="#S" n="48"/>rarefactione continua: sicut quod mouetur
+            mo<lb ed="#S" n="49" break="no"/>tu recto: nunquam est in loco sibi equali vt
+            di<lb ed="#S" n="50" break="no"/>ctum est.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1901">
+            ¶ Tu dicis. quod non sit transitus
+            ni<lb ed="#S" n="51" break="no"/>si per medium. Respondetur. hoc est verum: nisi
+            per<lb ed="#S" n="52" break="no"/>medium in quo est mobile actu vel
+            poten<lb ed="#S" n="53" break="no"/>tia. modo istud mobile transiuit per
+            quan<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>titatem tripedalem: sic quod eam habuit in
+            po<lb ed="#S" n="55" break="no"/>tentia: vt si in ea quieuisset.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1915">
+            ¶ Ad sextam
+            <lb ed="#S" n="56"/>dicatur quod non sit simile de calefactione et
+            rarefa<lb ed="#S" n="57" break="no"/>ctione. quia in calefactione partes graduales
+            <lb ed="#S" n="58"/>prior et posterior simul sunt adequate in
+            ea<lb ed="#S" n="59" break="no"/>dem parte subiecti. sed in rarefactione
+            quan<lb ed="#S" n="60" break="no"/>titas prior et posterior simul remanere non
+            <lb ed="#S" n="61"/>possunt. Est enim necesse vt quelibet earum
+            <lb ed="#S" n="62"/>extendat totam materiam corporis quod
+            rare<lb ed="#S" n="63" break="no"/>fit. Et ergo adueniente maiore desinit
+            essemi<lb ed="#S" n="64" break="no"/>nor et econtra. si sequens adderetur priori:
+            nun<lb ed="#S" n="65" break="no"/>quam illa materia que per sequentem extenderetur:
+            <lb ed="#S" n="66"/>prius fuit extensa per minorem vel aliquam partem
+            <lb ed="#S" n="67"/>eius. que si remaneret: prius vnam
+            mate<lb ed="#S" n="68" break="no"/>riam extendisset. et post aliam. et sic de
+            sub<lb ed="#S" n="69" break="no"/>iecto in subiectum transisset.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1948">
+            ¶ Ad septimam
+            <lb ed="#S" n="70"/>quod consequentia non valet. quia sicut rarefaciens est
+            na<lb ed="#S" n="71" break="no"/>tum generare quantitatem sibi proportionabilem
+            <lb ed="#S" n="72"/>in toto corpore quod rarefit: ita est natum
+            cor<lb ed="#S" n="73" break="no"/>rumpere quantitatem minorem: quae sue acti
+            <lb ed="#S" n="74"/>oni disproportionata existit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1961">
+            ¶ Ad
+            confir<lb ed="#S" n="75" break="no"/>mationem dicitur. quod non conseruat in toto
+            cor<lb ed="#S" n="76" break="no"/>pore quod rarefit: equalem quantitatem isti aua
+            <lb ed="#S" n="77"/>est in termino a quo. sed bene in parte in quae
+            <lb ed="#S" n="78"/>ante fuit minor quantitas. Et ergo in nulla
+            <lb ed="#S" n="79"/>parte corporis rarefacti conseruatur equalis
+            quan<lb ed="#S" n="80" break="no"/>titas: cum quantitate que illi parti
+            adeq<lb ed="#S" n="81" break="no"/>te correspondebat in termino a quo. sicut
+            <lb ed="#S" n="82"/>enim nec in toto: ita nec in dimidietate: nec
+            <lb ed="#S" n="83"/>in octaua. et ita de aliis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e1984">
+            ¶ Ad rationem factam
+            <lb ed="#S" n="84"/>contra responsalem conclusionem: dicitur
+            confor<lb ed="#S" n="85" break="no"/>miter ad ea que dicta sunt in proxima
+            que<lb ed="#S" n="86" break="no"/>stione. quod in hostia consecrata dominus omnia
+            <lb ed="#S" n="87"/>conseruat: ac si ibidem subesset panis. Et
+            <lb ed="#S" n="88"/>ideo sicut in ea conseruat frigiditatis pati:
+            <lb ed="#S" n="89"/>presente calido. et caliditatis pati
+            presen<lb ed="#S" n="90" break="no"/>te frigido. immo ex ea fieri aliquam aliam
+            sub<lb ed="#S" n="91" break="no"/>stantiam. quamuis ad has passiones
+            neque<lb ed="#S" n="92" break="no"/>at agere virtus creata. Intellectus autem
+            <lb ed="#S" n="93"/>eius qui lumine fidei non esset illuminatus:
+            <lb ed="#S" n="94"/>crederet omnia hec fieri a causis secundis
+            <lb ed="#S" n="95"/>cum tamen cause secunde ex accidentibus
+            <lb ed="#S" n="96"/>nequeant producere substantiam uec agere
+            <lb ed="#S" n="97"/>in qualitatem extra subiectum existentem. vt
+            <lb ed="#S" n="98"/>in proxima questione dictum est. Sic etiam
+            <lb ed="#S" n="99"/>dominus conseruat immediate per seipsum:
+            albe<lb ed="#S" n="100" break="no"/>dinem et alias qualitates extensas
+            commen<lb ed="#S" n="101" break="no"/>suratiue ad quantitatem que extendebat
+            ma<lb ed="#S" n="102" break="no"/>teriam panis: ac si adhuc inhererent
+            pani<lb ed="#S" n="103" break="no"/>non quod inhereant extensioni: cui etiam
+            pri<lb ed="#S" n="104" break="no"/>us in pane non inherebant. nec extensio
+            il<lb ed="#S" n="105" break="no"/>lis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2034">
+            ¶ Nec est hoc mirandum: in ordine ad
+            <lb ed="#S" n="106"/>potentiam dei. quia exquo in albediue suut
+            ta<pb ed="#S" n="551-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>les partes: quae in pane iuxtaposite totum situm
+            <lb ed="#S" n="2"/>dealbabant. extensa extensione panis non
+            <lb ed="#S" n="3"/>est mirandum: si sublato pane: dominus
+            <lb ed="#S" n="4"/>eas in eodem situ conseruare valeat: vt
+            con<lb ed="#S" n="5" break="no"/>mensurentur extensioni quae fuit in pane. quamuis nec
+            <lb ed="#S" n="6"/>illi inhereant: nec illa ipsis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2054">
+            ¶ Per hoc ad
+            <lb ed="#S" n="7"/>formam rationis: concesso quod albedo sit essentia.
+            <lb ed="#S" n="8"/>potest dici: quod albedo illa virtute diuina
+            effe<lb ed="#S" n="9" break="no"/>ctiue et conseruatiue intrinsece per suam
+            essen<lb ed="#S" n="10" break="no"/>tiam extendatur. sicut etiam ipsa eadem
+            virtu<lb ed="#S" n="11" break="no"/>te diuina efficiente per suam essentiam cum aliis
+            <lb ed="#S" n="12"/>accendentibus in substantiam vertitur. que viccet substantia
+            desiti<lb ed="#S" n="13" break="no"/>one sacramenti in esse producitur. Et consequenter
+            po<lb ed="#S" n="14" break="no"/>test concedi quod essentialiter sit quantitas
+            di<lb ed="#S" n="15" break="no"/>screta. sed non quod sit essentialiter quantitas
+            <lb ed="#S" n="16"/>continua. quia ipsa non est nata extendere: sed
+            <lb ed="#S" n="17"/>extendi i subiecto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2080">
+            ¶ Potest autem deus eam
+            ex<lb ed="#S" n="18" break="no"/>tensam conseruare sua virtute supernaturali:
+            <lb ed="#S" n="19"/>etiam extra subiectum. Sed quia cessante
+            mira<lb ed="#S" n="20" break="no"/>culo non esset extensa: nisi extensione sui
+            sub<lb ed="#S" n="21" break="no"/>iecti. ideo non debet dici essentialiter
+            exten<lb ed="#S" n="22" break="no"/>sio: quae per suam naturam naturaliter est
+            exten<lb ed="#S" n="23" break="no"/>sio: sic quod nequit manere: nisi sit sua propria
+            ex<lb ed="#S" n="24" break="no"/>tensione extensa.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2098">
+            ¶ Si dicatur. poset ergo deus
+            <lb ed="#S" n="25"/>albedinem extensam conseruare non existente ibi
+            <lb ed="#S" n="26"/>quantitate continua. Respondetur. quod loquendo de
+            <lb ed="#S" n="27"/>quantitate continua proprie: puta de eo quod
+            <lb ed="#S" n="28"/>est essentialiter continuum: habens de sui natura
+            <lb ed="#S" n="29"/>partem cxta partem: quod natum est extendere substantiam
+            cui<lb ed="#S" n="30" break="no"/>inheret. et ex consequenti formas alias materiales
+            <lb ed="#S" n="31"/>deus posset conseruare albedinem extensam:
+            <lb ed="#S" n="32"/>illa quantitate continua penitus
+            deficien<lb ed="#S" n="33" break="no"/>te.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2120">
+            ¶ Sed verum est: quod quandiu sic
+            albedi<lb ed="#S" n="34" break="no"/>nem conseruaret: ipsa esset continuum. et quia
+            <lb ed="#S" n="35"/>non quantitate superaddita ideo sua
+            essen<lb ed="#S" n="36" break="no"/>tia esset continua. sed hoc per accidens. vt
+            <lb ed="#S" n="37"/>dictum est. Et ideo non posset deus albedinem
+            <lb ed="#S" n="38"/>sic extense conseruare absque continua
+            quan<lb ed="#S" n="39" break="no"/>titate. vocando omne illud quantitatem
+            con<lb ed="#S" n="40" break="no"/>tinuam: quo aliquid est continuum. quia quandiu deus
+            <lb ed="#S" n="41"/>sic conseruat: tamdiu sua essentia est
+            conti<lb ed="#S" n="42" break="no"/>nuitas. omni enim quantitate sublata
+            extrin<lb ed="#S" n="43" break="no"/>seca: adhuc maneret continuitas.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2145">
+            ¶ Ad
+            ratio<lb ed="#S" n="44" break="no"/>nes alterius opinionis quas magister
+            Tho<lb ed="#S" n="45" break="no"/>mas adducit pro se.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2152">
+            ¶ Ad primam cum dicitur:
+            <lb ed="#S" n="46"/>quod accidentia alia a quantitate insint
+            ma<lb ed="#S" n="47" break="no"/>terie mediate. Est diligenter aduertendum:
+            <lb ed="#S" n="48"/>quod aliquid multipliciter dicitur esse in alio
+            me<lb ed="#S" n="49" break="no"/>diante altero. primo inhesiue: puta quia
+            in<lb ed="#S" n="50" break="no"/>heret ei vt subiecto proprio. quod vltra in
+            <lb ed="#S" n="51"/>heret alteri. quo modo scientia dicitur esse in
+            cor<lb ed="#S" n="52" break="no"/>pore hominis. quia est in anima que est in
+            cor<lb ed="#S" n="53" break="no"/>pore hominis.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2172">
+            ¶ Secundo modo dicitur aliquid esse in
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>alio: mediante altero dispositiue. scilicet quia quod
+            <lb ed="#S" n="55"/>istud est in illo: ideo fit. quia illud tertium
+            <lb ed="#S" n="56"/>ipsum cui inest: ad huius receptionem
+            dispo<lb ed="#S" n="57" break="no"/>nit quo modo dicitur ignis forma esse in eius
+            ma<lb ed="#S" n="58" break="no"/>teria: mediante caliditate et <sic>siccitatae</sic>. quae
+            di<lb ed="#S" n="59" break="no"/>sponunt materiam ad forme ignis
+            receptio<lb ed="#S" n="60" break="no"/>nem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2194">
+            ¶ Et istud adhuc contingit dupliciter
+            <lb ed="#S" n="61"/>quia quandoque forma per quam aliquid inest: disponit
+            <lb ed="#S" n="62"/>materiam ad alterius receptiouem: actiue
+            con<lb ed="#S" n="63" break="no"/>currendo ad eius in materia productionem
+            <lb ed="#S" n="64"/>sicut caliditas et siccitas sunt medium
+            per<lb ed="#S" n="65" break="no"/>quod forma ignis est in materia actiue
+            dispo<lb ed="#S" n="66" break="no"/>nendo materiam ad ipsius forme ignis
+            rece<lb ed="#S" n="67" break="no"/>ptionem. et eductiue concurrendo ad formam
+            <lb ed="#S" n="68"/>ignis et de materia productionem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2214">
+            ¶ Alio modo
+            <lb ed="#S" n="69"/>passiue. scilicet solum praeparando materiam: vt
+            ab<lb ed="#S" n="70" break="no"/>agentibus possit in ea produci forma.
+            nihil<lb ed="#S" n="71" break="no"/>aliud coefficiendo ad ipsius forme educti
+            <lb ed="#S" n="72"/>onem. quomodo diaphaneitas se habet ad
+            me<lb ed="#S" n="73" break="no"/>dium in productione luminis. non enim agit
+            <lb ed="#S" n="74"/>ad luminis productionem. sed medium
+            dispo<lb ed="#S" n="75" break="no"/>nit: vt aptum sit ad ipsius luminis
+            recepti<lb ed="#S" n="76" break="no"/>onem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2234">
+            ¶ Ad propositum. forme materiales
+            <lb ed="#S" n="77"/>alie a quantitate continua: sunt in
+            mate<lb ed="#S" n="78" break="no"/>ria non mediante quantitate continua
+            pri<lb ed="#S" n="79" break="no"/>mo modo. scilicet inhesiue: puta. quod inhereant
+            quan<lb ed="#S" n="80" break="no"/>titati continue: et mediante ea inhereant
+            <lb ed="#S" n="81"/>materie. vt in prima conclusione dictum
+            <lb ed="#S" n="82"/>est.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2251">
+            ¶ Nect etiam insunt ei secundo modo. scilicet
+            <lb ed="#S" n="83"/>vt quantitas continua materiam
+            dispo<lb ed="#S" n="84" break="no"/>nat. et de eius potentia formas illas
+            com<lb ed="#S" n="85" break="no"/>producat. cum quantitas non sit de
+            virtu<lb ed="#S" n="86" break="no"/>tibus actiuis vel passiuis. Sed solum
+            ter<lb ed="#S" n="87" break="no"/>tio modo. scilicet dispositiue et preparatiue. quia
+            <lb ed="#S" n="88"/>videlicet quantitas materiam
+            extenden<lb ed="#S" n="89" break="no"/>do eam preparat. vt ab agentibus
+            educen<lb ed="#S" n="90" break="no"/>tibus huiusmodi formas in se suscipere queat.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2271">
+            <lb ed="#S" n="91"/>¶ Per hoc ad formam conceditur: quod
+            acciden<lb ed="#S" n="92" break="no"/>tia insunt materie mediante quantitate
+            ter<lb ed="#S" n="93" break="no"/>tio modo. Non autem sequitur. ergo insunt
+            quan<lb ed="#S" n="94" break="no"/>titati. sed solum: ergo quantitas praeparat
+            <lb ed="#S" n="95"/>materiam: ad eorum receptionem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2284">
+            ¶ Ad
+            se<lb ed="#S" n="96" break="no"/>cundam recte dicitur: sicut ad rationem factam
+            <lb ed="#S" n="97"/>contra secundam conclusionem. scilicet quod albedo sit
+            exten<lb ed="#S" n="98" break="no"/>sa virtute diuina: per suas partes
+            essentia<lb ed="#S" n="99" break="no"/>les coextensas quantitati continuae: quae
+            fu<lb ed="#S" n="100" break="no"/>it in pane. seruat enim deus ibi albedinem
+            <lb ed="#S" n="101"/>sine subiecto: et sine inherente ei extensione
+            <lb ed="#S" n="102"/>extensam. vel etiam sine hoc quod extensioni
+            <lb ed="#S" n="103"/>inhereat: quae non est nata recipere: vt
+            di<lb ed="#S" n="104" break="no"/>ctum est. sicut seruat ibi alia accidentia in
+            <lb ed="#S" n="105"/>pati: recte ac si essent in pane. cum tamen non
+            <lb ed="#S" n="106"/>patiantur a causis secundis. sed a sola
+            cau<pb ed="#S" n="551-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>saprima immediate vt dictum est: in
+            quaesti<lb ed="#S" n="2" break="no"/>one proxima articulo vltimo. et etiam dictum
+            <lb ed="#S" n="3"/>fuit in quaestione prima.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2319">
+            ¶ Et cum infertur: quod si per
+            <lb ed="#S" n="4"/>suas partes est extensa: tunc est extensio.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2324">
+            ¶
+            Re<lb ed="#S" n="5" break="no"/>spondetur. quod si extensio sumitur proprie: pro eo quod
+            <lb ed="#S" n="6"/>secundum suam naturam habet essentialem situationem partis
+            <lb ed="#S" n="7"/>extra partem. et quod natum est hoc aliis
+            exhi<lb ed="#S" n="8" break="no"/>bere: cum hoc non conueniat albedini: sed
+            soli<lb ed="#S" n="9" break="no"/>quantitati continue: patet quod consequentia non valeat
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2337">
+            <lb ed="#S" n="10"/>¶ Si vero extensio sumeretur large: pro omni eo
+            <lb ed="#S" n="11"/>quod nunc est extensum: sine extensione sibi
+            <lb ed="#S" n="12"/>vel alteri addita virtute diuina sic partes
+            al<lb ed="#S" n="13" break="no"/>bedinis sustentante. potest concedi: quod sic sit
+            ex<lb ed="#S" n="14" break="no"/>tensio. Et hec sint satis dicta: in solutione
+            <lb ed="#S" n="15"/>illius rationis. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2xm1b-Dd1e2355">
+          <head xml:id="mdiqss-b2xm1b-Hd1e2357">Articulus 3</head>
+          <head xml:id="mdiqss-b2xm1b-Hd1e2359" type="question-title">Utrum mysteria huius sacramenti saepius sumpta prosint</head>
+          <p xml:id="mdiqss-b2xm1b-d1e2362">
+            <lb ed="#S" n="16"/>Quantum ad tertium
+            <lb ed="#S" n="17"/>articulum videndum est de quesito. scilicet vtrum
+            my<lb ed="#S" n="18" break="no"/>steria hus sacramenti sepius sumpta prosint?
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2371">
+            <lb ed="#S" n="19"/>¶ De quo primo est notandum. quod de fructibus
+            <lb ed="#S" n="20"/>hus sacramenti dictum est questione sexta.
+            ar<lb ed="#S" n="21" break="no"/>ticulo. iiii. in notabilibus. iiii. et. v. Et ideo nunc
+            <lb ed="#S" n="22"/>breuiter videndum est. vtrum licitum et vtile sit.
+            <lb ed="#S" n="23"/>omni die communicare
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2384">
+            ¶ Ubi manifeste sunt hae
+            <lb ed="#S" n="24"/>propositiones. Prima. sciens se esse in peccato
+            mor<lb ed="#S" n="25" break="no"/>tali: donec confessus fuerit vel ad minus
+            spe<lb ed="#S" n="26" break="no"/>ret se contritum. vt si sacerdos esset et copiam
+            <lb ed="#S" n="27"/>sacerdotis habere non posset. non debet
+            mandu<lb ed="#S" n="28" break="no"/>care. quia iste manducaret indigne. et sic sibi
+            <lb ed="#S" n="29"/>esset spirituale venenum. vt habetur. i. ad Corin.
+            <lb ed="#S" n="30"/>xi.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2403">
+            ¶ Secunda propositio. confessus et contritus exmenus
+            <lb ed="#S" n="31"/>in aliquo statu in quo ecclesia prohibet
+            su<lb ed="#S" n="32" break="no"/>mi: non debet accedere: vt si esset sanus et non
+            ie<lb ed="#S" n="33" break="no"/>iunus. et in consimilibus patet idem. quia sic
+            sume<lb ed="#S" n="34" break="no"/>ret contra praeceptum ecclesie. et ex consequenti
+            pecca<lb ed="#S" n="35" break="no"/>ret. quamuis antea extra mortalia peccata
+            fue<lb ed="#S" n="36" break="no"/>rit: contemptor factus reus esset.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2419">
+            ¶
+            Correla<lb ed="#S" n="37" break="no"/>rium nullus excommunicatus vel suspensus hoc
+            sa<lb ed="#S" n="38" break="no"/>cramentum dbet accedere. patet. quia talis est
+            prohi<lb ed="#S" n="39" break="no"/>bitus ab ecclesia.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2428">
+            ¶ Sed dices. pone: quod sit
+            <lb ed="#S" n="40"/>iniuste excommunicatus: sicut sepe fit. Respondetur. quod
+            <lb ed="#S" n="41"/>talis esto quod sciat quod non sit iuste excommunicatus
+            <lb ed="#S" n="42"/>tamen humiliter debet abstinere. quia licet ecclesia
+            <lb ed="#S" n="43"/>decepta non possit hominem excludere ab
+            ec<lb ed="#S" n="44" break="no"/>clesia triumphante. tamen ab vnione fidelium
+            <lb ed="#S" n="45"/>quo ad forum suum. scilicet a susceptione
+            sacrann<lb ed="#S" n="46" break="no"/>torum et communicatione diuinorum: potest eum
+            se<lb ed="#S" n="47" break="no"/>cludere. cui subditus: donec sublata sit
+            senten<lb ed="#S" n="48" break="no"/>tia: tenetur humiliter obedire.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2450">
+            ¶ Unde Augustinus.
+            <lb ed="#S" n="49"/>super psalmo tertio. qui iustus est: et iniuste
+            male<lb ed="#S" n="50" break="no"/>dicitur. hic etsi non teneatur ligatus apud se
+            sen<lb ed="#S" n="51" break="no"/>tentie tamen parere debet. ne superbia ligetur: qui prius
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="52"/>ex puritate conscientie absolutus tenebatur
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2463">
+            <lb ed="#S" n="53"/>¶ Qd etiam videtur innuere Grego. in
+            regi<lb ed="#S" n="54" break="no"/>stro sic inquiens. pastor absoluere
+            indiscre<lb ed="#S" n="55" break="no"/>te timeat vel ligare. Is autem quae sub manu
+            pa<lb ed="#S" n="56" break="no"/>storis est: semper ligari timeat: fiue iuste siue
+            <lb ed="#S" n="57"/>iniuste. nec pastoris sui iudictum temere
+            repre<lb ed="#S" n="58" break="no"/>hendat. ne etsi iniuste ligatus est: ex ipsa
+            tu<lb ed="#S" n="59" break="no"/>mida reprehensionis superbia: culpa que non
+            <lb ed="#S" n="60"/>erat: fiat.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2483">
+            ¶ Uerum est. quod istud in pluribus est
+            ve<lb ed="#S" n="61" break="no"/>rum. et nunquam male facit( vt credo) sic
+            humsli<lb ed="#S" n="62" break="no"/>tatis causa aliquis abstinendo.
+            Nibilomi<lb ed="#S" n="63" break="no"/>nus: si sententia notorie esset nulla. reputarem:
+            <lb ed="#S" n="64"/>quod post appellationem publice interpositam
+            <lb ed="#S" n="65"/>et solenniter celebrare posset sine culpa. v
+            <lb ed="#S" n="66"/>si quis excommunicaret aliquem: non vocatum nec
+            mo<lb ed="#S" n="67" break="no"/>nitum vel alis nulliter: et de facto iuris
+            or<lb ed="#S" n="68" break="no"/>dine pretermisso.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2504">
+            ¶ Tales ergo qui seruato
+            iu<lb ed="#S" n="69" break="no"/>ris ordine: suspensi sunt vel excommunicati: esto:
+            <lb ed="#S" n="70"/>quod sciant se innocenter ligari: sacramentali
+            <lb ed="#S" n="71"/>ter sumere non possent. sed spiritualiter tanto
+            fructu<lb ed="#S" n="72" break="no"/>osius sumunt quanto iniuste superioris
+            pro<lb ed="#S" n="73" break="no"/>hibentis imperio: humilius subsunt.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2517">
+            ¶ Ter
+            <lb ed="#S" n="74"/>tia propositio. si quis esset quotidie debite
+            dispo<lb ed="#S" n="75" break="no"/>situs: ad huius sactamenti receptionem.
+            <lb ed="#S" n="76"/>tali expediret hoc sacramentum quotidie
+            fre<lb ed="#S" n="77" break="no"/>quentare. patet. quia quotidie peccat venialie
+            <lb ed="#S" n="78"/>ex humana fragilitate. et ergo quotidiana
+            si<lb ed="#S" n="79" break="no"/>bi vtilis est medicina.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2533">
+            ¶ Secundo: quia hoc
+            sa<lb ed="#S" n="80" break="no"/>cramentum in debite disposito vt dictum est
+            <lb ed="#S" n="81"/>auget omnes virtutes theologicas et mora
+            <lb ed="#S" n="82"/>les. quod omni homini expediret.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2542">
+            ¶ Tertio.
+            <lb ed="#S" n="83"/>quia sicut omni die sano confert corporaliter vti
+            <lb ed="#S" n="84"/>cibo bono corporali. ita omni die debite
+            di<lb ed="#S" n="85" break="no"/>sposito confert sacramentaliter vti optimo
+            <lb ed="#S" n="86"/>cibo spirituali. et talis est hic cibus: vt habetur
+            <lb ed="#S" n="87"/>Ioannis. vi. Et ideo in primiriua ecclesis:
+            <lb ed="#S" n="88"/>quotidie perseuerabant in doctrina apostolo
+            <lb ed="#S" n="89"/>rum et communione fractionis panis. vt ante
+            op<lb ed="#S" n="90" break="no"/>positum allegatum est. quia charita tem
+            ba<lb ed="#S" n="91" break="no"/>ptismalem sine macula obseruabant.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2564">
+            ¶
+            Quar<lb ed="#S" n="92" break="no"/>ta propositio. laicis more seculi viuentibus: non
+            <lb ed="#S" n="93"/>videtur <sic>existerae</sic> fructuosum: omni die
+            sume<lb ed="#S" n="94" break="no"/>re. patet. quia occupationes seculi circa communiuges
+            <lb ed="#S" n="95"/>filios et alias res agendas: retrahunt eos
+            <lb ed="#S" n="96"/>a debitis huic sacramento. cum suscipiendum
+            <lb ed="#S" n="97"/>sit: cum deuotione: feruore: pariter et honore.
+            <lb ed="#S" n="98"/>vnde eis non expedit omni die sacramentalirer
+            <lb ed="#S" n="99"/>frequentare.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2586">
+            ¶ Quinta. Isti tamen in anno ad
+            <lb ed="#S" n="100"/>minus semel tenentur accipere. vel de consilio
+            <lb ed="#S" n="101"/>sui sacerdotis humiliter abstinere. Illud
+            <lb ed="#S" n="102"/>patet extra de pe. et re. ca. omnis vtriusque sexus.
+            <lb ed="#S" n="103"/>vbi hoc ecclesia statuit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2598">
+            ¶ Sed dices. nun
+            <lb ed="#S" n="104"/>quid licet italicis semper vsque ad finem
+            morh<pb ed="#S" n="552-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>humiliter abstinere: eo sensu quia putant se
+            <lb ed="#S" n="2"/>non posse sine criminibus viuere: sicut deceret
+            <lb ed="#S" n="3"/>hoc sacramentum suscipientem:
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2611">
+            ¶ Et videtur quod
+            <lb ed="#S" n="4"/>sic. primo quia exquo in reuerentiam faciunt: non
+            <lb ed="#S" n="5"/>videntur peccare. non enim reprehenditur Centu
+            <lb ed="#S" n="6"/>rio: qui se reputauit indignum receptione
+            cor<lb ed="#S" n="7" break="no"/>porali domini nostri. igitur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2622">
+            ¶ Secundo. quia ecclesia scit et
+            <lb ed="#S" n="8"/>tolerat hoc. ergo videtur eis hoc licere. consequentia taet.
+            <lb ed="#S" n="9"/>quia ecclesia non videtur tolerare aliquid illicitum.
+            <lb ed="#S" n="10"/>Antecedens patet. in partibus italiae vbi vident curati
+            <lb ed="#S" n="11"/>et episcopi: ex communitate paucos ad modum
+            preser<lb ed="#S" n="12" break="no"/>tim viros ad sacramentum accedere.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2635">
+            ¶ De hoc
+            <lb ed="#S" n="13"/>nihil temere asserendo videtur mihi quod non
+            li<lb ed="#S" n="14" break="no"/>ceat eis: nisi forte in peccato forent mortali:
+            <lb ed="#S" n="15"/>quod dimittere non vellent. In quo casu de
+            con<lb ed="#S" n="16" break="no"/>silio sui sacerdotis minus malum est:
+            absti<lb ed="#S" n="17" break="no"/>nere quam sumere. Sed sicut non est licitum in
+            pec<lb ed="#S" n="18" break="no"/>cato mortali per totum annum viuere. ita non
+            <lb ed="#S" n="19"/>est licitum christiano ad annos discntretionis
+            <lb ed="#S" n="20"/>venienti: semper indispositum esse ad hoc
+            sa<lb ed="#S" n="21" break="no"/>cramentum. sed tenetur aliquando se conformare
+            man<lb ed="#S" n="22" break="no"/>dato ecclesie. Unde ex diuisione potest sic
+            ar<lb ed="#S" n="23" break="no"/>gui. quia vel semper abstinens quandoque disponit
+            <lb ed="#S" n="24"/>se: et reputat se dispositum. sed ex humilitate
+            <lb ed="#S" n="25"/>et reuerentia dimittit. Et in hoc casu: agit
+            <lb ed="#S" n="26"/>contra mandatum ecclesiae.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2668">
+            ¶ Secundo contra
+            <lb ed="#S" n="27"/>christi preceptum. qui iubet hoc fieri in suam
+            con<lb ed="#S" n="28" break="no"/>memorationem. vt habetur Luce. xxii. Item
+            con<lb ed="#S" n="29" break="no"/>tra christi doctrinam docentis: quod in ista
+            man<lb ed="#S" n="30" break="no"/>ducarione vita posita est spiritualis. Ioh. vi
+            <lb ed="#S" n="31"/>quare ergo si se dignum sperat: se praecepto
+            eccle<lb ed="#S" n="32" break="no"/>sie ac euangelio non conformat. patet. quod hoc
+            <lb ed="#S" n="33"/>christiano non liceat. Uel se reputatur indi
+            <lb ed="#S" n="34"/>gnum. et hoc dupliciter. vel ob praesens mortale
+            <lb ed="#S" n="35"/>quod non vult dimittere. Et tunc manifestum
+            <lb ed="#S" n="36"/>est: quod hoc non liceat. tenetur enim emendare
+            vi<lb ed="#S" n="37" break="no"/>tam quamuis tunc permittatur non communicare: non
+            <lb ed="#S" n="38"/>vt licitum sed vt minus malum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2697">
+            ¶ Uel quia
+            <lb ed="#S" n="39"/>in futuro vult vetus fermentum
+            continua<lb ed="#S" n="40" break="no"/>re. et hoc etiam non licet.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2705">
+            ¶ Uel quia timet se
+            ca<lb ed="#S" n="41" break="no"/>surum in peccatum nouum. et tunc hoc est
+            insi<lb ed="#S" n="42" break="no"/>pientie. et non licitum. patet hoc: quia qui time
+            <lb ed="#S" n="43"/>ret se fame corporis defecturum: insipienter
+            <lb ed="#S" n="44"/>abstineret a cibo corporali. Ita etiam si quis
+            <lb ed="#S" n="45"/>se mortaliter casurum. scilicet introiturum
+            mor<lb ed="#S" n="46" break="no"/>tem spiritus timeat. insipienter ab optimo
+            <lb ed="#S" n="47"/>cibo spirituali scilicet carne filii hominis se
+            absti<lb ed="#S" n="48" break="no"/>net. quo vita spiritualis a fame mortis
+            na<lb ed="#S" n="49" break="no"/>ta est preseruari.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2727">
+            ¶ Sexta propositio. mediae
+            <lb ed="#S" n="50"/>persone iuxta discretionem suam si fuerint
+            <lb ed="#S" n="51"/>prudentes. vel sacerdotes discreti plus vel
+            <lb ed="#S" n="52"/>minus perossunt frequentare. patet. quia tam
+            <lb ed="#S" n="53"/>diubonum est frequentare his in quibus calor
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>igneus a spiritusancto procedens semper fit
+            <lb ed="#S" n="55"/>fortsor. Et hi secure sepius possunt frequem
+            <lb ed="#S" n="56"/>tare. quandiu enim homo sentit se proficere in
+            <lb ed="#S" n="57"/>feruore dilectionis et timore dei: tamdiu vti
+            <lb ed="#S" n="58"/>liter frequentat. Sivero homo se videat tor
+            <lb ed="#S" n="59"/>pere et quasi leui deuotione accedere: bonum
+            <lb ed="#S" n="60"/>est ad tempus abstinere. vt deuotio
+            reac<lb ed="#S" n="61" break="no"/>cendatur. et tunc feruentius accipiatur hoc
+            be<lb ed="#S" n="62" break="no"/>nedictum sacramentum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2760">
+            ¶ Correlarium. non
+            <lb ed="#S" n="63"/>est in talibus aliqua regula generalis
+            accipi<lb ed="#S" n="64" break="no"/>enda. patet ex conclusionibus. quia vni
+            compe<lb ed="#S" n="65" break="no"/>tit sepius quam alteri accedere. et confert vni:
+            <lb ed="#S" n="66"/>quod non confert alteri.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2771">
+            ¶ Secundum correlarium
+            <lb ed="#S" n="67"/>Cuilibet discreto committitur discretio sui
+            sta<lb ed="#S" n="68" break="no"/>tus. vt ipse eum per se vel suo curato: vel
+            <lb ed="#S" n="69"/>aliis viris doctis et peritis examiuet. et sic
+            <lb ed="#S" n="70"/>hoc dominicum sacramentum sepius vneltar
+            <lb ed="#S" n="71"/>dius seu rarius accedat.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2784">
+            ¶ Septima
+            con<lb ed="#S" n="72" break="no"/>clusio. nulli quandiu ducit statum quem fine
+            <lb ed="#S" n="73"/>mortali peccato difficile est ducere. vtile est
+            <lb ed="#S" n="74"/>hoc sacramentum sacramentaliter sepius
+            <lb ed="#S" n="75"/>iterare. patet. quia talis habet sibi verisimilier
+            <lb ed="#S" n="76"/>timere: quod in eo statu se non sic custodiat. quin
+            <lb ed="#S" n="77"/>sepius hoc sacramento propter peccatum quod
+            <lb ed="#S" n="78"/>incidit: indignus sit. et ex consequenti quod abstinere
+            <lb ed="#S" n="79"/>expedit ab eodem.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2804">
+            ¶ Correlarium: nulli qui in
+            <lb ed="#S" n="80"/>peccato mortali scienter communiter viuit
+            <lb ed="#S" n="81"/>expedit accedere hoc sacramentum. patet ex
+            <lb ed="#S" n="82"/>dictis in questione sexta. quia talis indigne
+            ac<lb ed="#S" n="83" break="no"/>cedit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2816">
+            ¶ Secundum correlarium. quo viuunt in
+            illi<lb ed="#S" n="84" break="no"/>cito amore. qui in fraterno odio vel sine
+            dile<lb ed="#S" n="85" break="no"/>ctione fraterna. qui possident bona aliena
+            <lb ed="#S" n="86"/>et ea non reddunt iuxta posse: ad dictamen
+            <lb ed="#S" n="87"/>ecclesie. qui in concubinatu vel adulterio
+            se<lb ed="#S" n="88" break="no"/>dent. quamdiu hunc statum non alterant: hoc
+            <lb ed="#S" n="89"/>sacramentum non accedant. Nam cum hi
+            <lb ed="#S" n="90"/>status sint peccatorum mortalium: sequitur: quod
+            <lb ed="#S" n="91"/>quamdiu sic viuunt: ex patre dyabolo sunt.
+            er<lb ed="#S" n="92" break="no"/>go pane filiorum indigni sunt. vnde si sumant
+            <lb ed="#S" n="93"/>in iudicium sibi accipiunt. Hoc de tertio
+            <lb ed="#S" n="94"/>articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-b2xm1b-Dd1e2843">
+          <head xml:id="mdiqss-b2xm1b-Hd1e2845">Articulus 4</head>
+          <p xml:id="mdiqss-b2xm1b-d1e2847">
+            <lb ed="#S" n="95"/>Quantum ad
+            quar<lb ed="#S" n="96" break="no"/>tum articulum. in quo (vt dicebatu) videndum
+            <lb ed="#S" n="97"/>estide. dubio vario consequenter proponendo.
+            Quo<lb ed="#S" n="98" break="no"/>rum primum est tale. vtrum liceat statim
+            <lb ed="#S" n="99"/>sumpto sacramento alium cibum sumere
+            <lb ed="#S" n="100"/>Uidetur quod non. de conse. distin. ii. dicitur. Si
+            <lb ed="#S" n="101"/>mane dominica portio editur: vsque ad fextam
+            <lb ed="#S" n="102"/>ministri ieiunent. qui eam consumpserint.
+            <lb ed="#S" n="103"/>et si in tertia vel quarta hora acceperint.
+            ie<lb ed="#S" n="104" break="no"/>iunent vsque ad uesperam.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2871">
+            ¶ Respondetur secundum
+            bea<pb ed="#S" n="552-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>rum Thomam in scripto superquartum dis. viuam quodo
+            <lb ed="#S" n="2"/>ne quarta. arti. iii. quod assumpto hoc
+            benedi<lb ed="#S" n="3" break="no"/>cto sacramento quilibet in gratiarum actione
+            <lb ed="#S" n="4"/>debet aliquo tempore remanere. scilicet cogitando
+            men<lb ed="#S" n="5" break="no"/>tis eleuatione: quis sit ille quem assumpsit: quam
+            <lb ed="#S" n="6"/>indignus ipse sit quae sumpsit. vt filii dei
+            ha<lb ed="#S" n="7" break="no"/>bitaculum sit. quanta dignatione deus pater
+            <lb ed="#S" n="8"/>hoc fieri voluit. vt corpus sui filii cibus sit
+            ho<lb ed="#S" n="9" break="no"/>minum corruptibilium spiritualis. quantam
+            pu<lb ed="#S" n="10" break="no"/>ritatem et mentis quotidianam ad eum
+            ele<lb ed="#S" n="11" break="no"/>uationem requirit ille cibus supernaturalis.
+            quan<lb ed="#S" n="12" break="no"/>ta gratia cum eo confertur: si quis bene se
+            custo<lb ed="#S" n="13" break="no"/>diat. quanta esset ingratitudo: si quis
+            poste<lb ed="#S" n="14" break="no"/>rius deum offendat. vel alia deuotioni
+            oc<lb ed="#S" n="15" break="no"/>currentia. humiliter supplicare: vt apud
+            <lb ed="#S" n="16"/>animam permaneat. hec autem vel his similia
+            bre<lb ed="#S" n="17" break="no"/>ui temporis spacio deuotus adimpleat. Et
+            <lb ed="#S" n="18"/>illis adimpletis licitum est: vt statim cibum
+            <lb ed="#S" n="19"/>sumat. Et ergo conclusiue dicit sanctus thomas
+            <lb ed="#S" n="20"/>quod statim post sumptionem licitum est alium
+            <lb ed="#S" n="21"/>cibum sumere. quia post peruam horam.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2921">
+            ¶ Ad
+            <lb ed="#S" n="22"/>canonem respondet. quod loquatur secundum consuetudinem
+            <lb ed="#S" n="23"/>ecclesie primitiue: quando propter paucitatem
+            mi<lb ed="#S" n="24" break="no"/>nistrorum cum maiori praeparatione missarum
+            <lb ed="#S" n="25"/>solennia celebrabantur. Unde beatus
+            dyoni<lb ed="#S" n="26" break="no"/>sius narrat de Caio in suis epistolis: quod nunquam
+            <lb ed="#S" n="27"/>missam celebrabat nisi diuina reuelatione
+            pri<lb ed="#S" n="28" break="no"/>us percepta. Unde nunc illi canoni per
+            contra<lb ed="#S" n="29" break="no"/>riam consuetudinem abrogatum est. Nihilo
+            <lb ed="#S" n="30"/>minus congruum est: vt iuuenibus presertim die
+            <lb ed="#S" n="31"/>pascae custodia non denegetur. vt post
+            sacra<lb ed="#S" n="32" break="no"/>mentum non nimis cito commedant: et vt
+            ci<lb ed="#S" n="33" break="no"/>baria. que comedant in parua quantitate su
+            <lb ed="#S" n="34"/>mant. omnimode sic vt vomitus caueatur
+            ob<lb ed="#S" n="35" break="no"/>reuerentiam tanti sacramenti.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2954">
+            ¶ Secundum
+            <lb ed="#S" n="36"/>dubium. Si quis diceret hec verba. sine aliis
+            <lb ed="#S" n="37"/>que ponuntur in canone. vtrum consecraret?
+            <lb ed="#S" n="38"/>vel si diceret sine omnibus illis que precedunt
+            <lb ed="#S" n="39"/>in missa consecrationem: et que sequuntur eam?
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2966">
+            <lb ed="#S" n="40"/>¶ Et videtur quod non. quia intentio consecrantis
+            <lb ed="#S" n="41"/>non consecrat nisi fuerit regulata iuxta
+            sta<lb ed="#S" n="42" break="no"/>tuta ecclesie. modo quando solum hec verba
+            di<lb ed="#S" n="43" break="no"/>ceret non regularet se iuxta statuta ecelesie
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2977">
+            <lb ed="#S" n="44"/>¶ Secundo. quia videtur quod per se prolata non
+            re<lb ed="#S" n="45" break="no"/>ferantur ad personam christi. ergo consequentia nota est
+            <lb ed="#S" n="46"/>Et antecedens patet. quia quando non precedit. Qui
+            pri<lb ed="#S" n="47" break="no"/>die quam pateretur: vbi institutio huius
+            sacramen<lb ed="#S" n="48" break="no"/>ti exprimitur: videtur quod ille qui dicit. hoc est
+            cor<lb ed="#S" n="49" break="no"/>pus meum: demonstret corpus suum proprium
+            <lb ed="#S" n="50"/>et non christi.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e2995">
+            ¶ Tertio. quia tunc in periculo
+            <lb ed="#S" n="51"/>mortis constitutus non habens praesentiam
+            <lb ed="#S" n="52"/>alterius sacerdotis: ob necessitatem ne more
+            <lb ed="#S" n="53"/>retur aliquis sine sacramento posset licite
+            con<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>secrare: dimissis omnibus praecedentibus et sequemn
+            <lb ed="#S" n="55"/>tibus: que sunt de solennitate sacramenti
+            <lb ed="#S" n="56"/>et non de essentia. consequens videtur inconueniens.
+            <lb ed="#S" n="57"/>et patet consequentia. quia ita fit in periculo mortis
+            <lb ed="#S" n="58"/>de baptisando. quod essentia proferuntur. et
+            solen<lb ed="#S" n="59" break="no"/>nitates dimittuntur. quare ergo non hic
+            siimi<lb ed="#S" n="60" break="no"/>liter.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3020">
+            ¶ Sed in contrarium est beatus Ambro.
+            <lb ed="#S" n="61"/>cuius habentur verba de con. dis. ii. dicentis.
+            <lb ed="#S" n="62"/>sacramentum illud quod accipis sermone domini
+            <lb ed="#S" n="63"/>conficitur. modo precise hec verba vel eis
+            effe<lb ed="#S" n="64" break="no"/>ctualiter equiualentia in institutione huius
+            <lb ed="#S" n="65"/>sacramenti erant a domino dicta. Respondetur: quod
+            quae<lb ed="#S" n="66" break="no"/>dam dixerunt quod non. propter rationes ante
+            op<lb ed="#S" n="67" break="no"/>positum tactas presertim sine verbis cano
+            <lb ed="#S" n="68"/>nis. Contrarium tenet be. Thomas. in
+            scri<lb ed="#S" n="69" break="no"/>pto. dis. viii. quaestione. viii. articulo tertio. Cum
+            <lb ed="#S" n="70"/>quo ponitur conclusio responsalis. Quo hec sola
+            ver<lb ed="#S" n="71" break="no"/>ba dicendo sacerdos intentione
+            consecran<lb ed="#S" n="72" break="no"/>di super aptam materiam: quamuis nec antecedem
+            <lb ed="#S" n="73"/>tia nec sequentia diceret: siue de nocte siue
+            <lb ed="#S" n="74"/>de die semp consecraret. patet. quia vt dicit
+            <lb ed="#S" n="75"/>beatus Augustinus et dictum fuit dis. prima
+            <lb ed="#S" n="76"/>accedit verbum ad elementum et fit
+            sacramen<lb ed="#S" n="77" break="no"/>tum. Aliud autem verbum hic non est nisi
+            ver<lb ed="#S" n="78" break="no"/>ba sacramentalia. praecedentia autem et
+            sequen<lb ed="#S" n="79" break="no"/>tia non sunt de essentia consecrationis. igitur
+            <lb ed="#S" n="80"/>conclusio vera.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3066">
+            ¶ Confirmatur. quia alius est
+            ca<lb ed="#S" n="81" break="no"/>non ambrosianus: et alius ecclesie
+            roma<lb ed="#S" n="82" break="no"/>ne. Iste ergo est necessarius. quia illi vere
+            con<lb ed="#S" n="83" break="no"/>secrant: qui hoc non vtuntur. nec ille est
+            ne<lb ed="#S" n="84" break="no"/>cessarius. quia nos eo non vtimur. ergo patet
+            con<lb ed="#S" n="85" break="no"/>clusio.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3079">
+            ¶ Secunda conclusio. sacerdos qui hoc
+            fa<lb ed="#S" n="86" break="no"/>ceret: grauiter peccaret. patet. quia formam
+            ecde<lb ed="#S" n="87" break="no"/>sie in solennitatibus huius sacramenti
+            pre<lb ed="#S" n="88" break="no"/>termitteret. quod sine peccato mortali fieri non
+            <lb ed="#S" n="89"/>posset sic ex elatione.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3091">
+            ¶ Item irreuerentiam
+            <lb ed="#S" n="90"/>faceret sacramento.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3096">
+            ¶ Ad rationes.
+            </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3098">
+            ¶ Ad
+            pri<lb ed="#S" n="91" break="no"/>mam: negetur maior: intelligendo hoc de
+            mo<lb ed="#S" n="92" break="no"/>dis quibus ecclesia statuit hoc debere fieri. sed
+            <lb ed="#S" n="93"/>debet esse adhoc quod consecret: regulata
+            iux<lb ed="#S" n="94" break="no"/>ta essentialia sacramenti: per que ecclesia
+            so<lb ed="#S" n="95" break="no"/>lita est consecrare. non est autem simpliciter
+            ne<lb ed="#S" n="96" break="no"/>cesse: quod conformet se in solennitatibus
+            sacra<lb ed="#S" n="97" break="no"/>menti.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3116">
+            ¶ Ad secundam dicitur. quod referre verba
+            <lb ed="#S" n="98"/>ad personam christi est in potestate
+            sacer<lb ed="#S" n="99" break="no"/>dotis. si ergo intendat consecrare: tunc
+            pro<lb ed="#S" n="100" break="no"/>fert ea in persona christi. quia quo adhoc
+            vi<lb ed="#S" n="101" break="no"/>carius christi est constitutus.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3127">
+            ¶ Ad tertiam
+            <lb ed="#S" n="102"/>quod non sit simile de baptismo. quie eo quod est
+            sa<lb ed="#S" n="103" break="no"/>cramentum necessitatis concessum est: quod in
+            <lb ed="#S" n="104"/>necessitate sine solennitatibus ministretur.
+            <lb ed="#S" n="105"/>Non est autem sic de hoc sacramento. quia
+            ir<lb ed="#S" n="106" break="no"/>necessitate constituto sufficeret spiritualitqi
+            <pb ed="#S" n="553-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>manducare. Unde in nullo easu sic
+            conse<lb ed="#S" n="2" break="no"/>crans excusaretur a peccato.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3149">
+            ¶ Tertium
+            du<lb ed="#S" n="3" break="no"/>bium Utrum sacerdos possit consecrare
+            to<lb ed="#S" n="4" break="no"/>tum panem qui est in foro?
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3157">
+            ¶ Et videtur quod non
+            <lb ed="#S" n="5"/>quia intentio eius non esset conformis
+            inten<lb ed="#S" n="6" break="no"/>tioni ecclesie. que solum intendit
+            consecra<lb ed="#S" n="7" break="no"/>re pro necessitate spirituali suorum fidelium. et sic
+            <lb ed="#S" n="8"/>non indiget tanto pane. Item nec intentio
+            <lb ed="#S" n="9"/>ni christi. qui determinatam aptam
+            quanti<lb ed="#S" n="10" break="no"/>tatem panis ad vsum suorum consecrauit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3173">
+            <lb ed="#S" n="11"/>¶ Secundo quia virtus illa non est data
+            ver<lb ed="#S" n="12" break="no"/>bis in irrisionem. sed in venerationem. modo
+            <lb ed="#S" n="13"/>immoderate quantitatis consecratio magis
+            <lb ed="#S" n="14"/>esset irrisio: quam veneratio.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3184">
+            ¶ Sed in
+            opposi<lb ed="#S" n="15" break="no"/>tum videtur. quia nullus terminus positus est
+            <lb ed="#S" n="16"/>ad quem et non vltra possit sacerdos
+            conse<lb ed="#S" n="17" break="no"/>crare. habens enim paucos parrochianos: potest
+            <lb ed="#S" n="18"/>tot panes consecrare quot qui habet multos
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3195">
+            <lb ed="#S" n="19"/>¶ Secundo: quia omnes iili panes supposito quod
+            <lb ed="#S" n="20"/>sint triticei: sunt apta materia. et non est
+            de<lb ed="#S" n="21" break="no"/>fectus in vi forme. quare ergo non posset
+            sa<lb ed="#S" n="22" break="no"/>cerdos omnes simul consecrare. non enim
+            vi<lb ed="#S" n="23" break="no"/>detur plus necessarium: nisi quod verbum accedat
+            <lb ed="#S" n="24"/>ad elementum: vt perficiatur sacramentum
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3211">
+            <lb ed="#S" n="25"/>¶ Respondetur quod quidam voluerunt dicere: quod
+            vir<lb ed="#S" n="26" break="no"/>tus non sit data ministro ad consecrandum
+            <lb ed="#S" n="27"/>panem et vinum sub qualibet quantitate. sed
+            <lb ed="#S" n="28"/>sub tanta quantitate quanta possit
+            com<lb ed="#S" n="29" break="no"/>petere communioni fidelium. vt sit conformis
+            in<lb ed="#S" n="30" break="no"/>tentio consecrantis intentioni ecclesie Sed
+            <lb ed="#S" n="31"/>hec operinio non est rationabilis. quia quare non
+            <lb ed="#S" n="32"/>possit sacerdos consecrare tantam
+            materi<lb ed="#S" n="33" break="no"/>am in deserto: si eam haberet ibi: sicut in
+            ci<lb ed="#S" n="34" break="no"/>uitate. quamuis ibi non essent homines: quo eius
+            <lb ed="#S" n="35"/>haberent vsum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3237">
+            ¶ Et ideo videtur probabiliter
+            <lb ed="#S" n="36"/>prima propositio. Q sacerdos potest
+            consecra<lb ed="#S" n="37" break="no"/>re omnes panes de apta materia
+            forma<lb ed="#S" n="38" break="no"/>tos quos potest demonstrare per li hoc ad
+            <lb ed="#S" n="39"/>sensum. patet. quia li hoc est demonstratiuum
+            <lb ed="#S" n="40"/>demonstratio autem proprie est ad sensum
+            <lb ed="#S" n="41"/>dirigitur enim iuxta intentionem sensus:
+            in<lb ed="#S" n="42" break="no"/>tentio consecrantis super determinatam
+            <lb ed="#S" n="43"/>materiam sensui propositam. et non est positus
+            <lb ed="#S" n="44"/>terminus ad quem possit: et ad quem non
+            <lb ed="#S" n="45"/>Igitur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3262">
+            ¶ Secunda propositio. non videtur: quod sacer
+            <lb ed="#S" n="46"/>dos possit consecrare panem: quem nec
+            sen<lb ed="#S" n="47" break="no"/>tit in se: nec cum alio quem sentit tactum.
+            <lb ed="#S" n="48"/>patet. quia illum non potest apte
+            demonstra<lb ed="#S" n="49" break="no"/>re per hoc pronomen demonstratiuum hoc. quod
+            <lb ed="#S" n="50"/>indiget directione sensus.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3275">
+            ¶ Correlarium.
+            sa<lb ed="#S" n="51" break="no"/>cerdos existens in domo sua proferendo
+            ver<lb ed="#S" n="52" break="no"/>ba non potest proprie consecrare panem
+            qui<lb ed="#S" n="53" break="no"/>est in ecclesia. patet quia intentio eius non
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>dirigitur ad illum panem directione sensus
+            <lb ed="#S" n="55"/>quod tamen est de natura pronominis demonstra
+            <lb ed="#S" n="56"/>tiui.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3293">
+            ¶ Secundum correlarium nec cum in
+            diuer<lb ed="#S" n="57" break="no"/>sis locis fori ante et post sacerdotem est
+            pa<lb ed="#S" n="58" break="no"/>nis: potest sacerdos simul et semel
+            consecra<lb ed="#S" n="59" break="no"/>re omnes panes qui sunt in foro. patet ex
+            con<lb ed="#S" n="60" break="no"/>clusione. quia non potest simul et semel omns
+            <lb ed="#S" n="61"/>sentire: nec in se nec vt tactum cum alio quem
+            <lb ed="#S" n="62"/>sentit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3309">
+            ¶ Dicitur notanter quem non sentit. nec
+            <lb ed="#S" n="63"/>in se nec vt tactum cum alio. quia non est
+            ne<lb ed="#S" n="64" break="no"/>cesse: vt sacerdos omnes hostias videat:
+            <lb ed="#S" n="65"/>quas consecrat. sed sufficit quod videat eas in
+            <lb ed="#S" n="66"/>se: vel vt tactas et positas sub aliis. ad qua
+            <lb ed="#S" n="67"/>rum cumulum sensatum intentionem
+            diri<lb ed="#S" n="68" break="no"/>git: pronomine demonstratiuo cumulum de
+            <lb ed="#S" n="69"/>monstrante et quemlibet panem qui est in
+            <lb ed="#S" n="70"/>eo. Hec est intentio sancti Thome in. iiii.
+            <lb ed="#S" n="71"/>scripto. iiii. distin. xi. quaestione. v. articulo. iii.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3331">
+            <lb ed="#S" n="72"/>¶ Ad rationes.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3336">
+            ¶ Ad primam quod in consecratio
+            <lb ed="#S" n="73"/>ne vel exhibitione est duplex intentio. vna
+            <lb ed="#S" n="74"/>essentialis scilicet illa que ordinatur ad
+            perfe<lb ed="#S" n="75" break="no"/>ctionem sacramenti. Que ideo est
+            essentia<lb ed="#S" n="76" break="no"/>lis: quia si ipsa pretermittatur: non efficitur
+            sacra<lb ed="#S" n="77" break="no"/>mentum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3350">
+            ¶ Alia est accidentalis
+            sacramen<lb ed="#S" n="78" break="no"/>to. scilicet ea qua quis sacramentum quod
+            con<lb ed="#S" n="79" break="no"/>secrat vel exhibet: ad aliquem finem ordi
+            <lb ed="#S" n="80"/>nat. Et hec est accidentalis. quia sine ea
+            po<lb ed="#S" n="81" break="no"/>test esse perfectio sacramenti. siue enim
+            po<lb ed="#S" n="82" break="no"/>natur siue deponatur non minus
+            sacramen<lb ed="#S" n="83" break="no"/>tum perficitur. Exemplum. vt in exhibiti
+            <lb ed="#S" n="84"/>one baptismi essentialis intentio
+            sacerdo<lb ed="#S" n="85" break="no"/>tis est: illum baptisare vel hoc facere: quod
+            <lb ed="#S" n="86"/>ecclesia in talibus vult fieri. nisi enim hoc
+            <lb ed="#S" n="87"/>intenderet: non baptisaret. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3374">
+            <lb ed="#S" n="88"/>¶ Alia intentio potest esse: propter quam
+            <lb ed="#S" n="89"/>hanc intentionem habet: bona vel mala.
+            <lb ed="#S" n="90"/>Bona si propter deum faciat: vt nouam
+            <lb ed="#S" n="91"/>ecclesie baptisaudo generet prolem.
+            Ma<lb ed="#S" n="92" break="no"/>la: vt si speret principaliter lucrum
+            tempo<lb ed="#S" n="93" break="no"/>rale. Et quantumcunque hec fuerit mala:
+            <lb ed="#S" n="94"/>nihilominus sacramentum primum est
+            re<lb ed="#S" n="95" break="no"/>cte quo ad se et in se perfectum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3394">
+            ¶ Sic
+            eti<lb ed="#S" n="96" break="no"/>am in proposito. si quis sacerdos
+            conse<lb ed="#S" n="97" break="no"/>cret: intentione bona et directa: volendo
+            <lb ed="#S" n="98"/>hoc facere quod ecclesia facit. ipse vere
+            con<lb ed="#S" n="99" break="no"/>sectat: quantumcunque mala sit sua
+            inten<lb ed="#S" n="100" break="no"/>tio: quo ad vsum hostiae consecrate.
+            vtpu<lb ed="#S" n="101" break="no"/>ta si intenderet eius exhibitione aliquem
+            <lb ed="#S" n="102"/>intoxicare. vel forte sortilegium exercere.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3412">
+            <lb ed="#S" n="103"/>¶ Per hoc ad rationem: quod quamuis
+            inten<lb ed="#S" n="104" break="no"/>tio sacerdotis secunda scilicet ad quam ordinat
+            <lb ed="#S" n="105"/>consecratum: non sit conformis intentioni ecclesie nec
+            <lb ed="#S" n="106"/>tamen simpliciter hec requiritur ad consecrationem. sed s
+            <pb ed="#S" n="553-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>intentio eius prima scilicet debita
+            consecratio<lb ed="#S" n="2" break="no"/>conformis sit intentioni ecclesie in consecrati
+            <lb ed="#S" n="3"/>one obseruande. hec sufficit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3434">
+            ¶ Ad secundam:
+            <lb ed="#S" n="4"/>quod verum sit: quod illa virtus non est data
+            ver<lb ed="#S" n="5" break="no"/>bis in irrisioncum. sed tamen sacerdos ex malicia
+            <lb ed="#S" n="6"/>consecrato pane irrisorie potest vti volendo
+            fa<lb ed="#S" n="7" break="no"/>cere nouitatem. Illud autem impertinens est
+            <lb ed="#S" n="8"/>consecrationi.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3447">
+            ¶ Forte dices. si quis
+            baptisa<lb ed="#S" n="9" break="no"/>ret aliquem in mari. sola aqua consecraretur:
+            <lb ed="#S" n="10"/>quae ablueret. ergo etiam precise tantum de pane
+            con<lb ed="#S" n="11" break="no"/>secratur in corpus christi: quantum cedere sufficit
+            <lb ed="#S" n="12"/>in corpus christi mysticum. scilicet in vsum ecdeie.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3459">
+            <lb ed="#S" n="13"/>¶ Respondetur. quod consequentia non valet. quia secus est:
+            de<lb ed="#S" n="14" break="no"/>vsu baptismi: et consecratione corporis
+            domini<lb ed="#S" n="15" break="no"/>ci. Nam cum sacramentum baptismi
+            consi<lb ed="#S" n="16" break="no"/>stat in vsu. precise illa aqua per verbum
+            conse<lb ed="#S" n="17" break="no"/>cratur: que abluit corpus. quia illius vsus sumitur
+            <lb ed="#S" n="18"/>et baptisando applicatur. Consecratio autem
+            <lb ed="#S" n="19"/>dominici corporis fit: conuersione rei in rem. scilicet
+            <lb ed="#S" n="20"/>panis in corpus domini. et ergo licet nunquam. fuerat vsus
+            <lb ed="#S" n="21"/>vel fieret vsus: non minus consecratione:
+            pa<lb ed="#S" n="22" break="no"/>nis transiret in corpus domini.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3483">
+            ¶ Ultimum
+            du<lb ed="#S" n="23" break="no"/>bium est hoc. posito casu quod presbitur computas
+            <lb ed="#S" n="24"/>set hostias duodecim: et errasset in
+            compu<lb ed="#S" n="25" break="no"/>tando: sic quod post missam inueniret
+            trede<lb ed="#S" n="26" break="no"/>cim. queritur Utrum omnes esseut consecrate
+            <lb ed="#S" n="27"/>vel nulla vel duodecim: et vna non esset
+            con<lb ed="#S" n="28" break="no"/>secrata?
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3499">
+            ¶ Hic mihi videtur distinguendum
+            <lb ed="#S" n="29"/>quia vel in consecrando detulit intentionem ad
+            <lb ed="#S" n="30"/>totum cumulum hostiarum: quem quamuis
+            credi<lb ed="#S" n="31" break="no"/>derit esse duodecim. tamen de numero
+            hostia<lb ed="#S" n="32" break="no"/>rum non curauit. sed intendebat
+            quamli<lb ed="#S" n="33" break="no"/>bet hostiam consecrare: que est in hoc
+            cu<lb ed="#S" n="34" break="no"/>mulo. Et hoc modo non est dubitandum
+            <lb ed="#S" n="35"/>quin omnes sint consecrate. quia error quo
+            cre<lb ed="#S" n="36" break="no"/>debat eas esse duodecim: non obstat. cum
+            <lb ed="#S" n="37"/>in eas non ferebatur intentio consecrationis
+            <lb ed="#S" n="38"/>sub ratione numeri. sed sub ratione quae erant
+            <lb ed="#S" n="39"/>sibi in hoc cumulo proposite. et ergo idem est
+            <lb ed="#S" n="40"/>de eis: ac sinon fuissent numeratae.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3528">
+            ¶ Uel
+            <lb ed="#S" n="41"/>detulit intentionem suam primo et
+            princi<lb ed="#S" n="42" break="no"/>paliter in eas: vt erant in numero
+            duode<lb ed="#S" n="43" break="no"/>nario. ac si mente sic intendisset. quelibet
+            <lb ed="#S" n="44"/>istarum duodecim est corpus meum. Et
+            <lb ed="#S" n="45"/>hoc modo videtur mihi. quod non sit aliqua ea
+            <lb ed="#S" n="46"/>rum consecrata. Ratio. quia videtur quod
+            manife<lb ed="#S" n="47" break="no"/>sta intentio implicabat falsum. videlicet. quod
+            <lb ed="#S" n="48"/>quelibet earum esset aliquid illius cumuli: quem
+            <lb ed="#S" n="49"/>vidit sub ratione duodenarii. vel sub ratione quae
+            <lb ed="#S" n="50"/>totus ille cumulus erat numerus duodena
+            <lb ed="#S" n="51"/>rius. et per casum patet. quod ille cumulus non sit
+            nu<lb ed="#S" n="52" break="no"/>merus duodenarius.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3557">
+            ¶ Et confirmatur. quia vna
+            <lb ed="#S" n="53"/>earum non est consecrata. cum intentio nec
+            im<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>plicite nec explicite ferebatur in tredecim. ex
+            <lb ed="#S" n="55"/>non est potior ratio de vna quam de alia. ergo nulla
+            <lb ed="#S" n="56"/>earum est consecrata. Patet consequentia et maior. quia non
+            <lb ed="#S" n="57"/>poteerant omnes tredecim consecrari: nisi
+            inten<lb ed="#S" n="58" break="no"/>tio fuisset consecrandi in tredecim implicite
+            <lb ed="#S" n="59"/>vel explicite. Patet minor per casum. quia
+            inten<lb ed="#S" n="60" break="no"/>debat demonstrare per li hoc quamlibet earum
+            <lb ed="#S" n="61"/>inquantum erat vnitas illius cumuli visi: qui
+            <lb ed="#S" n="62"/>est duodenarius. modo sic demonstrando: nec
+            <lb ed="#S" n="63"/>implicite nec explicite fertur in tredecimam
+            im<lb ed="#S" n="64" break="no"/>mo in nullam earum. quia nulla earum est vnitas
+            il<lb ed="#S" n="65" break="no"/>lius cumuli visi: qua est duodenarius. cum
+            il<lb ed="#S" n="66" break="no"/>le cumulus non sit duodenarius.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3591">
+            ¶ Sed pone.
+            <lb ed="#S" n="67"/>quod post hoc factum sacerdos non recordetur: quam
+            <lb ed="#S" n="68"/>intentionem habuerit in consecrando. sicut se
+            <lb ed="#S" n="69"/>pe contingit. quid ergo facere debet? Respondetur. quod tutius
+            <lb ed="#S" n="70"/>esset: quod reseruarentur ad aliam hostiam
+            consecran<lb ed="#S" n="71" break="no"/>dam quam denouo accipiens consecrare potest. vel
+            <lb ed="#S" n="72"/>etiam plures si placet sacerdoti. quam postquam cum
+            <lb ed="#S" n="73"/>sanguine domini accaepeisset: postea priusquam
+            su<lb ed="#S" n="74" break="no"/>mat ablutionem: sumat illas tredecim. et
+            po<lb ed="#S" n="75" break="no"/>stea ablutionem sumat. non enim sunt in illo
+            ca<lb ed="#S" n="76" break="no"/>su quo oblitus est: reconsecrande. ne forte s
+            <lb ed="#S" n="77"/>consecrate sint: fiat iniuria sacramento. nec
+            <lb ed="#S" n="78"/>post ablutionem suscipiende. ne st consecrate sint
+            <lb ed="#S" n="79"/>sumendo peccet. eo quod non esset ieiunus. nec
+            <lb ed="#S" n="80"/>etiam exquo immemor est: ministrandae sunt
+            cete<lb ed="#S" n="81" break="no"/>ris. ne forte si non sint consecratae: idolatria
+            con<lb ed="#S" n="82" break="no"/>mittatur. Possent etiam inter reliqas reponi. vt
+            <lb ed="#S" n="83"/>sit sic tuius. melius tamen est primum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3631">
+            ¶ Correli. tutum
+            <lb ed="#S" n="84"/>est consecranti plures hostias dirigere
+            inten<lb ed="#S" n="85" break="no"/>tionem ad cumulum. non curando de num ero scilicet
+            <lb ed="#S" n="86"/>quod sacerdos intendat consecrare quamlibet
+            ho<lb ed="#S" n="87" break="no"/>stiam illius cumuli: siue sint in illo numero:
+            sa<lb ed="#S" n="88" break="no"/>ue in maiori: vel etiam miori. patet. quia sic omnes
+            <lb ed="#S" n="89"/>vtique erunt consecrate. et erit hoc periculum
+            pe<lb ed="#S" n="90" break="no"/>nitus exclusum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3649">
+            ¶ Forte dicetur. quod iste sacerdos
+            <lb ed="#S" n="91"/>profert verba sacramentalia. intentione
+            conse<lb ed="#S" n="92" break="no"/>crandi. xii. hostias. et habet eas ante se. ergo consecrat
+            <lb ed="#S" n="93"/>eas. consequentia taet. quia apta materia: forria: praesubratus: et
+            <lb ed="#S" n="94"/>intentio consecrandi videntur sufficere. antecedens
+            sup<lb ed="#S" n="95" break="no"/>ponitur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3662">
+            ¶ Ad illud respondetur quod non sequitur. quia
+            opor<lb ed="#S" n="96" break="no"/>teretaddi. quod in illa demonstratione nula esset
+            im<lb ed="#S" n="97" break="no"/>plicatio falsi. modo hoc non est hoc. quia ex quo refert
+            de<lb ed="#S" n="98" break="no"/>monstrationem ad totam collectionem. vt sit numerus
+            <lb ed="#S" n="99"/>duodenarius. patet quod sit manifesta implicatio
+            <lb ed="#S" n="100"/>falsi. hoc de. iiii. arti.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3675">
+            ¶ Quibus praemissis mespondetur
+            <lb ed="#S" n="101"/>Ad rationes
+            princi<lb ed="#S" n="102" break="no"/>pales. Ad primam quod li accens potest capi. vel artit
+            <lb ed="#S" n="103"/>cipialiter. et sic dicere: accenes est: tantum valet: sicut
+            <lb ed="#S" n="104"/>quod accidit. Et sic bec propositio: accens est si
+            <lb ed="#S" n="105"/>ne subiecto: tenendo nunc indiuisibile.
+            pro<pb ed="#S" n="554-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>praesenti. vel etiam vocando prius praesens diuisibile. et
+            <lb ed="#S" n="2"/>loquendo respectu eiusdem adequate. scilicet
+            <lb ed="#S" n="3"/>vt sic. accntenens est sine subiecto id est quod accidit:
+            <lb ed="#S" n="4"/>pro eodem tempore adequate pro quo accidit: est
+            <lb ed="#S" n="5"/>sine subiecto. et sic implicat. sicut ratio
+            ar<lb ed="#S" n="6" break="no"/>guit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3704">
+            ¶ Sed loquendo de tempore praesenti
+            di<lb ed="#S" n="7" break="no"/>uisibili. sicut in talibus communiter loquimur.
+            si<lb ed="#S" n="8" break="no"/>cut dictum fuit in questione prima de hoc
+            sa<lb ed="#S" n="9" break="no"/>cramento. quando dicebatur. quid demonstret li hoc:
+            <lb ed="#S" n="10"/>tunc illa est vera. quia quod accidit in
+            termi<lb ed="#S" n="11" break="no"/>no a quo ipsi pani: est sine subiecto in
+            termi<lb ed="#S" n="12" break="no"/>no ad quem. Et ergo sic loquendo: negetur
+            an<lb ed="#S" n="13" break="no"/>tecedens: quod implicet accidens esse sine
+            subie<lb ed="#S" n="14" break="no"/>cto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3724">
+            ¶ Ad probationem: concedendo consequentiam
+            pri<lb ed="#S" n="15" break="no"/>mam. accidens est. ergo quod accidit est: scilicet in
+            termi<lb ed="#S" n="16" break="no"/>no a quo. Et concedendo etiam secundam: quod in
+            <lb ed="#S" n="17"/>eodem termino est panis cui accidit. et quod
+            sub<lb ed="#S" n="18" break="no"/>iectum fuerit in termino a quo.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3736">
+            ¶ Et quando
+            dici<lb ed="#S" n="19" break="no"/>tur. huiusmodi tamen subiectum non est. Respondetur.
+            <lb ed="#S" n="20"/>quod hoc intelligitur: pro termino ad quem. puta
+            <lb ed="#S" n="21"/>facta consecratione quod tunc non sit subiectum
+            <lb ed="#S" n="22"/>illius accnentis. et quod tunc acctens: slue quod
+            accide<lb ed="#S" n="23" break="no"/>bat in termino a quo: sit sine subiecto in
+            ter<lb ed="#S" n="24" break="no"/>mino ad quem. quamuio eius subiectum sit in
+            ter<lb ed="#S" n="25" break="no"/>mino a quo.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3754">
+            ¶ Paucioribus etiam verbis potest
+            <lb ed="#S" n="26"/>dici. quod quando dicimus accens esse si ne subiecto:
+            <lb ed="#S" n="27"/>capimus hunc terminum accens nominaliter. scilicet prout
+            <lb ed="#S" n="28"/>significat formam quae secundum sui naturam nata est
+            <lb ed="#S" n="29"/>esse in subiecto: cum quo non componitur et nunc non
+            <lb ed="#S" n="30"/>est in subiecto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3767">
+            ¶ Et sic sumendo accenes.
+            pri<lb ed="#S" n="31" break="no"/>ma consequentia non valet scilicet accnecens est. ergo quod accidit
+            <lb ed="#S" n="32"/>est. quia licet illa consequentia valeat: tenendo accens
+            <lb ed="#S" n="33"/>participialiter: non ton tenet tenendo ipsum
+            no<lb ed="#S" n="34" break="no"/>minaliter.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3778">
+            ¶ Ad secundam rationem quando dicitur. cuius
+            <lb ed="#S" n="35"/>natura est inesse etc. Respondetur. quod si per naturam
+            <lb ed="#S" n="36"/>intelligas essentiam accidentis consideratam secundum
+            <lb ed="#S" n="37"/>se. tunc loquendo de accidente quod est extra
+            <lb ed="#S" n="38"/>subiectum. falsa est minor. vidicet. quod eius natura
+            <lb ed="#S" n="39"/>sit inesse. immo protunc eius natura est extra
+            sub<lb ed="#S" n="40" break="no"/>iectum. sicut protunc extra subiectum existit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3794">
+            ¶ Ad
+            <lb ed="#S" n="41"/>probationem per philosophum. vii. metaph. dico quod philosophus
+            <lb ed="#S" n="42"/>loquatur: secluso miraculo: sic enim semper naia
+            <lb ed="#S" n="43"/>accidentis est inesse. Alio modo per naturam tu
+            po<lb ed="#S" n="44" break="no"/>tes intelligere essentiam acctentis. xrut habet
+            na<lb ed="#S" n="45" break="no"/>turalem tendentiam ad subiectum. ac si diceres.
+            il<lb ed="#S" n="46" break="no"/>lud quod secundum essentiam suam habet naturalem
+            tenden<lb ed="#S" n="47" break="no"/>tiam ad subiectum: nequit esse sine subiecto. Et in
+            <lb ed="#S" n="48"/>hoc sensu maior est falsa. quia ponentia prima
+            su<lb ed="#S" n="49" break="no"/>pernaturaliter agcns: potest hoc conseruare sine
+            <lb ed="#S" n="50"/>subiecto. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3818">
+            ¶ Ad tertiam. respondetur de
+            <lb ed="#S" n="51"/>vi sermonis. quod terminus diffinitus esset sine sua
+            <lb ed="#S" n="52"/>diffinitione: non esset inconueniens. Sed ad
+            <lb ed="#S" n="53"/>entem arsuentia: videl. a definitum: puta
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>li accidens: pro aliquo supponeret. et sua definit
+            <lb ed="#S" n="55"/>tione formata pro illo non supponeret. sic
+            ne<lb ed="#S" n="56" break="no"/>getur consequentia. Ad probationem consequentie quando dicis. quod
+            ac<lb ed="#S" n="57" break="no"/>cidens definitur per subiectum a porphyrio.
+            Re<lb ed="#S" n="58" break="no"/>spondetur primo. quod porphyrius definitur ibi
+            acci<lb ed="#S" n="59" break="no"/>dens: prout est nomen secunde intentionis. scilicet vnum
+            <lb ed="#S" n="60"/>de quinque praedicabilibus. et de hoc non est ad
+            pro<lb ed="#S" n="61" break="no"/>positum. quia in quaestione locutus sum de
+            acciden<lb ed="#S" n="62" break="no"/>te. prout est nomen prime intentionis. Eodem
+            <lb ed="#S" n="63"/>modo etiam philosophus. vii. metaph. definire docet
+            <lb ed="#S" n="64"/>terminos accnteales per subiecta
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3854">
+            ¶ Secundo etiam: quod
+            <lb ed="#S" n="65"/>si vellemus definitionem porphyrii sumere de
+            <lb ed="#S" n="66"/>rebus: quod albedo post consecrationem esset foratia
+            <lb ed="#S" n="67"/>que nata est adesse. quia afsuit pani. et nata
+            <lb ed="#S" n="68"/>est abesse. quia defacto abest preter conuptio
+            <lb ed="#S" n="69"/>nem panis. nam panis non est hic corruptus
+            <lb ed="#S" n="70"/>quia non in materiam desuit esse. sed
+            transsubstan<lb ed="#S" n="71" break="no"/>tiatus est. Etiam deus posset auferre
+            albedi<lb ed="#S" n="72" break="no"/>dinem: pani remanenti et eam ablatam
+            conserua<lb ed="#S" n="73" break="no"/>re. et ergo ratio nihil valet.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3876">
+            ¶ Ad quartam
+            nege<lb ed="#S" n="74" break="no"/>tur consequentia. videlicet quod ergo accntecndns possit esse
+            substan<lb ed="#S" n="75" break="no"/>tia. et concedo oppositum consequentis quod accens possit
+            <lb ed="#S" n="76"/>esse sine subiecto: et quod possit esse per se id et sic
+            so<lb ed="#S" n="77" break="no"/>lutarie quod sit sine subiecto. Et quando dicis.
+            om<lb ed="#S" n="78" break="no"/>ne per se exetecens est substantia. Respondetur: quod ibi
+            su<lb ed="#S" n="79" break="no"/>matur aliter: per se existens quam pro solutarie existens. sicut
+            <lb ed="#S" n="80"/>in prima quaestione fuit dictum in primo lib. prout
+            <lb ed="#S" n="81"/>enim substantia dicitur per se exetenns: sic per se existens dicitur hoc
+            <lb ed="#S" n="82"/>aliquid. Uel quod cum alio natum est
+            compo<lb ed="#S" n="83" break="no"/>nere hoc aliquid. et tale quid non est acntecedns. cum non
+            <lb ed="#S" n="84"/>sit natum componere hoc aliquid. esto cnim quod in
+            <lb ed="#S" n="85"/>subiecto sit: cum illo tamen non componit. et si sit
+            si<lb ed="#S" n="86" break="no"/>ne subiecto: non propterea est hot aliquid. cum semper
+            <lb ed="#S" n="87"/>ad subiectum inclinetur. et sibi derelictum secundum genera
+            <lb ed="#S" n="88"/>lem influentiam annihilaretur. quia in nihil mutari
+            <lb ed="#S" n="89"/>possit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3913">
+            ¶ Ad quintam quod in ordine naturali canarum
+            <lb ed="#S" n="90"/>subordinatarum vi generalis influentie dei non potest
+            <lb ed="#S" n="91"/>esse posterius sine priori. et sic etiam accidens non
+            <lb ed="#S" n="92"/>posset esse sine subiecto. sed virtute diuina super
+            <lb ed="#S" n="93"/>communem cursum nature agente: potest esse quodlibet
+            <lb ed="#S" n="94"/>ens absolutum posterius: omni causa media
+            subor<lb ed="#S" n="95" break="no"/>dinata sublata.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3929">
+            ¶ Unde qui non ponunt
+            rela<lb ed="#S" n="96" break="no"/>tiones distinctas a rebus absolutis. habent
+            ca<lb ed="#S" n="97" break="no"/>tholice concedere. quod omne accens possit esse sine
+            <lb ed="#S" n="98"/>subiecto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3938">
+            ¶ Qui autem ponerent diuersa ab illis
+            <lb ed="#S" n="99"/>entia respectiua. vt inhesiones: dependentias:
+            <lb ed="#S" n="100"/>et consimilsia: superadditas rebus absolutis. illi baenet
+            <lb ed="#S" n="101"/>dicere: quod talia accentia non heant per aliquam
+            po<lb ed="#S" n="102" break="no"/>tentiam esse nisi in rebus absolutis. omne tamen accidens
+            ab<lb ed="#S" n="103" break="no"/>solutum possit deus conseruare snten subiecto. Ego sum
+            <lb ed="#S" n="104"/>de opinione prima. sicut dixi in primo li. De
+            ri<lb ed="#S" n="105" break="no"/>sibili et homine non est ad propositum. quia in
+            re<lb ed="#S" n="106" break="no"/>risibile est homo. et sic non est posterius
+            ho<pb ed="#S" n="554-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>mine. Sed iste terminus risibile est
+            poste<lb ed="#S" n="2" break="no"/>rior aliquo modo: quam hic terminus homo. de
+            <lb ed="#S" n="3"/>hoc non est ad praesens.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e3967">
+            ¶ Ad sextam: ego
+            ne<lb ed="#S" n="4" break="no"/>go antecedens. dico enim quod deus omnem substantiam potest
+            <lb ed="#S" n="5"/>separare ab omni accidente. Ad
+            improba<lb ed="#S" n="6" break="no"/>tionem dico. quod deus potest facere substantiam
+            crea<lb ed="#S" n="7" break="no"/>tam manere sine dependentia sibi
+            superad<lb ed="#S" n="8" break="no"/>dita. quare enim non posset deus
+            conserua<lb ed="#S" n="9" break="no"/>re angelum sine accidente addito?
+            depen<lb ed="#S" n="10" break="no"/>det enim caelum et omnis creata essentia a deo
+            <lb ed="#S" n="11"/>et non per acctens superadditum. vt in primo lib.
+            di<lb ed="#S" n="12" break="no"/>ctum est. Eodem modo dependet res
+            con<lb ed="#S" n="13" break="no"/>seruata sine conseruatione superaddita. Nam
+            <lb ed="#S" n="14"/>et quod que talium est ipsamet sua dependentia
+            <lb ed="#S" n="15"/>et sua conseruatio passiua. Nec valet
+            ar<lb ed="#S" n="16" break="no"/>gumentum. hoc est de predicamento ad
+            ali<lb ed="#S" n="17" break="no"/>quid vel actionis. ergo est accndedns. prout sepe
+            di<lb ed="#S" n="18" break="no"/>ctum fuit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4003">
+            ¶ Ad septimam: negetur consequentia. Ad
+            <lb ed="#S" n="19"/>probationem conceditur: quod diuina perfectio
+            con<lb ed="#S" n="20" break="no"/>sistat in simplicitate per se existente: quam si accidens
+            <lb ed="#S" n="21"/>secundum suam naturam haberet: substantias compositas in
+            <lb ed="#S" n="22"/>perfectione excederet. sed hanc non habet nec
+            <lb ed="#S" n="23"/>habere potest. Immo et separatum a
+            substan<lb ed="#S" n="24" break="no"/>tia: sicut in hoc sacramento adhuc
+            natura<lb ed="#S" n="25" break="no"/>lem tendentiam habet ad subiectum: in quo secundum
+            <lb ed="#S" n="26"/>naturam natum est esse. Substantie autem
+            con<lb ed="#S" n="27" break="no"/>posite totales non habent tendentiam ad
+            sub<lb ed="#S" n="28" break="no"/>iectum quod non est de essentia sua. licet habeant
+            ten<lb ed="#S" n="29" break="no"/>dentiam in causam conseruantem. Partes vero
+            sub<lb ed="#S" n="30" break="no"/>stantie dicuntur per se esse magis quam acctecens. quia
+            <lb ed="#S" n="31"/>componunt rem sic per se exetentem. quod
+            acciden<lb ed="#S" n="32" break="no"/>tia non possunt. Qud autem accidentia per se sint
+            <lb ed="#S" n="33"/>hoc non conuenit eis secundum naturam: sed secundum
+            mi<lb ed="#S" n="34" break="no"/>raculum. et adhuc manet in eis tendentia ad
+            <lb ed="#S" n="35"/>subiectum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4042">
+            ¶ Ad octauam negetur antecedens. et
+            conse<lb ed="#S" n="36" break="no"/>quenter quod albedo sit in superficie vel
+            quanti<lb ed="#S" n="37" break="no"/>tate. Ad philosophum in praedicamento quantitatis
+            di<lb ed="#S" n="38" break="no"/>catur. quod loquatur de superfieie concretiue. scilicet de
+            lon<lb ed="#S" n="39" break="no"/>go et lato. sic. quanta superficies fuerit id est
+            quan<lb ed="#S" n="40" break="no"/>ta exterior facies fuerit.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4055">
+            ¶ Ad rationem
+            magi<lb ed="#S" n="41" break="no"/>stri Thome de argen. dictum est in. ii. art.
+            sol<lb ed="#S" n="42" break="no"/>uendo rationes primi articuli.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4062">
+            ¶ Ad rationes factas
+            <lb ed="#S" n="43"/>pro quaesito.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4067">
+            ¶ Ad primam: quod si aliqui forent qui tam
+            <lb ed="#S" n="44"/>perfectam vitam christianam ducerent: sicut
+            du<lb ed="#S" n="45" break="no"/>cebant in primitiua ecclesia. his sicut eis
+            communi<lb ed="#S" n="46" break="no"/>cari quotidie vtile foret. sed ille laudabilis
+            vi<lb ed="#S" n="47" break="no"/>uendi modus heu mutatus est. de hoc dictum est
+            <lb ed="#S" n="48"/>in tertio articulo.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4080">
+            ¶ Ad secundam quod dictum domini
+            <lb ed="#S" n="49"/>debet referri ad sumptionem spiritualem: quam
+            quoti<lb ed="#S" n="50" break="no"/>die debemus petere. et etiam sic debemus viuere: vt
+            <lb ed="#S" n="51"/>sic omni die sumere valeamus. sed non loquitur
+            <lb ed="#S" n="52"/>de sacramentali.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4092">
+            ¶ Ad tertiam: quod manducatio
+            de<lb ed="#S" n="53" break="no"/>uota spiritualis est medicina sufficiens contra
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>venialia peccat quotidiana. Sunt praeterea et
+            <lb ed="#S" n="55"/>alia remedia. vt tonsio pectoris. oratio
+            domini<lb ed="#S" n="56" break="no"/>ca. aqua benedicta. visio coperis dominici. et
+            plu<lb ed="#S" n="57" break="no"/>ra huiusmodi. et ideo non propter hoc oportet
+            quoti<lb ed="#S" n="58" break="no"/>die corpus domini frequentare.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4110">
+            ¶ Ad quartam: quod hoc
+            <lb ed="#S" n="59"/>sacramento augentur fides et charitas: in
+            be<lb ed="#S" n="60" break="no"/>ne aut debite dispositis. non autem in
+            indispo<lb ed="#S" n="61" break="no"/>sitis. Et ergo ob hoc quae non debite dispositi
+            fue<lb ed="#S" n="62" break="no"/>rint: hoc sacramentum sumere non debent.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4121">
+            ¶ Ad
+            ratio<lb ed="#S" n="63" break="no"/>nes pro supposito. ille conceduntur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4126">
+            ¶ Ad rationes
+            <lb ed="#S" n="64"/>factas contra quaesitum.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4131">
+            ¶ Ad primam auctoritate b.
+            au<lb ed="#S" n="65" break="no"/>gustini. Ion dicit se non laudare. quia non
+            potu<lb ed="#S" n="66" break="no"/>it regulam generalem de hoc dare. nam et quibusdam
+            <lb ed="#S" n="67"/>expedit: vt quae fortes sunt et in feruido
+            amo<lb ed="#S" n="68" break="no"/>re. quibusdam non. quia sunt in torpore.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4142">
+            ¶ Ad
+            <lb ed="#S" n="69"/>secundam negetur quod nulla sit vtilitas in bene
+            di<lb ed="#S" n="70" break="no"/>sposito. Ad probationem conceditur quod
+            mandu<lb ed="#S" n="71" break="no"/>catio spiritualis sit bona. sed tamen in aliquo
+            dispo<lb ed="#S" n="72" break="no"/>sito melior est sacramentalis. quia congruum cest
+            <lb ed="#S" n="73"/>setur vt a tali corpus tanti domini realiter et
+            digne<lb ed="#S" n="74" break="no"/>recipiatur. vt recipiens pluribus insignuns
+            gra<lb ed="#S" n="75" break="no"/>tiarum per redundantiam adornetur.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4161">
+            ¶ Secundo
+            eti<lb ed="#S" n="76" break="no"/>am maior praeparatio ad sumptionem sacramentalem
+            <lb ed="#S" n="77"/>exigitur: cui maius munus gratie in praemium assignatur
+            <lb ed="#S" n="78"/>et alia sunt de hoc dicta in quaestione. vi.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4170">
+            ¶ Ua
+            <lb ed="#S" n="79"/>rationes arguentes hoc idem: negetur minor: quod
+            <lb ed="#S" n="80"/>indisposito tutius sit tantum spiritualiter
+            manduca<lb ed="#S" n="81" break="no"/>re. ad probationem. quia nullum est periculum in
+            man<lb ed="#S" n="82" break="no"/>ducatione spirituali. hoc verum est. nec est
+            peri<lb ed="#S" n="83" break="no"/>culum in manducatione sacramentali: in bene aut
+            de<lb ed="#S" n="84" break="no"/>bite disposito. et est maior fructus: vt dictum
+            <lb ed="#S" n="85"/>est.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4188">
+            ¶ Ad illud quod obuncitur: quod si quaes spcraret
+            spi<lb ed="#S" n="86" break="no"/>ritualiter manducare: et esset indignus non
+            <lb ed="#S" n="87"/>esset periculum. Respondetur negando. immo si esset
+            <lb ed="#S" n="88"/>indignus priuatiue. quia signum esset: quod in co esset
+            <lb ed="#S" n="89"/>magna cecitas mentis: si crederet se
+            spiritua<lb ed="#S" n="90" break="no"/>liter sumere corpus domini: sciendo se esse in pecat
+            <lb ed="#S" n="91"/>mortali.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4204">
+            ¶ Uerum tamen est: quod non esset periculum
+            <lb ed="#S" n="92"/>ex parte spei manducationis spiritualis: siquis
+            <lb ed="#S" n="93"/>esset non dignus: et speraret se esse dignum.
+            <lb ed="#S" n="94"/>sic etiam nec sacramentalis: vt in
+            questio<lb ed="#S" n="95" break="no"/>ne sexta dictum est articulo quarto.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4215">
+            ¶
+            Ue<lb ed="#S" n="96" break="no"/>rum etiam est: quod in spirituali homo sperando se accipre
+            <lb ed="#S" n="97"/>non peccaret nouo peccato. sicut tamen peccaret alius
+            <lb ed="#S" n="98"/>talis in sacramentali. si vterque sciat se esse in
+            <lb ed="#S" n="99"/>proposito mortaliter peccandi.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4226">
+            ¶ Sed in hoc est
+            <lb ed="#S" n="100"/>ad contrarium quod christus inuitat ad sacramentalem sumptio
+            <lb ed="#S" n="101"/>nem et piguiora dat sumentibus debite
+            incre<lb ed="#S" n="102" break="no"/>menta gratiarum. que magis dbint
+            ettrabe<lb ed="#S" n="103" break="no"/>re sperantem se dispositum: quam possit retrahere
+            <lb ed="#S" n="104"/>incertitudo. licet enim aliud sit securius. tamen hoc est
+            vti<lb ed="#S" n="105" break="no"/>lius.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4243">
+            ¶ Ad secundam quod maior sit vera de
+            commo<lb ed="#S" n="106" break="no"/>do: quod glorie dei repugnat. ad minorem nead
+            <pb ed="#S" n="555-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>quod quae semper abstinet: gloriam dei preferat. Lme enim in
+            <lb ed="#S" n="2"/>dignum se predicet tanto <sic>sacramaento</sic>. tamen
+            spi<lb ed="#S" n="3" break="no"/>rituale lucrum negligit: quod consequeretur in
+            su<lb ed="#S" n="4" break="no"/>sceptione. ex cuius consecutione magis in
+            lau<lb ed="#S" n="5" break="no"/>dem dei surgere posset.
+          </p>
+          <p xml:id="mdiqss-b2xm1b-d1e4265">
+            ¶ Unde augustinus
+            <lb ed="#S" n="6"/>dicit. quod Centurio dominum honorauit: qui
+            nolu<lb ed="#S" n="7" break="no"/>it quod domum eius introiret. et etiam zacheus
+            <lb ed="#S" n="8"/>qui recepit eum gaudens. Et presertim ex
+            <lb ed="#S" n="9"/>quo tam vber fructus spiritualis in susceptio
+            <lb ed="#S" n="10"/>ne consistit: vtilius est et melius: sepius
+            ac<lb ed="#S" n="11" break="no"/>cedere. eo quod vita suscipitur: quam ex reuerentia se
+            <lb ed="#S" n="12"/>dulo abstinere: ad quod sepe sequitur torpere.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1174 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 27</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 27</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="107-v"/>
+        <cb ed="#S" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a3e0mj"><!-- l1q27 -->
+        <head xml:id="mdiqss-a3e0mj-Hd1e101">Quaestio 27</head>
+        <head xml:id="mdiqss-a3e0mj-Hd1e103" type="question-title">Utrum Deus vere unus possit dici numerus</head>
+        <p xml:id="mdiqss-a3e0mj-d1e106">
+          <lb ed="#S" n="17"/>POstea
+          queri<lb ed="#S" n="18" break="no"/>tur circa distinctionem. <sic>xxvii</sic>. vtrum
+          <lb ed="#S" n="19"/>deus vere vnus possit dici
+          nu<lb ed="#S" n="20" break="no"/>merus? Quae vnum supponit: quod scilicet deus sit
+          <lb ed="#S" n="21"/>vere vnus. Secundo quaerit vtrum possit dici
+          <lb ed="#S" n="22"/>numerus?
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e122">
+          ¶ Contra suppositum arguitur sic. In
+          <lb ed="#S" n="23"/>deo est vnitas. ergo. Illa consequentia tenet. quia non est
+          <lb ed="#S" n="24"/>vnus sine vnitate. Antecedens probatur. Unitas enim se
+          <lb ed="#S" n="25"/>habet ad numerum sicut punctus ad lineam seu continuum
+          <lb ed="#S" n="26"/>Sed punctus est in eodem genere cum continuo. ergo et
+          <lb ed="#S" n="27"/>vnitas cum numero. Cum igitur numerus sit in
+          ge<lb ed="#S" n="28" break="no"/>nere quantitatis: vnitas erit in eodem genere. et
+          <lb ed="#S" n="29"/>cum deus non sit quantitas: nec in genere
+          quanti<lb ed="#S" n="30" break="no"/>tatis. non videtur in eo esse vnitas.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e142">
+          ¶ Secundo. si
+          <lb ed="#S" n="31"/>in deo esset vnitas: arithmeticus haberet
+          con<lb ed="#S" n="32" break="no"/>siderare de deo. Falsitas consequentis patet per
+          aui<lb ed="#S" n="33" break="no"/>cennam: in sua metaphysica dicentem. quod
+          conside<lb ed="#S" n="34" break="no"/>ratio arithmetici non se extendit ad
+          substanti<lb ed="#S" n="35" break="no"/>as separatas. patet consequentia. quia principium in
+          arithme<lb ed="#S" n="36" break="no"/>tica est vnitas et numerus. Modo quaelibet scientia habet
+          con<lb ed="#S" n="37" break="no"/>siderare de his ad quae extendunt se principia eius
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e161">
+          <lb ed="#S" n="38"/>¶ Secundo principaliter sic. Quia vnum est
+          in<lb ed="#S" n="39" break="no"/>se quid terminatum. Modo deus non potest esse quid
+          <lb ed="#S" n="40"/>terminatum. ergo etc. Patet maior. quia omnis vnitas est
+          <lb ed="#S" n="41"/>in se terminata. quia distincta et diuisa ab aliis.
+          <lb ed="#S" n="42"/>Patet minor. Deus namnque est infinitum et
+          im<lb ed="#S" n="43" break="no"/>mensum.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e177">
+          ¶ Tercio sic. Creatura cum deo
+          con<lb ed="#S" n="44" break="no"/>stituit multitudinem. ergo deus non est vnum.
+          <lb ed="#S" n="45"/>Consequentia nota. quia omne vnum cum alia
+          v<lb ed="#S" n="46" break="no"/>nitate facit binarium. ergo multitudinem. cum
+          <lb ed="#S" n="47"/>multitudinis sit prima species binarius. x. meta
+          <lb ed="#S" n="48"/>phy. Antecedens patet. Quaelibet enim multitudo
+          <lb ed="#S" n="49"/>est quid maius sua vnitate. Sed creatura cum deo
+          <lb ed="#S" n="50"/>non maius aliquod sunt quam deus. Infinito namque
+          <lb ed="#S" n="51"/>nihil potest esse maius.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e197">
+          ¶ Quarto sic. Qu
+          ve<cb ed="#S" n="b"/><lb ed="#S" n="52" break="no"/>re est malae res: non est vere vnus. Sed deus est
+          ve<lb ed="#S" n="53" break="no"/>re mutae res. ergo non est vere vnus. Patet
+          ma<lb ed="#S" n="54" break="no"/>ior. Unum enim et multa opponuntur. x.
+          meta<lb ed="#S" n="55" break="no"/>phy. Patet minor. quia deus est plures
+          perso<lb ed="#S" n="56" break="no"/>nae: eo quod tres. ergo est vere multae res. quia multae
+          <lb ed="#S" n="57"/>personae
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e214">
+          ¶ P. v. arguitur. Ubi non possunt esse
+          <lb ed="#S" n="58"/>multa: ibi neque vnum. Sed in deo non possunt
+          <lb ed="#S" n="59"/>esse multa. ergo neque vnum. Patet maior per
+          <lb ed="#S" n="60"/>Boe dicentem. quod vnitas est in potentia omnis
+          <lb ed="#S" n="61"/>numerus. Patet minor. quia nequeunt esse
+          <lb ed="#S" n="62"/>plures dii.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e227">
+          ¶ Deinde arguitur pro quesito. quia
+          <lb ed="#S" n="63"/>ibi est numerus ubi est trinitas. Sed in deo
+          <lb ed="#S" n="64"/>est trinitas. igitur etc. Patet maior. quia
+          trini<lb ed="#S" n="65" break="no"/>tas sicut ternarius est proprie numerus. quia est
+          <lb ed="#S" n="66"/>species numeri. Minor patet. quia illa est
+          ca<lb ed="#S" n="67" break="no"/>thegorica: deus est trinitas.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e240">
+          ¶ Secundo sic.
+          <lb ed="#S" n="68"/>Deus est tres res. ergo est numerus numeratus rerum.
+          Te<lb ed="#S" n="69" break="no"/>net consequentia. quia omnes tres res sunt
+          nume<lb ed="#S" n="70" break="no"/>rus. Et antecedens patet. quia est tres personae: quae sunt
+          <lb ed="#S" n="71"/>tres res. et eaedem personae: primae Iohannis
+          quar<lb ed="#S" n="72" break="no"/>to: sunt tres: quae testimonium dant in caelo:
+          pa<lb ed="#S" n="73" break="no"/>ter: verbum et spiritus sanctus.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e257">
+          ¶ Tercio.
+          Ubicum<lb ed="#S" n="74" break="no"/>que est distinctio ibi est numerus. eo quod distinctio est
+          <lb ed="#S" n="75"/>non nisi inter partes facientes numerum. Nihil
+          <lb ed="#S" n="76"/>enim distinguitur contra seipsum. Sed in deo est
+          di<lb ed="#S" n="77" break="no"/>stinctio. quia dicimus personas diuinas esse
+          distin<lb ed="#S" n="78" break="no"/>ctas.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e270">
+          ¶ Quarto. Ubicumque est pluralitas ibi
+          <lb ed="#S" n="79"/>est numerus. Sed in deo est pluralitas. igitur. Patet
+          <lb ed="#S" n="80"/>maior. quia pluralitas non differt a numero.
+          ni<lb ed="#S" n="81" break="no"/>si quia numerus dicit: quod inter partes eius vel inter ea
+          <lb ed="#S" n="82"/>ex quibus est pluralitas potest esse discretio.
+          Mi<lb ed="#S" n="83" break="no"/>nor patet. quia in deo est personarum pluralitas.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e283">
+          ¶ Sed
+          <lb ed="#S" n="84"/>pro supposito est magstrin praesenti dis. et supra dist. ii.
+          <lb ed="#S" n="85"/>Quia Deuter. vi. Audi Israel: deus tuus
+          de<lb ed="#S" n="86" break="no"/>us vnus est. Et in symbolo niceno. Credo in
+          <lb ed="#S" n="87"/>vnum deum. ergo deus est vnus.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e294">
+          ¶ Sed contra quaesitum
+          ar<lb ed="#S" n="88" break="no"/>guitur sic. Ubicumque summa fuerit vnitas ibi
+          <lb ed="#S" n="89"/>non est numerus. sed in deo est summa vnitas. ergo nullus
+          <lb ed="#S" n="90"/>numerus. Maior est Boe. in li. de tri. dicentis. Hoc
+          <lb ed="#S" n="91"/>vere est vnum in quo nullus est numerus. Minor nota est
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e305">
+          <lb ed="#S" n="92"/>¶ Secundo. quia numerus est multitudo ex vnitatibus
+          <lb ed="#S" n="93"/>aggregata: per diffinitionem numeri. x. metapho.
+          <lb ed="#S" n="94"/>vbi dicitur. Numerus est multitudo mensurata per vnum
+          <lb ed="#S" n="95"/>Modo hoc non est in deo. cum ibi non nisi vna sit
+          <lb ed="#S" n="96"/>vnitas: sicut etiam sola natura
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e318">
+          <lb ed="#S" n="97"/>In hac questione
+          <lb ed="#S" n="98"/>erunt tres articuli. Primus erit de supposito
+          <lb ed="#S" n="99"/>vtrum scilie deus sit vnus. Secundus de quaesito. an
+          <lb ed="#S" n="100"/>possit dici numerus. Tercius de dubiis pro
+          clari<lb ed="#S" n="101" break="no"/>ort dictorum intelligentia.
+        </p>
+        <p xml:id="mdiqss-a3e0mj-d1e332">
+          ¶ Circa suppositum
+          pr<lb ed="#S" n="102" break="no"/>mo volo videre. quad importetur per vnum
+          sinequ<pb ed="#S" n="108-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>at cum ente conuertitur: seu etiam prout est
+          prrim<lb ed="#S" n="2" break="no"/>cipium numeri. Ex quibus apparebit quae
+          <lb ed="#S" n="3"/>res dicatur vna. Secundo respondebo ad quaesitum
+        </p>
+        <div xml:id="mdiqss-a3e0mj-Dd1e345">
+          <head xml:id="mdiqss-a3e0mj-Hd1e347">Articulus 1</head>
+          <head xml:id="mdiqss-a3e0mj-Hd1e349" type="question-title">Utrum Deus sit unus</head>
+          <p xml:id="mdiqss-a3e0mj-d1e352">
+            <lb ed="#S" n="4"/>¶ Quantum ad primum est sciendum. quod
+            communi<lb ed="#S" n="5" break="no"/>ter veteres doctores volunt: quod vnum prout
+            conuer<lb ed="#S" n="6" break="no"/>titur cum ente: sit nomen priuatiuum. quia super ens
+            di<lb ed="#S" n="7" break="no"/>cit esse indiuisum a se. sed vnum quod est quantitatis
+            <lb ed="#S" n="8"/>et principium numeri: est quid positiuum. eo quod
+            spe<lb ed="#S" n="9" break="no"/>ciem quantitatis positiuam constituit. scilicet numeri
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e368">
+            <lb ed="#S" n="10"/>¶ Secundo dicit quidam doctor magnus.
+            vo<lb ed="#S" n="11" break="no"/>lens ostendere vnde proueniat haec diuersitas
+            vni<lb ed="#S" n="12" break="no"/>tatum. quod s it vna multitudo quae constituitur ex
+            for<lb ed="#S" n="13" break="no"/>mali distinctione rerum: quae tes specifice distiguunr
+            <lb ed="#S" n="14"/>quae vt ipse dicit: in omnibus reperitur entibus tam materia
+            <lb ed="#S" n="15"/>libus quam immaterialibus. et hanc multitudinem
+            di<lb ed="#S" n="16" break="no"/>cit esse transcendentem. Et similiter vnum: ex cuis
+            <lb ed="#S" n="17"/>replicatione haec multitudo constituitur. quia cum
+            <lb ed="#S" n="18"/>ente conuertitur.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e390">
+            ¶ Aliam dicit esse multitudinem:
+            <lb ed="#S" n="19"/>quae inna scitur ex distinctione materiali.
+            vtpu<lb ed="#S" n="20" break="no"/>ta esx diuisione continui. quae secundum suam propriam rationem
+            <lb ed="#S" n="21"/>non inuenitur nisi in rebus materialibus
+            quantita<lb ed="#S" n="22" break="no"/>te continua informatis: vel in partibus
+            quantita<lb ed="#S" n="23" break="no"/>tis continuae: vt sunt ab inuicem distinctae.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e404">
+            ¶
+            Ter<lb ed="#S" n="24" break="no"/>cio dicit. quod haec multitudo sit <sic>propriae</sic> numerus quae
+            <lb ed="#S" n="25"/>est species discrentae quantitatis. Ad boc allegat
+            <lb ed="#S" n="26"/>prhilsophum. iii. physicut. dicentem. Numerus generatur ex
+            <lb ed="#S" n="27"/>diuisione continui. et huiusmodi multitudinis
+            prin<lb ed="#S" n="28" break="no"/>cipium dicit esse vnum? quod est principium numeri.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e420">
+            <lb ed="#S" n="29"/>¶ Quarto dicit. quod forma numeri sit ens rea
+            <lb ed="#S" n="30"/>le. quod probat. quia est per se sensibile
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e427">
+            ¶ Quinto
+            <lb ed="#S" n="31"/>dicit. quod forma numeri vocetur numerositas. et
+            <lb ed="#S" n="32"/>sit in ipsis rebus numeratis tanquam accidens in
+            sub<lb ed="#S" n="33" break="no"/>iecto. quod probat. Quia quod est formaliter et
+            specifi<lb ed="#S" n="34" break="no"/>ce distinctum a rebus numeratis. hoc realiter differt
+            <lb ed="#S" n="35"/>ab eis. Sed forma numeri est huiusmodi. igitur.
+            Mino<lb ed="#S" n="36" break="no"/>rem probat. quia vt ipse dicit: res numeratae aut sunt
+            <lb ed="#S" n="37"/>quantitatis continuae: vel res quantae quantitate
+            conti<lb ed="#S" n="38" break="no"/>nua informatae. et quolibet mododicit minorem suam esse
+            <lb ed="#S" n="39"/>patentem
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e449">
+            ¶ Probat secundo. quia vnitas differt a
+            re<lb ed="#S" n="40" break="no"/>vna in quantitate continua. igitur. Consequentia
+            no<lb ed="#S" n="41" break="no"/>ta est. Antecedens probat per auctoritatem commeen. e. metaphiloph
+            <lb ed="#S" n="42"/>commento. viii. dicentem. Unum quod est principium
+            nu<lb ed="#S" n="43" break="no"/>meri est accidens additum rei. Sed prout conuertitur
+            <lb ed="#S" n="44"/>cum ente: est hoc idem quod res.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e462">
+            ¶ Probat
+            ter<lb ed="#S" n="45" break="no"/>cio. Quia numerus est subiectum arithmeti
+            <lb ed="#S" n="46"/>cae. et magnitudo numerata geometriae. Si
+            <lb ed="#S" n="47"/>modo numerus esset res numeratae: sic idem esset subiectum
+            <lb ed="#S" n="48"/>vtriusque scientiae.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e473">
+            ¶ Quarto probat. Quia nume
+            <lb ed="#S" n="49"/>rata spectant ad quantitatem continuam. et
+            nume<lb ed="#S" n="50" break="no"/>rus ad discretam. quomodo itaque eadem res esset
+            nume<lb ed="#S" n="51" break="no"/>ratum et numerus duarum specierum quantitatis
+            oppo<lb ed="#S" n="52" break="no"/>sitarum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e485">
+            ¶ Sed sine dubio. quamuis haec dicta
+            vi<lb ed="#S" n="53" break="no"/>deantur multis subtilia: non tamen caedo quod
+            vn<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>quam fuerint de mente philosophi aut commentatoris. quare
+            <lb ed="#S" n="55"/>conuersationis gratia alio modo iuxta modernam
+            <lb ed="#S" n="56"/>philosophiam contra eam probare volo has sequentes
+            pro<lb ed="#S" n="57" break="no"/>positiones.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e499">
+            ¶ Prima. Unum prout est principium
+            nu<lb ed="#S" n="58" break="no"/>meri vel multitudinis. est etiam nomen priuatiuum
+            <lb ed="#S" n="59"/>quod cuilibet patet. quocumque enim modo numerus
+            conside<lb ed="#S" n="60" break="no"/>retur vel multitudo. ipossibile est quod intellectus
+            con<lb ed="#S" n="61" break="no"/>sideret illius vnum sub ratione vnius illum <sic>numaerum</sic> vel
+            <lb ed="#S" n="62"/>multitudinem constituentis. quin hoc sit sub ratione
+            <lb ed="#S" n="63"/>ista. scilicet quia non est plura vel plures vnitates. talem
+            <lb ed="#S" n="64"/>numerum vel multitudinem constituentes. igitur etc. consequent
+            <lb ed="#S" n="65"/>tia nota. Antecedens patet. quia capiatur multitudo ter
+            <lb ed="#S" n="66"/>ciarum in continuo. impossibile est quod intellectus
+            conside<lb ed="#S" n="67" break="no"/>ret earum vnam: vt est vna trium vel duarum terciarum
+            <lb ed="#S" n="68"/>nisi simlu considerando quod non est plures earum. Et sicut
+            <lb ed="#S" n="69"/>iii. physi. et. x. meta phy. philosophus dicit. quod de ratione
+            <lb ed="#S" n="70"/>vnius est esse indiuisibile.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e532">
+            ¶ Secunda propositio
+            <lb ed="#S" n="71"/>Numerus vel multitudo prout est species quantitatis
+            <lb ed="#S" n="72"/>non magis est in rebus materialibus quam immaterialibus
+            <lb ed="#S" n="73"/>Probatur sic. duo: tria et aliae species numerorum non
+            <lb ed="#S" n="74"/>magis conuenienter respondentur ad quaestionem quaerem
+            <lb ed="#S" n="75"/>tem de multitudine continuorum quot sunt haec. quam
+            <lb ed="#S" n="76"/>de multitudine indiuisibilium. igitur numerus et
+            mul<lb ed="#S" n="77" break="no"/>titudo aequaliter respiciunt ista indiuisibilia si
+            <lb ed="#S" n="78"/>materialia. Consequentia tenet. quia vbi species aequa
+            <lb ed="#S" n="79"/>liter praedicatur: etiam praedicabitur ibi genus aequaliter. Antecedens
+            <lb ed="#S" n="80"/>patet. quia si quaeratur: quot sint angeli duorum
+            hominim<lb ed="#S" n="81" break="no"/>aequa conuenienter respondetur quod sint duo. ac si quaesitum
+            fu<lb ed="#S" n="82" break="no"/>isset: quot sunt isti: duobus hominibo demonstratis.
+            <lb ed="#S" n="83"/>Immo species numerorum vt sunt quantitas: nullum
+            re<lb ed="#S" n="84" break="no"/>spectum habent ad materiam vel continuitatem. vt sic
+            <lb ed="#S" n="85"/>etenim sunt proprie de consideratione arithmetice: quae ontae
+            <lb ed="#S" n="86"/>purissima mathematica: abstracte a motu
+            <lb ed="#S" n="87"/>et materia considerans. Ad quid igitur: plus importarent
+            <lb ed="#S" n="88"/>multitudinem in continuis quam in aliis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e574">
+            ¶ Secundo
+            <lb ed="#S" n="89"/>sic. Conceptus in anima vel habitus conclusionum sunt
+            <lb ed="#S" n="90"/>siue dubio numerabiles ab anima. vel ergo sunt
+            nu<lb ed="#S" n="91" break="no"/>merus: prout est species quantitatis vel non Si
+            <lb ed="#S" n="92"/>dixeris quod sic. cum huiusmodi sint in subiecto indi
+            <lb ed="#S" n="93"/>uisibili: ipsa necessario erunt indiuisibilia. ideo
+            <lb ed="#S" n="94"/>que aeque bene erit numerus species quantitatis in
+            il<lb ed="#S" n="95" break="no"/>lis sicut in continuis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e592">
+            ¶ Si dicatur quod non.
+            contras<lb ed="#S" n="96" break="no"/>specis eius vt duo tria: quia conuenienter respondentur
+            <lb ed="#S" n="97"/>ad quaestionem quaerentem de primis substantiis: vetur
+            <lb ed="#S" n="98"/>aliis hocuiusmodi rebus. ideo debent poni in aliquo
+            praedi<lb ed="#S" n="99" break="no"/>camento. si sufficienter diuisa sint. et non possunt
+            <lb ed="#S" n="100"/>poni in alio praedicamento quam quantitatis. igitur etc.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e605">
+            <lb ed="#S" n="101"/>¶ Tercio. Ominia quae conuenienter respondentur ad quot:
+            <lb ed="#S" n="102"/>sunt de praedicamento quantitatis. Modo siue per itel
+            <lb ed="#S" n="103"/>lectum demonstrentur indiuisibilia siue continua
+            <lb ed="#S" n="104"/>aequae conuenienter respondebitur duo vel decem. ergo illa
+            <lb ed="#S" n="105"/>aequaliter sunt de praedicamento quantitatis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e619">
+            ¶
+            Im<lb ed="#S" n="106" break="no"/>mo modernorum iudicio valde debili medio
+            <pb ed="#S" n="108-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>innititur positio contraria. Nam vnitas aequae
+            men<lb ed="#S" n="2" break="no"/>surat indiuisibilium multitudinem sicutur
+            diui<lb ed="#S" n="3" break="no"/>sibilium. In quo autem praedicamento poneretur in
+            <lb ed="#S" n="4"/>diuisibnlium multitudo: si non in praedicamento
+            <lb ed="#S" n="5"/>quantitatis?
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e639">
+            ¶ Tercia propositio seu conclusio.
+            <lb ed="#S" n="6"/>Forma numeri continuorum numeratorum non
+            <lb ed="#S" n="7"/>est aliquid reale: distinctum saltem contra ipsas
+            <lb ed="#S" n="8"/>res numeratas. Probatur sic. Omnibus enim
+            ac<lb ed="#S" n="9" break="no"/>cidentibus destructis per diuinam potentiam:
+            ad<lb ed="#S" n="10" break="no"/>huc duo lapides essent numerus. ergo
+            conclu<lb ed="#S" n="11" break="no"/>sio vera. Consequentia tenet. quia ille magister
+            <lb ed="#S" n="12"/>et sua opinio vel sequentes eum: non dicunt quod
+            il<lb ed="#S" n="13" break="no"/>la forma numeri sit aliqua substantia. ideoque est
+            <lb ed="#S" n="14"/>accidens. et ex consequenti deus potest eam annihilare
+            <lb ed="#S" n="15"/>vel destruere: seruando duos lapides.
+            Antece<lb ed="#S" n="16" break="no"/>dens patet. quia adhuc anima posset discernere inter
+            <lb ed="#S" n="17"/>illos duos lapides: et numerare eos. ergo essent
+            <lb ed="#S" n="18"/>adhuc numerus numeratus seu numerabilis.
+            <lb ed="#S" n="19"/>Tenet consequentia. quia ad esse numerum
+            suffice<lb ed="#S" n="20" break="no"/>ret quod possent numerari. secundum Arist. iiii. physict. in
+            <lb ed="#S" n="21"/>fine. quamuis nulla anima esset in casu. et tamen anima
+            nume<lb ed="#S" n="22" break="no"/>rans esse posset: adhuc esset tmrus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e678">
+            ¶ Secundo. quia
+            <lb ed="#S" n="23"/>adhuc essent illi duo lapides duae vnitates
+            <lb ed="#S" n="24"/>eo quod adhuc eorum quilibet esset lapis vnus: quia
+            <lb ed="#S" n="25"/>lapis indiuisus a se et ab alio diuisus. exquo
+            <lb ed="#S" n="26"/>per animam posset aggregari multitudo: si vnum
+            <lb ed="#S" n="27"/>alteri numerando coniungeret.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e691">
+            ¶ Item vbi ratio
+            effi<lb ed="#S" n="28" break="no"/>cax non cogit: nec auctoritas irrefragabilis.
+            <lb ed="#S" n="29"/>ibi frustra multiplicantur entia. Modo nulla
+            <lb ed="#S" n="30"/>ratio efficax cogit: nec irrefragabilis
+            aucto<lb ed="#S" n="31" break="no"/>ritas. ponere huiusmodi formas supadditas.
+            er<lb ed="#S" n="32" break="no"/>go. Patet maior. viii. physi. frustra enim fit
+            <lb ed="#S" n="33"/>per plura: quod aeque bene saluari potest per
+            paucio<lb ed="#S" n="34" break="no"/>ra. Et patebit minor solutione motiuorum
+            illi<lb ed="#S" n="35" break="no"/>us opinionis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e711">
+            ¶ Quarto. Si haec numero
+            <lb ed="#S" n="36"/>sitas decem seruorum ducis: quorum vnus est
+            Hie<lb ed="#S" n="37" break="no"/>rosolymis: vt suppono sit accidens. oportet quod
+            <lb ed="#S" n="38"/>sit in omnibus ipsis seruis. et ex consequenti illius
+            <lb ed="#S" n="39"/>formae pars vel ipsa tota erit in seruo qui est
+            Hie<lb ed="#S" n="40" break="no"/>rosolymis. Si enim sit eius in eo: eadem ratione
+            ni<lb ed="#S" n="41" break="no"/>hil eius erit in aliquo aliorum. cui ergo inhaeret
+            <lb ed="#S" n="42"/>si nec vni nec alteri. et ex consequenti non posset
+            <lb ed="#S" n="43"/>dux licentiare hic vnum de seruis suis: quin
+            destru<lb ed="#S" n="44" break="no"/>eret vnam formam in seruo qui est hierosolymis.
+            <lb ed="#S" n="45"/>quod satis aliene sonat. Et patet consequentia. quia
+            <lb ed="#S" n="46"/>illa forma numeri denarii accidentalis seruo
+            <lb ed="#S" n="47"/>rum ducis: non esset posterius in seruo
+            Hiero<lb ed="#S" n="48" break="no"/>solymis: nec in parte nec in toto.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e742">
+            ¶ Ad illud
+            vi<lb ed="#S" n="49" break="no"/>detur ille doctor respondere. quod illud accidens sit
+            <lb ed="#S" n="50"/>simul in omnibus illis seruis. sed nec est totum in
+            <lb ed="#S" n="51"/>quolibet: nec pars in parte. sed totum est in
+            omni<lb ed="#S" n="52" break="no"/>bus simul. Et dicit quod sic sit de forma domus
+            <lb ed="#S" n="53"/>et aliorum compositorum. quod scilicet sit tota in tota: et non pars
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>in parte.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e761">
+            ¶ Illud videtur ei verum. sed non est mihi
+            <lb ed="#S" n="55"/>intelligibiine. Primo. quia est accidens horum de
+            <lb ed="#S" n="56"/>cem. ergo inhaeret eis. et per consequens aut est
+            diuisi<lb ed="#S" n="57" break="no"/>bile: et sic oportet quod partes eius alicubi sint. et ergo
+            <lb ed="#S" n="58"/>non est imaginabile quod nulli eorum aliqua eius
+            <lb ed="#S" n="59"/>pars iuhaereat. Nec etiam tota forma alicui
+            eo<lb ed="#S" n="60" break="no"/>rum. vbi vnum est subiectum: cuius diuisione
+            diuida<lb ed="#S" n="61" break="no"/>tur forma: oportet quod in alia et alia eius parte sit alia
+            <lb ed="#S" n="62"/>et alia pars formae.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e781">
+            ¶ Si vero dicat quod sit
+            indiui<lb ed="#S" n="63" break="no"/>sibile: mirum est cum sit accidens: et indiuisibile
+            <lb ed="#S" n="64"/>quomodo sit commune decem diuisibilibus: et tamen nulli
+            <lb ed="#S" n="65"/>eorum inhaereat.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e790">
+            ¶ Quod autem dicit. quod ita sit in
+            ar<lb ed="#S" n="66" break="no"/>tificialibus. hoc iterum non videtur intelligibile.
+            <lb ed="#S" n="67"/>Esto enim quod forma rei artificialis esset res
+            su<lb ed="#S" n="68" break="no"/>peraddita rebus naturalibus. quod tamen non est verum.
+            <lb ed="#S" n="69"/>adhuc satis incredibiliter sonaret: quod non sit pars
+            <lb ed="#S" n="70"/>formae domus in tecto: et pars in fundamento Nam
+            <lb ed="#S" n="71"/>stat artificem in vna parte errasse et non in alia. et
+            il<lb ed="#S" n="72" break="no"/>lam partem formae reformare sine alia. immo videtur
+            <lb ed="#S" n="73"/>quod forma domus siue sit superaddita siue non. sit
+            <lb ed="#S" n="74"/>nihilominus aeque extensa sicut domus. nec
+            ali<lb ed="#S" n="75" break="no"/>ud potest mens humana concipere: quapropter sic
+            <lb ed="#S" n="76"/>opinari: est nobis nouam metaphysicam statui
+            <lb ed="#S" n="77"/>quam nemo hominum posset intelligere.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e819">
+            ¶
+            Ideo<lb ed="#S" n="78" break="no"/>que aliter me fundando. praemitto cum ipso: quod vnum
+            <lb ed="#S" n="79"/>prout est passio entis: dicit ens sub ratione
+            indi<lb ed="#S" n="80" break="no"/>uisionis a seipso. vel indistinctionis a seipso. et
+            <lb ed="#S" n="81"/>ergo addit super ens rationem negatiuam scilicet
+            indi<lb ed="#S" n="82" break="no"/>uisionis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e832">
+            ¶ Secundo dico. quod vnum prout est
+            princi<lb ed="#S" n="83" break="no"/>pium numeri: dicit haec eadem. sed ponit quod eius
+            <lb ed="#S" n="84"/>aggregatione virtute discretiua animae cum alio:
+            na<lb ed="#S" n="85" break="no"/>tus sit fieri numerus. Et ad istum intellectum
+            di<lb ed="#S" n="86" break="no"/>citur positiuum. quia ponit quod ex illo diuiso:
+            discre<lb ed="#S" n="87" break="no"/>tione animae natus sit fieri numerus. Et primum vnum
+            <lb ed="#S" n="88"/>opponitur multitudini. secundum opponitur
+            nume<lb ed="#S" n="89" break="no"/>ro. Nam sicut numerus dicitur multitudo nume
+            <lb ed="#S" n="90"/>rabilis vel discernibilis per animam. ita vnum
+            di<lb ed="#S" n="91" break="no"/>citur principium talis multitudinis: inquantum in ea est
+            <lb ed="#S" n="92"/>indiuisum. et ex coniunctione eius per animam: cum alio
+            <lb ed="#S" n="93"/>vel aliis natus est fieri numerus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e858">
+            ¶ Correlarium in
+            <lb ed="#S" n="94"/>fero. quod omne vnum entis est vnum numeri: apud
+            <lb ed="#S" n="95"/>philosophum. Patet. quia licet alia ratione dicatur vnum
+            <lb ed="#S" n="96"/>esse oppositum enti: et alia ratione principium
+            nu<lb ed="#S" n="97" break="no"/>meri. res tamen significata est eadem. Unde deus et
+            supre<lb ed="#S" n="98" break="no"/>mus angelus sunt duae specis. natura diuina et
+            <lb ed="#S" n="99"/>natura humana in christo sunt duae
+            natu<lb ed="#S" n="100" break="no"/>rae. et sunt realiter duo entia. primum
+            indepen<lb ed="#S" n="101" break="no"/>dens et secundum dependens.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e879">
+            ¶ Correlarium secundum.
+            <lb ed="#S" n="102"/>Unum prout est principium numeri: aeque bene est in
+            <lb ed="#S" n="103"/>spiritualibus sicut in corporalibus. Patet ex dictis
+            <lb ed="#S" n="104"/>quia vere duo sunt: natura diuina et natura
+            hu<lb ed="#S" n="105" break="no"/>mana in christo. immo haeresis esset dicere quod sint
+            <lb ed="#S" n="106"/>vnum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e892">
+            ¶ Tercium correlarium. quod si aliquae
+            aucto<pb ed="#S" n="109-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ritates sanctorum vel philosophorum sonent: quod
+            <lb ed="#S" n="2"/>vnu quantitatis sit in continuis exponende sunt
+            <lb ed="#S" n="3"/>et intelligendae sine exclusione aliorum. ita etiam
+            <lb ed="#S" n="4"/>eas esse dictas. quia discretio numerandi
+            ho<lb ed="#S" n="5" break="no"/>minis magis est in his quae habent quantitatem
+            <lb ed="#S" n="6"/>continuam quam in aliis. eo quod indiuisibilia non
+            <lb ed="#S" n="7"/>cadant sub sensu.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e912">
+            ¶ Tertio dico quod ille
+            tmi<lb ed="#S" n="8" break="no"/>nus vnum non sit species quantitatis. nec enim
+            conti<lb ed="#S" n="9" break="no"/>nue nec discrete. Patet. quia vt dictum est semper
+            in<lb ed="#S" n="10" break="no"/>diuisionem et negationem aliquoi modo importat.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e921">
+            <lb ed="#S" n="11"/>¶ Quarto dico. vnum oppositum enti est
+            pri<lb ed="#S" n="12" break="no"/>uatiue in quantitate. quia opponitur multitudini
+            <lb ed="#S" n="13"/>que est quantitatis species: prout saltem absolute a
+            <lb ed="#S" n="14"/>respectu quantitatem significat. patet. quia dicit ens
+            <lb ed="#S" n="15"/>indiuisum a se: quod vet sic non est multa talia vel
+            <lb ed="#S" n="16"/>tanta. vt vnus homo non est multi homines. vnum
+            <lb ed="#S" n="17"/>pedale non est multa pedalia.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e939">
+            ¶ Quinto dico
+            <lb ed="#S" n="18"/>vnam prout opponitur numero: est in praenento
+            quan<lb ed="#S" n="19" break="no"/>titatis priuatiue. denotat enim carentiam numeri
+            <lb ed="#S" n="20"/>cum aptitudine ad ipsum. vt scilicet anima
+            congregan<lb ed="#S" n="21" break="no"/>do ex ipso cum alio faciat numerum: per suam rationem
+            <lb ed="#S" n="22"/>discretiuam.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e952">
+            ¶ Etsi dicatur. sequeretur quod vnum
+            vtro<lb ed="#S" n="23" break="no"/>que modo dicto acceptum esset principium
+            quantita<lb ed="#S" n="24" break="no"/>tis: et de praedicamento quantitatis priuatiue.
+            Cu<lb ed="#S" n="25" break="no"/>ius contrarium videtur velle commentator. Re. quod
+            con<lb ed="#S" n="26" break="no"/>mentator voluit quod vnum oppositum enti non sit
+            <lb ed="#S" n="27"/>d praedicamento quantitatis priuatiue. prout quantitas
+            si<lb ed="#S" n="28" break="no"/>gnat per modum mensure: sicut tamen vnum
+            opposi<lb ed="#S" n="29" break="no"/>tum numero est in quantitate. sicut enim numerus ideo
+            <lb ed="#S" n="30"/>dicitur: eo quod discernibilis sit et mensurabilis per animam
+            <lb ed="#S" n="31"/>ita vnum ei oppositum dicit indiuisum a se:
+            ap<lb ed="#S" n="32" break="no"/>tum tamen vt cum alio adiuncto ei fiat huiusmodi
+            nu<lb ed="#S" n="33" break="no"/>meratio. Sed prout quantitas signat
+            absolu<lb ed="#S" n="34" break="no"/>te a respectu: et eius species sunt: magnitudo et
+            <lb ed="#S" n="35"/>multitudo. sic vnum entis opponitur secunde
+            <lb ed="#S" n="36"/>speciei: sicut punctus primae. ideoque vt sic alio modo
+            <lb ed="#S" n="37"/>est in praedicamento quantitatis: quam vnum
+            nume<lb ed="#S" n="38" break="no"/>ri. sic enim diuiditur in vnum et multa. iiii. meth.
+            <lb ed="#S" n="39"/>tentum in sua communitate. Et est multum
+            posi<lb ed="#S" n="40" break="no"/>tiue quantitas vnum priuatiue. non tamen sub ratione
+            <lb ed="#S" n="41"/>priuationis discretionis. Illis praemissis
+            respon<lb ed="#S" n="42" break="no"/>deo ad motiua illius doctoris.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e999">
+            ¶ Ad primum
+            <lb ed="#S" n="43"/>commune dictum veterum quomodo vnum quaentita
+            <lb ed="#S" n="44"/>tis sit positiuum: dictum est. scilicet quia importat
+            ap<lb ed="#S" n="45" break="no"/>titudine: vt ex eius aggregatione numerus
+            con<lb ed="#S" n="46" break="no"/>stituatur: positiuum dicitur.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1010">
+            ¶ Ad secundum cum dicit
+            mul<lb ed="#S" n="47" break="no"/>titudinem constitutam ex formali distinctione
+            re<lb ed="#S" n="48" break="no"/>rum esse transcendens. vellem ex eo scire: quid velit
+            <lb ed="#S" n="49"/>vocare transcendens.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1019">
+            ¶ Si intelligat hoc quod
+            omni<lb ed="#S" n="50" break="no"/>bus conueniat: non erit verum. quia vna anima
+            in<lb ed="#S" n="51" break="no"/>tellectiua vel vnus angelus non est numerus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1026">
+            <lb ed="#S" n="52"/>¶ Si vero intelligat quod multitudo sic
+            acce<lb ed="#S" n="53" break="no"/>pta non sit in praedicamento. iterum dictum suum non erit
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>verum. cum multitudo sit signum incomplexum: seu
+            <lb ed="#S" n="55"/>terminus incomplexus et cathegorematicus
+            <lb ed="#S" n="56"/>apud animam: habens correspondentiam rei
+            signifi<lb ed="#S" n="57" break="no"/>catae. ideo oportet quod sit in praernto: secundum doctrinam A
+            <lb ed="#S" n="58"/>resto.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1046">
+            ¶ Si intelligit quod sit de omni
+            multitudi<lb ed="#S" n="59" break="no"/>ne: dicatur quod hoc sit verum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1051">
+            ¶ Ad tertium menbrum
+            <lb ed="#S" n="60"/>Cum dicit quod illa sit multitudo quae nascitur ex
+            desci<lb ed="#S" n="61" break="no"/>sione materiae. Illud ad mentem suam quae vult
+            <lb ed="#S" n="62"/>multitudinem quae est numerus: solum esse in
+            haben<lb ed="#S" n="63" break="no"/>tibus materiam. vt dicit salua sua honestate non
+            <lb ed="#S" n="64"/>est verum. Et cum ad hoc allegat Aristotelem. iii.
+            <lb ed="#S" n="65"/>phisi. patet quod Aristo. nusquam in toto tertio
+            il<lb ed="#S" n="66" break="no"/>lam ponit. sed bene dicit: quod diuisione continui
+            nu<lb ed="#S" n="67" break="no"/>merus in infinitum crescat. parte. ii. c. iiii. tertii li. sed
+            <lb ed="#S" n="68"/>in hoc non negatqui n numerus prout est species
+            quan<lb ed="#S" n="69" break="no"/>titatis: sit etiam in aliis. quamuis ille vt sic sicut
+            <lb ed="#S" n="70"/>posuit Pythagoras: non sit de consideratione
+            <lb ed="#S" n="71"/>phisici. vt ponit. c. ii. eiusdem partis secundae.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1081">
+            ¶ Ad
+            <lb ed="#S" n="72"/>quartum dictum suum negetur: ad mentem suam quod
+            <lb ed="#S" n="73"/>numeri forma sit ens reale. ipse enim vult: quod
+            <lb ed="#S" n="74"/>sit ens reale accidentale superadditum rebus
+            nu<lb ed="#S" n="75" break="no"/>meratis. Et ad probationem suam. quia numerus est
+            <lb ed="#S" n="76"/>per se sensibilis. Ipse scit hanc non esse veram. nam
+            <lb ed="#S" n="77"/>iiii. phisi. c. vlt. habetur. quod numerare est proprium inter
+            <lb ed="#S" n="78"/>lectus. quomod ergo conueniret sensui. Et ad
+            expe<lb ed="#S" n="79" break="no"/>rientiam de gallina: dicatur quod ne sciat quot habenat
+            <lb ed="#S" n="80"/>pullos. vnde sublatis tribus aut quattuor si eos
+            <lb ed="#S" n="81"/>non audiat: non quaerit nec dolet. quia nescit se
+            a<lb ed="#S" n="82" break="no"/>misisse ipsos. Et ad philosophum. ii. de anima dicatu quod
+            <lb ed="#S" n="83"/>ipse voluerit: quod multitudo sit sensibile commune. et
+            <lb ed="#S" n="84"/>loco multitudinis posuit numerum: sicut loco si
+            <lb ed="#S" n="85"/>tus quietem. Et supposito quod multitudo vel
+            nu<lb ed="#S" n="86" break="no"/>merus sic sit sensibile: hoc tamen non est ratione
+            for<lb ed="#S" n="87" break="no"/>mae numerabilitatis. sed potius quia variata ratio
+            <lb ed="#S" n="88"/>ne multitudinis sensus mutat suum
+            iudici<lb ed="#S" n="89" break="no"/>um. non quia forma multitudinis aliquam speciem
+            pro<lb ed="#S" n="90" break="no"/>prie aegeret in sensum. sed quia multa numerata
+            dis<lb ed="#S" n="91" break="no"/>continua multiplicant suas species: ad diuersam
+            <lb ed="#S" n="92"/>partem organi. ratione cuius sensus interior
+            iudi<lb ed="#S" n="93" break="no"/>cat quod sint pla.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1131">
+            ¶ Quintum dictum eius quod
+            for<lb ed="#S" n="94" break="no"/>ma numeri sit realiter distincta a rebus
+            nume<lb ed="#S" n="95" break="no"/>ratis. negetur. Ad primam eius probationem. negetur
+            <lb ed="#S" n="96"/>minor. quod scilicet forma numeri sit distincta a
+            re<lb ed="#S" n="97" break="no"/>bus numeratis. et ad probationem dicatur. licet
+            nu<lb ed="#S" n="98" break="no"/>merus continuorum sitipsaemet res continuae nume
+            <lb ed="#S" n="99"/>ratae: lie est suae quantitates numeratae. forma tamen
+            il<lb ed="#S" n="100" break="no"/>lius numeri numerati non est nisi ipsaeres
+            nume<lb ed="#S" n="101" break="no"/>ratae. sicut figura quantitatis continue est quantitas
+            <lb ed="#S" n="102"/>figurata. quemadmodum enim vnitas est res vna
+            <lb ed="#S" n="103"/>ita multitudo est res multae et numerus res nume
+            <lb ed="#S" n="104"/>ratae. et forma numeri ipsae eaedem res. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1157">
+            <lb ed="#S" n="105"/>¶ Ad secundam probationem negetur: quod vnitas in
+            <lb ed="#S" n="106"/>continuo non sit res vna. omnibus enim aliis a
+            quan<pb ed="#S" n="109-v"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>titate continua seclusis praeter deum et eam: ipsa
+            ma<lb ed="#S" n="2" break="no"/>neret res vna. Ad commentatorem dicatur. quod
+            vo<lb ed="#S" n="3" break="no"/>luerit vnum prout intelligitur esse principium numeri
+            <lb ed="#S" n="4"/>importat vltra conceptum entis et indiuisionis
+            <lb ed="#S" n="5"/>quod ipsum sic aptum: vt anima ipsum cum aliis aggre
+            <lb ed="#S" n="6"/>gando constituat numerum. vt dictum est. Et ideo
+            <lb ed="#S" n="7"/>commentator dicit ipsum esse accidens. non quasi in
+            <lb ed="#S" n="8"/>re sit accidens. sed quia addit conceptum
+            accidenta<lb ed="#S" n="9" break="no"/>lem vltra vnum entis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1186">
+            ¶ Ad tertiam. Res que est
+            <lb ed="#S" n="10"/>numerus: non est subiectum arithmeticae. sed
+            po<lb ed="#S" n="11" break="no"/>tius obiectum id est subiecti significatum. nam
+            sub<lb ed="#S" n="12" break="no"/>iectum eius est iste terminus numerus. et non
+            pro<lb ed="#S" n="13" break="no"/>ut est quantitatis continuae. nihil enim de hoc
+            cu<lb ed="#S" n="14" break="no"/>rat arithmeticus. sed abstractine considerat.
+            Si<lb ed="#S" n="15" break="no"/>militer magnitudo numerata realis non est
+            subie<lb ed="#S" n="16" break="no"/>ctum geometriae: sed hic terminus magnirudo.
+            <lb ed="#S" n="17"/>sed haec sunt diuersa in substantia: tanquam signum et
+            su<lb ed="#S" n="18" break="no"/>um signatum. Unde ex hoc fundamento sequitur
+            op<lb ed="#S" n="19" break="no"/>positum illius opinionis. cum enim numerus de quo
+            <lb ed="#S" n="20"/>tractat arithmeticus: non magis continuis
+            <lb ed="#S" n="21"/>conueniat quam separatis. et tamen numerus est: de quo est
+            <lb ed="#S" n="22"/>quantitas discreta: vel qui est quantitas discreta
+            <lb ed="#S" n="23"/>patet quod male dicat alia opinio numerum qua est
+            <lb ed="#S" n="24"/>quantitas solum esse in habentibus materiam.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1221">
+            <lb ed="#S" n="25"/>¶ Ad quartam. Non est inconueniens eandem
+            <lb ed="#S" n="26"/>rem esse significatam diuersis speciebus ratione tamen
+            diffe<lb ed="#S" n="27" break="no"/>rentibus. Uel sic. non est inconueniens eandem
+            <lb ed="#S" n="28"/>rem esse diuersarum specierum: in ratione difserentium.
+            <lb ed="#S" n="29"/>non tamen contrarie vel contradictorie aut priuatine
+            op<lb ed="#S" n="30" break="no"/>posita. modo numerus non opponitur continuo.
+            in<lb ed="#S" n="31" break="no"/>mo quantitas continua est duo. scilicet duae
+            medi<lb ed="#S" n="32" break="no"/>etates. et est tria. quia tres tertiae. Haec de illa
+            <lb ed="#S" n="33"/>opinione.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1243">
+            ¶ Illis praemissis patet conclusio prima
+            <lb ed="#S" n="34"/>quod deus sit verissime vnum et vnus prout vnum et
+            <lb ed="#S" n="35"/>vnus conuertitur cum ente. Patet. quia deus est ens
+            <lb ed="#S" n="36"/>summe simplex. vt dictum est supe: circa dis. de.
+            <lb ed="#S" n="37"/>ergo summe vnum. Secundo. quia deus est
+            in<lb ed="#S" n="38" break="no"/>diuisum a se: et diuisum ab aliis. Tertio.
+            <lb ed="#S" n="39"/>quia deus est causa omnis entitatis: in aliis
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1260">
+            <lb ed="#S" n="40"/>¶ Secunda conclusio. si vnitas quantitatis
+            prae<lb ed="#S" n="41" break="no"/>rpponeret esse extensum: vel habere
+            positi<lb ed="#S" n="42" break="no"/>on esmt in continuo: deus secundum diuinam naturam
+            <lb ed="#S" n="43"/>non esset vnus vnitate quantitatis. quia hoc esset
+            <lb ed="#S" n="44"/>esse extensum. et habere positionem in
+            conti<lb ed="#S" n="45" break="no"/>nuo: et partem habere. quo d summe
+            discon<lb ed="#S" n="46" break="no"/>uenit: vel non conuenit simplicitati.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1278">
+            ¶
+            Ter<lb ed="#S" n="47" break="no"/>tia conclusio. Deus est vnum: prout vnum est
+            <lb ed="#S" n="48"/>principium numeri. patet ex dictis: quia
+            <lb ed="#S" n="49"/>deus et angelus sunt duo entia. immo
+            di<lb ed="#S" n="50" break="no"/>uina natura et humana sunt duo. quia sunt
+            <lb ed="#S" n="51"/>duae naturae et duo entia. Et arguitur formali
+            <lb ed="#S" n="52"/>ter sic. Qme quod cum alio constituit duo.
+            <lb ed="#S" n="53"/>est vnum in genere quantitatis. Sed
+            de<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>us cum alio constituit duo. ergo est vnum
+            <lb ed="#S" n="55"/>in genere quantitatis. patet maior. quia duo
+            <lb ed="#S" n="56"/>sunt duae vnitates quantitatis. et duo sunt
+            <lb ed="#S" n="57"/>species vna quantitatis. Patet minor. quia
+            <lb ed="#S" n="58"/>deus et creatura sunt. et non sunt vnum. ergo
+            <lb ed="#S" n="59"/>sunt multa. cum itaque sint numerabilia erunt
+            <lb ed="#S" n="60"/>duo. scilicet deus vnum. et queque creatura vnum
+            <lb ed="#S" n="61"/>Hoc de primo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3e0mj-Dd1e1315">
+          <head xml:id="mdiqss-a3e0mj-Hd1e1317">Articulus 2</head>
+          <head xml:id="mdiqss-a3e0mj-Hd1e1319" type="question-title">Utrum in Deo sit numerus</head>
+          <p xml:id="mdiqss-a3e0mj-d1e1322">
+            <lb ed="#S" n="62"/>Quantum ad
+            secun<lb ed="#S" n="63" break="no"/>dum articulum. Utrum in deo sit numerus?
+            no<lb ed="#S" n="64" break="no"/>tandum est quod numerus proprie sumptus
+            pro<lb ed="#S" n="65" break="no"/>multitndine dicitur species quantitatis
+            discre<lb ed="#S" n="66" break="no"/>rae. vt vult philosophus in praedicamentis. Idem
+            tra<lb ed="#S" n="67" break="no"/>hitur ex. x. meth. vbi vult quod sit multitudo
+            men<lb ed="#S" n="68" break="no"/>surata per vnum. quae vtique quantitatis esse
+            vi<lb ed="#S" n="69" break="no"/>detur. multitudo enim ad quantitatem pertinet.
+            <lb ed="#S" n="70"/>Unde et propter hoc Boetius dicit. quod
+            nume<lb ed="#S" n="71" break="no"/>rus sit multitudo ex vnitatibus aggregata.
+            <lb ed="#S" n="72"/>non tamen intelligitur quod numerus sit in sola
+            quan<lb ed="#S" n="73" break="no"/>titate continua. hoc namque non habetur ex
+            litte<lb ed="#S" n="74" break="no"/>ra philosophi. nec est verisimile.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1353">
+            ¶ Ex hoc sequitur
+            se<lb ed="#S" n="75" break="no"/>cunda conditio quod numerus proprie dictus
+            <lb ed="#S" n="76"/>sit maior qualibet sua vnitate: saltem
+            ex<lb ed="#S" n="77" break="no"/>tensiue. patet. quia plures vnitates
+            faci<lb ed="#S" n="78" break="no"/>unt maius quam vnum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1364">
+            ¶ Ex hoc sequitur
+            ter<lb ed="#S" n="79" break="no"/>tium. quod vnitates numeri ex prie dicti aequa
+            <lb ed="#S" n="80"/>liter inter se differunt. patet. quia als plures
+            <lb ed="#S" n="81"/>vnitates non essent maius quam vna earum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1374">
+            <lb ed="#S" n="82"/>¶ Ex quo sequitur quarto. quod vbicunque
+            fue<lb ed="#S" n="83" break="no"/>rit numerus: ibi oportet esse diuersitatem
+            <lb ed="#S" n="84"/>Secundo est notandum. quod de numero aliter
+            <lb ed="#S" n="85"/>locuti sunt: et diuersimode: plus us:
+            dyonisi<lb ed="#S" n="86" break="no"/>us: Boctius: et Damascenus. p hilosc phus
+            <lb ed="#S" n="87"/>cnim. x. meth. videtur velle: quod numerus sit
+            multi<lb ed="#S" n="88" break="no"/>tudo mensurata per vnum. et hec est propria
+            <lb ed="#S" n="89"/>ratio numeri.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1394">
+            ¶ Dyonisi vero vlti. de
+            di<lb ed="#S" n="90" break="no"/>ui. nominibus dicit. vnum quod est connumerabile
+            <lb ed="#S" n="91"/>alteri: non est ipsum esse: vel ipsum. Unde vult
+            <lb ed="#S" n="92"/>quod numerus seuumper maior sit qualibet suarum
+            <lb ed="#S" n="93"/>xnitatum. sicut dictum erat in praecedenti
+            nota<lb ed="#S" n="94" break="no"/>bili: in secundo respicienti numerum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1407">
+            ¶ Sed
+            <lb ed="#S" n="95"/>Boe. in li. de tri. vult quod non sit alicubi
+            nume<lb ed="#S" n="96" break="no"/>rus: nisi vbi fuerit diuersitas essentialis. vnde
+            <lb ed="#S" n="97"/>dicit quod vbi nulla est diuersitas: ibi nullus
+            <lb ed="#S" n="98"/>est numerus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1418">
+            ¶ Dan. li. iii. c. viii. sic numerum
+            <lb ed="#S" n="99"/>describit. numerus est eorum quae diciturt. Et subdit.
+            impossi<lb ed="#S" n="100" break="no"/>bile est numerari ea quae secundum nihil dbtut. sed secundum hoc quod
+            <lb ed="#S" n="101"/>dferent: numerus intelligitur.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1427">
+            ¶ Ex quibus potest tertio
+            <lb ed="#S" n="102"/>netari. quod numerus intelligitur capi proprie. scilicet
+            <lb ed="#S" n="103"/>pro multitudine ex vnitatibus aggregata.
+            <lb ed="#S" n="104"/>que vere et proprie numerus dicitur. cui scilicet
+            <pb ed="#S" n="110-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>conueniunt conditiones expresse in primo
+            nota<lb ed="#S" n="2" break="no"/>bili. quomodo primi tres de numero locuti sunt in
+            prae<lb ed="#S" n="3" break="no"/>cedenti notabili.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1447">
+            ¶ Alio modo possumus
+            lo<lb ed="#S" n="4" break="no"/>qui de numero: communiter. prout omnis pluralitas
+            di<lb ed="#S" n="5" break="no"/>stinctorum vocetur numerus. etiam si illa
+            plurali<lb ed="#S" n="6" break="no"/>tas esset vnum. et non maior in vna vnitatum
+            <lb ed="#S" n="7"/>suarum quam in omnibus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1459">
+            ¶ Prima conclusio. In deo
+            <lb ed="#S" n="8"/>non est numerus: quo ad naturam diuinam proprie
+            lo<lb ed="#S" n="9" break="no"/>quendo de numero. Patet. quia ibi non est
+            multitu<lb ed="#S" n="10" break="no"/>do vnitatum: nec tres personae sunt aliquo modo
+            <lb ed="#S" n="11"/>magis ens vel perfectius: quam vna earum. quomodo
+            e<lb ed="#S" n="12" break="no"/>tiam ante dictum est. quod personae diuinae no
+            diffe<lb ed="#S" n="13" break="no"/>runt proprie numero. Unde Ambro. primo de tri.
+            <lb ed="#S" n="14"/>cap. primo. Patter et filius inquit: diuinitate vnum
+            <lb ed="#S" n="15"/>sunt. vbi nec substantia nec voluntas nec vlla
+            dif<lb ed="#S" n="16" break="no"/>ferentia. Est namque aliter quomodo vnum deum dicius.
+            <lb ed="#S" n="17"/>diuersitas plures facit. vnitas potestatis
+            ex<lb ed="#S" n="18" break="no"/>cludit veram quantitatem. quia vnitas numerus
+            <lb ed="#S" n="19"/>non est. Et Bonauem. in li. de tri. dicit. nulla in
+            <lb ed="#S" n="20"/>deo diuersitas est: nulla ex diuersitate
+            plura<lb ed="#S" n="21" break="no"/>litas. nulla ex accidentibus multitudo. atet
+            id<lb ed="#S" n="22" break="no"/>circo nec numerus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1494">
+            ¶ Secunda conclusio.
+            Ca<lb ed="#S" n="23" break="no"/>piendo numerum more Dan. scilicet large deus
+            <lb ed="#S" n="24"/>potest dici numerus. quia deus est tres distinctae
+            perso<lb ed="#S" n="25" break="no"/>nae: et sic est pluralitas distinctorum suppositorum
+            <lb ed="#S" n="26"/>quamuis haec supposita sint summe vnum. et non
+            <lb ed="#S" n="27"/>maius in tribus quam in vno eorum. Sic loquitur
+            <lb ed="#S" n="28"/>Dam. li. iii. c. v. vbi loquens de numero quo
+            nu<lb ed="#S" n="29" break="no"/>meramus: dicit. numerus non diuisionis vel
+            vni<lb ed="#S" n="30" break="no"/>onis causa natus est esse sed quantitatis et numera
+            <lb ed="#S" n="31"/>torum signatiuus. siue vnitorum siue diuisorum
+            <lb ed="#S" n="32"/>Et ca. viii. dicit. sciendum quod numerus eorum quae
+            <lb ed="#S" n="33"/>differunt: est. et impossibile est numerari ea:
+            <lb ed="#S" n="34"/>que secundum nihil differunt. secundum hoc quod differunt secundum
+            <lb ed="#S" n="35"/>hoc numerantur. Unde concedit. quod naturae
+            chri<lb ed="#S" n="36" break="no"/>sti numerantur: et sub quantitate discreta
+            redu<lb ed="#S" n="37" break="no"/>cuntur. Hoc de secundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a3e0mj-Dd1e1530">
+          <head xml:id="mdiqss-a3e0mj-Hd1e1532">Articulus 3</head>
+          <p xml:id="mdiqss-a3e0mj-d1e1534">
+            <lb ed="#S" n="38"/>Quantum ad tertium
+            <lb ed="#S" n="39"/>articulum est primum dubium. Utrum numerus in
+            <lb ed="#S" n="40"/>diuinis dicatur secundum substantiam: vel secundum relationem:
+            <lb ed="#S" n="41"/>Uidetur quod secundum subsntiam. quia dicitur ad se. ad nihil
+            <lb ed="#S" n="42"/>enim refertur. modo omne tale dicitur secundum substantiam.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1547">
+            ¶
+            Se<lb ed="#S" n="43" break="no"/>cundo. quia omnia quae sunt in aliis praedicamentis: cum
+            <lb ed="#S" n="44"/>ad diuina transumuntur: a relatione in
+            substan<lb ed="#S" n="45" break="no"/>tiam transeunt. vt dicit Danm. modo numerus est de
+            <lb ed="#S" n="46"/>praedicamento quantitatis. quare. etc.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1558">
+            ¶ Secundum
+            du<lb ed="#S" n="47" break="no"/>bium. Utrum vnitas in deo et etiam trinitas
+            ali<lb ed="#S" n="48" break="no"/>quid ponat: vel tantum excludat? Et videtur. quod
+            <lb ed="#S" n="49"/>tantum excludant. per magistrum ita dicentem
+            <lb ed="#S" n="50"/>Horum vsus magis est inductus causa
+            pri<lb ed="#S" n="51" break="no"/>uandi quam ponendi.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1571">
+            ¶ Item cum deus non sit
+            quan<lb ed="#S" n="52" break="no"/>titas: nec positiue sit numerus. eo quod a
+            quocun<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>que remouetur genus: ab eodem remouetur et
+            spe<lb ed="#S" n="54" break="no"/>cies.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1582">
+            ¶ Et Iside. dicit: quod numeri virtus est
+            <lb ed="#S" n="55"/>metrum id est diuisio. modo in diuinis positiue non
+            <lb ed="#S" n="56"/>est diuisio. Item si vnitas poneret: quid ergo esset
+            <lb ed="#S" n="57"/>illud?
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1591">
+            ¶ Tertium dubium. oritur ex dictis in
+            praece<lb ed="#S" n="58" break="no"/>denti articulo. Dictum enim fuit in articulo
+            pri<lb ed="#S" n="59" break="no"/>mo quod deus etiam esi vnum: prout vnum est
+            principi<lb ed="#S" n="60" break="no"/>um numeri. eo quod deus et creatura sunt duo.
+            <lb ed="#S" n="61"/>Et in secundo articulo dictumlfuit. quod de ratione
+            <lb ed="#S" n="62"/>numeri est: vt sit maius in toto quam in aliqua
+            vni<lb ed="#S" n="63" break="no"/>tatum. queritur: vtrum deus et creatura sint
+            ma<lb ed="#S" n="64" break="no"/>ius quam deus? Quod sic. quia sunt tantum: et amplius.
+            er<lb ed="#S" n="65" break="no"/>go per communem animi conceptionem sunt maius.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1611">
+            <lb ed="#S" n="66"/>¶ Secundo. quia nisi essent maius: non essent
+            nu<lb ed="#S" n="67" break="no"/>merus. tota enim multitudo non esset quid maius:
+            <lb ed="#S" n="68"/>quam vna vnitatum scilicet deus.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1620">
+            ¶ Ad primum dicatur quod
+            <lb ed="#S" n="69"/>numerus personarum in diuinis dicitur secundum relationem:
+            <lb ed="#S" n="70"/>et non secundum substantiam. probatur sic. quia secundum hoc est ibi
+            nu<lb ed="#S" n="71" break="no"/>merus: secundum quod est ibi distinctio. sed secundum solam
+            <lb ed="#S" n="72"/>relationem ibi est distinctio. igitur etc. Maior
+            <lb ed="#S" n="73"/>patet per dictum Dama. prius allegatum.
+            Impos<lb ed="#S" n="74" break="no"/>sibile est numeri ea quae secundum nihil differunt.
+            mi<lb ed="#S" n="75" break="no"/>nor patet. quia dffemrentia est tantum in distinctione
+            perso<lb ed="#S" n="76" break="no"/>narum. Unitas enim est omimoda: et summa in
+            es<lb ed="#S" n="77" break="no"/>sentia. secundum veritatem et fidem catholicam.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1642">
+            ¶ Ad
+            pri<lb ed="#S" n="78" break="no"/>mum motiuum in contrarium dicatur. quamuis numerus ad
+            <lb ed="#S" n="79"/>nihil dicatur relatiue. prout termini per se et
+            pro<lb ed="#S" n="80" break="no"/>prie siue secundum esse sunt in praesnnto ad aliquid. quia tamen
+            <lb ed="#S" n="81"/>distinctionem importat de suo modo significandi.
+            <lb ed="#S" n="82"/>recte sic rebus attribuitur: quemadinodum in eis
+            <lb ed="#S" n="83"/>distinctio reperitur. et quia distinctio secundum substantiam non
+            <lb ed="#S" n="84"/>reperitur in diuinis: sicuti est in numero
+            creatu<lb ed="#S" n="85" break="no"/>rarum. ideo numerus in diuinis. prout ibiud reperitur:
+            <lb ed="#S" n="86"/>dicit distinctionem in rebus relatis: et secundum
+            relati<lb ed="#S" n="87" break="no"/>onem.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1666">
+            ¶ Ad secundum. quod numerus qui est in diuinis
+            <lb ed="#S" n="88"/>non est quantitas discreta: proprie. cum non sit
+            <lb ed="#S" n="89"/>multitudo aggregata ex vnitatibus. sed sit tantum
+            <lb ed="#S" n="90"/>vna vnitas. sed magis importat alietatem: vel
+            <lb ed="#S" n="91"/>distinctionem personalem quae est ad aliquid.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1678">
+            ¶
+            Ali<lb ed="#S" n="92" break="no"/>ter etiam dici potest. quod large numerum capiendo
+            il<lb ed="#S" n="93" break="no"/>la trinitas possit dici numerus. sed quia solum
+            re<lb ed="#S" n="94" break="no"/>latiue sunt tres: ideo etiam solum relatiue sit ibi
+            <lb ed="#S" n="95"/>numerus. Et si velis. quod etiam large et improprie
+            <lb ed="#S" n="96"/>sit ibi quantitas discreta: tunc oporteret
+            glosa<lb ed="#S" n="97" break="no"/>ri regulam. quod intelligenda sit de attributis:
+            per<lb ed="#S" n="98" break="no"/>fectionem importantibus. numerus autem nec
+            perfecti<lb ed="#S" n="99" break="no"/>onem nec imperfectionem importat: ex suo modo
+            si<lb ed="#S" n="100" break="no"/>gnificandi. sed duntaxat distinctionem. et ideo qua
+            <lb ed="#S" n="101"/>ad hoc non ad substantiam quae indistincta est: sed ad
+            re<lb ed="#S" n="102" break="no"/>lationem distinctam refertur.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1704">
+            ¶ Ad secundum. videtur
+            <lb ed="#S" n="103"/>fuisse de mente magistri: quod nomen vnius deo
+            attri<lb ed="#S" n="104" break="no"/>buatur solum priuatiue: vt excludat pluralitatem
+            <lb ed="#S" n="105"/>essentialem. et eodem modo trinitas personarum. vel
+            <pb ed="#S" n="110-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>tres personae: vt secludatur solitudo: vel
+            caren<lb ed="#S" n="2" break="no"/>tia societatis. Et ad hoc allegat magister
+            Hila<lb ed="#S" n="3" break="no"/>tium. quamuis hylarius non dicat hoc expresse. nisi quod
+            <lb ed="#S" n="4"/>illorum nominum vsus inuentus est in deo:
+            ma<lb ed="#S" n="5" break="no"/>gis causa priuationis explicandae quam aliquid
+            po<lb ed="#S" n="6" break="no"/>nendi. Et forte mouebatur. quia vnum positiue
+            <lb ed="#S" n="7"/>dictum est principium quantitatis et numeri.
+            de<lb ed="#S" n="8" break="no"/>us autem in se non habet quantitatem. Uel
+            fortas<lb ed="#S" n="9" break="no"/>sis mouebatur dicto beati Dyonisii. ii. de
+            ange<lb ed="#S" n="10" break="no"/>lica hierarchia. dicentis. In deo negationes
+            <lb ed="#S" n="11"/>sunt vere affirmationes incompactae. quod est ex
+            <lb ed="#S" n="12"/>eo. quia dicendo. substantiarum alia corporea alia
+            incor<lb ed="#S" n="13" break="no"/>porea. et vltra subdiuidendo. omnia negatiua de
+            <lb ed="#S" n="14"/>deo dicuntur. inquantum negatio inclusa fuit
+            ne<lb ed="#S" n="15" break="no"/>gans. nec de illis dubitandum est. deus enim est
+            <lb ed="#S" n="16"/>non corporeus: non animatus: non sensitiuus: non
+            <lb ed="#S" n="17"/>rationalis. capiendo rationale prout est differentia
+            <lb ed="#S" n="18"/>animalis. Sed affirmationes quia conceptum proprium
+            <lb ed="#S" n="19"/>essentialem eorum non habemus: quando dicimus: deus
+            <lb ed="#S" n="20"/>est substantia prima: vel aliquod huiusmodi. non possunt hae
+            <lb ed="#S" n="21"/>adeo proprie esse verae. semper enim tam subiecto
+            <lb ed="#S" n="22"/>quam praedicato correspondet conceptus complexus.
+            <lb ed="#S" n="23"/>et non vnicus simplex saltem essentialis. quia talis
+            <lb ed="#S" n="24"/>non habetur a nobis in statu praesenti. Uel etiam
+            <lb ed="#S" n="25"/>quia huiusmodi affirmationes. vt dictum est sup:
+            ni<lb ed="#S" n="26" break="no"/>hil proprium de deo proprie exprimere possunt. sed
+            <lb ed="#S" n="27"/>solum improprie et diminute. vt dictum est
+            pri<lb ed="#S" n="28" break="no"/>us.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1778">
+            ¶ Secundo notandum. quod magister in hoc communiter
+            <lb ed="#S" n="29"/>non tenetur a multis. Et ideo dicendum. quod vt dictum
+            <lb ed="#S" n="30"/>est. quamuis semper nomen vnitatis sua
+            signifi<lb ed="#S" n="31" break="no"/>cata sub ratione priuationis importet: maxime
+            ta<lb ed="#S" n="32" break="no"/>men in deo verissimam ponit vnitatem. Immo
+            <lb ed="#S" n="33"/>in nul lo alio terminata est vnitas. Prina
+            <lb ed="#S" n="34"/>pars patet. quia vnitas et maxime entis quando
+            <lb ed="#S" n="35"/>intelligitur: semper sub ratione indiuisionis in
+            plu<lb ed="#S" n="36" break="no"/>ra intelligitur.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1798">
+            ¶ Secunda pars declaratur. tum quia
+            <lb ed="#S" n="37"/>deus est prima vnitas: ad quam omnes
+            posteri<lb ed="#S" n="38" break="no"/>ores reducuntur. tum quia est causa essendi vnum
+            <lb ed="#S" n="39"/>caeteris singulis. immo vnio vniuersi
+            exclu<lb ed="#S" n="40" break="no"/>sio vacui et singulorum corporum contactus ab
+            ip<lb ed="#S" n="41" break="no"/>so. vt ab ipso tanquam a causa habeat ortum. Tum
+            <lb ed="#S" n="42"/>quia diuisio aliqualis aliqua mododimn singuli aliis
+            <lb ed="#S" n="43"/>reperibilis est. Unde supremus angelus in duo
+            <lb ed="#S" n="44"/>tendit. scilicet in deum cui innititur vt conseruanti.
+            <lb ed="#S" n="45"/>et in se tan quam a deo in esse conseruatum. nec
+            po<lb ed="#S" n="46" break="no"/>test aliter esse: quin talis tendentia insit rebus a
+            <lb ed="#S" n="47"/>natura. modo huiusmodi diuisio nullo modo
+            ima<lb ed="#S" n="48" break="no"/>ginabilis est in deo.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1827">
+            ¶ Secunda
+            proposi<lb ed="#S" n="49" break="no"/>tio. Etiam trinitas et tres personae positiue non
+            <lb ed="#S" n="50"/>solum priuatione solitudinis ponitur in deo.
+            <lb ed="#S" n="51"/>Ratio. quia perfectissima ratio suppositorum
+            <lb ed="#S" n="52"/>est in deo. quodlibet nanque suppositum est
+            in<lb ed="#S" n="53" break="no"/>finitae virtutis: seu omnipotens. non tamen dico
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>quod proprie sint numerus. cuius causa dicta
+            <lb ed="#S" n="55"/>est in articulo praecedete.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1847">
+            ¶ Ad motiua in
+            contrari<lb ed="#S" n="56" break="no"/>um.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1853">
+            ¶ Ad primum quod magister in hoc communit
+            <lb ed="#S" n="57"/>non tenetur. nisi voluerit quod non sint
+            affirmati<lb ed="#S" n="58" break="no"/>ue in deo ita proprie. dicentes quid deus est
+            <lb ed="#S" n="59"/>sicut negatiue dicentes quid deus non est.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1862">
+            ¶ Ad
+            <lb ed="#S" n="60"/>secundum. quod deus proprie non est numerus: sicut nec
+            <lb ed="#S" n="61"/>quantitas. nihilominus proprie est tres
+            perso<lb ed="#S" n="62" break="no"/>nae: et tria supposita naturae intellectualis. quia
+            <lb ed="#S" n="63"/>nulla est ratio tante perfectionis supponendi in
+            <lb ed="#S" n="64"/>aliis. et hoc positiue intelligendo quanta ibi: non
+            <lb ed="#S" n="65"/>solum quia solitudo ibi non est.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1878">
+            ¶ Ad tertium. quam
+            <lb ed="#S" n="66"/>uis in deo non sit proprie numerus. quia non plures
+            <lb ed="#S" n="67"/>vnitates sunt absolute: nihilominus est
+            per<lb ed="#S" n="68" break="no"/>fectissime tres res: et tria supposita relatina.
+            <lb ed="#S" n="69"/>vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1889">
+            ¶ Ad quartum. vnitas ponit
+            essen<lb ed="#S" n="70" break="no"/>tiam diuinam tanquam substratum. quae est est ratio
+            to<lb ed="#S" n="71" break="no"/>tius vnitatis. et in quae nulla est ratio
+            diuisi<lb ed="#S" n="72" break="no"/>onis: vel diuersitatis. vt dictum est. quae tamen
+            ne<lb ed="#S" n="73" break="no"/>cessaria est in rebos dependentibus siue
+            creatu<lb ed="#S" n="74" break="no"/>ris.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1902">
+            ¶ Ad tertium dubium dicatur sicut fuit
+            cir<lb ed="#S" n="75" break="no"/>ca dis. viii. quod deus sit in praedicamento subsaiae. ita
+            michi<lb ed="#S" n="76" break="no"/>videtur probabiliter: quod deus et angelus sint duae
+            sub<lb ed="#S" n="77" break="no"/>stantiae: ita et duae essentie. ita etiam duae res:
+            <lb ed="#S" n="78"/>siue duo entia.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1913">
+            ¶ Secundo. quod non sint quid
+            ma<lb ed="#S" n="79" break="no"/>ius vel perfectius quam deus intensiue. Patet. tum
+            <lb ed="#S" n="80"/>quia deus est perfectio infinita quae per nullius
+            <lb ed="#S" n="81"/>additionem intensior fieri potest. tum. quia
+            perfe<lb ed="#S" n="82" break="no"/>ctio diuina omnem perfectionem omnium creaturarum
+            <lb ed="#S" n="83"/>eminenter includit. sicut et sol et candela non sunt
+            <lb ed="#S" n="84"/>intensiue magis lucidum quid quam sol.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1930">
+            ¶ Tertio. quod
+            <lb ed="#S" n="85"/>ni hilomiuus deus et creatura sunt perfectiones
+            <lb ed="#S" n="86"/>in pluribus entibus <sic>multiplicarae</sic>: quam est sola
+            per<lb ed="#S" n="87" break="no"/>fectio diuina. quia sunt in duobus entibus
+            ab<lb ed="#S" n="88" break="no"/>solutis. non autem perfectio diuina nisi in vno
+            <lb ed="#S" n="89"/>ente absoluto.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1946">
+            ¶ Per hoc ad motiuum in
+            con<lb ed="#S" n="90" break="no"/>trarium quod de ratione numeri est: quod sit maius in
+            <lb ed="#S" n="91"/>toto: quam in qualibet vnitatum. Hoc sic
+            intelligen<lb ed="#S" n="92" break="no"/>dum est. in toto numero sint perfectiones: sic
+            ma<lb ed="#S" n="93" break="no"/>gis mulriplicatae essentialiter quam in qualibet
+            vni<lb ed="#S" n="94" break="no"/>tatum. non autem magis intensiue. Et hoc de tertio
+            <lb ed="#S" n="95"/>articulo.
+            <lb ed="#S" n="96"/>Ad rationes ab
+            ini<lb ed="#S" n="97" break="no"/>tio huius motas.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1966">
+            ¶ Ad primam. quod istae tres
+            seu<lb ed="#S" n="98" break="no"/>illa trinitas est vnum priuatiue in
+            predi<lb ed="#S" n="99" break="no"/>camento quantitatis. prout opponitur
+            nu<lb ed="#S" n="100" break="no"/>mero vel etiam multitudini. Secundo quod
+            <lb ed="#S" n="101"/>res que est deus: est priuatiue in
+            quantita<lb ed="#S" n="102" break="no"/>te. quia signatur per vnum. et non est
+            pro<lb ed="#S" n="103" break="no"/>prie quantitas. Argumentum autem dicit:
+            <lb ed="#S" n="104"/>quia non sit quantitas: ideo non sit
+            posi<pb ed="#S" n="111-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tiue in praedicamento quantitatis. non rnspon sequt
+            <lb ed="#S" n="2"/>tur quin nihilominus sit ibi priuatiue.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e1990">
+            ¶ Ad
+            se<lb ed="#S" n="3" break="no"/>cundam. quod consequens non sit inconueniens tanquam
+            <lb ed="#S" n="4"/>de re signata in vniuersali per suum subiectum
+            <lb ed="#S" n="5"/>vel suum oppositum. Et ad improbationem quod
+            <lb ed="#S" n="6"/>arithmeticus non considerat de subiis seperatis.
+            <lb ed="#S" n="7"/>Respondetur quod verum sit inquantum entia sunt siue
+            substan<lb ed="#S" n="8" break="no"/>tiae. seu inquantum primae causae snnt. quia hoc est
+            me<lb ed="#S" n="9" break="no"/>thaphisici. nec inquantum sunt causa motus. sic
+            <lb ed="#S" n="10"/>enim est phisici. sed bene inquantum signantur: vel
+            per<lb ed="#S" n="11" break="no"/>dictionens numerales. vt inquantum eorum quatuor sunt
+            <lb ed="#S" n="12"/>dupli ad eorum duos. sic enim signantur per
+            ter<lb ed="#S" n="13" break="no"/>minos conclusionum arithmeticae disciplinae.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2016">
+            <lb ed="#S" n="14"/>¶ Ad tertium. Equocatio est in hoc nomine
+            termi<lb ed="#S" n="15" break="no"/>natum. quia non oportet quod omne vnum sit terminatum
+            <lb ed="#S" n="16"/>in virtute vel limitatum in essentia ad aliquam
+            <lb ed="#S" n="17"/>determinatum fin itum modum agendi essendi
+            <lb ed="#S" n="18"/>vel virtutis. sed vnum quod est deus: est bene de
+            <lb ed="#S" n="19"/>sui natura ad hoc terminatum quod non possit esse
+            <lb ed="#S" n="20"/>plura.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2034">
+            ¶ Ad quartum: quod est tertium
+            principa<lb ed="#S" n="21" break="no"/>le. quid dicendum sit: patet ex solutione tertiae
+            du<lb ed="#S" n="22" break="no"/>bitationis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2042">
+            ¶ Ad quintum: quod est quartum
+            princi<lb ed="#S" n="23" break="no"/>pale. negetur maior. vnum enim simplicissimum
+            <lb ed="#S" n="24"/>absolutum potest esse et est tres res relatiuae: et
+            <lb ed="#S" n="25"/>tria supposita relatiua quorum vnum non est
+            al<lb ed="#S" n="26" break="no"/>terum. vt supra dictum est.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2053">
+            ¶ Ad sextum quod est
+            quan<lb ed="#S" n="27" break="no"/>tum. negetur maior. et ad Boetium dicatur. quod loquatur
+            <lb ed="#S" n="28"/>de vnitate in communi id est communiter concepta.
+            <lb ed="#S" n="29"/>ac si diceret. quod ex replicatione vnitatis potest
+            fie<lb ed="#S" n="30" break="no"/>ri omnis numerus. Uel quod loquatur de vnitate
+            <lb ed="#S" n="31"/>continui: quae est in potentia omnis numerus pero
+            diui<lb ed="#S" n="32" break="no"/>sionem. immo est actu sub quaelibet specie numeri.
+            <lb ed="#S" n="33"/>licet non vnitatibus contra se inuicem diuisis. vt haec
+            <lb ed="#S" n="34"/>solent dici circa tertium phisicorum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2073">
+            ¶ Ad
+            ratio<lb ed="#S" n="35" break="no"/>nes quae fiunt pro quaesito. Loquendo de
+            nume<lb ed="#S" n="36" break="no"/>ro proprie. maior negetur prime rationis. trinitas
+            <lb ed="#S" n="37"/>enim dicitur: quasi trium suppositorum vnitas.
+            mo<lb ed="#S" n="38" break="no"/>do vna vnitas non est proprie numerus. Et
+            <lb ed="#S" n="39"/>ad probationem dicatur: quod personarum trinitas non
+            <lb ed="#S" n="40"/>est proprie ternarius. quia non est tres vnitates:
+            <lb ed="#S" n="41"/>sed vna.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2091">
+            ¶ Ad secundam. negando consequentiam. quia
+            <lb ed="#S" n="42"/>illae tres res sunt vna vnitas. et ideo non sunt
+            <lb ed="#S" n="43"/>numerus numeratus. qui requirit distinctas
+            vni<lb ed="#S" n="44" break="no"/>tates.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2100">
+            ¶ Ad tertiam. negetur maior: nisi
+            adda<lb ed="#S" n="45" break="no"/>tur: vbi fuerit distinctio essentialis. Et ad
+            <lb ed="#S" n="46"/>probationem. quod distinctio suppositorum in
+            ea<lb ed="#S" n="47" break="no"/>dem natura non facit proprie numerum
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2109">
+            <lb ed="#S" n="48"/>¶ Ad quartam. duplex est pluralitas. quaedam
+            <lb ed="#S" n="49"/>est rerum absolutarum. et vbi haec fuit:
+            nu<lb ed="#S" n="50" break="no"/>merum constituit. Alia est rerum
+            relatima<lb ed="#S" n="51" break="no"/>rum vt personarum in eadem natura
+            simpli<lb ed="#S" n="52" break="no"/>ci absoluta. et haec non est numerus. eo quod non
+            <lb ed="#S" n="53"/>sit proprie plures vnitates. Hatio pro
+            sup<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>posito est pro dictis.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2129">
+            ¶ Ad rationes
+            contra<lb ed="#S" n="55" break="no"/>quesitum diceretur secundum Damascenum. quod cum
+            <lb ed="#S" n="56"/>summa vnitate bene stat distinctio
+            perso<lb ed="#S" n="57" break="no"/>narum: et largo modo numerus dictus. et ergo secundum
+            <lb ed="#S" n="58"/>illum modum negaretur maior. Ad Boetium
+            <lb ed="#S" n="59"/>dicatur. quod loquatur de numero proprie dicto:
+            <lb ed="#S" n="60"/>qui est distinctarum essentialium vnitatum.
+          </p>
+          <p xml:id="mdiqss-a3e0mj-d1e2145">
+            <lb ed="#S" n="61"/>¶ Ad secundam. Illa descriptio numeri
+            da<lb ed="#S" n="62" break="no"/>tur de numero. proprie dicto. et talis non est in
+            <lb ed="#S" n="63"/>deo. vt di cit prima conclusio secundi articuli.
+            <lb ed="#S" n="64"/>Sed bene cum hoc stat: quod ibi sit numerus
+            <lb ed="#S" n="65"/>communiter dictus. vt dicit secunda
+            conclu<lb ed="#S" n="66" break="no"/>sio eiusdem articuli. Hoc de quaestione.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

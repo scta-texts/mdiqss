@@ -1,0 +1,1783 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Quaestio 3</title>
+        <author ref="#MarsiliusOfInghen">Marsilius of Inghen</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Quaestio 3</title>
+          <date when="2026-12-26">Dec 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="S" n="cod-m01s01">Strasbourg, 1501, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#S" n="21-r"/>
+        <cb ed="#S" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="mdiqss-a2ox9p"><!-- l1q3 -->
+        <head xml:id="mdiqss-a2ox9p-Hd1e101">Quaestio 3</head>
+        <head xml:id="mdiqss-a2ox9p-Hd1e103" type="question-title">Utrum theologia sit practica vel speculativa</head>
+        <p xml:id="mdiqss-a2ox9p-d1e106">
+          <lb ed="#S" n="97"/>TErtio queritur
+          <lb ed="#S" n="98"/>Utrum theologia sit practica
+          <lb ed="#S" n="99"/>vel speculatiua.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e115">
+          ¶ Primo
+          argu<lb ed="#S" n="100" break="no"/>itur quod sit practica. quia omnis lex est
+          practi<lb ed="#S" n="101" break="no"/>ca. sed theologia est lex. igitur. maior patet. quia
+          <lb ed="#S" n="102"/>lex dirigit actionem. quia leges iubent
+          viue<lb ed="#S" n="103" break="no"/>re secundum omnem virtutem. et prohibent omnem
+          mali<lb ed="#S" n="104" break="no"/>ciam. quinto aethicorum. minor patet. quia est
+          <pb ed="#S" n="21-v"/>
+          <cb ed="#S" n="a"/>
+          <lb ed="#S" n="1"/>le diuina. ista enim est lex adam: domine deus. secundo
+          <lb ed="#S" n="2"/>Regum. vii.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e137">
+          ¶ Confirmatur. quia vetus
+          testamen<lb ed="#S" n="3" break="no"/>tum est lex. Mat. xxii. igitur et nouum. consequentia tenet.
+          <lb ed="#S" n="4"/>quia in lege includitur euangelium. et econtra. vt
+          <lb ed="#S" n="5"/>dicit glosa super illud Ezechielis primo. Rota in
+          <lb ed="#S" n="6"/>rota est lex in euangelio. et euangelium in lege.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e149">
+          <lb ed="#S" n="7"/>¶ Secundo sic. illa scientia est practica cuius
+          <lb ed="#S" n="8"/>finis est opus. sed theologiae finis est opus. igitur
+          <lb ed="#S" n="9"/>maior patet. ii. meth. et minor patet Mat. xxii
+          <lb ed="#S" n="10"/>vbi dicitur. quod in duobus mandatis dilectionis
+          to<lb ed="#S" n="11" break="no"/>ta lex pendet et prophete. ergo dilectio dei et
+          proxi<lb ed="#S" n="12" break="no"/>mi quae est quadam praxis voluntatis. et quod
+          <lb ed="#S" n="13"/>dam opus eius est finis theologiae. Idem ad
+          <lb ed="#S" n="14"/>Ronm. xiii. Plenitudo legis est dilectio. et
+          <lb ed="#S" n="15"/>prime ad Thi. primo. Finis praecepti est
+          chari<lb ed="#S" n="16" break="no"/>tas. Et beatus Aug. in ench. ca. vlti. Omnia
+          prae<lb ed="#S" n="17" break="no"/>cepta ad charitatem referuntur. de qui dic apostolus.
+          <lb ed="#S" n="18"/>Finis praecepti est charitas. Item primo de doc.
+          <lb ed="#S" n="19"/>christi. c. xli. Omnium inquit quae dicta sunt: exquo de
+          <lb ed="#S" n="20"/>rebus tractamus: haec summa est: vt intelligatur
+          le<lb ed="#S" n="21" break="no"/>gis et diuinarum scripturarum plenitudo et finis
+          <lb ed="#S" n="22"/>esse dilectio rei: qua fruendum est. et rei quae
+          no<lb ed="#S" n="23" break="no"/>biscum illa re frui potest. Et quasi innumerales sunt
+          <lb ed="#S" n="24"/>auctoritates illud sonantes.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e191">
+          ¶ Probatur etiam
+          <lb ed="#S" n="25"/>ratione. quia cum in theologia sint diuersi habitus
+          <lb ed="#S" n="26"/>vel eorum finis est cognoscere deum. et sic finis
+          <lb ed="#S" n="27"/>praecepti non esset charitas. vel est diligere
+          de<lb ed="#S" n="28" break="no"/>um quod est amor voluntatis. et ex consequenti praxis
+          <lb ed="#S" n="29"/>et habetur propositum.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e204">
+          ¶ In oppositum arguitur sic.
+          <lb ed="#S" n="30"/>scientia quae est de subiis separatis est speculatiua.
+          <lb ed="#S" n="31"/>sed theologia est huiusmodi. maior est philosophi. vi.
+          me<lb ed="#S" n="32" break="no"/>tha. et minor patet. quia est de deo et de angelis
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e213">
+          <lb ed="#S" n="33"/>¶ Secundo sic. Cheologiae finis est scirc. igitur
+          <lb ed="#S" n="34"/>ipsa est speculatiua. consequentia tenet ex. ii. met.
+          the<lb ed="#S" n="35" break="no"/>orice finis est veritas. antecedens patet per beatum Aug.
+          <lb ed="#S" n="36"/>in sermone de Iob dicentem. Omnis operatio et
+          <lb ed="#S" n="37"/>omne studium nostrum est sanare ocuinum cordis
+          <lb ed="#S" n="38"/>vnde videatur deus.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e229">
+          ¶ Item tertio. quia est
+          suiip<lb ed="#S" n="39" break="no"/>sius gratia. ergo est speculatiua. consequentia patet
+          per<lb ed="#S" n="40" break="no"/>philsophum in prologo meth. et antecedens patet per illud
+          Pro<lb ed="#S" n="41" break="no"/>uerb. ix. Misit ancillas suas id est ceteras
+          scic<lb ed="#S" n="42" break="no"/>tias vocare ad arcem.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e240">
+          ¶ Item quarto Boe
+          <lb ed="#S" n="43"/>tius li. de trini. tres ponit scientias
+          speculati<lb ed="#S" n="44" break="no"/>uas. et primum earum ponit theologiam.
+        </p>
+        <p xml:id="mdiqss-a2ox9p-d1e248">
+          ¶ In hac
+          <lb ed="#S" n="45"/>questione erunt quinque articuli. primus recitat
+          opi<lb ed="#S" n="46" break="no"/>niones diuersas probabiles. vt quilibet eligat
+          <lb ed="#S" n="47"/>sibi placentem. In secundo quid sit praxis. et quis
+          habi<lb ed="#S" n="48" break="no"/>tus scientificus speculatiuus dicatur vel
+          pra<lb ed="#S" n="49" break="no"/>tticus. Tertius penes quid distinguantur scientia
+          <lb ed="#S" n="50"/>practica et speculatiua. Quarto praemittam
+          pro<lb ed="#S" n="51" break="no"/>babiles suppositiones. Et quinto ex illis
+          respon<lb ed="#S" n="52" break="no"/>debo ad quad eretvn
+          etrs
+        </p>
+        <div xml:id="mdiqss-a2ox9p-Dd1e268">
+          <head xml:id="mdiqss-a2ox9p-Hd1e270">Articulus 1</head>
+          <head xml:id="mdiqss-a2ox9p-Hd1e272" type="question-title">De opinionibus diversis probabilibus</head>
+          <p xml:id="mdiqss-a2ox9p-d1e275">
+            <cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>Quo ad primum est
+            <lb ed="#S" n="54"/>notandum. quod valde varii modi sunt dicendi
+            no<lb ed="#S" n="55" break="no"/>strorum magistrorum de hac quaestione. Dicit enim
+            pri<lb ed="#S" n="56" break="no"/>mo sanctus Thomas prima parte summae. que.
+            <lb ed="#S" n="57"/>prima arti. quarto. quod partim sit practica. partim
+            spe<lb ed="#S" n="58" break="no"/>culatiua. principalius tamen sit speculatiua. et est
+            <lb ed="#S" n="59"/>probabilis valde.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e294">
+            ¶ Secunda opinio est Petrir
+            <lb ed="#S" n="60"/>de taranta. quod sit practica et speculatiua simul
+            <lb ed="#S" n="61"/>dicit enim quod triplex sit perfectio intellectus. vna
+            <lb ed="#S" n="62"/>in se inquantum recipit cognitionem. et sic perficitur
+            <lb ed="#S" n="63"/>scientiis speculatiuis. Alia excitatiue: inquantum
+            <lb ed="#S" n="64"/>excitat affectionem. Et tertia extensiue: inquantum
+            <lb ed="#S" n="65"/>regulat operationem. et sic perficitur scientiis
+            practi<lb ed="#S" n="66" break="no"/>cis pure. sed prout medio modo se habet. scilicet.
+            exci<lb ed="#S" n="67" break="no"/>tando affectionem perficitur scientia speculatiua et
+            pra<lb ed="#S" n="68" break="no"/>ctica simil: que participat vtriusque extremi
+            natu<lb ed="#S" n="69" break="no"/>ram. et dicit quod talis medius habitus est
+            theolo<lb ed="#S" n="70" break="no"/>gia.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e320">
+            ¶ Tertia opinio est scoti. occam. gregorii
+            <lb ed="#S" n="71"/>et multorum aliorum quae dicunt quod theologia sit
+            no<lb ed="#S" n="72" break="no"/>ticia practica. et mouentur rationibus factis ante
+            <lb ed="#S" n="73"/>oppositum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e330">
+            ¶ Quarta opinio est Egidii
+            que<lb ed="#S" n="74" break="no"/>stio. sexta prologi. et Thome de argentina quarta
+            <lb ed="#S" n="75"/>que. prologi. dicentium quod sit affectiua. eo quod
+            affe<lb ed="#S" n="76" break="no"/>ctum dirigit ad dilectionem dei super omnia: si multer et
+            <lb ed="#S" n="77"/>disponit. Hae sunt opiniones probabilesde hac
+            <lb ed="#S" n="78"/>materia. quilibet videat quae sibi placeat. ego
+            <lb ed="#S" n="79"/>ad opionem primam. scilicet sancti Thome magis sum
+            in<lb ed="#S" n="80" break="no"/>clinatus. et quasi conformiter illi ad
+            questio<lb ed="#S" n="81" break="no"/>nem respondebo. Hoc de primo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2ox9p-Dd1e351">
+          <head xml:id="mdiqss-a2ox9p-Hd1e353">Articulus 2</head>
+          <head xml:id="mdiqss-a2ox9p-Hd1e355" type="question-title">Quid sit praxis et quid speculatio</head>
+          <p xml:id="mdiqss-a2ox9p-d1e358">
+            <lb ed="#S" n="82"/>Uenio ad secundum
+            <lb ed="#S" n="83"/>ad videndum quid sit praxis et quid speculatio.
+            <lb ed="#S" n="84"/>Circa quem est notandum quod speculatio potest
+            ca<lb ed="#S" n="85" break="no"/>pi tripliciter. Primo large: vt quaelibet
+            consi<lb ed="#S" n="86" break="no"/>deratio scientiae artis vel prudenterie diceretur
+            <lb ed="#S" n="87"/>speculatio. quomodo sumitur sexto aethicorum. vbi
+            ar<lb ed="#S" n="88" break="no"/>tibus et prudentie assignatur. et sic praxis
+            con<lb ed="#S" n="89" break="no"/>siliatiua prudentiae in intellectu potest dici
+            spe<lb ed="#S" n="90" break="no"/>culatio.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e380">
+            ¶ Secundo modo stricte. et sic videtur esse
+            con<lb ed="#S" n="91" break="no"/>templatio veritatis: secundum sue cognitionis
+            na<lb ed="#S" n="92" break="no"/>turam: non ordinata in opus elicitum: vel
+            impe<lb ed="#S" n="93" break="no"/>ratum voluntatis circa agibile vel factibile. sed
+            <lb ed="#S" n="94"/>sistens in ipso ad nullam operationem respectu
+            ob<lb ed="#S" n="95" break="no"/>iecti agibilis vel factibilis tanquam finem
+            natu<lb ed="#S" n="96" break="no"/>raliter ordinata. Est autem agibile obiectum
+            cir<lb ed="#S" n="97" break="no"/>ca quod est electio prudentiae. factibile
+            circa<lb ed="#S" n="98" break="no"/>quod est operatio artis. Differunt autem
+            pru<lb ed="#S" n="99" break="no"/>dentia et ars. quia operatio prudentiae ad hoc
+            <lb ed="#S" n="100"/>tendit: vt electio sit recta. inquantum dependet
+            <lb ed="#S" n="101"/>ab arte. siue rectae rationi conformiter sit eligibile
+            <lb ed="#S" n="102"/>siue non. sic dicitur secundo metha. quod theoricae. it
+            <pb ed="#S" n="22-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>speculatiuae scientiae finis est veritas. supple non
+            <lb ed="#S" n="2"/>ordinata ad operationem. Et ab hac speculati
+            <lb ed="#S" n="3"/>one scientia dicitur proprie speculatiua. vt phisica. l
+            <lb ed="#S" n="4"/>methaphisica. Nam si medicus vtens phisi
+            <lb ed="#S" n="5"/>ca ordinet eam ad opus: hoc non est secundum
+            rati<lb ed="#S" n="6" break="no"/>onem phisicae. sed inquantum est principium medicinae
+            <lb ed="#S" n="7"/>ipse enim eam extendit vltra suum proprium finem
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e428">
+            <lb ed="#S" n="8"/>¶ Tertio modo sumitur speculatio strictissime.
+            <lb ed="#S" n="9"/>scilicet vt est illa vltimata dei contemplatio: in qua
+            <lb ed="#S" n="10"/>formaliter consistit hominis faelicitas. de quae. x.
+            aethi<lb ed="#S" n="11" break="no"/>corum. Perfecta faelicitas speculatiua
+            opera<lb ed="#S" n="12" break="no"/>tio. de qua non ad praesens. quia de hac non
+            <lb ed="#S" n="13"/>dicitur vel intelligitur: quod consistat in cognitione et
+            <lb ed="#S" n="14"/>dilectione summi boni. hoc erit in operatione
+            in<lb ed="#S" n="15" break="no"/>tellectus: obiectum beatificum cognoscentis
+            <lb ed="#S" n="16"/>et etiam in actu voluntatis super omnia
+            diligen<lb ed="#S" n="17" break="no"/>tis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e453">
+            ¶ Ex quo sequitur quod speculatiua scientia
+            pro<lb ed="#S" n="18" break="no"/>prie dicitur: cuius finis secundum suam naturam vltimus est
+            <lb ed="#S" n="19"/>cognitio veri. et non principaliter vltra relata ad
+            <lb ed="#S" n="20"/>opus agibile vel factibile.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e462">
+            ¶ Secundo est
+            no<lb ed="#S" n="21" break="no"/>tandum quod praxis large potest dici secundum Eust.
+            pri<lb ed="#S" n="22" break="no"/>mo aethicorum. operatio potentiae libere vel
+            natu<lb ed="#S" n="23" break="no"/>ralis. et non est vis de hac acceptione.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e471">
+            ¶
+            Stri<lb ed="#S" n="24" break="no"/>cte. est operatio potentie cognoscitiue. iquantum
+            <lb ed="#S" n="25"/>cognoscitiua est: siue libera siue non libera
+            ex<lb ed="#S" n="26" break="no"/>titerit
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e480">
+            ¶ Magis proprie est operatio ab
+            homi<lb ed="#S" n="27" break="no"/>ne libere producta cir ca agibile artis libere. et
+            <lb ed="#S" n="28"/>sic magis est ad propositum. quia solum habet locum
+            <lb ed="#S" n="29"/>in operibus voluntatis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e489">
+            ¶ Sed quarto et
+            strictissi<lb ed="#S" n="30" break="no"/>me est operatio elicita conformiter dictamini
+            ratio<lb ed="#S" n="31" break="no"/>nis. et intelligitur rationis practicae circa agibile.
+            <lb ed="#S" n="32"/>et sic describit eam Eustratius primo aethicorum: quod
+            <lb ed="#S" n="33"/>praxis est secundum electionem hominis operatio. sicut
+            ope<lb ed="#S" n="34" break="no"/>ratio voluntatis elicita per deliberationem
+            pre<lb ed="#S" n="35" break="no"/>uiam circa agibile vel factibile. Et he duae vl
+            <lb ed="#S" n="36"/>timae maxime tertia acceptio praxis dicit
+            il<lb ed="#S" n="37" break="no"/>lud et exprimit. vnde scientia practica solet dici.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e509">
+            <lb ed="#S" n="38"/>¶ Sed contra illam descriptionem praxis sunt
+            du<lb ed="#S" n="39" break="no"/>bia.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e517">
+            ¶ Primum. quia angeli praxim exercent
+            cir<lb ed="#S" n="40" break="no"/>ca nos. qui tamen non electionem hominis operantur.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e522">
+            <lb ed="#S" n="41"/>¶ Secundo volitio impossibilis est praxis: cum
+            <lb ed="#S" n="42"/>sit actio hominis libera. non tamen est secundum electio
+            <lb ed="#S" n="43"/>nem. cum voluntas sit impossibilium. electio
+            au<lb ed="#S" n="44" break="no"/>tem non.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e533">
+            ¶ Tertio. quia acceptio finis est
+            pra<lb ed="#S" n="45" break="no"/>xia: et non electio. cum electio sit eorum quae sunt
+            <lb ed="#S" n="46"/>ad finem in eodem tertio.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e540">
+            ¶ Quarto. quia
+            e<lb ed="#S" n="47" break="no"/>lectio est quaedam praxis. et non secundum electionem
+            <lb ed="#S" n="48"/>cum electionis non sit electio. sicut neque actionis
+            <lb ed="#S" n="49"/>actio. phi..
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e549">
+            ¶. er operatio incontinentis est
+            pra<lb ed="#S" n="50" break="no"/>xis cum imputetur ei. et non secundum electionem.
+            inconti<lb ed="#S" n="51" break="no"/>nens enim concupiscens operatur. eligens autem
+            <lb ed="#S" n="52"/>non. tertio aethicorum et quinto.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e558">
+            ¶ Sed econtra
+            vi<lb ed="#S" n="53" break="no"/>detur. quod non omnis operatio hominis secundum
+            electi<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>onem sit pratis. quia aliquis eligere potest
+            spe<lb ed="#S" n="55" break="no"/>culari. et speculatio non videtur esse praxis. quia
+            <lb ed="#S" n="56"/>praxis videtur esse actus voluntatis. non intellectus
+            <lb ed="#S" n="57"/>alis enim speculatiua scientia esset practica.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e573">
+            ¶
+            Se<lb ed="#S" n="58" break="no"/>cundo. quia aliquis potest eligere. considerare
+            praectice<lb ed="#S" n="59" break="no"/>vel aliam operationem intellectus. et talis non
+            vi<lb ed="#S" n="60" break="no"/>detur esse praxis. quia praxis videtur esse in actibus
+            <lb ed="#S" n="61"/>voluntatis. non intellectus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e584">
+            ¶ Tertio. factio
+            mecha<lb ed="#S" n="62" break="no"/>nica potest esse electio. vt beatus Petrus elegit
+            <lb ed="#S" n="63"/>ire piscatum. Ioh. xxi. et talis non videtur esse
+            pra<lb ed="#S" n="64" break="no"/>ctica. quia sic factio esset actio. contra philsophus. vi
+            <lb ed="#S" n="65"/>aethicorum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e595">
+            ¶ Quarto. quia comedere et bibtane
+            ca<lb ed="#S" n="66" break="no"/>dunt sub electione. et non sunt praxes. igitur.
+            ma<lb ed="#S" n="67" break="no"/>ior nota. minor probatur. quia si illaeessent praxes
+            <lb ed="#S" n="68"/>tunc praxis esset in brutis. cum illa eis
+            conueni<lb ed="#S" n="69" break="no"/>ant. falsitas consequentis patet per philosophum. vi.
+            aethi<lb ed="#S" n="70" break="no"/>corum dicentem: quod bruta quidem sensum habent.
+            <lb ed="#S" n="71"/>actum tamen non communicant. id est praxim. secundum
+            <lb ed="#S" n="72"/>Eustracium ibidem.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e613">
+            ¶ Pro solutione istorum est
+            no<lb ed="#S" n="73" break="no"/>tandum. quod electio sumitur tripliciter. Uno modo
+            pro<lb ed="#S" n="74" break="no"/>prie prout est voluntarium praeconsiliatum. et sic
+            su<lb ed="#S" n="75" break="no"/>mitur in tertio aethicorum. et solum est de his quae sunt
+            <lb ed="#S" n="76"/>ad finem. quia vt ibidem dicitur. de fine non est
+            con<lb ed="#S" n="77" break="no"/>silium. et solum etiam est de his quae sunt in
+            pote<lb ed="#S" n="78" break="no"/>state nostra. quia electio sic accepta non est
+            <lb ed="#S" n="79"/>impossibilium. ibidem. Secundo modo praepositis
+            <lb ed="#S" n="80"/>duobus vnius prae alio acceptio. quo modo dicit
+            <lb ed="#S" n="81"/>philosophus incontinentes agere secundum electionem. dicit
+            <lb ed="#S" n="82"/>enim quod incontinentes eligunt pro eis. quae vere
+            bo<lb ed="#S" n="83" break="no"/>na sunt. alia que videntur eis bona
+            delectabi<lb ed="#S" n="84" break="no"/>lia sisiebiipsis existentia nociua. nono aethico.
+            <lb ed="#S" n="85"/>secundo quo modo aliquis eligit: sed non deliberate
+            <lb ed="#S" n="86"/>Tertio sumitur electio largissime. et est libse
+            po<lb ed="#S" n="87" break="no"/>testatis: secundum se indeterminate ad aliquid det
+            <lb ed="#S" n="88"/>minatio. quo modo eligere idem est quod
+            libe<lb ed="#S" n="89" break="no"/>re velle: vel nolle. et sic philosophus primo aethicorum
+            <lb ed="#S" n="90"/>dicit. finem vltimum esse eligibilem propter se tantum
+            <lb ed="#S" n="91"/>Est autem haec determinatio vel quo ad actus
+            eli<lb ed="#S" n="92" break="no"/>citos. putam velle amare. vel velle odire.
+            vel<lb ed="#S" n="93" break="no"/>imperatos. sicut ad sedere. vel currere. seu etiam quando
+            <lb ed="#S" n="94"/>que quo ad actus intellectus. sicut sunt
+            consi<lb ed="#S" n="95" break="no"/>derare vel non considerare. prout huiusmodi subsunt
+            vo<lb ed="#S" n="96" break="no"/>luntati de eis imperanti. Eustracius autem in
+            <lb ed="#S" n="97"/>descriptione praxis sumit electionem
+            strictissi<lb ed="#S" n="98" break="no"/>me.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e672">
+            ¶ Pro secundo argumento attendendum
+            <lb ed="#S" n="99"/>est quo ad hoc: quod huiusmodi praxis potest dici
+            du<lb ed="#S" n="100" break="no"/>plex. Una essentialiter praxis vel primaria
+            <lb ed="#S" n="101"/>praxis: quae manet in voluntate. sicut
+            voli<lb ed="#S" n="102" break="no"/>tio vel nolitio circa agibile. Alia quae est
+            de<lb ed="#S" n="103" break="no"/>nominatiue praxis: vel secundario. quia est
+            de<lb ed="#S" n="104" break="no"/>nominatiue seu secundario voluntarie. eo quoed
+            <lb ed="#S" n="105"/>est voluntarie imperata. sicut actus transeum
+            <lb ed="#S" n="106"/>tes. vel actus intellectus inquantum dependent
+            <pb ed="#S" n="22-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>ab imperio voluntatis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e698">
+            ¶ Exhis patet quid sit
+            <lb ed="#S" n="2"/>dicendum ad obiectiones. Ad primam. quod
+            ange<lb ed="#S" n="3" break="no"/>li dicuntur homines. capiendo hominem large.
+            <lb ed="#S" n="4"/>pro omni natura rationali. sicut suum oppositum
+            <lb ed="#S" n="5"/>scilicet. nemo. quod est nullus homo capitur Mat.
+            <lb ed="#S" n="6"/>xi. cum dicitur. Nemo nouit paterem: nisi filius idest
+            <lb ed="#S" n="7"/>nulla rationalis natura. Uerum si caperetur homo
+            <lb ed="#S" n="8"/>prout est animal rationale: ratio procederet. quodo
+            <lb ed="#S" n="9"/>accipitur Ioh. primo. cum dicitur. Nemo deum
+            vi<lb ed="#S" n="10" break="no"/>dit vnquam. et tunc diceretur. quod Eustra. describeret
+            <lb ed="#S" n="11"/>praxim hominis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e723">
+            ¶ Ad secundam instantiam
+            <lb ed="#S" n="12"/>quod volitio sit impossibilis. licet non electio.
+            pri<lb ed="#S" n="13" break="no"/>mo modo tamen est electio largissime. scilicet
+            ter<lb ed="#S" n="14" break="no"/>tio modo. vel large. scilicet secundo modo. Et adde quod non
+            <lb ed="#S" n="15"/>est inconueniens non omnem volitionem esse electi
+            <lb ed="#S" n="16"/>onem stricte.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e736">
+            ¶ Eodem modo ad tertiam.
+            </p>
+          <p xml:id="mdiqss-a2ox9p-d1e738">
+            ¶ Ad
+            quar<lb ed="#S" n="17" break="no"/>tam. quod electio est ipsamet volitio. et ergo est
+            pra<lb ed="#S" n="18" break="no"/>xis. quandoque etiam de electione est electio. vt si
+            plu<lb ed="#S" n="19" break="no"/>res de eodem agibili diumsimode eligant.
+            volun<lb ed="#S" n="20" break="no"/>tas vnam electionem acceptat. et aliam non.
+            OD<lb ed="#S" n="21" break="no"/>autem obiicitur. actionis non sit actio. intelligitur quod
+            <lb ed="#S" n="22"/>non sit de ratione actionis. vt de per se terminetur
+            <lb ed="#S" n="23"/>ad aliam actionem sic etiam non est de ratione
+            electi<lb ed="#S" n="24" break="no"/>onis quod de per se terminetur ad aliam electionem
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e758">
+            <lb ed="#S" n="25"/>¶ Ad quintam. quod licet incontinens non operetur
+            <lb ed="#S" n="26"/>secundum electionem proprie dictam. tamen operatur secundum
+            ele<lb ed="#S" n="27" break="no"/>ctionem communiter vel large dictam.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e767">
+            ¶ Ad
+            se<lb ed="#S" n="28" break="no"/>cundam rationem quae arguit ex aduerso dicitur quod omnis
+            <lb ed="#S" n="29"/>operatio secundum electionem secundo modo dictam est
+            <lb ed="#S" n="30"/>praxis. dummodo sit circa agibile.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e776">
+            ¶ Ad
+            pri<lb ed="#S" n="31" break="no"/>mam in stantiam dicitur. quod speculatio dependens ab
+            <lb ed="#S" n="32"/>imperio voluntatis est obiectum electionis: et
+            <lb ed="#S" n="33"/>praxis voluntatis. sicut si quis eligeret:
+            propo<lb ed="#S" n="34" break="no"/>sitis duobus vnum prae alio. quod eligeret: esset
+            ob<lb ed="#S" n="35" break="no"/>iectum praxis seu volitionis. sed non esset praxis
+            <lb ed="#S" n="36"/>proprie. speculatio enim est sapientiae actio. gratia cuius
+            <lb ed="#S" n="37"/>consequende praecipit prudentia. v. aethicorum. et fit
+            <lb ed="#S" n="38"/>electio voluntatis. Potest etiam
+            conclu<lb ed="#S" n="39" break="no"/>di vel concedi quod sit praxis vel actio
+            attribu<lb ed="#S" n="40" break="no"/>tiue. quia ad eam tanquam ad finem
+            termina<lb ed="#S" n="41" break="no"/>tur actus voluntatis. et negetur consequentia.
+            <lb ed="#S" n="42"/>cum infertur speculatio est praxis. igitur
+            spe<lb ed="#S" n="43" break="no"/>culatiua scientia est practica. quia locus a
+            con<lb ed="#S" n="44" break="no"/>iugatis non tenet: nisi in predicationibus
+            quid<lb ed="#S" n="45" break="no"/>ditatiuis. non enim sequitur. actio est passio. igitur
+            <lb ed="#S" n="46"/>agere est pati. vel vbi vtrobique est vniformis
+            <lb ed="#S" n="47"/>denominatio. Modo licet eadem res sit
+            spe<lb ed="#S" n="48" break="no"/>culatio et praxis: tamen hoc non est
+            quiddi<lb ed="#S" n="49" break="no"/>tatiua vel essentiali praedicatione. vel vnifor
+            <lb ed="#S" n="50"/>mi denominatione. quia speculatio intellectus
+            <lb ed="#S" n="51"/>dicitur: inquantum ab eo procedit respectu
+            obie<lb ed="#S" n="52" break="no"/>cti in cuius cognitone sistitur. eadem praxis
+            <lb ed="#S" n="53"/>dicitur inquantum voluntas ad hanc
+            volen<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>do concurrit vt ad terminum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e833">
+            ¶ Ad
+            secun<lb ed="#S" n="55" break="no"/>dam. quod si quis eligat considerare. et ex hoc
+            con<lb ed="#S" n="56" break="no"/>sideret quod illa consideratio est praxis imperata
+            <lb ed="#S" n="57"/>inquantum a voluntate dependet. vel quod est
+            <lb ed="#S" n="58"/>obiectum ad quod praxis terminatur.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e844">
+            ¶ Ad
+            <lb ed="#S" n="59"/>tertiam. quod factio mechanica inquantum fit a
+            volun<lb ed="#S" n="60" break="no"/>tate eligente vel volente est praxis
+            impera<lb ed="#S" n="61" break="no"/>ta. vel secundario dicta. vnde in operibus artis
+            ge<lb ed="#S" n="62" break="no"/>nerale est quod sint ab arte. et sic factiones
+            dicun<lb ed="#S" n="63" break="no"/>tur. et habent vnam rectitudiuem: quando fiunt
+            confor<lb ed="#S" n="64" break="no"/>miter et debite secundum artem. Secundo quod sunt a
+            vo<lb ed="#S" n="65" break="no"/>luntate. et sic dicuntur actiones imperate:
+            vel<lb ed="#S" n="66" break="no"/>praxes. et habent aliam rectitudinem scilicet quod fiant
+            <lb ed="#S" n="67"/>per media debita. et ad bonum finem. et ideo si quis
+            <lb ed="#S" n="68"/>artifex bouum aedificet templum: opus est rectum
+            <lb ed="#S" n="69"/>secundum artem. sed si ad idolorum culturam: vel
+            <lb ed="#S" n="70"/>cum iactura aliena opus est obliquum secundum
+            vo<lb ed="#S" n="71" break="no"/>luntatem. Nec est inconueniens quod idem sit actio
+            <lb ed="#S" n="72"/>et factio diumsimode. quia diuisio philosophi. vi.
+            aethi<lb ed="#S" n="73" break="no"/>corum non est per membra opposita. sed per
+            <lb ed="#S" n="74"/>membra in ratione diuersa. vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e881">
+            ¶ Ad
+            <lb ed="#S" n="75"/>quartam quod comedere et bibere. etc. huiusmodi sunt
+            prae<lb ed="#S" n="76" break="no"/>xes inquantum fiunt a voluntate libere. et negetur
+            con<lb ed="#S" n="77" break="no"/>sequentia. quod ergo in brutis sit actio vel
+            pra<lb ed="#S" n="78" break="no"/>xis: cum non libere agant. conceditur tamen quod
+            hu<lb ed="#S" n="79" break="no"/>iusmodi opera prout fierent ab appetitu
+            sensiti<lb ed="#S" n="80" break="no"/>uo: voluntate non concurrente: sicut in pueris
+            <lb ed="#S" n="81"/>ante vsum rationis. vel in furiosis: seu
+            fatu<lb ed="#S" n="82" break="no"/>is: non essent praxes siue actiones. prout actio
+            <lb ed="#S" n="83"/>conuertitur cum praxi. et sic sunt in brutis
+            con<lb ed="#S" n="84" break="no"/>medere et bibere. Et hoc desecundo articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2ox9p-Dd1e906">
+          <head xml:id="mdiqss-a2ox9p-Hd1e908">Articulus 3</head>
+          <head xml:id="mdiqss-a2ox9p-Hd1e910" type="question-title">Penes quid distinguantur scientia practica et speculativa</head>
+          <p xml:id="mdiqss-a2ox9p-d1e913">
+            <lb ed="#S" n="85"/>Quo ad tertium
+            ar<lb ed="#S" n="86" break="no"/>ticulum est sciendum. quod scientia practica et
+            spe<lb ed="#S" n="87" break="no"/>culatiua dupliciter distinguuntur. scilicet a fine.
+            <lb ed="#S" n="88"/>sicut tangit philosophus secundo meth. dicens quod
+            the<lb ed="#S" n="89" break="no"/>orice finis est veritas. id est speculatiuae
+            sci<lb ed="#S" n="90" break="no"/>entiae finis est cognitio veritaturis. non
+            dire<lb ed="#S" n="91" break="no"/>cta ad opus secundum suam naturam. practicae
+            ve<lb ed="#S" n="92" break="no"/>ro opus. id est operatio elicita vel imperanta
+            <lb ed="#S" n="93"/>circa aliquod agibile vel factibile secundum
+            natu<lb ed="#S" n="94" break="no"/>ram scientiae. et dicit commentator super illo
+            ver<lb ed="#S" n="95" break="no"/>bo: quod ibi sermo philosophi est manifestus. Tertio
+            <lb ed="#S" n="96"/>modo distinguuntur scientiae ex obiecto. quia
+            spe<lb ed="#S" n="97" break="no"/>culatiua suum obiectum considerat prout est a
+            na<lb ed="#S" n="98" break="no"/>tura: et non in ordine ad operationem
+            volunta<lb ed="#S" n="99" break="no"/>tis libere circa ipsum faciendam in materia
+            a<lb ed="#S" n="100" break="no"/>gibili. Practica autem suum obiectum
+            con<lb ed="#S" n="101" break="no"/>siderat inquantum circa ipsum vel in ordine ad
+            <lb ed="#S" n="102"/>ipsum homo natus est aliquid libere
+            opera<lb ed="#S" n="103" break="no"/>ri. vnde sexto metha. practica est actiua vl
+            <lb ed="#S" n="104"/>factiua. Factiua est cuius inagente est
+            prin<lb ed="#S" n="105" break="no"/>cipium intellectus aut ars autpotantia.
+            Acti<pb ed="#S" n="23-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>ua est cuius in agente est prohaeresis. id est
+            libe<lb ed="#S" n="2" break="no"/>ra electio. Exemplum de specuiatiuis. vt
+            phi<lb ed="#S" n="3" break="no"/>sica. methaphisica. etc. Exemplum de actiuis.
+            <lb ed="#S" n="4"/>vt quo ad actiuas moralis philosophia. leges et
+            iu<lb ed="#S" n="5" break="no"/>ra canonica. et quo ad factiuas medicina.
+            <lb ed="#S" n="6"/>et consimiles.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e976">
+            ¶ Sed est dubium magnum.
+            <lb ed="#S" n="7"/>Utrum haec distinctio principalius sumatur
+            <lb ed="#S" n="8"/>ab obiectio. vel a fine. vbi dicit quidam.
+            scili<lb ed="#S" n="9" break="no"/>cet Chomas de argentina. et post eum
+            Gre<lb ed="#S" n="10" break="no"/>gorius de arimino. quod principaliter practica
+            di<lb ed="#S" n="11" break="no"/>stinguitur a speculatiua: fine. quod probat
+            multi<lb ed="#S" n="12" break="no"/>pliciter.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e992">
+            ¶ Primo. quia commenta. dicit philosophi
+            <lb ed="#S" n="13"/>sermonem esse manifestum in. ii. meth. quo
+            di<lb ed="#S" n="14" break="no"/>cit. Theoricae finis est veritas. practice
+            ve<lb ed="#S" n="15" break="no"/>ro opus. cuius contrarium esset verum: si ex obiecto
+            <lb ed="#S" n="16"/>distinguerentur. quia tunc philosophi sermo manifestus
+            <lb ed="#S" n="17"/>non esset. eo quod non per causam propriam esset.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1006">
+            <lb ed="#S" n="18"/>¶ Secundo. quia si ab obiecto denominarentur et
+            <lb ed="#S" n="19"/>distinguerentur scientiae. tunc de eodem obiecto
+            <lb ed="#S" n="20"/>non possent esse distinctae scientiae: quarum
+            vna<lb ed="#S" n="21" break="no"/>esset practica. et alia speculatiua. falsitas
+            con<lb ed="#S" n="22" break="no"/>sequentis patet. quia de homine est phisica
+            <lb ed="#S" n="23"/>speculatiue. et moralis practicae. et patet consequentia. quia
+            <lb ed="#S" n="24"/>de sanitate phisica speculatiue. et medicina
+            <lb ed="#S" n="25"/>practice quo ad hominem considerat.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1026">
+            ¶ Tertio.
+            <lb ed="#S" n="26"/>quia finis est causa causarum. et necessitat et de
+            <lb ed="#S" n="27"/>terminat agens. modo a principaliori magis
+            <lb ed="#S" n="28"/>de bet sumi distinctio scientiarum. et a
+            determi<lb ed="#S" n="29" break="no"/>nante quam a minus principali et determinato.
+            <lb ed="#S" n="30"/>et specialiter aut maxime quando ambo sunt aequae
+            <lb ed="#S" n="31"/>propria. etc.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1042">
+            ¶ Quarto. quia denominatio
+            obiecti<lb ed="#S" n="32" break="no"/>speculabilis vel practice cognoscibilis sumitur
+            <lb ed="#S" n="33"/>a fine. igitur principaliter distinctio scientiarum
+            <lb ed="#S" n="34"/>consequentia tenet. quia ab eo principalius fit
+            scien<lb ed="#S" n="35" break="no"/>tiarum distinctio ad quod totalis denominatio
+            tan<lb ed="#S" n="36" break="no"/>quam ad principale solet reduci. ergo etiam ex
+            sub<lb ed="#S" n="37" break="no"/>iecto. vt prius dictum est. Antecedens patet. quia
+            ho<lb ed="#S" n="38" break="no"/>mo sanabilis vel virtutibus informabilis dicitur
+            ob<lb ed="#S" n="39" break="no"/>iectum practicae. eo quod finis illarum scientiarum
+            <lb ed="#S" n="40"/>est practicus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1064">
+            ¶ Quinto. quia ab eo
+            princi<lb ed="#S" n="41" break="no"/>palius et magis per se debet denominari habitus
+            <lb ed="#S" n="42"/>a cuius causalitate minus potest absolui. sed
+            mi<lb ed="#S" n="43" break="no"/>nus a causalitate finis quam obiecti potest
+            absol<lb ed="#S" n="44" break="no"/>ui. igitur. etc. Maior patet de se. qu ia illa causa est
+            <lb ed="#S" n="45"/>ei magis essentialis. et minor probatur. quia cum
+            <lb ed="#S" n="46"/>causalitas obiecti habeat se ex parte efficientis
+            <lb ed="#S" n="47"/>deus potest eam supplere. producendo scientiam sine
+            <lb ed="#S" n="48"/>obiecto. sed a causalitate finis nequit absolui.
+            <lb ed="#S" n="49"/>quia si scientia producta non intenderet specula
+            <lb ed="#S" n="50"/>tionem. non esset speculatiua. et si non intende
+            <lb ed="#S" n="51"/>ret praxim: non esset practica.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1090">
+            ¶ Item hoc
+            con<lb ed="#S" n="52" break="no"/>firmant auctoritatibus. prima philosophi. iii. de anima
+            di<lb ed="#S" n="53" break="no"/>centis. quod intellectus practicus differt a
+            spe<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>culatiuo fine. Et Linconiensis primo
+            poste<lb ed="#S" n="55" break="no"/>riorum dicit quod secundum exigentiam finis oportet cetera
+            mo<lb ed="#S" n="56" break="no"/>derari. Et. ii. de anima dicitur: quod omnia a fine
+            deno<lb ed="#S" n="57" break="no"/>minari iustum est.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1107">
+            ¶ Aliis istud non placet. sed
+            <lb ed="#S" n="58"/>quod ex obiecto huiusmodi distinctio debeat sumi. quaa
+            <lb ed="#S" n="59"/>si a fiue principaliter: tunc in potestate nostra
+            es<lb ed="#S" n="60" break="no"/>set scientiam facere speculatiuam vel practicam. eo
+            <lb ed="#S" n="61"/>quod in scire staie dossumus. vel vltra transire
+            <lb ed="#S" n="62"/>ad opus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1121">
+            ¶ Secundud. quia finis scientiae
+            specu<lb ed="#S" n="63" break="no"/>latiuae est scire. vt paiee der philosophum. ii. meth. vt
+            <lb ed="#S" n="64"/>prius dictum est. igitur si scientia v eeulatiua per
+            sci<lb ed="#S" n="65" break="no"/>re distingueretur a practica: per se cnramvidere
+            <lb ed="#S" n="66"/>tur distingui. et licet hoc in se <sic>vaerum</sic> su: tamen
+            ori<lb ed="#S" n="67" break="no"/>ginaliter et causaliter et propter quid oportet quod hoc
+            <lb ed="#S" n="68"/>sit ex alio. puta ex obiecto sic vel sic considera
+            <lb ed="#S" n="69"/>to.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1141">
+            ¶ Tertio. quia quando causae ambae sunt
+            pro<lb ed="#S" n="70" break="no"/>priae: tunc a pori dicitur magis proprie sumi ea
+            <lb ed="#S" n="71"/>rum distinctio. modo obiectum proprium et
+            fi<lb ed="#S" n="72" break="no"/>uis sunt causae propriae ipsius scientiae. et obiectum
+            <lb ed="#S" n="73"/>est prior caula quam finis. igitur. etc Maior
+            pa<lb ed="#S" n="74" break="no"/>tet de se. et minor declaratur. quia ex eo quod
+            obie<lb ed="#S" n="75" break="no"/>ctum secundum suam formalem rationem est a nobi
+            opera<lb ed="#S" n="76" break="no"/>bile: scientiam ad opus ordinamus. et non econtra
+            <lb ed="#S" n="77"/>non enim et eo quod finis scientiae est opus seu etiam
+            ip<lb ed="#S" n="78" break="no"/>sum opus: non est causa quare subiectum est a
+            <lb ed="#S" n="79"/>nobis operabile.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1165">
+            ¶ Hanc doctorum solennium
+            <lb ed="#S" n="80"/>contrarietatem credo posse concordari: distingumn
+            <lb ed="#S" n="81"/>do de dupliemi fine: oistinctione posita. ii.
+            phi<lb ed="#S" n="82" break="no"/>sicorum. ii. de anima. v. meth. ii. de caelo. et in
+            plu<lb ed="#S" n="83" break="no"/>ribus locis. Quidam enim est finis gratia cuius. vel
+            <lb ed="#S" n="84"/>rei operate. aut primaria intentione dictus.
+            Ex<lb ed="#S" n="85" break="no"/>emplum. vt scientiae moralis homo inquantum
+            beatifi<lb ed="#S" n="86" break="no"/>cabilis. medicinalis: homo sanabilis. Alius est
+            <lb ed="#S" n="87"/>fiuis quo. vel operationis. seu secundaria
+            inten<lb ed="#S" n="88" break="no"/>tione dictus. vt moralis scientiae virtus: vel
+            bo<lb ed="#S" n="89" break="no"/>na operatio secundum eam. medicinalis sanitas.
+            si<lb ed="#S" n="90" break="no"/>militer in metha phisica et aliis
+            speculationi<lb ed="#S" n="91" break="no"/>bus: finis enim gratia cuius methaphisice est
+            <lb ed="#S" n="92"/>homo sapiens. phisicae est homo cognoscens
+            cau<lb ed="#S" n="93" break="no"/>sas motuum et mutationum. vel aliquod tale.
+            Fi<lb ed="#S" n="94" break="no"/>nis quo methaphisicae: sapientia acquisita.
+            phisi<lb ed="#S" n="95" break="no"/>ce: cognitio philosophiae naturalis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1202">
+            ¶ Secundo est
+            notan<lb ed="#S" n="96" break="no"/>dum quod inter dictos fines magna est
+            differen<lb ed="#S" n="97" break="no"/>tia. quia finis gratia cuius: est causa causa
+            <lb ed="#S" n="98"/>rum. et pexistit operationi. et necessitat agens: vt
+            <lb ed="#S" n="99"/>secundum eius intentionem faciat finem. vnde seo eius
+            <lb ed="#S" n="100"/>exigentiam vt in domo aedificanda finis gratia
+            <lb ed="#S" n="101"/>cuius. puta homo qui facit eam fieri: dirigit
+            <lb ed="#S" n="102"/>agens. et praeexistit eius operationi. etc. Finis
+            <lb ed="#S" n="103"/>quo: est vltimus effectus. et propric non
+            cau<lb ed="#S" n="104" break="no"/>sat. quia quando est: nihil facit. et quando non
+            <lb ed="#S" n="105"/>est: similiter nihil agit ad esse rei. sed large ca
+            <lb ed="#S" n="106"/>dicitur. eo quod per ipsum attingitur finis gratia
+            <pb ed="#S" n="23-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>enius eoomodo quo intendit ipsm et
+            possibi<lb ed="#S" n="2" break="no"/>le est agenti. Unde calefacientis finis quo
+            pro<lb ed="#S" n="3" break="no"/>prius calefactionis si dicaturtota caliditas
+            <lb ed="#S" n="4"/>ipsa proprie non est causa calefactionis. cum
+            <lb ed="#S" n="5"/>sit ipsamet calefactio. Et si dicatur quod finis eius
+            <lb ed="#S" n="6"/>sit vltimus gradus caliditatis intronductus.
+            <lb ed="#S" n="7"/>ille proprie non est causa totalis
+            calefactio<lb ed="#S" n="8" break="no"/>nis. cum sit eius pars. et non causet totum. nec
+            <lb ed="#S" n="9"/>etiam illa pars est causa nobilior quam
+            calefa<lb ed="#S" n="10" break="no"/>ciens. aut causa efficiens.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1254">
+            ¶ Tertio est
+            notan<lb ed="#S" n="11" break="no"/>dum. quod per obiectum in proposito ego non
+            in<lb ed="#S" n="12" break="no"/>telligo rem ad extra. de qua scientia
+            conside<lb ed="#S" n="13" break="no"/>rat. considerando eam secundum se. quia sic non est
+            <lb ed="#S" n="14"/>dubium quin idem esset obiectum scientiae
+            pra<lb ed="#S" n="15" break="no"/>cticae et speculatiuae. Immo fere omnium
+            scien<lb ed="#S" n="16" break="no"/>tiarum totalium. quia omnes scientiae
+            tota<lb ed="#S" n="17" break="no"/>les aggregatae ex multis habitibus fere easude
+            <lb ed="#S" n="18"/>res considerant. quia metaphisica.
+            mathe<lb ed="#S" n="19" break="no"/>matica. et phisica. et caeterae considerant
+            homi<lb ed="#S" n="20" break="no"/>nem. Sed obiectum intelligo subiectum
+            pro<lb ed="#S" n="21" break="no"/>prium scientiae: secundum illam formalem rationem secundum
+            <lb ed="#S" n="22"/>quam scientiam de huiusmodi entibus considerat.
+            <lb ed="#S" n="23"/>Uel si de rebus signatis loqui velimus: tunc
+            <lb ed="#S" n="24"/>voco ea obiecta: inquantum importantur forma
+            <lb ed="#S" n="25"/>li ratione subiecti attributionis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1289">
+            ¶ Quarto est
+            <lb ed="#S" n="26"/>notandum quod subiecta scientiarum specificantur
+            <lb ed="#S" n="27"/>principaliter penes rationes finium gratia
+            quo<lb ed="#S" n="28" break="no"/>rum aut cuius sunt. Exemplum. vt cum
+            mo<lb ed="#S" n="29" break="no"/>ralis philosophie finis sit homo inquantum est
+            <lb ed="#S" n="30"/>in moribus perfectibilis. ideo eius subiectum est
+            <lb ed="#S" n="31"/>homo beatificabilis. Et cum finis gratia
+            cu<lb ed="#S" n="32" break="no"/>ius medicinae sit homo: inquantum est in bona dis
+            <lb ed="#S" n="33"/>positione corporis conseruabilis. et subiectum eius
+            <lb ed="#S" n="34"/>est homo sanitate corporali gubernabilis. Et
+            <lb ed="#S" n="35"/>eodem modo est in speculabilibus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1314">
+            ¶ Illis
+            prae<lb ed="#S" n="36" break="no"/>missis ponuntur propositiones faciles.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1319">
+            ¶
+            Pri<lb ed="#S" n="37" break="no"/>ma. tam ex obiecto quam ex fine gratia cuius quam
+            <lb ed="#S" n="38"/>etiam ex fine quo scientiae. sumunt
+            arguiti<lb ed="#S" n="39" break="no"/>tiue distinctionem. Prima pars patet de se.
+            <lb ed="#S" n="40"/>Nam quod ex obiectis sic sumendo obiecta.
+            pa<lb ed="#S" n="41" break="no"/>tet. quia sumunt distinctionem penes sua
+            sub<lb ed="#S" n="42" break="no"/>iecta: sicut et vnitatem. vt in quinto articulo
+            prae<lb ed="#S" n="43" break="no"/>cedentis questionis est dictum. Qo ex fine
+            gra<lb ed="#S" n="44" break="no"/>tia cuius. patet. quia illa est causa
+            principa<lb ed="#S" n="45" break="no"/>lis a qua sumitur ratio obiecti. Sed quod etiam
+            <lb ed="#S" n="46"/>a fine quo. patet. ii. methap. auctoritas
+            pri<lb ed="#S" n="47" break="no"/>us allegata.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1345">
+            ¶ Secunda conclusio. quod scientiae
+            <lb ed="#S" n="48"/>principalius distinguuntur. et arguuntur
+            distin<lb ed="#S" n="49" break="no"/>ctae: penes formales rationes considerandi
+            <lb ed="#S" n="50"/>obiecta: quam penes fines quo. patet. quia
+            pe<lb ed="#S" n="51" break="no"/>nes illud principalius debent sumi
+            distincti<lb ed="#S" n="52" break="no"/>ones scientiarum: quod in eis est principalius. sed
+            <lb ed="#S" n="53"/>obiectum est principalius quam finis quo. igitur.
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>Maior patet de se. quia secundum veritatem
+            om<lb ed="#S" n="55" break="no"/>nes distinctae scientiae intrinsece seipsis
+            distin<lb ed="#S" n="56" break="no"/>guuntur. sed causaliter suis causis. et penes
+            <lb ed="#S" n="57"/>principaliorem: principalius. Et minor
+            pa<lb ed="#S" n="58" break="no"/>tet. quia ratio obiecti formalis est causa
+            ef<lb ed="#S" n="59" break="no"/>ficiens eam intellectu post deum. sed ipsius
+            <lb ed="#S" n="60"/>scientiae finis quo: sicut habitus productus
+            <lb ed="#S" n="61"/>vel operatio procedens ab eo est vltimus
+            ef<lb ed="#S" n="62" break="no"/>fectus. vel forte ipsamet scientia. et talis non est
+            <lb ed="#S" n="63"/>adeo principaliter causa ipsius effectus: sicut
+            <lb ed="#S" n="64"/>causa efficiens. vt dictum est iam in
+            secun<lb ed="#S" n="65" break="no"/>do notab ili. Pro ista conclusione faciunt
+            ra<lb ed="#S" n="66" break="no"/>tiones secunde opinionis recitatae.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1391">
+            ¶
+            Correla<lb ed="#S" n="67" break="no"/>rium. Scientiae practicae a speculatiuis magis
+            <lb ed="#S" n="68"/>distinguuntur per obiecta formaliter
+            considera<lb ed="#S" n="69" break="no"/>ta quam penes fines quo. patet ex conclusione.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1400">
+            <lb ed="#S" n="70"/>¶ Tertia conclusio. Scientiae principalius
+            di<lb ed="#S" n="71" break="no"/>stinguuntur et arguuntur distinctae penes finem
+            era<lb ed="#S" n="72" break="no"/>tia cuius appropriatum que penes obiecta.
+            pro<lb ed="#S" n="73" break="no"/>batur recte sicut precedens. quia penes illud
+            <lb ed="#S" n="74"/>arguitiue magis distinguuntur scientiae: quod est
+            <lb ed="#S" n="75"/>principalius in eis. sed principalior causa
+            scien<lb ed="#S" n="76" break="no"/>tie est finis gratia cuius: quam obiectum. igitur.
+            <lb ed="#S" n="77"/>etc. Maior patet. sicut prius in praecedente
+            con<lb ed="#S" n="78" break="no"/>clusione. et minor patet. quia finis gratia
+            cu<lb ed="#S" n="79" break="no"/>ius necessitat agens et dirigit. vt dictum est
+            <lb ed="#S" n="80"/>in secundo praemissorum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1426">
+            ¶ Pro ista conclusione
+            <lb ed="#S" n="81"/>sunt rationes factae ad primam opinionem.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1432">
+            ¶
+            Cor<lb ed="#S" n="82" break="no"/>relarium. Scientiae practicae et speculatiue
+            ma<lb ed="#S" n="83" break="no"/>gis distinguuntur penes fines gratia cuius quam
+            <lb ed="#S" n="84"/>penes obiecta. patet per conclusionem.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1441">
+            ¶
+            Exem<lb ed="#S" n="85" break="no"/>plum sensibile omnium horum. Obiectum
+            mo<lb ed="#S" n="86" break="no"/>ralis scientiae est homo incquntum in lumine
+            <lb ed="#S" n="87"/>naturali potest esse beatus. Finis gratia cuius:
+            <lb ed="#S" n="88"/>est homo: vt sit beatus. finis quo est
+            beati<lb ed="#S" n="89" break="no"/>tudo formalis: quae per eam producitur. et quod
+            <lb ed="#S" n="90"/>haec scientia sit practica: principalissime est ex
+            <lb ed="#S" n="91"/>parte finis gratia cuius. scilicet quia homo
+            bea<lb ed="#S" n="92" break="no"/>tus fit ex suis operibus. ideo haec scientia suum
+            <lb ed="#S" n="93"/>obiectum. scilicet hominem beatificabilem
+            conside<lb ed="#S" n="94" break="no"/>rat: in ordine ad opus. per quod beatus esse
+            pos<lb ed="#S" n="95" break="no"/>sit.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1467">
+            ¶ Secundario est ex obiecto: puta ex
+            ho<lb ed="#S" n="96" break="no"/>mine beatificabili. Nam ex eo tanquam a
+            cau<lb ed="#S" n="97" break="no"/>sa considerata effectiue producit opea:
+            per<lb ed="#S" n="98" break="no"/>quae beatitudo homini introducitur.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1476">
+            ¶ Et
+            ter<lb ed="#S" n="99" break="no"/>tio minus principaliter est practica ex
+            par<lb ed="#S" n="100" break="no"/>te finis producti: scilicet beatitudinis
+            forma<lb ed="#S" n="101" break="no"/>lis. Nam hic est vltimus effectus qui
+            pro<lb ed="#S" n="102" break="no"/>prie non causat hanc scientiam. sed magis ab
+            <lb ed="#S" n="103"/>ea causatur: et ab eius obiecto sic formaliter
+            <lb ed="#S" n="104"/>considerato.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1492">
+            ¶ Eodem modo in medicina.
+            cu<lb ed="#S" n="105" break="no"/>ius finis gratia cuius est homo debite se habens
+            <lb ed="#S" n="106"/>in corpore. subiectum homo regibilis debite in
+            cor<pb ed="#S" n="24-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>pore. Finis quo sanitas. et hae sunt causae
+            quae<lb ed="#S" n="2" break="no"/>re sit practica Principalissimus autem
+            fi<lb ed="#S" n="3" break="no"/>nis gratia cuius. scilicet deo ordinatur ad opus:
+            <lb ed="#S" n="4"/>vt homo debite se habeat in corpore. quia hoc
+            <lb ed="#S" n="5"/>est finis qui necessitat medicum ad agendum
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1512">
+            <lb ed="#S" n="6"/>¶ Secundo consequenter. quia consideratio
+            <lb ed="#S" n="7"/>eius est quod homo debite regibilis est in corpore
+            <lb ed="#S" n="8"/>arte medicinae causat vt operetur medicus.
+            <lb ed="#S" n="9"/>IImmo consideratio huius obiecti facit in
+            me<lb ed="#S" n="10" break="no"/>dico medicinam. et ob hoc secundario est
+            sci<lb ed="#S" n="11" break="no"/>entia practica.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1529">
+            ¶ Et tertio per medicinam
+            <lb ed="#S" n="12"/>productam effectus vltimus est sanitas quam
+            <lb ed="#S" n="13"/>producit vel conseruat. et est causa remota
+            <lb ed="#S" n="14"/>ipsius medicinae practicae. immo verius
+            dice<lb ed="#S" n="15" break="no"/>retur eius effectus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1540">
+            ¶ Et in artibus finis gratia
+            cu<lb ed="#S" n="16" break="no"/>ius artis domificatoriae est homo
+            protegen<lb ed="#S" n="17" break="no"/>dus in domo. et hic principaliter facit artem
+            <lb ed="#S" n="18"/>practicam. et necessitat domificatorem ad
+            agen<lb ed="#S" n="19" break="no"/>dum secundum intentionem. et exigentiam huius finis.
+            <lb ed="#S" n="20"/>Obiectum eius est domus in intentione
+            arti<lb ed="#S" n="21" break="no"/>ficis. et illud agit cum artifice ad faciendam
+            <lb ed="#S" n="22"/>formam domus. Et ideo ars ab isto obiecto
+            <lb ed="#S" n="23"/>secundario est practica. Et finis quo est domus
+            <lb ed="#S" n="24"/>producta: vel eius forma introducta. Et hoc
+            <lb ed="#S" n="25"/>est vltimus effectus quo attingitur finis
+            gra<lb ed="#S" n="26" break="no"/>tia cuius. et ideo non principaliter: sed minus
+            <lb ed="#S" n="27"/>principaliter ars ab isto fine dicitur practica
+            <lb ed="#S" n="28"/>cum nihil proprie faciat ad operationes artis. sed
+            <lb ed="#S" n="29"/>potius ab eis producatur: propter finem
+            gra<lb ed="#S" n="30" break="no"/>tia cuius. Et ab intentione obiecti in mente
+            <lb ed="#S" n="31"/>artificis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1577">
+            ¶ Similiter in speculabilibus. vt in
+            <lb ed="#S" n="32"/>methaphisica finis gratia cuius est homo
+            <lb ed="#S" n="33"/>vt cognoscens quidditates entium in se et
+            su<lb ed="#S" n="34" break="no"/>is causis. Qbiectum est ens. et finis quo
+            actu<lb ed="#S" n="35" break="no"/>alis vel habitualis est cognitio entium.
+            mo<lb ed="#S" n="36" break="no"/>do primum est causa principalis speculationis.
+            <lb ed="#S" n="37"/>homo enim propter ammirari incaepit
+            philoso<lb ed="#S" n="38" break="no"/>phari. et causas entium iuquirere: speculando
+            <lb ed="#S" n="39"/>Et secundo volens cognoscere ens: ad
+            specula<lb ed="#S" n="40" break="no"/>tionem procedit. Et tertio ab his producitur
+            actua<lb ed="#S" n="41" break="no"/>lis cognitio. quae est fortassis ipsamet
+            specu<lb ed="#S" n="42" break="no"/>latio. et ideo ab ea minus dicitur scientia
+            specu<lb ed="#S" n="43" break="no"/>latiua. quia minus proprie est causa propter
+            <lb ed="#S" n="44"/>quam scientia est speculatiua. cum sit effectus
+            vl<lb ed="#S" n="45" break="no"/>timo productus a causis speculationis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1610">
+            ¶ Ex
+            <lb ed="#S" n="46"/>illis solute sunt omnes rationes. Discurrendo
+            ta<lb ed="#S" n="47" break="no"/>men per singulas videamus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1617">
+            ¶ Ad primam:
+            <lb ed="#S" n="48"/>quando commentator dicit quod sermo
+            philoso<lb ed="#S" n="49" break="no"/>phi est manifestus. dicatur quod verum est. non
+            ta<lb ed="#S" n="50" break="no"/>men vult quod principaliter scientia sit
+            speculati<lb ed="#S" n="51" break="no"/>ua: a veritate cognita. quae est finis quo. sed
+            <lb ed="#S" n="52"/>ab homine cognoscente veritatem: qui est
+            fi<lb ed="#S" n="53" break="no"/>is gratia cuius fit speculatio. et illa est
+            cau<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>sa tecte propria quare est speculatio.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1636">
+            ¶ Ad
+            <lb ed="#S" n="55"/>secundam: prout dictum fuit in tertio notabili
+            <lb ed="#S" n="56"/>quod ab re extra absolute considerata: scientia nec
+            <lb ed="#S" n="57"/>dicitur practica nec speculatiua. sed secum forma
+            <lb ed="#S" n="58"/>lem rationem considerandi secundum quam importatur
+            <lb ed="#S" n="59"/>per subiectum scientiae. et quia tales formales
+            rati<lb ed="#S" n="60" break="no"/>ones quandoque sunt cognitio obiecti: non
+            or<lb ed="#S" n="61" break="no"/>dinata in opus. quandoque econtra possunt de
+            <lb ed="#S" n="62"/>eisdem rebus extra secundum tales formales
+            rati<lb ed="#S" n="63" break="no"/>ones considerandi diuersas esse diuerse
+            scien<lb ed="#S" n="64" break="no"/>tiae speculatiuae et practicae. prout dictum est.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1661">
+            <lb ed="#S" n="65"/>¶ Ad tertiam quod arguit pro tertia conclusione
+            <lb ed="#S" n="66"/>quia auctoritates quas assumit loquuntur
+            <lb ed="#S" n="67"/>de fine gratia cuius: et non de fine quo.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1670">
+            ¶ Ad
+            <lb ed="#S" n="68"/>quartam eodem modo. quod denominatio et
+            foral<lb ed="#S" n="69" break="no"/>ratio subiecti vel obiecti sumitur a fine gratia
+            cu<lb ed="#S" n="70" break="no"/>ius. non a fine quo. et sic arguit pro eadem
+            con<lb ed="#S" n="71" break="no"/>clusione.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1681">
+            ¶ Similiter ad quintam. quod a
+            causa<lb ed="#S" n="72" break="no"/>litate finis gratia cuius scientia minus potest
+            <lb ed="#S" n="73"/>absolui: ergo est principalior causa. sed a
+            cau<lb ed="#S" n="74" break="no"/>salitate finis quo scientia magis potest
+            absol<lb ed="#S" n="75" break="no"/>ui: quam a causalitate obiecti. quia finis quo
+            pro<lb ed="#S" n="76" break="no"/>prie non causat. sed causatur. nisi attributine. vt
+            <lb ed="#S" n="77"/>dictum fuit in secundo notabili. Et ad hoc quod
+            <lb ed="#S" n="78"/>assumitur. quod si deus sine obiecto et eius
+            consi<lb ed="#S" n="79" break="no"/>deratione ab intellectu humano vel angeli
+            <lb ed="#S" n="80"/>scientiam produceret. sicut forte fecit in
+            ani<lb ed="#S" n="81" break="no"/>ma christi. quod tamen talis scientia magis ab
+            ob<lb ed="#S" n="82" break="no"/>iecto haberet distinctionem: inquantum deus eam
+            <lb ed="#S" n="83"/>produxit per ideam ipsius obiecti
+            cognoscibi<lb ed="#S" n="84" break="no"/>lis quam a fine quo qui sequitur eam. nec ad quem
+            <lb ed="#S" n="85"/>ordine naturae est aequae immediate producta.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1714">
+            <lb ed="#S" n="86"/>¶ Ad auctoritates quas assumunt. Ad
+            pri<lb ed="#S" n="87" break="no"/>mam ex tertio de anima. quod philosophus ibi ponit
+            dif<lb ed="#S" n="88" break="no"/>ferentiam inter istos terminos. scilicet intellectus
+            <lb ed="#S" n="89"/>speculatiuus. et intellectus practicus. quia in
+            <lb ed="#S" n="90"/>re supponunt pro eodem sed differunt in
+            rati<lb ed="#S" n="91" break="no"/>one. Ad alias auctoritates que sunt verae de
+            <lb ed="#S" n="92"/>fine gratia cuius: et non de fine quo. nisi in
+            or<lb ed="#S" n="93" break="no"/>dine ad finem gratia cuius qui per finem quo
+            <lb ed="#S" n="94"/>attingitur. vt domificatoria ars a domo
+            deno<lb ed="#S" n="95" break="no"/>minatur. eo quod per domum attingit homo prote
+            <lb ed="#S" n="96"/>ctionem sui et suorum a domo. et sic similiter in aliis
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1740">
+            <lb ed="#S" n="97"/>¶ Ad rationes alterius partis. Ad primam
+            ne<lb ed="#S" n="98" break="no"/>gando consequentiam. quia licet homo scientiam ve
+            <lb ed="#S" n="99"/>scire ad opus valeat ordinare. tamen solum
+            <lb ed="#S" n="100"/>debetur ei vnus finis secundum sui naturam: a quo
+            de<lb ed="#S" n="101" break="no"/>bet denominari. vt cognitio huius quod ginm iber est
+            <lb ed="#S" n="102"/>calefactiuum. vel quod caliditas est calefactina
+            <lb ed="#S" n="103"/>prout est pars phisice speculatiua est. quia
+            <lb ed="#S" n="104"/>ad hominem cognoscentem vt ad finem gratia
+            cu<lb ed="#S" n="105" break="no"/>ius est finitur. Nihilominus huiusmodi cognitio
+            <lb ed="#S" n="106"/>ad opus ordinati potest. et vt sic est principium
+            <pb ed="#S" n="24-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>medicinae: quae est subaltemata phisice. haec
+            <lb ed="#S" n="2"/>tamen cognitio secundum se speculatiua est: et est pars
+            <lb ed="#S" n="3"/>phisice. quamuis practica possit fieri: alia
+            commnsi<lb ed="#S" n="4" break="no"/>deratione. et non est de omnibus sic. quia multae sunt
+            <lb ed="#S" n="5"/>cognitiones: quae ad opus nequeunt ordina
+            <lb ed="#S" n="6"/>ri. vt deum esse summum bonum: trinum et vnum
+            <lb ed="#S" n="7"/>caelum moueri regulariter et consimiles quae
+            <lb ed="#S" n="8"/>proprie nullam habent directionem ad opus.
+            <lb ed="#S" n="9"/>Ad secundam. quod arguit de fine quo. et ideo
+            <lb ed="#S" n="10"/>conceditur consequentia. et est pro correlario
+            <lb ed="#S" n="11"/>secundae conclusionis. Ad tertiam. quod bene
+            ar<lb ed="#S" n="12" break="no"/>guit pro eodem correlario. sed non arguit
+            con<lb ed="#S" n="13" break="no"/>tra conclusionem tertiam. Nam finis gratia
+            <lb ed="#S" n="14"/>cuius et magis et per prius causa: vt sic quam
+            <lb ed="#S" n="15"/>obiectum: vel efficiens. vt dictum est. Et hoc
+            <lb ed="#S" n="16"/>de tertio articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2ox9p-Dd1e1804">
+          <head xml:id="mdiqss-a2ox9p-Hd1e1806">Articulus 4</head>
+          <head xml:id="mdiqss-a2ox9p-Hd1e1808" type="question-title">De suppositionibus probabilibus</head>
+          <p xml:id="mdiqss-a2ox9p-d1e1811">
+            <lb ed="#S" n="17"/>Uenio ad quartum
+            <lb ed="#S" n="18"/>articulum. In quo praemittere volo quasdam
+            <lb ed="#S" n="19"/>probabiles supposiriones.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1820">
+            ¶ Quarum prima
+            <lb ed="#S" n="20"/>est haec. quod sacra theologia et eius scientia
+            prin<lb ed="#S" n="21" break="no"/>cipaliter est a deo reuelata: vt homo fiat
+            be<lb ed="#S" n="22" break="no"/>atus: siue faelix. haec patet ex dictis in
+            articu<lb ed="#S" n="23" break="no"/>lo quinto: questionis praecedentis. propter hoc
+            <lb ed="#S" n="24"/>enim dictum fuit. eius subiectum esse deum: in
+            <lb ed="#S" n="25"/>quantum est finis vitae viatoris etc. scilicet in quo
+            <lb ed="#S" n="26"/>obiectiue consistit humana faelicitas. Haec
+            <lb ed="#S" n="27"/>declarata fuit ibidem. et habetur a beato
+            Au<lb ed="#S" n="28" break="no"/>gustino. viii. de trini. ca. v. dicente. quod propter
+            <lb ed="#S" n="29"/>fidem spem et charitatem aedificandas in
+            ani<lb ed="#S" n="30" break="no"/>mo omnium diuinorum librorum machinanen
+            <lb ed="#S" n="31"/>ta consurgunt. Et certum est quod non nisi vt his
+            <lb ed="#S" n="32"/>homo fit beatus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1851">
+            ¶ Secundo suppono
+            du<lb ed="#S" n="33" break="no"/>plicem esse hominis faelicitatem. scilicet viae: quae
+            <lb ed="#S" n="34"/>consistit in fide formatura charitate.
+            speciali<lb ed="#S" n="35" break="no"/>ter si homo sic perseuerauerit vsque in finem.
+            <lb ed="#S" n="36"/>Alia est faelicitas patriae quae consistit in
+            cla<lb ed="#S" n="37" break="no"/>ra dei visione: et eius secura fruitione. vel
+            cla<lb ed="#S" n="38" break="no"/>rius. in clara dei visione quo ad intellectum.
+            <lb ed="#S" n="39"/>et eius perfecta dilectione. quo ad voluntatem
+            <lb ed="#S" n="40"/>Haec est concessa a doctoribus nostris
+            commu<lb ed="#S" n="41" break="no"/>niter. Sed quodin visione: patet Ioh. xvii. c.
+            <lb ed="#S" n="42"/>Haec est vitaaeterna: vt cognoscant te deum
+            <lb ed="#S" n="43"/>patrem: et quem misisti: Iesum christum. Qod
+            <lb ed="#S" n="44"/>autem in dilectione. patet primae Corum. xiii. quia
+            <lb ed="#S" n="45"/>charitas nunquam excidit. immodo perficitur in
+            pa<lb ed="#S" n="46" break="no"/>tria. Quia cum venerit quod perfectum est:
+            eua<lb ed="#S" n="47" break="no"/>cuabitur quod ex parte est. vt dicitur ibidem.
+            Pri<lb ed="#S" n="48" break="no"/>ma harum vocatur beatitudo meritoria.
+            Se<lb ed="#S" n="49" break="no"/>cunda praemiatoria. ad vtramque autem harum
+            <lb ed="#S" n="50"/>tanquam ad finem terminatur. et ordinatur
+            theolo<lb ed="#S" n="51" break="no"/>gia. scilicet ad beatitudinem viae tanquam ad finem
+            pro<lb ed="#S" n="52" break="no"/>pinquum. et ad beatitudinem patriae tanquam ad
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="53"/>finem vltimatum: per beatitudinem viae consequendam.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1902">
+            <lb ed="#S" n="54"/>¶ Tertio suppono. quod licet in his. scilicetin
+            visio<lb ed="#S" n="55" break="no"/>ne et fruitione principaliter consistat beatitudo
+            <lb ed="#S" n="56"/>patriae. quia eis attingitur obiectum beatificum
+            <lb ed="#S" n="57"/>vt animam humanam satians essentialiter. vel
+            <lb ed="#S" n="58"/>etiam ipsum hominem. Tamen in multis aliis
+            con<lb ed="#S" n="59" break="no"/>sistit beatitudo patriae: tanquam in gaudiis
+            ac<lb ed="#S" n="60" break="no"/>cidentalibus. sicut in dotibus corporis gaudio
+            con<lb ed="#S" n="61" break="no"/>muni beatorum. etc. Unde Esaye. lxiiii. Oculus
+            <lb ed="#S" n="62"/>non vidit. nec auris audiuit. nec in cor hominis
+            <lb ed="#S" n="63"/>ascendit: quae praeparauit deus his qui diligunt
+            <lb ed="#S" n="64"/>illum. Et Esare. xxxv. Gaudium et laeticiam
+            obti<lb ed="#S" n="65" break="no"/>nebunt. et fugiet dolor et gemitus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1931">
+            ¶ Quarta
+            <lb ed="#S" n="66"/>suppositio. quod eodem modo faelicitatis
+            merito<lb ed="#S" n="67" break="no"/>rie quae principaliter in iustis hominibus est: per
+            <lb ed="#S" n="68"/>fidei cognitionem et charitatis dilectionem
+            mul<lb ed="#S" n="69" break="no"/>tae sunt partes coadiuuantes. scilicet virtutes
+            mora<lb ed="#S" n="70" break="no"/>les. et caetera hominis bona. inquantum eorum fit
+            <lb ed="#S" n="71"/>bonus vsus. scilicet opera pietatis. et misericordie:
+            <lb ed="#S" n="72"/>interiora et exteriora. patet. quia qui in ili
+            defi<lb ed="#S" n="73" break="no"/>cit: charitatem non habet. cum ex defectu eorum
+            dam<lb ed="#S" n="74" break="no"/>natus erit. Math. xxv. Ite maledicti in
+            ig<lb ed="#S" n="75" break="no"/>nem aeternum. Sitiui enim: et non dedistis
+            mihi<lb ed="#S" n="76" break="no"/>bibere. etc. immo etiam mala propter deum
+            tolera<lb ed="#S" n="77" break="no"/>ta patienter: aminiculantur ad beatitudinem
+            hu<lb ed="#S" n="78" break="no"/>ius viae. Math. v. Beati eritis: cum
+            maledi<lb ed="#S" n="79" break="no"/>xerint vobis homines.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1964">
+            ¶ Quinta suppositio.
+            <lb ed="#S" n="80"/>quod in ordine charitatis homo plus seipsum
+            <lb ed="#S" n="81"/>quam alios homines diligere tenetur. patet per
+            glo<lb ed="#S" n="82" break="no"/>sam super illo Canter. ii. Ordinauit in me
+            cha<lb ed="#S" n="83" break="no"/>ritatem. Item quod inter bona hominis quae non sunt de
+            <lb ed="#S" n="84"/>essentia sua: maxime diligere debet homo
+            virtu<lb ed="#S" n="85" break="no"/>tes infusas: fidem et charitatem. patet. quia sunt
+            <lb ed="#S" n="86"/>maxima bonorum hominis. Excedunt enim
+            vir<lb ed="#S" n="87" break="no"/>tutes humanas: sicut diuine et a deo singulariter
+            <lb ed="#S" n="88"/>datae et infusae. Item quia in eis immediatius
+            <lb ed="#S" n="89"/>formaliter humanum bonum consistit. Unde prime
+            <lb ed="#S" n="90"/>ad Corinth. xiii. Maior autem horum caritas.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e1990">
+            <lb ed="#S" n="91"/>¶ Ex qua sequitur. quod proximi amor et bona
+            mise<lb ed="#S" n="92" break="no"/>ricordie ei exhibita: primo in deum. deinde in se
+            <lb ed="#S" n="93"/>videntur ordinari. scilicet quod eo mediante attingatur
+            <lb ed="#S" n="94"/>deus obiectiue. et intensio charitatis in seipso
+            <lb ed="#S" n="95"/>informatine. patet. quia iste est charitatis
+            or<lb ed="#S" n="96" break="no"/>do. Item omnia opera bona interiora et exteriora
+            ho<lb ed="#S" n="97" break="no"/>minis meritorie facta in deum obiectiue: et in
+            <lb ed="#S" n="98"/>perfectionem animae suae: perfectione fidei et caritatis
+            <lb ed="#S" n="99"/>ordinantur. patet. quia iste videtur esse ordo
+            carita<lb ed="#S" n="100" break="no"/>tis per suppositionem.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2014">
+            ¶ Sexta supposito. Omnes
+            <lb ed="#S" n="101"/>habitus sacrae scripturae siue theologiae
+            ordi<lb ed="#S" n="102" break="no"/>nantur ad dilectionem demi et proximi. et consequenter
+            <lb ed="#S" n="103"/>ad perfectionem hominis in seipso. patet per
+            il<lb ed="#S" n="104" break="no"/>lud. ii. ad Thi. iii. Omnis scriptura
+            diuini<lb ed="#S" n="105" break="no"/>tus inspirata vtilis est ad docendum. ad
+            ar<pb ed="#S" n="25-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>guendum. ad corripiendum. ad erudiendum: in
+            <lb ed="#S" n="2"/>iusticia quo ad proximos. vt perfectus sit
+            ho<lb ed="#S" n="3" break="no"/>mo dei: ad omne opus bonum instructus. scilicet
+            <lb ed="#S" n="4"/>in se docendo proximos. et ipse per instructionem
+            <lb ed="#S" n="5"/>Et Math. xxii. in duobus magnis manda
+            <lb ed="#S" n="6"/>tis quae sunt dilectionis: lex pendet et prophete.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2043">
+            <lb ed="#S" n="7"/>¶ Septima fuppositio sequi videtur. quod finis
+            the<lb ed="#S" n="8" break="no"/>ologiae vltimatus post deum apud quem omnia
+            ope<lb ed="#S" n="9" break="no"/>ra mipicordie duliae et latriae ordinantur: est
+            per<lb ed="#S" n="10" break="no"/>fectio caritatis: in se respectu dei et proximi.
+            <lb ed="#S" n="11"/>patet per illud primae ad Chi. primo. Finis
+            prae<lb ed="#S" n="12" break="no"/>cepti est charitas.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2060">
+            ¶ Correlarium. finis
+            propin<lb ed="#S" n="13" break="no"/>quus totius theologiae nostae est in deum fideliter
+            cre<lb ed="#S" n="14" break="no"/>dere. et eum super omniam diligere. patet. quia iste
+            <lb ed="#S" n="15"/>est finis caritatis. Et loquor de fine forma
+            <lb ed="#S" n="16"/>li: nobis per eum formando. non de fine obiecti
+            <lb ed="#S" n="17"/>uo qui est deus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2073">
+            ¶ Octaua suppoio. homo
+            bea<lb ed="#S" n="18" break="no"/>tificabilis componitur ex portione inferiori: quae est
+            <lb ed="#S" n="19"/>vegetatiua et sensitiua. et ex portione superiori
+            <lb ed="#S" n="20"/>quae est intellectiua. Item portio superior am est
+            <lb ed="#S" n="21"/>intellectus diuiditur in partem contemplatiuam
+            <lb ed="#S" n="22"/>seu speculatiuam: et in partem actiuam. vt patet. vi
+            <lb ed="#S" n="23"/>aethicorum. non quod sit realis distinctio: sed vnius
+            <lb ed="#S" n="24"/>animae diuersae vires. secundum quas diuersimode
+            <lb ed="#S" n="25"/>nata est perfici. Item portio contemplatina siue
+            <lb ed="#S" n="26"/>speculatiua diuiditur in intellectum speculatum
+            <lb ed="#S" n="27"/>et in voluntatem speculatiuam. Et eodem
+            mo<lb ed="#S" n="28" break="no"/>do portio practica diuiditur in intellectum
+            pra<lb ed="#S" n="29" break="no"/>cticum. et in voluntatem practicam. Dicitur autem
+            <lb ed="#S" n="30"/>voluntas speculatiua. non quia actu speculatur
+            <lb ed="#S" n="31"/>sed quia nata est speculari vt sic. Et
+            proporciona<lb ed="#S" n="32" break="no"/>biliter dicitur actiua. De quibus philosophus in lumine
+            <lb ed="#S" n="33"/>naturali diceret: quod perfectio intellectus vel
+            por<lb ed="#S" n="34" break="no"/>tionis speculatiuae habitualis esset sapientia
+            <lb ed="#S" n="35"/>possibilis in lumine naturali. et actualis
+            spe<lb ed="#S" n="36" break="no"/>culatio: esset actualis speculatio summi
+            bo<lb ed="#S" n="37" break="no"/>ni. scilicet dei. Item voluntatis speculatiuae
+            habitu<lb ed="#S" n="38" break="no"/>alis amor dei in habitu. et actualis praefectio
+            fer<lb ed="#S" n="39" break="no"/>uor dilectionis in actu. Sed portionis
+            intelle<lb ed="#S" n="40" break="no"/>ctualis practicae perfectio: esset prudentia
+            ha<lb ed="#S" n="41" break="no"/>bitualis. et actualis directio per eam singularum
+            <lb ed="#S" n="42"/>virtutum. Item portionis voluntatis practicae
+            ha<lb ed="#S" n="43" break="no"/>bitualis perfectio: esset virtutes morales. et
+            ac<lb ed="#S" n="44" break="no"/>tualis: electio actualis secundum eas: vel secundum earum
+            <lb ed="#S" n="45"/>aliquam. in quibus omnibus diceret consistere:
+            perfecti<lb ed="#S" n="46" break="no"/>onem perfectam ipsius animae in hac vita: et
+            huma<lb ed="#S" n="47" break="no"/>nam faelicitatem. principalissime autem in vno eorum
+            <lb ed="#S" n="48"/>quod est eorum principalissimum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2143">
+            ¶ Nona suppositio.
+            <lb ed="#S" n="49"/>quod catholicus conformiter hic dicit philosopho. sed
+            po<lb ed="#S" n="50" break="no"/>nit perficientia altiora. videlicet quod perfectio
+            intelle<lb ed="#S" n="51" break="no"/>ctus speculatiui est perfectio theologiae.
+            sal<lb ed="#S" n="52" break="no"/>tem inquantum est de deo. quia illa est vera
+            sa<lb ed="#S" n="53" break="no"/>pientia. sicut dicit beatus Anselmus. xiiii.
+            de<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>dini. ca. primo. et idem intendit apostolus
+            pri<lb ed="#S" n="55" break="no"/>me ad Corinth. secundo. Sapientiam loquimur
+            <lb ed="#S" n="56"/>inter perfectos. Perfectio autem intellectus
+            pra<lb ed="#S" n="57" break="no"/>ctici est etiam prudentia perfecta. tamen in
+            lumi<lb ed="#S" n="58" break="no"/>ne theologiae de rebus agibilibus. Perfectio
+            ve<lb ed="#S" n="59" break="no"/>ro voluntatis contemplatiue est caritas quo
+            <lb ed="#S" n="60"/>ad habitum. et feruor in deum quo ad actum.
+            Per<lb ed="#S" n="61" break="no"/>fectio autem voluntatis practicae est virtutes
+            mo<lb ed="#S" n="62" break="no"/>rales: directe per caritatem in proximum. et seipsum
+            <lb ed="#S" n="63"/>et hoc quo ad habitum. Perfectio autem eius
+            <lb ed="#S" n="64"/>quo ad actum est electiones: secundum virtutes
+            mo<lb ed="#S" n="65" break="no"/>rales in charitate radicatae. Haec omnia
+            viden<lb ed="#S" n="66" break="no"/>tur satis nota
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2186">
+            ¶ Decima sumpponsitio. quod
+            ag<lb ed="#S" n="67" break="no"/>gregatio multorum habens vnitatem analogiae
+            <lb ed="#S" n="68"/>propter attributionem ad aliquod vnum
+            ratio<lb ed="#S" n="69" break="no"/>nabiliter denominatur a principaliori. patet per philosophus
+            <lb ed="#S" n="70"/>nono aethicorum. qui dicit hominem maxime esse
+            in<lb ed="#S" n="71" break="no"/>tellectum. quia intellectus est principalissimum:
+            <lb ed="#S" n="72"/>quod est in homine. et exercitus a duce
+            de<lb ed="#S" n="73" break="no"/>nominatur. quia in eo est principalior. et sic in
+            <lb ed="#S" n="74"/>singulis multitudinibus habentibus
+            attri<lb ed="#S" n="75" break="no"/>butionem ad vnum primum. Hoc de quarto
+            <lb ed="#S" n="76"/>articulo.
+          </p>
+        </div>
+        <div xml:id="mdiqss-a2ox9p-Dd1e2211">
+          <head xml:id="mdiqss-a2ox9p-Hd1e2213">Articulus 5</head>
+          <p xml:id="mdiqss-a2ox9p-d1e2215">
+            <lb ed="#S" n="77"/>Uenio ad quintum
+            <lb ed="#S" n="78"/>In quo praemissis sit haec prima conclusio. quod aliqua
+            <lb ed="#S" n="79"/>theologia nostra partialis est vere practica
+            <lb ed="#S" n="80"/>patet de theologia morali. vel de ea quae est
+            <lb ed="#S" n="81"/>de praeceptis moralibus respicientibus proximum.
+            <lb ed="#S" n="82"/>Haec enim dirigit praxes: seu actiones
+            pruden<lb ed="#S" n="83" break="no"/>tiae. sicut est theologia de praeceptis secunde
+            ta<lb ed="#S" n="84" break="no"/>bulae. Non occides. non mechaberis.
+            Secun<lb ed="#S" n="85" break="no"/>do. quia lex proprie accepta est practica.
+            mo<lb ed="#S" n="86" break="no"/>do quaedam theologia est lex. igitur. maior patet.
+            <lb ed="#S" n="87"/>quia lenx respicit bonum commune. Est enim pro
+            <lb ed="#S" n="88"/>communi ciuium vtilitate conscripta. vt dicitur in
+            <lb ed="#S" n="89"/>decreto. di. iiii. cano. Erit. minor patet per illud
+            <lb ed="#S" n="90"/>Baruth. iiii. Hic liber mandatorum dei. et lex
+            <lb ed="#S" n="91"/>quae est in aeternum. Et breuiter si tota theologia
+            <lb ed="#S" n="92"/>esset speculatiua: sic quod in nla parte esset practica non
+            <lb ed="#S" n="93"/>eet sufficiens regula pro attingenda salute. falsitas
+            <lb ed="#S" n="94"/>consequentis supponitur. et patet consequentia. quia non dirigeret vitam
+            <lb ed="#S" n="95"/>actiuam.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2259">
+            ¶ Secunda conclusio. aliqua theologia est
+            spe<lb ed="#S" n="96" break="no"/>culatinma. patet haec de habitibus intellectualibus
+            theo<lb ed="#S" n="97" break="no"/>logicis. de propositionibus quae non dirigunt actionem. sicut de
+            <lb ed="#S" n="98"/>ista. des est trinus et vnus. deus non sic est simplex: quod non
+            <lb ed="#S" n="99"/>sit in eo plalitas personarum: vel rerum relatinarum.
+            Es<lb ed="#S" n="100" break="no"/>sentia diuina dicit formaliter a persona patris. quia est
+            <lb ed="#S" n="101"/>communicabilis pluribus personis: et persona patris non. et de
+            <lb ed="#S" n="102"/>multis huiusmodi: de quibus non videtur quomodo dirigat
+            acti<lb ed="#S" n="103" break="no"/>onem.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2279">
+            ¶ Tertia conclusio. nostra theologia est specula
+            <lb ed="#S" n="104"/>tina: quo ad finem eius remotum. patet per illud Ioh. ltyt
+            <lb ed="#S" n="105"/>haec est vi. aeter. vt cogn. te de. patrem omnipotentuem: et quem
+            <pb ed="#S" n="25-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>misisti Iesum christum. Et per illud Aug.
+            <lb ed="#S" n="2"/>Uisio est tota merces. quod etiam patet ex
+            sup<lb ed="#S" n="3" break="no"/>positionibus. quia in secunda suppositione
+            di<lb ed="#S" n="4" break="no"/>ctum est: quod finis theologiae remotus est
+            bea<lb ed="#S" n="5" break="no"/>titudo patriae: quae consistitur in speculatione.
+            <lb ed="#S" n="6"/>scilicet in clara dei visione et eius dilectione.
+            con<lb ed="#S" n="7" break="no"/>stat autem quod visio non est praxis. cum non sit actus
+            <lb ed="#S" n="8"/>voluntatis. nec etiam dilectio quae est ibi
+            pra<lb ed="#S" n="9" break="no"/>xis. Uel dici oportebit quod beatitudo angelorum
+            <lb ed="#S" n="10"/>quo ad fruitionem est practica. quod non est
+            con<lb ed="#S" n="11" break="no"/>suetum dici. mirabilis enim praxis est quae
+            nul<lb ed="#S" n="12" break="no"/>lius agibilis est. nec a prudentia dirigibilis
+            <lb ed="#S" n="13"/>et ineternum manens. verum est quod nomina sint
+            <lb ed="#S" n="14"/>ad placitum. qui vellet sic dicere: posset. quod
+            ge<lb ed="#S" n="15" break="no"/>neratio filii in diuinis esset praxis. cum
+            ta<lb ed="#S" n="16" break="no"/>men sit actio immanens. Uel etiam quod dilectio quae
+            <lb ed="#S" n="17"/>deus se diligit esset praxis. cum sit purus actus
+            <lb ed="#S" n="18"/>sed non est consuetum dici. Immo si illa
+            dice<lb ed="#S" n="19" break="no"/>retur praxis: et manifestum est quod sit cognitio dei
+            <lb ed="#S" n="20"/>sic cognitio dei respectu sui esset praxis.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2334">
+            ¶
+            Quar<lb ed="#S" n="21" break="no"/>ta conclusio. theologia nostra totaliter etiam
+            <lb ed="#S" n="22"/>est speculatiua: quo ad finem eius propinquum
+            <lb ed="#S" n="23"/>principalem. Probatur sic. Illa scientia est
+            pro<lb ed="#S" n="24" break="no"/>prie speculatiua respectu sui finis
+            principa<lb ed="#S" n="25" break="no"/>lis propinqui: quae est de obiecto speculatimo
+            <lb ed="#S" n="26"/>et principaliter ad perficiendum partes
+            anime<lb ed="#S" n="27" break="no"/>speculatiuas. sed theologia nostra est huiusmodi
+            <lb ed="#S" n="28"/>igitur. etc. consequentia nota. et maior patet ex quaed
+            <lb ed="#S" n="29"/>nominis. cum enim scientia sit speculatiua ex
+            per<lb ed="#S" n="30" break="no"/>te obiecti. patet quod in hoc non est defectus. Item
+            <lb ed="#S" n="31"/>ex parte finis gratia cuius. vt dictum fuit
+            <lb ed="#S" n="32"/>in articulo praecedente. patet etiam quod nec in hoc
+            <lb ed="#S" n="33"/>sit defectus. ext qui partes anime inquantum sunt
+            <lb ed="#S" n="34"/>speculatiuae: sunt eius finis gratia cuius. Item
+            <lb ed="#S" n="35"/>ex parte finis quo. quia haec est speculatio
+            spe<lb ed="#S" n="36" break="no"/>culatiua quo ad partem inntellectualem. et est
+            di<lb ed="#S" n="37" break="no"/>lectio speculatiua: quo ad partem
+            appetiti<lb ed="#S" n="38" break="no"/>uam. minor patet. primo quod sit de subiecto
+            spe<lb ed="#S" n="39" break="no"/>culabili. patet. quia in ea deus est subiectum.
+            sub<lb ed="#S" n="40" break="no"/>ratione tamen contracta qui est finis et obiectum
+            <lb ed="#S" n="41"/>ad quod terminantur omnes speculationes. Sed
+            <lb ed="#S" n="42"/>quod sit principaliter ad perficiendas partesanimae
+            spe<lb ed="#S" n="43" break="no"/>culatiuas. patet. quia finis propinquus
+            the<lb ed="#S" n="44" break="no"/>ologiae est faelicitas viae meritoria. vel
+            homi<lb ed="#S" n="45" break="no"/>nem esse faelicem in hac vita meritorie. per
+            sup<lb ed="#S" n="46" break="no"/>positionem secundam. quod contingit per fidem formatam
+            <lb ed="#S" n="47"/>caritate. vtim eaud suppositione fuit dictum. fides
+            <lb ed="#S" n="48"/>antem perfecta quae est theologia: vel per eam in theologia
+            <lb ed="#S" n="49"/>possibilis haberi: perficit partem intellectiuam
+            <lb ed="#S" n="50"/>speculatiuam. et charitas partem affectiuam
+            con<lb ed="#S" n="51" break="no"/>templatiuam. vt dictum est in suppositionibus oc
+            <lb ed="#S" n="52"/>ctaua et nona. Item quo ad finem quo principalem.
+            pa<lb ed="#S" n="53" break="no"/>tet. quod iste sit perfectio fidei in se et perfectio
+            cha<cb ed="#S" n="b"/><lb ed="#S" n="54" break="no"/>ritatis respectu dei et proximi. per suppositionem
+            <lb ed="#S" n="55"/>septimam. et charitas proximi reducitur ad
+            ea<lb ed="#S" n="56" break="no"/>ritatem dei et ad dilectionem sui. vt dictum est
+            sup<lb ed="#S" n="57" break="no"/>positionibus quinta er sexta. ergo vltimus finis
+            pro<lb ed="#S" n="58" break="no"/>pinquus quem theologus ordinate studens
+            <lb ed="#S" n="59"/>per theologiam in se intendit producere: est
+            perfe<lb ed="#S" n="60" break="no"/>ctio fidei in se quae perficit intellectum
+            specula<lb ed="#S" n="61" break="no"/>tiuum. Et perfectio charitatis in ordine ad
+            <lb ed="#S" n="62"/>deum que perficit appetitum speculatnm siue
+            con<lb ed="#S" n="63" break="no"/>templatum. et haec fuit tota minor probanda
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2432">
+            <lb ed="#S" n="64"/>¶ forte dicetur. quaod theologia docet agere. vt in
+            <lb ed="#S" n="65"/>prima conclusione dictum est. quia docet opera
+            misi<lb ed="#S" n="66" break="no"/>cordiae in proximum: que consistunt in agere.
+            igitrvi<lb ed="#S" n="67" break="no"/>detur quod aequaliter sit actiua: sicut speculatiua.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2443">
+            ¶
+            Se<lb ed="#S" n="68" break="no"/>cundo. quia charitatis perfectio non solum in deum
+            <lb ed="#S" n="69"/>fertur. sed etiam in proximum. erg si intendit perfectionem
+            <lb ed="#S" n="70"/>caritatis: etiam intendit agere. et sic erit actima
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2452">
+            <lb ed="#S" n="71"/>¶ Ad hoc facile respondetur. Ad primam. quod licet
+            <lb ed="#S" n="72"/>theologia dirigat vitam actiuam. tamen hoc non est
+            <lb ed="#S" n="73"/>eius finis principalis. sed hoc est ad perfectionem
+            <lb ed="#S" n="74"/>fidei vel sapientiae et charitatis. sicut dictum est
+            <lb ed="#S" n="75"/>in suppositionem septima. et eius correlario. et
+            <lb ed="#S" n="76"/>deduci possit ex suppositionibus quinta et sexta.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2468">
+            <lb ed="#S" n="77"/>¶ Ad secundam. concedendum est quod theologia
+            <lb ed="#S" n="78"/>huius viae sine dubio intendit agere. tam in
+            <lb ed="#S" n="79"/>vita actiua. de quae notum est. quam etiam in vita
+            con<lb ed="#S" n="80" break="no"/>templatiua quo ad actus interiores. qui sunt
+            <lb ed="#S" n="81"/>orationes et deuotiones quas contemplatiuus
+            <lb ed="#S" n="82"/>facit: non solum per se. sic enim non esset actus
+            ca<lb ed="#S" n="83" break="no"/>ritatis. sed pro omnibus viatoribus. Harum autem
+            <lb ed="#S" n="84"/>electiones sunt actus verae prudentiae in
+            fide<lb ed="#S" n="85" break="no"/>libus. sed tamen hae non sunt nostrae theologiae
+            <lb ed="#S" n="86"/>vltimus finis. sed omnia ordinantur in
+            perfecti<lb ed="#S" n="87" break="no"/>onem fidei: et caritatis in ipso speculante. vel
+            e<lb ed="#S" n="88" break="no"/>tiam debite agente. cum finis praecepti sit
+            ca<lb ed="#S" n="89" break="no"/>ritas. vt est prius allegatum. et hoc dictum est
+            pri<lb ed="#S" n="90" break="no"/>us. et deductum in suppositionibus quinta et sex
+            <lb ed="#S" n="91"/>ta. Cum itaque aggregatus habitus quai
+            the<lb ed="#S" n="92" break="no"/>ologia est: vnum vel vnus sit per attributi
+            <lb ed="#S" n="93"/>onem. et ex consequenti a principaliori fine sit
+            <lb ed="#S" n="94"/>appellandus. vt dictum est in suppositione
+            <lb ed="#S" n="95"/>decima. patet quod cum ille finis principalis
+            <lb ed="#S" n="96"/>propinquus sit speculatiuus. tota theologia
+            <lb ed="#S" n="97"/>nostra debet dici speculatiua.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2516">
+            ¶ Sed venit
+            <lb ed="#S" n="98"/>fortior dubitatio. quia hec conclusio
+            quar<lb ed="#S" n="99" break="no"/>ta fundari videtur super hoc quod charitas et
+            <lb ed="#S" n="100"/>eius actus. scilicet actualis dilectio dei sint
+            spe<lb ed="#S" n="101" break="no"/>culationes: vel ad speculationem reducendae.
+            <lb ed="#S" n="102"/>et non praxes. ergo si hoc fuerit
+            improban<lb ed="#S" n="103" break="no"/>tum: non erit theologia nostra speculatiua
+            <lb ed="#S" n="104"/>sed certum esse videtur apud quosdam quod
+            <lb ed="#S" n="105"/>dilectio dei sit praxis quaedam. ergo
+            theolo<lb ed="#S" n="106" break="no"/>gia non est speculatiua. sed practica.
+            consequen<pb ed="#S" n="26-r"/><cb ed="#S" n="a"/><lb ed="#S" n="1" break="no"/>tia nota. et maior similiter. sed minor
+            decla<lb ed="#S" n="2" break="no"/>ratur. quia faelicitas est quaedam praxis. quae
+            <lb ed="#S" n="3"/>tamen consistit in speculatione. vt patet dem
+            <lb ed="#S" n="4"/>cimo aethicorum. Patet autem assumptum. quia
+            pri<lb ed="#S" n="5" break="no"/>mo rhetorice. cap. quinto scribitur. Omnes
+            confi<lb ed="#S" n="6" break="no"/>tentur quod faelicitas est eupraxia cum virtute
+            <lb ed="#S" n="7"/>Item sexto aethicorum dicitur sic. Actionis enim
+            <lb ed="#S" n="8"/>non semper aiterum finis. est enim ipsi eupraxia
+            fi<lb ed="#S" n="9" break="no"/>nis. vel ergo hic sermo intelligitur de specula
+            <lb ed="#S" n="10"/>tione in qua est faelicitas. et habetur
+            proposi<lb ed="#S" n="11" break="no"/>tum. quod amor speculationis est eupraxia. vel
+            <lb ed="#S" n="12"/>intelligitur de actione circa agibile: directa per
+            <lb ed="#S" n="13"/>prudentiam. et hoc non. quia quelibet talis
+            <lb ed="#S" n="14"/>est propter alterum. scilicet propter
+            speculatio<lb ed="#S" n="15" break="no"/>nem sapientiae. quia prudentia praecipit
+            sapi<lb ed="#S" n="16" break="no"/>entie gratia. vt dicitur in eodem sexto aethicorum
+            <lb ed="#S" n="17"/>cap. penultimo.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2577">
+            ¶ Secundo sic. dilectio dei
+            <lb ed="#S" n="18"/>super omnia est praxis charitatiua. ergo est
+            <lb ed="#S" n="19"/>praxis. et vltra. ergo ab ea theologia magis
+            <lb ed="#S" n="20"/>dici debet practica quam speculatiua. Primna
+            con<lb ed="#S" n="21" break="no"/>sequentia tenet a parte in modo ad suum
+            to<lb ed="#S" n="22" break="no"/>tum. et alia tenet. quia a praxi vt a fine non
+            <lb ed="#S" n="23"/>dicitur scientia speculatiua. sed magis
+            practi<lb ed="#S" n="24" break="no"/>ca. Antecedens est notum. quia quid aliud
+            es<lb ed="#S" n="25" break="no"/>set praxis charitatiua: quam dilectio dei super
+            <lb ed="#S" n="26"/>omnia.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2600">
+            ¶ Tertio. quia dilectio dei est electio
+            <lb ed="#S" n="27"/>ergo est praxis. consequentia tenet. quia idem
+            <lb ed="#S" n="28"/>est agibile et eligibile. vt habetur sexto
+            metha<lb ed="#S" n="29" break="no"/>phi. prius ergo etiam idem est electio et
+            a<lb ed="#S" n="30" break="no"/>ctio siue praxis. et antecedens probatur.
+            pri<lb ed="#S" n="31" break="no"/>mo. quia est volitio. igitur electio.
+            consequen<lb ed="#S" n="32" break="no"/>tia tenet. quia omnis volitio est electio etiam
+            <lb ed="#S" n="33"/>ipsius vltimi finis. Nam primo aethicorum
+            di<lb ed="#S" n="34" break="no"/>citur. quod eligibile propter se tantum. scientiicet vltimus
+            <lb ed="#S" n="35"/>finis est melius quam eligibilia propter alterum
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2622">
+            <lb ed="#S" n="36"/>¶ Confirmatur. quia est volitio homin
+            possi<lb ed="#S" n="37" break="no"/>bilis: ordinata in finem. ergo est electio
+            pro<lb ed="#S" n="38" break="no"/>prie dicta. consequentia tenet per philosophum. iii. eth
+            <lb ed="#S" n="39"/>et sexto. quod electio est volitio possibilium:
+            ordi<lb ed="#S" n="40" break="no"/>natorum ad finem. Antecedens patet quo ad
+            <lb ed="#S" n="41"/>hoc: quod sit volitio. sed quod sit ordinata in finem
+            <lb ed="#S" n="42"/>patet. quia in deum qui est finis omnium.
+            Apo<lb ed="#S" n="43" break="no"/>calipsis. xxi. et praesertim hominis faelicis
+            meri<lb ed="#S" n="44" break="no"/>torie. Nam ad ipsum tanquam obiectum faelicitas
+            <lb ed="#S" n="45"/>meritoria suum habet terminum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2646">
+            ¶ Quarto
+            <lb ed="#S" n="46"/>Sumatur princeps catholicus ex charitate
+            <lb ed="#S" n="47"/>dei meritorie regens populum: vel dilectio
+            <lb ed="#S" n="48"/>dei in eo est actio siue praxis. et haberetur
+            pro<lb ed="#S" n="49" break="no"/>positum. quia eadem ratione erit praxis in
+            du<lb ed="#S" n="50" break="no"/>cente vitam speculatiuam. cum charitas et
+            <lb ed="#S" n="51"/>eius actus in vtroque eiusdem sit rationis.
+            vel<lb ed="#S" n="52" break="no"/>non est actio. Et contra. quia ordinatur in
+            pro<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>ximum tanquam in aliud. quomodo ergo non est
+            <lb ed="#S" n="54"/>actio. nunquid hoc est actio interior: per quod
+            <lb ed="#S" n="55"/>et ex quo fit debite regimen vitae actiuae
+            exte<lb ed="#S" n="56" break="no"/>rius. vt electio tempeorantie actio est. eo quod quis ea
+            <lb ed="#S" n="57"/>se debite regit: circa obiectum temperantiae.
+            <lb ed="#S" n="58"/>Item secundo. dato quod non sit actio: sed
+            specu<lb ed="#S" n="59" break="no"/>latio. sequitur quod hic princeps regens
+            merito<lb ed="#S" n="60" break="no"/>rie rempublicam sit faelix vita specula: iua. quia
+            <lb ed="#S" n="61"/>dilectione charitatis: et ex consequente vita
+            <lb ed="#S" n="62"/>actiua esset speculatiua. et non essent distinctae
+            <lb ed="#S" n="63"/>vitae marthae et mariae. cuius contrarium dicuntur
+            <lb ed="#S" n="64"/>doctores communiter. Et glosa super illud
+            Lu<lb ed="#S" n="65" break="no"/>ce. x. Maria optimam partem elegit. Ex
+            qui<lb ed="#S" n="66" break="no"/>bus concludunt: sequi videtur quod nulla portio
+            <lb ed="#S" n="67"/>voluntatis sit contemplatiua siue speculatiua
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2697">
+            <lb ed="#S" n="68"/>¶ Quinto arguitur hoc idem ex proprietate
+            <lb ed="#S" n="69"/>vocis. speculari enim vel contemplari est actus
+            <lb ed="#S" n="70"/>videntis vel cognoscentis: iuxta quid
+            nomi<lb ed="#S" n="71" break="no"/>nis. voluntas antem vt voluntas non cognoscit.
+            <lb ed="#S" n="72"/>sed sequitur cognitionem intellectus. ergo
+            <lb ed="#S" n="73"/>non contemplatur: nec speculatur.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2713">
+            ¶ Pro istarum
+            <lb ed="#S" n="74"/>rationum intellectu est conclusio quinta. quod
+            pro<lb ed="#S" n="75" break="no"/>prie loquendo de actione et de agibili:
+            dile<lb ed="#S" n="76" break="no"/>ctio dei non est praxis: siue actio. probatur sic. si
+            <lb ed="#S" n="77"/>dilectio dei sit pars vite contemplatiue: tunc
+            <lb ed="#S" n="78"/>proprie non est actio. presertim talis a quae
+            scien<lb ed="#S" n="79" break="no"/>tia potest vocari actiua. sed dilectio dei est
+            <lb ed="#S" n="80"/>pars vitae contemplatiue. igitur. etc. maior patet
+            <lb ed="#S" n="81"/>quia vita contemplatiua distinguitur a vita
+            <lb ed="#S" n="82"/>actiua. et presertim ab his quae spectant ad
+            <lb ed="#S" n="83"/>vitam speculatiuam: non debet scientia dici
+            pra<lb ed="#S" n="84" break="no"/>ctica. sed magis speculatiua. cum quale debet
+            <lb ed="#S" n="85"/>sumi denominatiue a qualitate. vt patet in
+            prae<lb ed="#S" n="86" break="no"/>dicamentis. et minor patet per beatum
+            Gre<lb ed="#S" n="87" break="no"/>gorium fuper Ezechielem dicentem.
+            Contem<lb ed="#S" n="88" break="no"/>platiua vita est: charitatem dei et proximi
+            to<lb ed="#S" n="89" break="no"/>ta mente retinere. ab exteriori actione
+            quie<lb ed="#S" n="90" break="no"/>scere. soli desiderio creatoris inhaerere.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2752">
+            ¶
+            Se<lb ed="#S" n="91" break="no"/>cundo patet. quia dilectio dei supr omnia alia
+            <lb ed="#S" n="92"/>est in deo respectu sui. ergo non est praxis
+            pro<lb ed="#S" n="93" break="no"/>prie. consequentia nota. nisi velimus
+            extende<lb ed="#S" n="94" break="no"/>re in minori nomen praxis. antecedens patet. per
+            il<lb ed="#S" n="95" break="no"/>lud prime. Ioh. iiii. Deus charitas est. et est
+            <lb ed="#S" n="96"/>manifestum. quia deus cognoscit se summe
+            diligen<lb ed="#S" n="97" break="no"/>dum. et sic se amat. Item sic pater deus
+            dili<lb ed="#S" n="98" break="no"/>git filium deum. Ioh. v.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2773">
+            ¶ Tertio. quia haec
+            di<lb ed="#S" n="99" break="no"/>lectio manebit in beatis eternaliter. ergno non
+            <lb ed="#S" n="100"/>est praxis. consequentia nota. quia non
+            vi<lb ed="#S" n="101" break="no"/>detur quod aliqua praxis proprie dicta sit
+            ae<lb ed="#S" n="102" break="no"/>terna. vel sit in beatis. cum praxis dicatur
+            <lb ed="#S" n="103"/>respectu vitae actiuae. vnde. vi. ethicorum. c. iii.
+            <lb ed="#S" n="104"/>mens ipsa speculatiua nihil mouet. sed quae
+            <pb ed="#S" n="26-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>graturia huius et practica. Et minor patet
+            per<lb ed="#S" n="2" break="no"/>illud prime ad Corin. xv. caritas nunquam excidit
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2797">
+            <lb ed="#S" n="3"/>¶ Quarto. ex nobis manifestum est quod
+            me<lb ed="#S" n="4" break="no"/>ritorie vita speculatiua viuentes diligunt
+            de<lb ed="#S" n="5" break="no"/>um super omnia. als non mererentur. et tamen si haec
+            <lb ed="#S" n="6"/>dilectio esset praxis. vel actio: vita eorum esset
+            <lb ed="#S" n="7"/>actiua. quod non est communiter concessum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2810">
+            <lb ed="#S" n="8"/>¶ Quinto. si charitatis dei dilectio sit actio
+            <lb ed="#S" n="9"/>proprie dicta: sequeretur quod esset summa et
+            ma<lb ed="#S" n="10" break="no"/>xima actio huius vitae. falsitas consequentis
+            <lb ed="#S" n="11"/>patet per philosophum. x. aethicorum. ca. ix. dicentem.
+            <lb ed="#S" n="12"/>quod ad actionem multis bonis exterioribus opus
+            <lb ed="#S" n="13"/>est. et quanto maiores sunt et meliores: tanto
+            <lb ed="#S" n="14"/>pluribus opus erit. Quis autem diceret quod ad
+            <lb ed="#S" n="15"/>dilectionem dei opus sit bonis exterioribus
+            mul<lb ed="#S" n="16" break="no"/>tis. consequentia tamen tenet. quia si actio
+            di<lb ed="#S" n="17" break="no"/>catur: constat quod nulla erit maior: superior vel
+            me<lb ed="#S" n="18" break="no"/>lior.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2836">
+            ¶ Sexto. Omnis actio est circa agibile
+            <lb ed="#S" n="19"/>modo dilectio dei non est circa agibile. igitur.
+            <lb ed="#S" n="20"/>patet maior ex quid nominis. et probatur
+            mi<lb ed="#S" n="21" break="no"/>nor. quia idem est agibile et eligibile. sexto
+            <lb ed="#S" n="22"/>meth. Primo modo deus non est eligibilis. cum
+            <lb ed="#S" n="23"/>electio non sit ipsius finis. sed eorum quae sunt ad
+            <lb ed="#S" n="24"/>finem. vt in. iii. ethi. c. vi. dicitur. Item ibidem.
+            <lb ed="#S" n="25"/>Uoluntarium non est eligibile. sed
+            praeconsilia<lb ed="#S" n="26" break="no"/>tum. non autem est consilium de deo.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2856">
+            ¶ Confirmatur.
+            <lb ed="#S" n="27"/>quia omnis actio bona permanenter regitur
+            <lb ed="#S" n="28"/>a prudentia. charitas seu dilectio dei non
+            <lb ed="#S" n="29"/>est. igitur non est proprie actio. consequentia nota
+            <lb ed="#S" n="30"/>et patet maior per philosophum. vi. aethicorum. c. a.
+            di<lb ed="#S" n="31" break="no"/>centem. quod prudentia est habitus cum vera
+            rati<lb ed="#S" n="32" break="no"/>one actiuus: quo ad totum bene viuere. Item
+            <lb ed="#S" n="33"/>in. ca. iii. vult. quod sicut bona factio regitur arte:
+            <lb ed="#S" n="34"/>ita bona actio prudentia. Et minor patet. quia
+            <lb ed="#S" n="35"/>prudentia non regit neque principatur
+            sapien<lb ed="#S" n="36" break="no"/>tiae. neque ei praecipit. vt habetur. vi. aethi. ca. xvii.
+            <lb ed="#S" n="37"/>quare neque theologiae: neque dilectioni ad quam
+            <lb ed="#S" n="38"/>ordinatur.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2885">
+            ¶ Sexta conclusio. quod large
+            loquen<lb ed="#S" n="39" break="no"/>do de actione. scilicet prout est praedicamentum: vr
+            <lb ed="#S" n="40"/>etiam prout omnis volitio diceretur actio.
+            Di<lb ed="#S" n="41" break="no"/>lectio dei esset actio. vel praxis. hoc patet ex
+            <lb ed="#S" n="42"/>quid nominis. et ex dictis in tertio articu. quia
+            no<lb ed="#S" n="43" break="no"/>tum est quod sit volitio. nullum enim diligit deus
+            <lb ed="#S" n="44"/>nolens.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2902">
+            ¶ Septima conclusio. Non videtur quod a
+            <lb ed="#S" n="45"/>tali actione scientia debeat dici actiua. et a
+            ta<lb ed="#S" n="46" break="no"/>li praxi practica. Hoc primo in naturaliter
+            ac<lb ed="#S" n="47" break="no"/>quisitis scientiis possit induci. medicina enim
+            <lb ed="#S" n="48"/>practica dicitur: a factione sanitatis. moralis
+            <lb ed="#S" n="49"/>legalis. et canonica scientia: practicae dicuntur
+            <lb ed="#S" n="50"/>ex debita actionum suarum directione: quae
+            <lb ed="#S" n="51"/>subsunt prudentiae. et ita in aliis. Nulla
+            au<lb ed="#S" n="52" break="no"/>tem videtur practica: ab actione patrie.
+            sci<cb ed="#S" n="b"/><lb ed="#S" n="53" break="no"/>licet a dilectione dei. vel ab actione in qua est
+            <lb ed="#S" n="54"/>formaliter. totaliter. vel partialiter vlti mus
+            fi<lb ed="#S" n="55" break="no"/>nis humanae vitae.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2930">
+            ¶ Secundo. quia a tali
+            <lb ed="#S" n="56"/>actione faelicitas non dicitur actiua. igitur nec
+            <lb ed="#S" n="57"/>scientia practica. consequentia tenet. quia est
+            <lb ed="#S" n="58"/>eadem ratio. Antecedens patet. quia faelicitas
+            <lb ed="#S" n="59"/>speculatima dnominatur a cognitione et dilectione dei
+            <lb ed="#S" n="60"/>et ab illa actione. ergo si ab illa denominarem
+            <lb ed="#S" n="61"/>tur faelicitas actiua. faelicitas speculatiua
+            es<lb ed="#S" n="62" break="no"/>set practica. quod non est verum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2948">
+            ¶ Tertio sic
+            <lb ed="#S" n="63"/>Si a tali actione. scilicet volitione deberet
+            sci<lb ed="#S" n="64" break="no"/>entia practica dici: omnis speculatiua esset prae
+            <lb ed="#S" n="65"/>ctica. immo et methaphisica. falsitas
+            conse<lb ed="#S" n="66" break="no"/>quentis supponitur. Et consequentia tenet. quia
+            <lb ed="#S" n="67"/>quantuncunque scientia fuerit speculatiua.
+            ta<lb ed="#S" n="68" break="no"/>men vtique ad volitionem ordinatur seu
+            termina<lb ed="#S" n="69" break="no"/>tur. vt methaphisica ostendens deum esse ad
+            <lb ed="#S" n="70"/>dilectionem dei. et naturalis vel
+            mathemati<lb ed="#S" n="71" break="no"/>ca ad volitionem et dilectionem cognitionis ea
+            <lb ed="#S" n="72"/>rum. scilicet rerum suarum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e2972">
+            ¶ Nec videtur
+            vale<lb ed="#S" n="73" break="no"/>re responsio. quam dat quidam valens. scilicet
+            <lb ed="#S" n="74"/>Gregorius qui est de contraria opinione
+            di<lb ed="#S" n="75" break="no"/>cens. quod licet methaphisica ostendat deum
+            <lb ed="#S" n="76"/>esse summum bonum. et ad hoc sequatur quod sit sum
+            <lb ed="#S" n="77"/>me diligibilis. non tamen dirigit aut docet
+            <lb ed="#S" n="78"/>quomodo aut qualiter sit diligendus. Nam
+            pri<lb ed="#S" n="79" break="no"/>mo videtur esse contraria textui. Dicitur enim
+            <lb ed="#S" n="80"/>duodecimo metha. ca. quinto: quod deus moum
+            <lb ed="#S" n="81"/>sicut appetibile et intelligibile. ergo docet eum
+            <lb ed="#S" n="82"/>esse appetendum. Item si docet eum esse
+            opti<lb ed="#S" n="83" break="no"/>mum nomine: sequitur quod sit summe diligendus.
+            <lb ed="#S" n="84"/>Et concesso quod sic: nunquid scientia quae
+            pro<lb ed="#S" n="85" break="no"/>bat antecedens: etiam dicit consequens. quia
+            <lb ed="#S" n="86"/>dicit quod mouet sicut appetibile: nunquam
+            osten<lb ed="#S" n="87" break="no"/>dit illud consequens.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3007">
+            ¶ Secundo videtur quod
+            <lb ed="#S" n="88"/>ad methaphisicum spectat hoc
+            considera<lb ed="#S" n="89" break="no"/>re. quia certum est quod haec conclusio. scilicet.
+            de<lb ed="#S" n="90" break="no"/>us est vltimus finis gratia cuius sunt
+            om<lb ed="#S" n="91" break="no"/>nia. et quem intendunt omnia: ad nullam
+            scien<lb ed="#S" n="92" break="no"/>tiam specialem spectat. nec speculatiuam. nec
+            <lb ed="#S" n="93"/>practicam. ergo oportet quod sit
+            methaphisi<lb ed="#S" n="94" break="no"/>calis. Similiter et ista. deus est summe
+            di<lb ed="#S" n="95" break="no"/>ligendus: et propter se tantum. ergo voluntas
+            con<lb ed="#S" n="96" break="no"/>formans se tali: consequenter quantum in ea
+            <lb ed="#S" n="97"/>est fertur in deum: vt super omnia diligendum.
+            <lb ed="#S" n="98"/>directa lumine methaphisicae. Unde
+            com<lb ed="#S" n="99" break="no"/>mentator super quintum capuolum duodecimi
+            <lb ed="#S" n="100"/>methaphisice: probat deum esse finem
+            om<lb ed="#S" n="101" break="no"/>nium. et quem omnia intendunt.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3040">
+            ¶ Tertio
+            <lb ed="#S" n="102"/>philosophi in lumine naturali sciunt quod in
+            <lb ed="#S" n="103"/>speculatione dei consistit humana faelicitas.
+            <lb ed="#S" n="104"/>Ut patet decimo aethicorum. cap. octauo
+            <pb ed="#S" n="27-r"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>Et certum est quod hoc non posueruint in
+            nu<lb ed="#S" n="2" break="no"/>da cognitione. quia sic mali posseent esse
+            foeli<lb ed="#S" n="3" break="no"/>ces. ergo hoc posuerunt in cognitione et
+            dile<lb ed="#S" n="4" break="no"/>ctione simul. Quaero igitur quae scientia
+            docu<lb ed="#S" n="5" break="no"/>it eos quod deus esset super omnia dilligendus.
+            <lb ed="#S" n="6"/>vel methaphisica. et habetur propositum. vel
+            aet<lb ed="#S" n="7" break="no"/>thica: quod non est dicendum aethica sit
+            mo<lb ed="#S" n="8" break="no"/>ralis. vt philosophus dicit in principio secundi
+            aethi<lb ed="#S" n="9" break="no"/>corum. Moralis autem vt sic vitam
+            pruden<lb ed="#S" n="10" break="no"/>tiae vt sic non excedit. Et ideo ad foelicitatem
+            po<lb ed="#S" n="11" break="no"/>liticam scilicet prudentialem terminatur non ergo ipsa
+            <lb ed="#S" n="12"/>manifestat foelicitatem speculatiuiam nisi
+            as<lb ed="#S" n="13" break="no"/>sumendo a methaphisca. vt in decimo
+            aethi<lb ed="#S" n="14" break="no"/>corum. et in septimo pollticorum quare etc
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3085">
+            ¶ Octaua
+            <lb ed="#S" n="15"/>conclusio. quod si velimus dicere dilectionem dei esse
+            actio<lb ed="#S" n="16" break="no"/>nem a qua scientia vt actiua non est dubium quin tota
+            the<lb ed="#S" n="17" break="no"/>ologla nostra cathegorematice sumendo totum
+            <lb ed="#S" n="18"/>sit scientia actiua seu practica quo ad finem
+            <lb ed="#S" n="19"/>propinquum. patet. quia ordinatur ad
+            charita<lb ed="#S" n="20" break="no"/>tem et eius perfectionem. vt dictum est:
+            principa<lb ed="#S" n="21" break="no"/>lius quem ad fidem vel cognitionem intellectus
+            <lb ed="#S" n="22"/>ergo magis ad actionem vel praxim sic
+            acce<lb ed="#S" n="23" break="no"/>ptam quam ad cognitionem. ergo vt sic diceretur
+            practi<lb ed="#S" n="24" break="no"/>ca. consequentie note sunt.. et antecedens quod ad
+            di<lb ed="#S" n="25" break="no"/>lectionem. etc. vt prius est probatum in
+            suppo<lb ed="#S" n="26" break="no"/>sitionibus. sed quod magis que ad cognitionem:
+            pa<lb ed="#S" n="27" break="no"/>tet. quia charitas est maior fide. prima ad
+            <lb ed="#S" n="28"/>Corinth. xiii
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3118">
+            ¶ Ad rationes alterius
+            opini<lb ed="#S" n="29" break="no"/>onis. Ad primam. nego minorem. scilicet quod
+            dile<lb ed="#S" n="30" break="no"/>ctio sit quedam praxis. proprie loquendo
+            <lb ed="#S" n="31"/>et ad philosophum primo rhetorice dicitur: quod loquatur ibi
+            <lb ed="#S" n="32"/>large de eupraxia. sicut etiam in primo
+            aethi<lb ed="#S" n="33" break="no"/>corum dicit quod foelicitas est operatiuo secundum
+            virtu<lb ed="#S" n="34" break="no"/>tem perfectissimam. Hanc autem operationem
+            vo<lb ed="#S" n="35" break="no"/>cat ibi eupraxiam. Uel potest dici quod loquatur
+            <lb ed="#S" n="36"/>de felicitate actiua. quae est continuata
+            de<lb ed="#S" n="37" break="no"/>bita operatio secundum perfectam prudentiam. et tunc
+            <lb ed="#S" n="38"/>non est ad propositum. quia dilecttio dei non
+            <lb ed="#S" n="39"/>est operatio secundum prudentiam. Et ita intelligitur
+            <lb ed="#S" n="40"/>secunda auctoritas ex. vi. aethicorum.
+            vide<lb ed="#S" n="41" break="no"/>licet quod factionis secundum prudentiam perfectam non
+            <lb ed="#S" n="42"/>est alter finis vltae actiuae. Cum hoc tamen stat
+            <lb ed="#S" n="43"/>quod sic ei alter finis scilicet sapientiae: in eo qul aius
+            <lb ed="#S" n="44"/>gratia agit.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3155">
+            ¶ Ad secundam consono
+            antece<lb ed="#S" n="45" break="no"/>denti. quod amor dei sit praxis charitatiua et
+            <lb ed="#S" n="46"/>negetur consequentia. ergo est praxis loquendo
+            <lb ed="#S" n="47"/>proprie de praxi. quia est a quid ad
+            simpli<lb ed="#S" n="48" break="no"/>citer. Nam li charitatiuum extendit hunc
+            <lb ed="#S" n="49"/>terminum praxis ad significationem communem.
+            <lb ed="#S" n="50"/>Sicut non sequitur: est deus per
+            participa<lb ed="#S" n="51" break="no"/>tionem. ergo est deus.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3173">
+            ¶ Ad tertiam. negetur
+            <lb ed="#S" n="52"/>antecedens loquendo proprie de electione
+            <lb ed="#S" n="53"/>que est respectu ordinatorum finom. et ad
+            <cb ed="#S" n="b"/>
+            <lb ed="#S" n="54"/>probationem dicitur. quod volitio est
+            commu<lb ed="#S" n="55" break="no"/>nius quam electio proprie dicta. vt patet
+            ter<lb ed="#S" n="56" break="no"/>tio aethicorum. et ideo non valet consequentia
+            <lb ed="#S" n="57"/>est volitio. ergo est electio. et ad probationem
+            <lb ed="#S" n="58"/>dicatur: quod ibi eligibile capiatur large. prout
+            <lb ed="#S" n="59"/>extendit se ad omne acceptabile voluntatis
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3195">
+            <lb ed="#S" n="60"/>¶ Ad confirmationem quod licet dilectio dei sit
+            <lb ed="#S" n="61"/>volitio ordinata in finem obiectiue: sicut
+            ip<lb ed="#S" n="62" break="no"/>se homo: et omnia eius ordinantur in deum
+            <lb ed="#S" n="63"/>non ex hoc est electio. sed electio est que
+            or<lb ed="#S" n="64" break="no"/>dinatur ad volitionem finis. scilicet ad aliam
+            <lb ed="#S" n="65"/>volitionem formalem tanquam in finem. vtque 3
+            <lb ed="#S" n="66"/>aethicorum.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3213">
+            ¶ Ad quanam. quod huiusmodi princeps
+            <lb ed="#S" n="67"/>quis dilectionem dei super omnia habet: non
+            <lb ed="#S" n="68"/>tamen ducit vitam speculatiuam. quia non
+            <lb ed="#S" n="69"/>vacat ab exterioribus operationibus. quod
+            <lb ed="#S" n="70"/>tamen requiritur ad vitam contemplatiuam.
+            <lb ed="#S" n="71"/>vt patet ex auctoritate Gregorii prius
+            alle<lb ed="#S" n="72" break="no"/>gata. vel potest dici quod talis princeps paticipat
+            vtram<lb ed="#S" n="73" break="no"/>que vitam. speculatiuam dilectione mentis.
+            <lb ed="#S" n="74"/>et actiuam regimine populi. et ergo sua
+            di<lb ed="#S" n="75" break="no"/>lectio non est actio. et ad probationem
+            di<lb ed="#S" n="76" break="no"/>citur: quod charitas primaria intentione non
+            ten<lb ed="#S" n="77" break="no"/>dit nisi in deum. sic etiam eius dilectio. sed
+            <lb ed="#S" n="78"/>secundaria intentione intendit in proximum
+            <lb ed="#S" n="79"/>scilicet propter deum. et ex hoc non debet
+            <lb ed="#S" n="80"/>vocari actio. Nominari enim merito debet
+            <lb ed="#S" n="81"/>ab eo propter quod principaliter est scilicet
+            <lb ed="#S" n="82"/>a deo. et ideo speculatiua. vnde non omne
+            <lb ed="#S" n="83"/>illud est actio per quod vel propter quod:
+            <lb ed="#S" n="84"/>et ex quo fit debitum regimen actionum. sed
+            <lb ed="#S" n="85"/>id ex quo illud fit: tanquam primaria
+            intentio<lb ed="#S" n="86" break="no"/>ne ad hoc ordinato. non est autem debitum
+            <lb ed="#S" n="87"/>regimen populi finis principalis charitatis.
+            <lb ed="#S" n="88"/>vt dictum est.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3264">
+            ¶ Ad secundam probationem
+            <lb ed="#S" n="89"/>concesso quod dilectio sit speculatio. non
+            sequi<lb ed="#S" n="90" break="no"/>tur quod princeps regens communitatem ducat
+            <lb ed="#S" n="91"/>vitam contemplatiuam. considerando totam
+            vi<lb ed="#S" n="92" break="no"/>tam eius. quia non vacat ab operatione ex
+            <lb ed="#S" n="93"/>teriori. vt dictum est. potest etiam dici quod
+            pos<lb ed="#S" n="94" break="no"/>sibile sit aliquem simul et semel foelicem esse
+            vtra<lb ed="#S" n="95" break="no"/>que vita. vt prelatum vel regentem virtuosum
+            <lb ed="#S" n="96"/>Non enim est in praesenti seculo vita marie
+            com<lb ed="#S" n="97" break="no"/>muniter et in toto separabilis: a vita
+            mar<lb ed="#S" n="98" break="no"/>thae. Nam vita praesens indiget exterioribus
+            <lb ed="#S" n="99"/>circa que est actio. vnde. x aethicorum. c. viii. non per
+            <lb ed="#S" n="100"/>se sufficiens est corpus ad comtemplari.
+            <lb ed="#S" n="101"/>sed oportet vlctum et vestitum et alios famulatus
+            <lb ed="#S" n="102"/>adesse.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3297">
+            ¶ Ad quintam. quod non solum viso et
+            <lb ed="#S" n="103"/>cognitio primi boni debet vocari
+            specula<lb ed="#S" n="104" break="no"/>tio. sed etiam dilectio et amor quae sequuntur
+            <lb ed="#S" n="105"/>cognitionem ad quam cognito dei per se
+            ordi<lb ed="#S" n="106" break="no"/>natur praesertim cum in re voluntas et intellectus
+            <pb ed="#S" n="27-v"/>
+            <cb ed="#S" n="a"/>
+            <lb ed="#S" n="1"/>idem sint. et cognitio et dilectio actus sint in
+            <lb ed="#S" n="2"/>eundem finem ordinati. Et ideo si vnum eorum
+            <lb ed="#S" n="3"/>feratur in obiectum practice: etiam reliquum
+            <lb ed="#S" n="4"/>Hoc de quanto articulo.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3321">
+            ¶ Ad rationes
+            princi<lb ed="#S" n="5" break="no"/>pales.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3326">
+            ¶ Ad primam. licet theologia sit lex
+            di<lb ed="#S" n="6" break="no"/>uina: et ideo regulet et dirigat vitam actiuam.
+            <lb ed="#S" n="7"/>vt dictum est in prima conclusione articuli quinti.
+            <lb ed="#S" n="8"/>tamen principalis eius finis non est actio: sed
+            po<lb ed="#S" n="9" break="no"/>tius dei cognitio et dilectio. Et ideo licet
+            par<lb ed="#S" n="10" break="no"/>tim sit speculatiua: et partim practica a
+            regi<lb ed="#S" n="11" break="no"/>mine vitae actiuae. tamen principaliter est
+            spe<lb ed="#S" n="12" break="no"/>culatiua a fine quem principaliter intendit
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3344">
+            <lb ed="#S" n="13"/>¶ Ad confirmationem quod finis veteris
+            testa<lb ed="#S" n="14" break="no"/>menti sicut noui est dei dilectio et cognitio.
+            <lb ed="#S" n="15"/>quia eadem praecepta sunt. scilicet duo mandata
+            <lb ed="#S" n="16"/>magna ex vna radice dependentia charitatis
+            <lb ed="#S" n="17"/>Uocatur tamen lex a directione vitae actiuae quae
+            <lb ed="#S" n="18"/>in eo data est. Exodi. xx. et in pluribus aliis
+            lo<lb ed="#S" n="19" break="no"/>et ergo est etiam speculatiuum sicut tota
+            theolo<lb ed="#S" n="20" break="no"/>gia. denominando a principaliori.
+          </p>
+          <p xml:id="mdiqss-a2ox9p-d1e3364">
+            ¶ Ad
+            secun<lb ed="#S" n="21" break="no"/>dam. quod si opus capitur communiter pro omni
+            <lb ed="#S" n="22"/>actione vel volitione: neganda est maior. quia
+            <lb ed="#S" n="23"/>etiam beatorum theologiae finis est dei dilectio. quae
+            <lb ed="#S" n="24"/>carnem non est practica. Sed si opus sumitur
+            pro<lb ed="#S" n="25" break="no"/>praxi actiua vel factiua. tunc concessa
+            maio<lb ed="#S" n="26" break="no"/>re: negetur minor. et ad probationem quod dilectio
+            <lb ed="#S" n="27"/>charitatis non est proprie opus: vt dictum
+            <lb ed="#S" n="28"/>est. nec ab ea scientia debet dici practica
+            pro<lb ed="#S" n="29" break="no"/>prie. sicut dictum est. Et in hoc solute sunt
+            <lb ed="#S" n="30"/>omnes auctoritates. Probant enim theologiam
+            <lb ed="#S" n="31"/>finiri ad dilectionem tanquam ad finem quo. sed non
+            <lb ed="#S" n="32"/>probant quod a tali opere scientia debeat dici
+            practi<lb ed="#S" n="33" break="no"/>ca. Et ad rationem patet per idem. Nam
+            no<lb ed="#S" n="34" break="no"/>strae theologiae finis propinquus est dilectio.
+            <lb ed="#S" n="35"/>sed a tali opere non debet scientia denominari
+            pra<lb ed="#S" n="36" break="no"/>ctica. sed ab opere regulabili prudentia vel
+            ar<lb ed="#S" n="37" break="no"/>te. Hoc dae questione tertia proaemiali.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
